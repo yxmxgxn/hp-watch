@@ -1,86 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h829489b053e5899e",
-   "air": "2026-11-26",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "TVer（近い日の回）",
-     "url": "https://tver.jp/episodes/epo53fw4sw",
-     "ep": {
-      "date": "2026-11-25",
-      "kind": "air",
-      "title": "シリーズ２０２６　第３戦　準決勝第２試合"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-29",
-   "match": "near",
-   "rule": 4
-  },
-  {
-   "guid": "hp-media-hd926ec7a21e535cc",
-   "air": "2026-11-26",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "TVer（近い日の回）",
-     "url": "https://tver.jp/episodes/ep7mroqd3r",
-     "ep": {
-      "date": "2026-11-23",
-      "kind": "air",
-      "title": "浅倉樹々が登場「まだ水曜日」を深掘り！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-29",
-   "match": "near",
-   "rule": 4
-  },
-  {
-   "guid": "upfront-media-h185e4f830b117db2",
-   "air": "2026-11-26",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep08sf2lmu",
-     "ep": {
-      "date": "2026-11-26",
-      "kind": "air",
-      "title": "沖縄は汁の楽園！？大阪居酒屋で「座敷あるやん」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-27",
-   "match": "exact",
-   "rule": 4
-  },
-  {
-   "guid": "upfront-media-h310620f81ef2faf8",
-   "air": "2026-11-26",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epg19lzlkh",
-     "ep": {
-      "date": "2026-11-26",
-      "kind": "air",
-      "title": "第9回 Lynn、内山昂輝、伊東健人に突撃取材！牧野真莉愛が『ホタルの嫁入り』のアフレコ現場へ！番組初の“社長スペシャル"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-27",
-   "match": "exact",
-   "rule": 4
-  },
-  {
    "guid": "hp-media-hd67f2e4fcaea2350",
    "air": "2026-11-27",
    "until": "2026-11-30",
@@ -96,7 +16,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-11-30",
    "match": "prev",
    "rule": 4
   },
@@ -196,7 +116,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-11-30",
    "match": "near",
    "rule": 4
   },
@@ -256,7 +176,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-11-30",
    "match": "near",
    "rule": 4
   },
@@ -356,7 +276,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-11-30",
    "match": "near",
    "rule": 4
   },
@@ -376,7 +296,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-11-30",
    "match": "prev",
    "rule": 4
   },
@@ -396,8 +316,128 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-11-30",
    "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-h37e529b6efd722ff",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epi2b18vv2",
+     "ep": {
+      "date": "2026-11-23",
+      "kind": "air",
+      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-30",
+   "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-h8311937232f28824",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer（先週分）",
+     "url": "https://tver.jp/episodes/epi2b18vv2",
+     "ep": {
+      "date": "2026-11-23",
+      "kind": "air",
+      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-30",
+   "match": "prev",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-hb889bc02e7ee422b",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer（先週分）",
+     "url": "https://tver.jp/episodes/ep7mroqd3r",
+     "ep": {
+      "date": "2026-11-23",
+      "kind": "air",
+      "title": "浅倉樹々が登場「まだ水曜日」を深掘り！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-30",
+   "match": "prev",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-hccd9431f6070e3f8",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epo53fw4sw",
+     "ep": {
+      "date": "2026-11-25",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　準決勝第２試合"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-30",
+   "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "jproom-media-h37e529b6efd722ff",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epi2b18vv2",
+     "ep": {
+      "date": "2026-11-23",
+      "kind": "air",
+      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-30",
+   "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "jproom-media-h8311937232f28824",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer（先週分）",
+     "url": "https://tver.jp/episodes/epi2b18vv2",
+     "ep": {
+      "date": "2026-11-23",
+      "kind": "air",
+      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-30",
+   "match": "prev",
    "rule": 4
   }
  ]
