@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-hdbd87788bd1ca44e",
-   "air": "2026-11-15",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "ポッドキャスト",
-     "url": "https://omny.fm/shows/juicytalk/06-juice-juice-2026-11-15",
-     "ep": {
-      "date": "2026-11-23",
-      "kind": "pub",
-      "title": "#06 Juice=Juice ジューシー・トーク（2026年11月15日放送分）",
-      "titled": "2026-11-15"
-     }
-    }
-   ],
-   "source": "podcast",
-   "found": "2026-11-24"
-  },
-  {
-   "guid": "jproom-media-h0aaf984af9cde2d5",
-   "air": "2026-11-15",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "ポッドキャスト",
-     "url": "https://podcasters.spotify.com/pod/show/3uvdntoe1ao/episodes/MUSIC-BAR-MIRAI190-e3sdlnm",
-     "ep": {
-      "date": "2026-11-15",
-      "kind": "pub",
-      "title": "MUSIC BAR MIRAI亭#190"
-     }
-    }
-   ],
-   "source": "podcast",
-   "found": "2026-11-24"
-  },
-  {
-   "guid": "jproom-media-ha0f715ebbfa3e231",
-   "air": "2026-11-15",
-   "until": "2026-11-29",
-   "links": [
-    {
-     "label": "ポッドキャスト",
-     "url": "https://podcasters.spotify.com/pod/show/3uvdntoe1ao/episodes/MUSIC-BAR-MIRAI190-e3sdlnm",
-     "ep": {
-      "date": "2026-11-15",
-      "kind": "pub",
-      "title": "MUSIC BAR MIRAI亭#190"
-     }
-    }
-   ],
-   "source": "podcast",
-   "found": "2026-11-24"
-  },
-  {
    "guid": "hp-media-h28e77724cd38bd04",
    "air": "2026-11-16",
    "until": "2026-11-30",
@@ -553,6 +498,63 @@
    ],
    "source": "podcast",
    "found": "2026-11-29"
+  },
+  {
+   "guid": "hp-media-h0d5dae1f50a2e888",
+   "air": "2026-11-30",
+   "until": "2026-12-14",
+   "links": [
+    {
+     "label": "ポッドキャスト（先週分）",
+     "url": "https://podcasters.spotify.com/pod/show/9diomk4hlc/episodes/ep-e3strqf",
+     "ep": {
+      "date": "2026-11-23",
+      "kind": "pub",
+      "title": "＃２１７　カレーのルー",
+      "prev": true
+     }
+    }
+   ],
+   "source": "podcast",
+   "found": "2026-11-30"
+  },
+  {
+   "guid": "hp-media-hfeb2f3df1809a557",
+   "air": "2026-11-30",
+   "until": "2026-12-14",
+   "links": [
+    {
+     "label": "ポッドキャスト（前の回）",
+     "url": "https://jfn-pods.com/program/300011924/voice/iuuYVzC9Mp",
+     "ep": {
+      "date": "2026-11-24",
+      "kind": "pub",
+      "title": "11/16 ゲストは稲垣悠一郎さん。稲垣さんが追求するクラッシック＋αとは！",
+      "titled": "2026-11-16",
+      "prev": true
+     }
+    }
+   ],
+   "source": "podcast",
+   "found": "2026-11-30"
+  },
+  {
+   "guid": "jproom-media-h2262b9a3823cf6b8",
+   "air": "2026-11-30",
+   "until": "2026-12-14",
+   "links": [
+    {
+     "label": "ポッドキャスト",
+     "url": "https://podcasters.spotify.com/pod/show/3uvdntoe1ao/episodes/MUSIC-BAR-MIRAI192-e3t6pj9",
+     "ep": {
+      "date": "2026-11-29",
+      "kind": "pub",
+      "title": "MUSIC BAR MIRAI亭#192"
+     }
+    }
+   ],
+   "source": "podcast",
+   "found": "2026-11-30"
   }
  ]
 }
