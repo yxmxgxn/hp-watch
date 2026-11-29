@@ -141,6 +141,26 @@
    "rule": 4
   },
   {
+   "guid": "hp-media-h2350df1c6733500d",
+   "air": "2026-11-28",
+   "until": "2026-12-01",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep2v7jv8s7",
+     "ep": {
+      "date": "2026-11-28",
+      "kind": "air",
+      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-29",
+   "match": "exact",
+   "rule": 4
+  },
+  {
    "guid": "hp-media-h2adb7cf972513958",
    "air": "2026-11-28",
    "until": "2026-12-01",
@@ -241,23 +261,43 @@
    "rule": 4
   },
   {
-   "guid": "upfront-media-h2350df1c6733500d",
+   "guid": "jproom-media-hd50b2753cb4ac11f",
    "air": "2026-11-28",
    "until": "2026-12-01",
    "links": [
     {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/epg1l6vts3",
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep2v7jv8s7",
      "ep": {
-      "date": "2026-11-21",
+      "date": "2026-11-28",
       "kind": "air",
-      "title": "谷本安美、虫の心配がない魔法の土！ガレージから世界・宇宙へ"
+      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
      }
     }
    ],
    "source": "auto",
    "found": "2026-11-29",
-   "match": "prev",
+   "match": "exact",
+   "rule": 4
+  },
+  {
+   "guid": "upfront-media-h2350df1c6733500d",
+   "air": "2026-11-28",
+   "until": "2026-12-01",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep2v7jv8s7",
+     "ep": {
+      "date": "2026-11-28",
+      "kind": "air",
+      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-11-29",
+   "match": "exact",
    "rule": 4
   },
   {
@@ -286,18 +326,18 @@
    "until": "2026-12-01",
    "links": [
     {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/epg1l6vts3",
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep2v7jv8s7",
      "ep": {
-      "date": "2026-11-21",
+      "date": "2026-11-28",
       "kind": "air",
-      "title": "谷本安美、虫の心配がない魔法の土！ガレージから世界・宇宙へ"
+      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
      }
     }
    ],
    "source": "auto",
    "found": "2026-11-29",
-   "match": "prev",
+   "match": "exact",
    "rule": 4
   },
   {
