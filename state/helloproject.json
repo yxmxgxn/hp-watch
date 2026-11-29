@@ -3067,6 +3067,24 @@
 "status": null,
 "title": "【振替公演】モーニング娘。'26 岡村ほまれバースデーイベント in 名古屋"
 },
+"h03df5885dba2739a": {
+"artists": [
+29
+],
+"category": "RADIO",
+"date": "2026-11-28",
+"end": "19:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fmnagasaki.co.jp/program/GGJETTRADIO/",
+"members": [
+590
+],
+"note": "",
+"start": "19:00",
+"status": null,
+"title": "FM長崎「go!go!vanillasジェットセイヤのGO!GO! JETT RADIO」"
+},
 "h03e262704a6b18dd": {
 "artists": [
 477
@@ -6448,6 +6466,26 @@
 "start": null,
 "status": null,
 "title": "Kohmi EXPO 2026"
+},
+"h15381df6bc2b8699": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-28",
+"end": "25:10",
+"isFc": false,
+"label": null,
+"link": "https://www.fct.co.jp/program/2johan/",
+"members": [
+496,
+541,
+708
+],
+"note": "※放送予定\n※コメント",
+"start": "24:55",
+"status": null,
+"title": "福島中央テレビ「二畳半レコード」"
 },
 "h1546b9288d08615d": {
 "artists": [
@@ -14730,6 +14768,26 @@
 "status": null,
 "title": "アンジュルム 下井谷幸穂バースデーイベント2026"
 },
+"h3e2e3e86c8d12176": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-11-28",
+"end": "12:00",
+"isFc": false,
+"label": null,
+"link": "http://www.fmnagano.co.jp/whatfmn/satd/index.html",
+"members": [
+496,
+541,
+708
+],
+"note": "※コメント",
+"start": "11:00",
+"status": null,
+"title": "FM長野「SATURDAY D」"
+},
 "h3e47dc28e2aad9fb": {
 "artists": [
 634
@@ -17668,6 +17726,43 @@
 "start": null,
 "status": null,
 "title": "KYOTO iDOL FESTIVAL"
+},
+"h4edb31cc2261b1aa": {
+"artists": [
+3,
+634
+],
+"category": "EVENT",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
+"members": [
+13,
+300,
+497,
+516,
+544,
+568,
+586,
+601,
+604,
+606,
+608,
+635,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "TOYOTA ARENA TOKYO （東京）",
+"start": null,
+"status": null,
+"title": "GIFT～Girls Idol Festival Tokyo～"
 },
 "h4f4e140037a8a9ed": {
 "artists": [
@@ -23372,6 +23467,52 @@
 "status": null,
 "title": "Juice=Juice LIVE TOUR 2026 UP TO 11"
 },
+"h6dd1090598f2a0fd": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/helloprokenshusei/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+666,
+668,
+678,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
+},
 "h6dea5f95adb1bddc": {
 "artists": [
 3
@@ -25044,6 +25185,32 @@
 "start": "16:55",
 "status": null,
 "title": "FM山形「レコメンド！」"
+},
+"h772f8af9cbbd0ef7": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "泉ガーデンギャラリー（東京）",
+"start": null,
+"status": null,
+"title": "4thシングル発売記念 forTUNE musicイベント"
 },
 "h7732d780bbaeb03f": {
 "artists": [
@@ -38939,6 +39106,43 @@
 "status": null,
 "title": "14thシングル発売記念 リミスタ インターネットサイン会"
 },
+"hc1a7c2bdcd80419e": {
+"artists": [
+3,
+634
+],
+"category": "WEB",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://abema.go.link/dNytq",
+"members": [
+13,
+300,
+497,
+516,
+544,
+568,
+586,
+601,
+604,
+606,
+608,
+635,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": "12:30",
+"status": null,
+"title": "ABEMA「GIFT ～Girls Idol Festival Tokyo～」"
+},
 "hc1c64db4f0ed7ae6": {
 "artists": [
 477
@@ -42349,6 +42553,24 @@
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
 },
+"hd27d899073da06a7": {
+"artists": [
+477
+],
+"category": "TV",
+"date": "2026-11-28",
+"end": "06:15",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [
+481
+],
+"note": "※再放送",
+"start": "05:45",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
 "hd2ac70f5a7eaaa1a": {
 "artists": [
 676
@@ -43486,6 +43708,34 @@
 "status": null,
 "title": "「がんばって、がんばらない」特別上映イベント"
 },
+"hd87eb835fe6dfd4e": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-11-28",
+"end": "22:54",
+"isFc": false,
+"label": null,
+"link": "https://www.ntv.co.jp/best-artist/artist/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "※【第一部】16:00～17:00放送/【第二部】19:00～22:54放送",
+"start": "16:00",
+"status": null,
+"title": "日本テレビ「ベストアーティスト2026」"
+},
 "hd89a8f8ac3884fe8": {
 "artists": [
 477
@@ -43857,6 +44107,34 @@
 "start": null,
 "status": null,
 "title": "77thシングル発売記念 小田さくら WithLIVE オンライン個別お話し会"
+},
+"hda430d29f6d51841": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "ベルサール飯田橋ファースト （東京）",
+"start": null,
+"status": null,
+"title": "7thシングル発売記念 forTUNE musicイベント"
 },
 "hda4e856ff2b56e6b": {
 "artists": [
@@ -44327,6 +44605,26 @@
 "start": null,
 "status": null,
 "title": "37thシングル発売記念 ミニライブ＆お見送り会"
+},
+"hdc12b4edc3c6ad4a": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-28",
+"end": "08:00",
+"isFc": false,
+"label": null,
+"link": "https://www.htb.co.jp/ichimoni/",
+"members": [
+496,
+541,
+708
+],
+"note": "※コメント",
+"start": "06:30",
+"status": null,
+"title": "HTB「イチモニ！」"
 },
 "hdc14250d37a5f24c": {
 "artists": [
@@ -45411,6 +45709,24 @@
 "start": null,
 "status": null,
 "title": "ブルーレイディスク｜「モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～」"
+},
+"he261c318db1763c9": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-11-28",
+"end": "15:57",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/hatsukoiclassic/",
+"members": [
+620
+],
+"note": "",
+"start": "14:57",
+"status": null,
+"title": "関西テレビ「初恋クラシックⅡ～名門吹奏楽部の熱き青春＆オーケストラでいろいろ遊んじゃいました～」"
 },
 "he2816ef9fbef9fd2": {
 "artists": [
@@ -50058,6 +50374,52 @@
 "status": null,
 "title": "ニコニコ生放送「モーニング娘。'26小田さくら・岡村ほまれ・山﨑愛生・櫻井梨央の「ハロ通GAMES」【リズム天国 ミラクルスターズ】」"
 },
+"hfa0fa62b1cca1e87": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/rosychronicle/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+666,
+668,
+678,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
+},
 "hfa4ffc4a94727a76": {
 "artists": [
 676
@@ -51240,43 +51602,6 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"s1315": {
-"artists": [
-3,
-634
-],
-"category": "EVENT",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
-"members": [
-13,
-300,
-497,
-516,
-544,
-568,
-586,
-601,
-604,
-606,
-608,
-635,
-643,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "TOYOTA ARENA TOKYO （東京）",
-"start": null,
-"status": null,
-"title": "GIFT～Girls Idol Festival Tokyo～"
-},
 "s1316": {
 "artists": [
 36
@@ -51464,32 +51789,6 @@
 "start": null,
 "status": null,
 "title": "OCHA NORMA FCイベント2026 メリクリティーパーティー 〜 聖なる鐘がCHA CHA CHA CHA〜N！〜"
-},
-"s1438": {
-"artists": [
-676
-],
-"category": "EVENT",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "泉ガーデンギャラリー（東京）",
-"start": null,
-"status": null,
-"title": "4thシングル発売記念 forTUNE musicイベント"
 },
 "s1439": {
 "artists": [
@@ -51707,34 +52006,6 @@
 "status": null,
 "title": "IWA ROCK presented by e-Broad"
 },
-"s1690": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "ベルサール飯田橋ファースト （東京）",
-"start": null,
-"status": null,
-"title": "7thシングル発売記念 forTUNE musicイベント"
-},
 "s1691": {
 "artists": [
 585
@@ -51937,52 +52208,6 @@
 "status": null,
 "title": "つばきファクトリー 小野田紗栞バースデーイベント2026"
 },
-"s1835": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/rosychronicle/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
-},
 "s1836": {
 "artists": [
 42,
@@ -52028,52 +52253,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
-},
-"s1838": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/helloprokenshusei/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
 },
 "s1839": {
 "artists": [
@@ -52823,61 +53002,6 @@
 "status": null,
 "title": "ミニモちゃん ミニモニ。テレフォンポーチBOOK"
 },
-"s2044": {
-"artists": [
-29
-],
-"category": "RADIO",
-"date": "2026-11-28",
-"end": "19:30",
-"isFc": false,
-"label": null,
-"link": "https://www.fmnagasaki.co.jp/program/GGJETTRADIO/",
-"members": [
-590
-],
-"note": "",
-"start": "19:00",
-"status": null,
-"title": "FM長崎「go!go!vanillasジェットセイヤのGO!GO! JETT RADIO」"
-},
-"s2046": {
-"artists": [
-3,
-634
-],
-"category": "WEB",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://abema.go.link/dNytq",
-"members": [
-13,
-300,
-497,
-516,
-544,
-568,
-586,
-601,
-604,
-606,
-608,
-635,
-643,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "",
-"start": "12:30",
-"status": null,
-"title": "ABEMA「GIFT ～Girls Idol Festival Tokyo～」"
-},
 "s2047": {
 "artists": [
 36
@@ -53231,24 +53355,6 @@
 "start": null,
 "status": null,
 "title": "CDジャーナル2027冬号"
-},
-"s2096": {
-"artists": [
-477
-],
-"category": "TV",
-"date": "2026-11-28",
-"end": "06:15",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/tv/kitakoi/",
-"members": [
-481
-],
-"note": "※再放送",
-"start": "05:45",
-"status": null,
-"title": "HBCテレビ「キタコイ」"
 },
 "s2099": {
 "artists": [
@@ -54588,34 +54694,6 @@
 "status": null,
 "title": "関西テレビ「音いたち」"
 },
-"s2282": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-11-28",
-"end": "22:54",
-"isFc": false,
-"label": null,
-"link": "https://www.ntv.co.jp/best-artist/artist/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "※【第一部】16:00～17:00放送/【第二部】19:00～22:54放送",
-"start": "16:00",
-"status": null,
-"title": "日本テレビ「ベストアーティスト2026」"
-},
 "s2283": {
 "artists": [
 36
@@ -54662,26 +54740,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2285": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-11-28",
-"end": "12:00",
-"isFc": false,
-"label": null,
-"link": "http://www.fmnagano.co.jp/whatfmn/satd/index.html",
-"members": [
-496,
-541,
-708
-],
-"note": "※コメント",
-"start": "11:00",
-"status": null,
-"title": "FM長野「SATURDAY D」"
-},
 "s2292": {
 "artists": [
 585
@@ -54701,6 +54759,26 @@
 "start": "20:00",
 "status": null,
 "title": "FM愛媛「カモ☆れでぃ★Night！」"
+},
+"s2293": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-05",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://abcradio.asahi.co.jp/program/rikky/",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "25:00",
+"status": null,
+"title": "ABC朝日放送「小西陸斗 #よどオシ！」"
 },
 "s2295": {
 "artists": [
@@ -54782,24 +54860,6 @@
 "status": null,
 "title": "東海ラジオ「Music Submarine」"
 },
-"s2308": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-11-28",
-"end": "15:57",
-"isFc": false,
-"label": null,
-"link": "https://www.ktv.jp/hatsukoiclassic/",
-"members": [
-620
-],
-"note": "",
-"start": "14:57",
-"status": null,
-"title": "関西テレビ「初恋クラシックⅡ～名門吹奏楽部の熱き青春＆オーケストラでいろいろ遊んじゃいました～」"
-},
 "s2310": {
 "artists": [
 477
@@ -54855,26 +54915,6 @@
 "start": "10:24",
 "status": null,
 "title": "tbc東北放送「ひるまでウォッチン！」"
-},
-"s2322": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-28",
-"end": "25:10",
-"isFc": false,
-"label": null,
-"link": "https://www.fct.co.jp/program/2johan/",
-"members": [
-496,
-541,
-708
-],
-"note": "※放送予定\n※コメント",
-"start": "24:55",
-"status": null,
-"title": "福島中央テレビ「二畳半レコード」"
 },
 "s2327": {
 "artists": [
@@ -55505,26 +55545,6 @@
 "status": null,
 "title": "BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027"
 },
-"s2375": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-28",
-"end": "08:00",
-"isFc": false,
-"label": null,
-"link": "https://www.htb.co.jp/ichimoni/",
-"members": [
-496,
-541,
-708
-],
-"note": "※コメント",
-"start": "06:30",
-"status": null,
-"title": "HTB「イチモニ！」"
-},
 "s2376": {
 "artists": [
 585
@@ -55687,5 +55707,5 @@
 "title": "HTB「イチ盛り！」"
 }
 },
-"versionDir": "2611281800-SbJkHwhNq0ijR5So"
+"versionDir": "2611291800-HTTv5WivA2uuIzwU"
 }

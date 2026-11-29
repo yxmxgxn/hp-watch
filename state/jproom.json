@@ -4755,6 +4755,22 @@
 "status": null,
 "title": "北陸放送「うたなびMAX!!」"
 },
+"h803d0eb6c4c32773": {
+"artists": [
+483
+],
+"category": "TV",
+"date": "2026-11-28",
+"end": "24:58",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [],
+"note": "",
+"start": "24:28",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
 "h8098830a27989df6": {
 "artists": [
 10
@@ -4895,6 +4911,22 @@
 "start": "21:00",
 "status": null,
 "title": "ニコニコ生放送「竹内朱莉・譜久村聖の「ハロ通GAMES」視聴者参加マリカー＆協力料理アクション【マリオカート ワールドほか】」"
+},
+"h8345698075632440": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-11-28",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.zf-web.com/",
+"members": [],
+"note": "",
+"start": "20:30",
+"status": null,
+"title": "ぎふチャン「譜久村聖のどうでもよくないラジオ」"
 },
 "h8397f8bc90c4022e": {
 "artists": [
@@ -5485,6 +5517,22 @@
 "start": "17:00",
 "status": null,
 "title": "FM岡山「PASSAGE」"
+},
+"h971f838529f5f942": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "梅田芸術劇場シアター・ドラマシティ（大阪）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
 },
 "h97db680653beceed": {
 "artists": [
@@ -7566,6 +7614,22 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
+"he0511cd44264700e": {
+"artists": [
+11
+],
+"category": "EVENT",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/f44c9c53f2dc0cd7a2189295d10e149b2047d5d893cdea9a5d6136efdf758768/",
+"members": [],
+"note": "イオンモール広島府中 1階 スターギャラリー（広島）",
+"start": null,
+"status": null,
+"title": "3rdシングル発売記念 ミニライブ＆一言お話し会"
+},
 "he0d435a7759073d4": {
 "artists": [
 40
@@ -8420,7 +8484,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8440,7 +8504,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8460,7 +8524,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8639,22 +8703,6 @@
 "start": null,
 "status": null,
 "title": "浅倉樹々2027壁掛けカレンダー発売記念オンラインイベント"
-},
-"s1748": {
-"artists": [
-11
-],
-"category": "EVENT",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/f44c9c53f2dc0cd7a2189295d10e149b2047d5d893cdea9a5d6136efdf758768/",
-"members": [],
-"note": "イオンモール広島府中 1階 スターギャラリー（広島）",
-"start": null,
-"status": null,
-"title": "3rdシングル発売記念 ミニライブ＆一言お話し会"
 },
 "s1770": {
 "artists": [
@@ -9008,12 +9056,12 @@
 "status": null,
 "title": "『石田亜佑美カレンダー2027』発売記念イベント"
 },
-"s2133": {
+"s2134": {
 "artists": [
 483
 ],
 "category": "TV",
-"date": "2026-11-28",
+"date": "2026-12-05",
 "end": "24:58",
 "isFc": false,
 "label": null,
@@ -9021,6 +9069,22 @@
 "members": [],
 "note": "",
 "start": "24:28",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
+"s2137": {
+"artists": [
+483
+],
+"category": "TV",
+"date": "2026-12-05",
+"end": "06:15",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [],
+"note": "※再放送",
+"start": "05:45",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
@@ -9441,22 +9505,6 @@
 "status": null,
 "title": "テレビせとうち「ピリッとサタデー」"
 },
-"s2317": {
-"artists": [
-5
-],
-"category": "RADIO",
-"date": "2026-11-28",
-"end": "21:00",
-"isFc": false,
-"label": null,
-"link": "https://www.zf-web.com/",
-"members": [],
-"note": "",
-"start": "20:30",
-"status": null,
-"title": "ぎふチャン「譜久村聖のどうでもよくないラジオ」"
-},
 "s2325": {
 "artists": [
 483
@@ -9552,22 +9600,6 @@
 "start": "19:00",
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
-},
-"s785": {
-"artists": [
-10
-],
-"category": "STAGE",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
-"members": [],
-"note": "梅田芸術劇場シアター・ドラマシティ（大阪）",
-"start": null,
-"status": null,
-"title": "タクフェス第14弾「北の島から」"
 },
 "s786": {
 "artists": [
@@ -9746,5 +9778,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2611281800-SbJkHwhNq0ijR5So"
+"versionDir": "2611291800-HTTv5WivA2uuIzwU"
 }
