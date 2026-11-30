@@ -181,14 +181,13 @@
    "until": "2026-12-06",
    "links": [
     {
-     "label": "ポッドキャスト（先週分）",
-     "url": "https://omny.fm/shows/juicytalk/06-juice-juice-2026-11-15",
+     "label": "ポッドキャスト",
+     "url": "https://omny.fm/shows/juicytalk/07-juice-juice-2026-11-22",
      "ep": {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "kind": "pub",
-      "title": "#06 Juice=Juice ジューシー・トーク（2026年11月15日放送分）",
-      "titled": "2026-11-15",
-      "prev": true
+      "title": "#07 Juice=Juice ジューシー・トーク（2026年11月22日放送分）",
+      "titled": "2026-11-22"
      }
     }
    ],
@@ -431,13 +430,13 @@
    "until": "2026-12-13",
    "links": [
     {
-     "label": "ポッドキャスト（前の回）",
-     "url": "https://omny.fm/shows/juicytalk/06-juice-juice-2026-11-15",
+     "label": "ポッドキャスト（先週分）",
+     "url": "https://omny.fm/shows/juicytalk/07-juice-juice-2026-11-22",
      "ep": {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "kind": "pub",
-      "title": "#06 Juice=Juice ジューシー・トーク（2026年11月15日放送分）",
-      "titled": "2026-11-15",
+      "title": "#07 Juice=Juice ジューシー・トーク（2026年11月22日放送分）",
+      "titled": "2026-11-22",
       "prev": true
      }
     }

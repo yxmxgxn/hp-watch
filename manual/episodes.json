@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "programs": {
   "ザ・ギース尾関高文とOCHA NORMA広本瑠璃の年の差ラジオ": [
    {
@@ -84,6 +84,11 @@
   ],
   "Juice=Juice ジューシー・トーク": [
    {
+    "title": "#07 Juice=Juice ジューシー・トーク（2026年11月22日放送分）",
+    "link": "https://omny.fm/shows/juicytalk/07-juice-juice-2026-11-22",
+    "date": "2026-11-30"
+   },
+   {
     "title": "#06 Juice=Juice ジューシー・トーク（2026年11月15日放送分）",
     "link": "https://omny.fm/shows/juicytalk/06-juice-juice-2026-11-15",
     "date": "2026-11-23"
@@ -102,11 +107,6 @@
     "title": "#03 Juice=Juice ジューシー・トーク（2026年10月18日放送分）",
     "link": "https://omny.fm/shows/juicytalk/03-juice-juice-2026-10-18",
     "date": "2026-10-26"
-   },
-   {
-    "title": "#02 Juice=Juice ジューシー・トーク（2026年10月11日放送分）",
-    "link": "https://omny.fm/shows/juicytalk/02-juice-juice-2026-10-11",
-    "date": "2026-10-19"
    }
   ]
  }
