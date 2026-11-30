@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"WEB",
+"譜久村聖"
+],
+"cats": [
+"WEB"
+],
+"date": "2026-11-30T17:00:00+09:00",
+"general": false,
+"groups": [
+"5"
+],
+"guid": "jproom-media-ha4d19d2817b2a842",
+"html": "<p>出演: 譜久村聖</p><ul><li><a href=\"https://nishispo.nishinippon.co.jp/article/1061639\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E8%A5%BF%E3%82%B9%E3%83%9DWEB+OTTO%EF%BC%81&amp;dates=20261130%2F20261201&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://nishispo.nishinippon.co.jp/article/1061639",
+"name": "西スポWEB OTTO！",
+"sort": "2026-11-30 ",
+"title": "[WEB] 11/30(月) 西スポWEB OTTO！",
+"who": [
+"mizuki_fukumura"
+]
+},
+{
+"categories": [
 "RADIO",
 "譜久村聖"
 ],
@@ -1070,6 +1093,7 @@
 "h9fe9dd89b8b0a2fa": "2026-12-23",
 "ha1c03081c8cc5ee9": "2026-11-14",
 "ha2463a0e0df4fc33": "2026-10-10",
+"ha4d19d2817b2a842": "2026-11-30",
 "ha668b8842769c015": "2026-11-22",
 "ha6d715d23af81e0d": "2026-11-23",
 "ha8422f731f3fe196": "2026-11-19",
@@ -1154,6 +1178,7 @@
 "s2358": "2026-12-09",
 "s2360": "2026-12-19",
 "s2361": "2026-12-22",
-"s2362": "2026-12-23"
+"s2362": "2026-12-23",
+"s2391": "2026-11-30"
 }
 }
