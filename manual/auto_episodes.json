@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h28e77724cd38bd04",
-   "air": "2026-11-16",
-   "until": "2026-11-30",
-   "links": [
-    {
-     "label": "ポッドキャスト",
-     "url": "https://podcasters.spotify.com/pod/show/9diomk4hlc/episodes/ep-e3snkp4",
-     "ep": {
-      "date": "2026-11-16",
-      "kind": "pub",
-      "title": "＃２１６　募金箱は僕が持ちますよ"
-     }
-    }
-   ],
-   "source": "podcast",
-   "found": "2026-11-24"
-  },
-  {
-   "guid": "hp-media-h6a26db3fc8e8b6d7",
-   "air": "2026-11-16",
-   "until": "2026-11-30",
-   "links": [
-    {
-     "label": "ポッドキャスト",
-     "url": "https://jfn-pods.com/program/300011924/voice/iuuYVzC9Mp",
-     "ep": {
-      "date": "2026-11-24",
-      "kind": "pub",
-      "title": "11/16 ゲストは稲垣悠一郎さん。稲垣さんが追求するクラッシック＋αとは！",
-      "titled": "2026-11-16"
-     }
-    }
-   ],
-   "source": "podcast",
-   "found": "2026-11-24"
-  },
-  {
-   "guid": "jproom-media-h3a3ef570eee49930",
-   "air": "2026-11-16",
-   "until": "2026-11-30",
-   "links": [
-    {
-     "label": "ポッドキャスト",
-     "url": "https://podcasters.spotify.com/pod/show/3uvdntoe1ao/episodes/MUSIC-BAR-MIRAI190-e3sdlnm",
-     "ep": {
-      "date": "2026-11-15",
-      "kind": "pub",
-      "title": "MUSIC BAR MIRAI亭#190"
-     }
-    }
-   ],
-   "source": "podcast",
-   "found": "2026-11-24"
-  },
-  {
    "guid": "jproom-media-hd16eaa28695b078a",
    "air": "2026-11-17",
    "until": "2026-12-01",
@@ -256,14 +201,13 @@
    "until": "2026-12-07",
    "links": [
     {
-     "label": "ポッドキャスト（先週分）",
-     "url": "https://jfn-pods.com/program/300011924/voice/iuuYVzC9Mp",
+     "label": "ポッドキャスト",
+     "url": "https://jfn-pods.com/program/300011924/voice/f6sEVT3inT",
      "ep": {
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "kind": "pub",
-      "title": "11/16 ゲストは稲垣悠一郎さん。稲垣さんが追求するクラッシック＋αとは！",
-      "titled": "2026-11-16",
-      "prev": true
+      "title": "11/23 稲垣さんを迎える２週目。アーティストに必要なIP意識とはナニ？",
+      "titled": "2026-11-23"
      }
     }
    ],
@@ -523,13 +467,13 @@
    "until": "2026-12-14",
    "links": [
     {
-     "label": "ポッドキャスト（前の回）",
-     "url": "https://jfn-pods.com/program/300011924/voice/iuuYVzC9Mp",
+     "label": "ポッドキャスト（先週分）",
+     "url": "https://jfn-pods.com/program/300011924/voice/f6sEVT3inT",
      "ep": {
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "kind": "pub",
-      "title": "11/16 ゲストは稲垣悠一郎さん。稲垣さんが追求するクラッシック＋αとは！",
-      "titled": "2026-11-16",
+      "title": "11/23 稲垣さんを迎える２週目。アーティストに必要なIP意識とはナニ？",
+      "titled": "2026-11-23",
       "prev": true
      }
     }
@@ -554,6 +498,26 @@
    ],
    "source": "podcast",
    "found": "2026-11-30"
+  },
+  {
+   "guid": "jproom-media-hdd2dbd5287ccc8e0",
+   "air": "2026-12-01",
+   "until": "2026-12-15",
+   "links": [
+    {
+     "label": "YouTube版（先週分）",
+     "url": "https://www.youtube.com/watch?v=whKvYgxgUtc",
+     "ep": {
+      "date": "2026-11-24",
+      "kind": "pub",
+      "title": "“これ『が』いい”ではなく“これ『で』いい”！ポテチ・缶コーヒー・ミスドまで、愛すべき“『で』な定番”をほっこり討論！ ",
+      "note": "BOOKSTAND.TV YouTube版 #94",
+      "prev": true
+     }
+    }
+   ],
+   "source": "youtube",
+   "found": "2026-12-01"
   }
  ]
 }
