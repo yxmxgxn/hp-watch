@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-11-30T17:00:00+09:00",
+"fcgroups": [
+"inabamanaka"
+],
+"guid": "mline-h8d3fb7efe2b4",
+"html": "<p>コンテンツ ・ 2026.11.30</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=R5uS79npDHvNPE7r&amp;ccid=35&amp;gid=41&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=R5uS79npDHvNPE7r&ccid=35&gid=41&@rst=all",
+"name": "まなブロを更新しました。",
+"sort": "2026-11-3099",
+"title": "2026.11.30 [コンテンツ] まなブロを更新しました。"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4664,21 +4680,6 @@
 "link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=ZbAyUkXQN1uTMrms&ccid=24&gid=35&@rst=all",
 "sort": "2025-04-2445",
 "title": "2025.04.24 [コンテンツ] #ミヤザキ日記を更新しました。"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2025-04-21T12:00:00+09:00",
-"fcgroups": [
-"tsujinozomi"
-],
-"guid": "mline-X9rVywAuNiHEQxIM",
-"html": "<p>ニュース ・ 2025.04.21</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=X9rVywAuNiHEQxIM\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=X9rVywAuNiHEQxIM",
-"sort": "2025-04-2140",
-"title": "2025.04.21 [ニュース] 【EX会員の皆様へ】エグゼクティブパス2025特典『2ショット写真撮影＆握手』『ミート＆グリート』のお知らせ"
 }
 ],
 "people": [
