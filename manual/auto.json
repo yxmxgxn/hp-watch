@@ -1,66 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-hd67f2e4fcaea2350",
-   "air": "2026-11-27",
-   "until": "2026-11-30",
-   "links": [
-    {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/epnnlepv0i",
-     "ep": {
-      "date": "2026-11-20",
-      "kind": "air",
-      "title": "週末探検！NEW甲府に大こうふんSP"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-30",
-   "match": "prev",
-   "rule": 4
-  },
-  {
-   "guid": "upfront-media-h96ec9b5abe279d1b",
-   "air": "2026-11-27",
-   "until": "2026-11-30",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep0i8dzie8",
-     "ep": {
-      "date": "2026-11-27",
-      "kind": "air",
-      "title": "【11/27 後半】昭和世代VS平成世代で新企画！カラオケ歌詞ドボン"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-27",
-   "match": "exact",
-   "rule": 4
-  },
-  {
-   "guid": "upfront-media-h9e2795168f6c1f93",
-   "air": "2026-11-27",
-   "until": "2026-11-30",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep7rcb99hf",
-     "ep": {
-      "date": "2026-11-27",
-      "kind": "air",
-      "title": "くりぃむ有田主催のネタ番組▼独自の世界観を持つ唯一無二のコント対決！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-11-28",
-   "match": "exact",
-   "rule": 4
-  },
-  {
    "guid": "hp-media-h2350df1c6733500d",
    "air": "2026-11-28",
    "until": "2026-12-01",
@@ -116,7 +56,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
    "rule": 4
   },
@@ -176,7 +116,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
    "rule": 4
   },
@@ -276,7 +216,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
    "rule": 4
   },
@@ -296,7 +236,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "prev",
    "rule": 4
   },
@@ -316,7 +256,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
    "rule": 4
   },
@@ -336,8 +276,28 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-h8311937232f28824",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "exact",
    "rule": 4
   },
   {
@@ -356,7 +316,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "prev",
    "rule": 4
   },
@@ -376,7 +336,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
    "rule": 4
   },
@@ -396,7 +356,7 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
    "match": "near",
    "rule": 4
   },
@@ -406,18 +366,118 @@
    "until": "2026-12-03",
    "links": [
     {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/epi2b18vv2",
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjvi19z05",
      "ep": {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "kind": "air",
-      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
      }
     }
    ],
    "source": "auto",
-   "found": "2026-11-30",
+   "found": "2026-12-01",
+   "match": "exact",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-h4f363fd428dc7b93",
+   "air": "2026-12-01",
+   "until": "2026-12-04",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-hbb5d31a89d7e3875",
+   "air": "2026-12-01",
+   "until": "2026-12-04",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "jproom-media-h4f363fd428dc7b93",
+   "air": "2026-12-01",
+   "until": "2026-12-04",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "near",
+   "rule": 4
+  },
+  {
+   "guid": "jproom-media-h723e63ed5f85e87d",
+   "air": "2026-12-01",
+   "until": "2026-12-04",
+   "links": [
+    {
+     "label": "TVer（先週分）",
+     "url": "https://tver.jp/episodes/epxtrfn820",
+     "ep": {
+      "date": "2026-11-24",
+      "kind": "air",
+      "title": "BEYOOOOONDSの魅力を石田先輩熱弁＆横山剣さん降臨！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
    "match": "prev",
+   "rule": 4
+  },
+  {
+   "guid": "jproom-media-hbb5d31a89d7e3875",
+   "air": "2026-12-01",
+   "until": "2026-12-04",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "near",
    "rule": 4
   }
  ]
