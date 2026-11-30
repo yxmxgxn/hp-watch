@@ -1,6 +1,28 @@
 {
-"etag": "\"2c3db66f2982ea40c33c401846a0a45c\"",
+"etag": "\"4a9e428f4b5d86f73d25677af3c57e63\"",
 "items": [
+{
+"categories": [
+"お知らせ",
+"店舗",
+"モーニング娘。'26"
+],
+"cats": [
+"news",
+"shops"
+],
+"date": "2026-11-30T18:30:09+09:00",
+"general": false,
+"guid": "shop-208353",
+"html": "",
+"link": "https://www.helloshop.info/news/info/20261130_208353.html",
+"name": "12/1（火）～『モーニング娘。'26 小田さくら 卒業記念キャンペーン』開催！",
+"sort": "2026-11-30T18:30:09+09:00",
+"title": "12/1（火）～『モーニング娘。'26 小田さくら 卒業記念キャンペーン』開催！",
+"who": [
+"morningmusume"
+]
+},
 {
 "categories": [
 "生写真情報",
