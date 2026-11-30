@@ -1602,6 +1602,22 @@
 "status": null,
 "title": "ラジオ沖縄「気ままにウィークリー」"
 },
+"h1779c7a4a83ec901": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/d8c73ddcf6aa685ddc8f834ed047655ba2601d7e375f108d3ad663847ea7af26/",
+"members": [],
+"note": "タワーレコード新宿店（東京）",
+"start": null,
+"status": null,
+"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
+},
 "h1899899230970fcd": {
 "artists": [
 40
@@ -6554,6 +6570,22 @@
 "status": null,
 "title": "＜ハロショ大阪独演会 第十七席＞～稲場愛香～トークイベント"
 },
+"hb7ef4902ef3bf365": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-11-29",
+"end": "22:55",
+"isFc": false,
+"label": null,
+"link": "https://fmfukuoka.co.jp/program/tt/",
+"members": [],
+"note": "※コメント",
+"start": "22:30",
+"status": null,
+"title": "FM福岡「TREASURE TIMES」"
+},
 "hb8a6776d3413f6fe": {
 "artists": [
 11
@@ -6765,6 +6797,22 @@
 "start": "25:45",
 "status": null,
 "title": "仙台放送「杜の都musicSPACE」"
+},
+"hbd0bc6f0ffc4b85d": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "梅田芸術劇場シアター・ドラマシティ（大阪）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
 },
 "hbdd364c889e0a901": {
 "artists": [
@@ -8444,7 +8492,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8464,7 +8512,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8504,7 +8552,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8524,7 +8572,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9088,22 +9136,6 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
-"s2142": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-11-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/d8c73ddcf6aa685ddc8f834ed047655ba2601d7e375f108d3ad663847ea7af26/",
-"members": [],
-"note": "タワーレコード新宿店（東京）",
-"start": null,
-"status": null,
-"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
-},
 "s2143": {
 "artists": [
 483
@@ -9113,7 +9145,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/5519d6d54ae75c3d139f02185a21ad325b2b6a1e433c0af1e4307cd33c7c14de/",
 "members": [],
 "note": "タワーレコード錦糸町パルコ店（東京）",
 "start": null,
@@ -9129,7 +9161,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/62a9cebc9105f97f7a693b695ba1e334716ee3c51f030d2b5d7f125255bf9321/",
 "members": [],
 "note": "HMV札幌ステラプレイス（北海道）",
 "start": null,
@@ -9145,7 +9177,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/45d66274f9d501308ca0bb82bba766d6412c640d03da6e7dce39dab022b2e716/",
 "members": [],
 "note": "タワーレコード池袋店（東京）",
 "start": null,
@@ -9161,7 +9193,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/3aa5a39a06da15a8735376aff909e483b8e615bbeb06d1e477314a90038dafc7/",
 "members": [],
 "note": "タワーレコード川崎店（神奈川）",
 "start": null,
@@ -9425,21 +9457,21 @@
 "status": null,
 "title": "HBCラジオ「カーナビラジオ午後一番！」"
 },
-"s2222": {
+"s2223": {
 "artists": [
 5
 ],
 "category": "RADIO",
-"date": "2026-11-29",
-"end": "22:55",
+"date": "2026-12-05",
+"end": "20:30",
 "isFc": false,
 "label": null,
-"link": "https://fmfukuoka.co.jp/program/tt/",
+"link": "https://fmfukuoka.co.jp/program/sss/",
 "members": [],
 "note": "※コメント",
-"start": "22:30",
+"start": "20:00",
 "status": null,
-"title": "FM福岡「TREASURE TIMES」"
+"title": "FM福岡「SATURDAY SONIC STYLE」"
 },
 "s2232": {
 "artists": [
@@ -9601,21 +9633,21 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
-"s786": {
+"s2391": {
 "artists": [
-10
+5
 ],
-"category": "STAGE",
-"date": "2026-11-29",
+"category": "WEB",
+"date": "2026-11-30",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"link": "https://nishispo.nishinippon.co.jp/article/1061639",
 "members": [],
-"note": "梅田芸術劇場シアター・ドラマシティ（大阪）",
+"note": "",
 "start": null,
 "status": null,
-"title": "タクフェス第14弾「北の島から」"
+"title": "西スポWEB OTTO！"
 },
 "s787": {
 "artists": [
@@ -9778,5 +9810,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2611291800-HTTv5WivA2uuIzwU"
+"versionDir": "2611301800-hhbvrIk5iY4ZdtLe"
 }

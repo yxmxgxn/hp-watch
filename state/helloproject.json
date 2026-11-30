@@ -329,17 +329,6 @@
 "start": "2027-02-02",
 "title": "小田さくら・段原瑠々「BS-TBS Presents All That Music2027」出演！"
 },
-"/juicejuice/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/": {
-"artists": [
-3,
-36,
-634
-],
-"end": "2026-11-29",
-"link": "/juicejuice/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
-"start": "2026-11-27",
-"title": "モーニング娘。'26・Juice=Juice・OCHA NORMA「GIFT～Girls Idol Festival Tokyo～」出演！"
-},
 "/juicejuice/event/ce123fb7f804fd6d77fbd0ae03385c6967acfeb8187ea2e11dc119b94387122b/": {
 "artists": [
 36
@@ -401,17 +390,6 @@
 "link": "/morningmusume/event/5c60b63582760eaf6ad72c8ff16f39467c0982324fff535b76118085d4287f06/",
 "start": "2027-02-02",
 "title": "小田さくら・段原瑠々「BS-TBS Presents All That Music2027」出演！"
-},
-"/morningmusume/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/": {
-"artists": [
-3,
-36,
-634
-],
-"end": "2026-11-29",
-"link": "/morningmusume/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
-"start": "2026-11-27",
-"title": "モーニング娘。'26・Juice=Juice・OCHA NORMA「GIFT～Girls Idol Festival Tokyo～」出演！"
 },
 "/morningmusume/event/9ef219df9409c04f059e39b331add3e7dd4a71477cad8af9f44e72900e315189/": {
 "artists": [
@@ -485,17 +463,6 @@
 "start": "2026-12-22",
 "title": "​「西乃風ブラン堂」公開収録のお知らせ"
 },
-"/ochanorma/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/": {
-"artists": [
-3,
-36,
-634
-],
-"end": "2026-11-29",
-"link": "/ochanorma/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
-"start": "2026-11-27",
-"title": "モーニング娘。'26・Juice=Juice・OCHA NORMA「GIFT～Girls Idol Festival Tokyo～」出演！"
-},
 "/ochanorma/event/be5a5bb4002e4289c6120ea34a45073bfb0270a1cd1d8271fa2d3babebd9cdd7/": {
 "artists": [
 634
@@ -557,15 +524,6 @@
 "link": "/rosychronicle/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
 "start": "2026-12-02",
 "title": "アンジュルム 2026秋 FINAL 風林火山・極"
-},
-"/rosychronicle/event/90e7f623f2d92bf7a432cfe3af45caa5a87ab69fb319b123a33fd3acc84477ba/": {
-"artists": [
-676
-],
-"end": "2026-11-29",
-"link": "/rosychronicle/event/90e7f623f2d92bf7a432cfe3af45caa5a87ab69fb319b123a33fd3acc84477ba/",
-"start": "2026-10-04",
-"title": "ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
 "/rosychronicle/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/": {
 "artists": [
@@ -1007,7 +965,7 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"MBSラジオ「ヤングタウン土曜日」※11/28はお休みとなります。|http://www.mbs1179.com/yando/|毎週土曜日|22:00": {
+"MBSラジオ「ヤングタウン土曜日」|http://www.mbs1179.com/yando/|毎週土曜日|22:00": {
 "artists": [
 3
 ],
@@ -1021,7 +979,7 @@
 "note": "",
 "start": "22:00",
 "status": null,
-"title": "MBSラジオ「ヤングタウン土曜日」※11/28はお休みとなります。"
+"title": "MBSラジオ「ヤングタウン土曜日」"
 },
 "MBSラジオ「西乃風ブラン堂ラジオ」|https://www.mbs1179.com/burandou/|毎週日曜日|16:30": {
 "artists": [
@@ -12835,6 +12793,34 @@
 "status": null,
 "title": "今日は山﨑愛生（モーニング娘。'26）の23歳の誕生日です！"
 },
+"h3421394287eb96f4": {
+"artists": [
+36
+],
+"category": "WEB",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://abema.go.link/kWQg5",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "12:30",
+"status": null,
+"title": "ABEMA「GIFT ～Girls Idol Festival Tokyo～」"
+},
 "h342d7992aed692b9": {
 "artists": [
 634
@@ -13398,6 +13384,34 @@
 "start": null,
 "status": null,
 "title": "アップトゥボーイ vol.362 40周年記念号"
+},
+"h37bee5e18f3c2720": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "ベルサール飯田橋ファースト （東京）",
+"start": null,
+"status": null,
+"title": "7thシングル発売記念 forTUNE musicイベント"
 },
 "h37c192ce8d637b6b": {
 "artists": [
@@ -17907,6 +17921,27 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
+"h4fd6aa4561bff15e": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-29",
+"end": "11:50",
+"isFc": false,
+"label": null,
+"link": "https://www.akita-abs.co.jp/tvprogram/zip-sunday/",
+"members": [
+591,
+592,
+665,
+709
+],
+"note": "※コメント",
+"start": "11:40",
+"status": null,
+"title": "ABS秋田放送「ZIP！SUNDAY」"
+},
 "h4fded5897f93941b": {
 "artists": [
 3
@@ -19076,6 +19111,26 @@
 "start": "15:30",
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
+},
+"h56e58df9209d9e2b": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-29",
+"end": "25:10",
+"isFc": false,
+"label": null,
+"link": "https://www.oab.co.jp/programguide/oab_soldout/",
+"members": [
+496,
+541,
+708
+],
+"note": "※コメント",
+"start": "25:05",
+"status": null,
+"title": "大分朝日放送「SOLD OUT」"
 },
 "h572e4a8ca11180c6": {
 "artists": [
@@ -30175,6 +30230,34 @@
 "start": "20:00",
 "status": null,
 "title": "NACK5「FAV FOUR」"
+},
+"h91d43c4d07050a32": {
+"artists": [
+36
+],
+"category": "EVENT",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "TOYOTA ARENA TOKYO （東京）",
+"start": null,
+"status": null,
+"title": "GIFT～Girls Idol Festival Tokyo～"
 },
 "h91de69277bed9feb": {
 "artists": [
@@ -51602,34 +51685,6 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"s1316": {
-"artists": [
-36
-],
-"category": "EVENT",
-"date": "2026-11-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/956052fc64951fb2463a0065ae4a1020f3c8a191102db8c25af513eb5bf988ed/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "TOYOTA ARENA TOKYO （東京）",
-"start": null,
-"status": null,
-"title": "GIFT～Girls Idol Festival Tokyo～"
-},
 "s1348": {
 "artists": [
 477
@@ -52005,34 +52060,6 @@
 "start": null,
 "status": null,
 "title": "IWA ROCK presented by e-Broad"
-},
-"s1691": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-11-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "ベルサール飯田橋ファースト （東京）",
-"start": null,
-"status": null,
-"title": "7thシングル発売記念 forTUNE musicイベント"
 },
 "s1692": {
 "artists": [
@@ -53001,34 +53028,6 @@
 "start": null,
 "status": null,
 "title": "ミニモちゃん ミニモニ。テレフォンポーチBOOK"
-},
-"s2047": {
-"artists": [
-36
-],
-"category": "WEB",
-"date": "2026-11-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://abema.go.link/kWQg5",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "",
-"start": "12:30",
-"status": null,
-"title": "ABEMA「GIFT ～Girls Idol Festival Tokyo～」"
 },
 "s2048": {
 "artists": [
@@ -54634,26 +54633,6 @@
 "status": null,
 "title": "SPARK 2026 年末SPECIAL"
 },
-"s2279": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-29",
-"end": "25:10",
-"isFc": false,
-"label": null,
-"link": "https://www.oab.co.jp/programguide/oab_soldout/",
-"members": [
-496,
-541,
-708
-],
-"note": "※コメント",
-"start": "25:05",
-"status": null,
-"title": "大分朝日放送「SOLD OUT」"
-},
 "s2280": {
 "artists": [
 585
@@ -55585,27 +55564,6 @@
 "status": null,
 "title": "AIR-G'「アーティストフラッシュ」"
 },
-"s2378": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-29",
-"end": "11:50",
-"isFc": false,
-"label": null,
-"link": "https://www.akita-abs.co.jp/tvprogram/zip-sunday/",
-"members": [
-591,
-592,
-665,
-709
-],
-"note": "※コメント",
-"start": "11:40",
-"status": null,
-"title": "ABS秋田放送「ZIP！SUNDAY」"
-},
 "s2379": {
 "artists": [
 585
@@ -55705,7 +55663,97 @@
 "start": "14:20",
 "status": null,
 "title": "HTB「イチ盛り！」"
+},
+"s2386": {
+"artists": [
+3
+],
+"category": "RADIO",
+"date": "2026-12-05",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs1179.com/yando/",
+"members": [
+516
+],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "MBSラジオ「ヤングタウン土曜日」"
+},
+"s2387": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-11-30",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
+"s2388": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
+"s2389": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-12-14",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
+"s2390": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
 }
 },
-"versionDir": "2611291800-HTTv5WivA2uuIzwU"
+"versionDir": "2611301800-hhbvrIk5iY4ZdtLe"
 }
