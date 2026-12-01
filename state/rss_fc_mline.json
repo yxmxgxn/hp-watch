@@ -36,6 +36,22 @@
 "categories": [
 "ニュース"
 ],
+"date": "2026-12-01T13:00:00+09:00",
+"fcgroups": [
+"ozekimai"
+],
+"guid": "mline-h9e9debd9912e",
+"html": "<p>ニュース ・ 2026.12.01</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=Ri4D3iqLQa3DUyi7&amp;ccid=41&amp;gid=40&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=Ri4D3iqLQa3DUyi7&ccid=41&gid=40&@rst=all",
+"name": "まい’s ぺーす。を更新しました。",
+"sort": "2026-12-0199",
+"title": "2026.12.01 [ニュース] まい’s ぺーす。を更新しました。"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
 "date": "2026-12-01T12:00:00+09:00",
 "fcgroups": [
 "ishidaayumi",
@@ -1242,7 +1258,8 @@
 "date": "2026-10-29T12:00:00+09:00",
 "fcgroups": [
 "moritochisaki",
-"ozekimai"
+"ozekimai",
+"sasakirikako"
 ],
 "guid": "mline-kMDedS7hYBw0Y0zt",
 "html": "<p>ニュース ・ 2026.10.29</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=kMDedS7hYBw0Y0zt\">ファンクラブサイトで読む</a></p>",
@@ -4668,21 +4685,6 @@
 "link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=kL8MDAZhBI85yQd4&ccid=24&gid=35&@rst=all",
 "sort": "2025-05-1347",
 "title": "2025.05.13 [コンテンツ] #ミヤザキ日記を更新しました。"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2025-05-12T12:00:00+09:00",
-"fcgroups": [
-"tsujinozomi"
-],
-"guid": "mline-S8qM8JRUnqKz5MgZ",
-"html": "<p>FCイベント ・ 2025.05.12</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=S8qM8JRUnqKz5MgZ\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=S8qM8JRUnqKz5MgZ",
-"sort": "2025-05-1242",
-"title": "2025.05.12 [FCイベント] 『石川梨華・辻希美ファンクラブイベント2025～I LOVE 4期～』ご入場についての大切なご案内"
 }
 ],
 "people": [
