@@ -420,8 +420,7 @@ function fill(it) {
   ((it.entry && it.entry.links) || []).forEach((l) => $("links").appendChild(linkRow(l.label, l.url)));
   if (!$("links").children.length) $("links").appendChild(linkRow("", ""));
   msg(it.entry && it.entry.source === "auto"
-    ? (it.entry.match === "near" ? "近い日の回（同じ日の回ではない）が、自動で入っています。違うときは、直して保存してください（手で入れた分が優先されます。本当の回が上がれば、自動でも差し替わります）"
-                                 : "自動で入ったリンクです。直して保存すると、手で入れた分が優先されます")
+    ? "自動で入ったリンクです。直して保存すると、手で入れた分が優先されます"
     : "");
   $("form").scrollIntoView({ behavior: "smooth", block: "start" });
 }

@@ -98,15 +98,8 @@ def nearest(air, month, day):
     return best
 
 
-WEEKLY_BACK = 6  # 毎週の番組の、遅れ放送を拾う日数。前の週の同じ回は7日前なので、含めない（前の週の回は、公開期間が切れて、見られない）
-
-
-RULE = 4   # 選び方の版（1: 前後1日も exact。2: 同じ日だけ exact。3: リンクに、どの回か〔ep〕を持つ。4: 毎週の番組は、最速の局の放送の日時で回を決める・先週分）。版が違う分は、1回、探し直す
+RULE = 5   # 選び方の版（1: 前後1日も exact。2: 同じ日だけ exact。3: リンクに、どの回か〔ep〕を持つ。4: 毎週の番組は、最速の局の放送の日時で回を決める。5: 同じ日の回だけ付ける〔近い日の回・先週分・前の回はやめた〕）。版が違う分は、1回、探し直す
 LABEL_EXACT = "TVer"
-LABEL_NEAR = "TVer（近い日の回）"   # 同じ日の回ではない（読む側にも分かる名前にする）
-LABEL_PREV = "TVer（先週分）"       # 今週の回がまだ TVer に無い。直前の回（まだ見られる回）
-LABEL_PREV_LONG = "TVer（前の回）"  # 直前の回が、10日以上前
-PREV_LONG = 10
 LEGACY_MAX = 6  # 1回の実行で、昔の検索のページを、番組のページに直す番組の数の上限
 
 
@@ -116,13 +109,10 @@ def tver_title_matches(title, program):
     return bool(t and want and (t == want or (len(want) >= 4 and want in t) or (len(t) >= 4 and t in want)))
 
 
-def pick_row(rows, program, air, back=0):
-    """番組名が合い、放送日が合うエピソード (href, exact)。無ければ (None, False)。
-    **同じ日**の回だけが exact（True）。前後1日の回（深夜の日付のずれ・TVer より後に放送する局）と、back があれば（毎週の番組。地方局の遅れ放送）
-    放送日の back 日前までの、いちばん新しい回は、「近い日の回」（False。本当の回が上がったら、差し替える）。
-    前後1日で迷ったら、TVer に先に上がっている（前の日の）回を選ぶ"""
+def pick_row(rows, program, air):
+    """番組名が合い、放送日が**同じ日**のエピソード (行, 回の日付)。無ければ (None, None)。
+    前後の日の回（遅れ放送・深夜の日付のずれ）は、選ばない（見たい人は、番組のリンクから探す）"""
     want = norm(program)
-    best = None   # (rank, row, 回の日付)
     for r in rows:
         t = norm(r["title"])
         if not t or not want or r["month"] is None:
@@ -130,24 +120,15 @@ def pick_row(rows, program, air, back=0):
         if not (t == want or (len(want) >= 4 and want in t) or (len(t) >= 4 and t in want)):
             continue
         d = nearest(air, r["month"], r["day"])
-        if d is None:
-            continue
-        diff = (air - d).days  # 正: エピソードのほうが前
-        if -1 <= diff <= 1:
-            rank = (abs(diff), 0 if diff >= 0 else 1)   # 同じ日 → 前の日 → 次の日
-        elif 1 < diff <= back:
-            rank = (10 + diff, 0)
-        else:
-            continue
-        if best is None or rank < best[0]:
-            best = (rank, r, d)
-    return (best[1], best[2], best[0][0] == 0) if best else (None, None, False)
+        if d == air:
+            return r, d
+    return None, None
 
 
-def pick_match(rows, program, air, back=0):
-    """pick_row の (href, exact)"""
-    row, _d, exact = pick_row(rows, program, air, back)
-    return (row["href"] if row else None, exact)
+def pick(rows, program, air):
+    """pick_row の href だけ"""
+    row, _d = pick_row(rows, program, air)
+    return row["href"] if row else None
 
 
 def air_time(date, start):
@@ -177,13 +158,13 @@ def same_station(a, b):
     return x in y or y in x
 
 
-PREV_GAP = 6.5   # 放送が、その番組の最新の回の最初の放送から、これ以上（日）あとなら、今週の回がまだ上がっていない（最新の回は、先週分）
+PREV_GAP = 6.5   # 放送が、その回の最初の放送から、これ以上（日）あとなら、その回は先週の回（今週の回がまだ TVer に上がっていない）。付けない
 SOON_HOURS = 12
 SOON = dt.timedelta(hours=SOON_HOURS)   # 配信が、これより早く終わる回は、選ばない（開いたら、見られない）
 
 
 def cycle_pick(rows, program, occ, ctx, now):
-    """毎週の番組の1回分 occ（air・start・station）に、時刻で回を決める。戻り値: (行, 回の日付, exact, gap日) または None。
+    """毎週の番組の1回分 occ（air・start・station）に、時刻で回を決める。戻り値: (行, 回の日付, exact, 最初の放送からの日数) または None。
     TVer の行の局が、その回を最初に放送する局（最速の局）。その局の放送の日時（ctx＝同じ番組の1回分の一覧の中の、同じ局・回の日付の前後1日）を、
     その回の最初の放送とする（無ければ、回の日付の0時）。occ の放送が、その日時より前なら、1つ前の回にする（最速の局より前の放送は、前の回）。
     後なら、いちばん新しい、始まった回。配信がまもなく終わる回は選ばない。exact は、最速の局そのもの、または、回と同じ日の放送"""
@@ -219,11 +200,6 @@ def cycle_pick(rows, program, occ, ctx, now):
     first, r, d = best
     exact = same_station(occ["station"], r["station"]) and abs((occ["air"] - d).days) <= 1 or occ["air"] == d
     return r, d, exact, (t - first).total_seconds() / 86400
-
-
-def pick(rows, program, air, back=0):
-    """pick_match の href だけ"""
-    return pick_match(rows, program, air, back)[0]
 
 
 def load_entries(path, today):
@@ -382,21 +358,16 @@ def search_rows(page, program):
     return [parse_row(h, t) for h, t in raw]
 
 
-def make_entry(it, href, exact, today, ep_date=None, ep_title="", prev_gap=None):
-    """自動の分の1件。同じ日の回は「TVer」、近い日の回は「TVer（近い日の回）」、今週の回がまだ無くて、直前の回を付けた分は「TVer（先週分）」
-    （最新の回が、10日以上前なら「TVer（前の回）」）（match で、探し直す・直す入り口にも使う）。
+def make_entry(it, href, today, ep_date=None, ep_title=""):
+    """自動の分の1件（同じ日の回だけ。ラベルは「TVer」）。
     ep: どの回か（TVer の「◯月◯日放送分」の日付と、エピソードの題名）。手で入れるページが、放送日とのずれを見せるのに使う"""
-    if prev_gap is not None:
-        label, match = (LABEL_PREV if prev_gap < PREV_LONG else LABEL_PREV_LONG), "prev"
-    else:
-        label, match = (LABEL_EXACT if exact else LABEL_NEAR), ("exact" if exact else "near")
-    link = {"label": label, "url": EPISODE + href}
+    link = {"label": LABEL_EXACT, "url": EPISODE + href}
     if ep_date:
         link["ep"] = {"date": ep_date.isoformat(), "kind": "air", "title": (ep_title or "")[:60]}
     return {
         "guid": it["guid"], "air": str(it["air"]), "until": str(it["air"] + dt.timedelta(days=DAYS_AFTER)),
         "links": [link], "source": "auto", "found": today.isoformat(),
-        "match": match, "rule": RULE,
+        "match": "exact", "rule": RULE,
     }
 
 
@@ -420,8 +391,8 @@ def main():
     today = dt.datetime.now(JST).date()
     manual = load_entries(args.manual, today)
     auto = load_entries(args.out, today)
-    # 探し終わった項目: 手で入れた分と、放送日が完全に合った自動の分。「近い日の回」（match が exact でない・昔の形で match が無い）は、
-    # 本当の回が上がるまで、期限まで探し直す（前の週の回を選んでいた分も、ここで直る）
+    # 探し終わった項目: 手で入れた分と、今の版（RULE）で、同じ日の回が合った自動の分。昔の版の分（近い日の回・先週分など）は、
+    # 1回、探し直す（合う回が無ければ外す）
     settled = lambda e: has_link(e) and e.get("match") == "exact" and e.get("rule") == RULE
     known = {g for g, e in manual.items() if has_link(e)} | {g for g, e in auto.items() if settled(e)}
     recheck = {g for g, e in auto.items() if has_link(e) and not settled(e) and g not in manual}
@@ -467,22 +438,20 @@ def main():
                 if rows and not any(r["month"] is not None for r in rows):
                     print(f"  {prog}: 結果は {len(rows)} 件あるのに、放送日が1行も読めない（TVer の書式が変わったかも）。昔の分は外さない")
                 for it in its:
-                    prev_gap = None
                     if it.get("weekly") and it.get("start"):
                         res = cycle_pick(rows, prog, it, weekly_all, now) if rows else None
-                        row, ep_d, exact, gap = res if res else (None, None, False, None)
-                        if row and not exact and gap >= PREV_GAP:
-                            prev_gap = gap   # 今週の回がまだ上がっていない（月2回・月1回の番組も）。直前の回を、先週分・前の回として付ける
+                        row, ep_d, _exact, gap = res if res else (None, None, False, None)
+                        if row and gap >= PREV_GAP:
+                            row = None   # 今週の回がまだ上がっていない（最新の回は先週の回）。付けない。遅れて放送する局の分は、同じ回なので付ける
                     else:
-                        row, ep_d, exact = pick_row(rows, prog, it["air"], back=WEEKLY_BACK if it.get("weekly") else 0)
+                        row, ep_d = pick_row(rows, prog, it["air"])
                     href = row["href"] if row else None
                     if rows and any(r["month"] is not None for r in rows):
                         searched.add(it["guid"])   # 放送日が1行も読めないときは、TVer の書式が変わったとみて、昔の分を外さない
                     if href:
                         first_href = first_href or href
-                        found[it["guid"]] = make_entry(it, href, exact, today, ep_d, row.get("sub", ""), prev_gap)
-                        note = "" if exact else "（先週分。今週の回が上がったら差し替える）" if prev_gap is not None else "（近い日の回。本当の回が上がったら差し替える）"
-                        print(f"  {prog} {it['air']}: {EPISODE + href}{note}")
+                        found[it["guid"]] = make_entry(it, href, today, ep_d, row.get("sub", ""))
+                        print(f"  {prog} {it['air']}: {EPISODE + href}")
                     else:
                         print(f"  {prog} {it['air']}: 見つからない（{len(rows)} 件の結果）")
                 if first_href and not has_series(args.programs, prog):
