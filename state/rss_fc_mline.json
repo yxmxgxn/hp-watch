@@ -32,6 +32,23 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-01T11:00:00+09:00",
+"fcgroups": [
+"satomasaki",
+"takahashiai"
+],
+"guid": "mline-h0d4f441a20a1",
+"html": "<p>コンテンツ ・ 2026.12.01</p><p><a href=\"https://www.upfc.jp/m-line/fan/spgold_wallpaper.php\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
+"name": "スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！",
+"sort": "2026-12-0199",
+"title": "2026.12.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4664,21 +4681,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=z5TNGAPAFgqgPKHv",
 "sort": "2025-05-0141",
 "title": "2025.05.01 [FCイベント] 「石川梨華・辻希美ファンクラブイベント2025～I LOVE 4期～」 当日券予約受付のお知らせ"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2025-04-29T12:00:00+09:00",
-"fcgroups": [
-"miyazakiyuka"
-],
-"guid": "mline-ha581cc359da2",
-"html": "<p>コンテンツ ・ 2025.04.29</p><p><a href=\"https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&@rst=all",
-"sort": "2025-04-2946",
-"title": "2025.04.29 [コンテンツ] スタッフレポートを更新しました。"
 }
 ],
 "people": [
