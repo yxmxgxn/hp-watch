@@ -1,206 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h2350df1c6733500d",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep2v7jv8s7",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-h2adb7cf972513958",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epl71ivheo",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "衝撃のドラムバトル！15周年「謝音祭」SP④（#772）"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-h9405411399a4977d",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epi2b18vv2",
-     "ep": {
-      "date": "2026-11-23",
-      "kind": "air",
-      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-hbf1fdb7963af005f",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep2piwgeo4",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "【PART3】19時45分～20時30分頃"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-hcd022677b2949ce2",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epkxm4sbre",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "ウエンツが指揮に挑戦！こっちのけんと&くっきー！異色コラボ&有澤一華ヴァイオリン生演奏！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h9405411399a4977d",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epi2b18vv2",
-     "ep": {
-      "date": "2026-11-23",
-      "kind": "air",
-      "title": "＃215「温泉の“とあるグルメ”が進化して話題!?新名物で世界中を惹きつける秘密を大調査」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-hd50b2753cb4ac11f",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep2v7jv8s7",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "upfront-media-h2350df1c6733500d",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep2v7jv8s7",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "upfront-media-hc769127472bcd603",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep49bpz0et",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "和・洋・中の人気ファミレス一斉ジャッジ！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "upfront-media-hd50b2753cb4ac11f",
-   "air": "2026-11-28",
-   "until": "2026-12-01",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep2v7jv8s7",
-     "ep": {
-      "date": "2026-11-28",
-      "kind": "air",
-      "title": "浅倉樹々、生ごみを最短１日で９８％消滅！札幌発！魔法の微生物"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h8f82379f546da558",
    "air": "2026-11-29",
    "until": "2026-12-02",
@@ -441,6 +241,26 @@
    "rule": 5
   },
   {
+   "guid": "jproom-media-h723e63ed5f85e87d",
+   "air": "2026-12-01",
+   "until": "2026-12-04",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epnip7nu26",
+     "ep": {
+      "date": "2026-12-01",
+      "kind": "air",
+      "title": "ガールズバンド・サバシスターといぎなり東北産が初登場！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-hbb5d31a89d7e3875",
    "air": "2026-12-01",
    "until": "2026-12-04",
@@ -457,6 +277,86 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h4cc43a0408970bfc",
+   "air": "2026-12-02",
+   "until": "2026-12-05",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h6d801f2f43ec3f24",
+   "air": "2026-12-02",
+   "until": "2026-12-05",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epphglw1bd",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "ハロラボ。なんでも一斉アンケート"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h4cc43a0408970bfc",
+   "air": "2026-12-02",
+   "until": "2026-12-05",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjvi19z05",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-hca48e27cb5b152cb",
+   "air": "2026-12-02",
+   "until": "2026-12-05",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epnip7nu26",
+     "ep": {
+      "date": "2026-12-01",
+      "kind": "air",
+      "title": "ガールズバンド・サバシスターといぎなり東北産が初登場！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
    "match": "exact",
    "rule": 5
   }
