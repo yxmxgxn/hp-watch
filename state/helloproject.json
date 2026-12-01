@@ -391,15 +391,6 @@
 "start": "2027-02-02",
 "title": "小田さくら・段原瑠々「BS-TBS Presents All That Music2027」出演！"
 },
-"/morningmusume/event/9ef219df9409c04f059e39b331add3e7dd4a71477cad8af9f44e72900e315189/": {
-"artists": [
-3
-],
-"end": "2026-11-30",
-"link": "/morningmusume/event/9ef219df9409c04f059e39b331add3e7dd4a71477cad8af9f44e72900e315189/",
-"start": "2026-09-05",
-"title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
-},
 "/ochanorma/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/": {
 "artists": [
 3,
@@ -578,15 +569,6 @@
 "link": "/tsubakifactory/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/",
 "start": "2027-03-27",
 "title": "イベント「カーボンニュートラルを考える 2027 by SATOYAMA & SATOUMI movement」開催決定！！"
-},
-"/tsubakifactory/event/ee36ca0f29bbb56e0ab89c8bbdf5c3ecf974d74f932303ae4fe928de0d2b1960/": {
-"artists": [
-477
-],
-"end": "2026-11-30",
-"link": "/tsubakifactory/event/ee36ca0f29bbb56e0ab89c8bbdf5c3ecf974d74f932303ae4fe928de0d2b1960/",
-"start": "2026-11-30",
-"title": "つばきファクトリー&中島卓偉 激アツ2マンライヴ ～平⽇でも浮かれたかった～"
 }
 },
 "names": {
@@ -1358,7 +1340,7 @@
 "status": null,
 "title": "「CDジャーナル」連載『ハロプロ スッペシャ～ル』"
 },
-"「日刊スポーツ北海道版『#love fighters』」|https://www.nikkansports.com/|月1～2回金曜|": {
+"「日刊スポーツ北海道版『#love fighters』」|https://www.nikkansports.com/|月1～2回日曜|": {
 "artists": [
 477
 ],
@@ -1366,7 +1348,7 @@
 "date": null,
 "end": null,
 "isFc": false,
-"label": "月1～2回金曜",
+"label": "月1～2回日曜",
 "link": "https://www.nikkansports.com/",
 "members": [],
 "note": "",
@@ -5442,6 +5424,26 @@
 "status": null,
 "title": "文化放送「レコメン！」内「サンシャインシティ presents Juice=JuiceのJuicy City」"
 },
+"h10b0cb94952cd9de": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-30",
+"end": "25:15",
+"isFc": false,
+"label": null,
+"link": "https://www.menkoi-tv.co.jp/mms/top.html",
+"members": [
+496,
+541,
+708
+],
+"note": "※コメント",
+"start": "24:45",
+"status": null,
+"title": "岩手めんこいテレビ「BEATNIKS」"
+},
 "h10db831b6c230a7d": {
 "artists": [
 29
@@ -5965,6 +5967,34 @@
 "start": null,
 "status": null,
 "title": "今日は苅部咲良（ハロプロ研修生）の12歳の誕生日です！"
+},
+"h1371eb675af5f803": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-30",
+"end": "05:40",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "05:30",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
 },
 "h139e013af65f6132": {
 "artists": [
@@ -20334,6 +20364,26 @@
 "status": null,
 "title": "今日は中山夏月姫（OCHA NORMA）の21歳の誕生日です！"
 },
+"h5cfba95a28353e13": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-30",
+"end": "25:59",
+"isFc": false,
+"label": null,
+"link": "https://www.nib.jp/air/",
+"members": [
+462,
+540,
+593
+],
+"note": "※コメント",
+"start": "25:29",
+"status": null,
+"title": "長崎国際テレビ「AIR」"
+},
 "h5d234f53099e6d9d": {
 "artists": [
 29
@@ -31760,6 +31810,34 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 SPRING ～Overdrive CHAllenge～"
 },
+"h99bde97280b9810e": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-11-30",
+"end": "27:15",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "27:05",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
+},
 "h99cd917be1923fd3": {
 "artists": [
 585
@@ -40293,6 +40371,24 @@
 "status": null,
 "title": "CBCラジオ「推しマシ」"
 },
+"hc8185e5071d9810c": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-11-30",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
 "hc819c03715272e56": {
 "artists": [
 3
@@ -47067,6 +47163,26 @@
 "start": "14:30",
 "status": null,
 "title": "アンジュルム 2026秋 風林火山・弐"
+},
+"he89fdedf455313c9": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-11-30",
+"end": "25:00",
+"isFc": false,
+"label": null,
+"link": "https://www.air-g.co.jp/",
+"members": [
+462,
+540,
+593
+],
+"note": "",
+"start": "24:55",
+"status": null,
+"title": "AIR-G'「アーティストフラッシュ」"
 },
 "he8a88a6f86086803": {
 "artists": [
@@ -54633,26 +54749,6 @@
 "status": null,
 "title": "SPARK 2026 年末SPECIAL"
 },
-"s2280": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-30",
-"end": "25:59",
-"isFc": false,
-"label": null,
-"link": "https://www.nib.jp/air/",
-"members": [
-462,
-540,
-593
-],
-"note": "※コメント",
-"start": "25:29",
-"status": null,
-"title": "長崎国際テレビ「AIR」"
-},
 "s2281": {
 "artists": [
 585
@@ -55001,62 +55097,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
-},
-"s2331": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-30",
-"end": "05:40",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "05:30",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
-"s2332": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-30",
-"end": "27:15",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "27:05",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
 },
 "s2333": {
 "artists": [
@@ -55524,26 +55564,6 @@
 "status": null,
 "title": "BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027"
 },
-"s2376": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-11-30",
-"end": "25:00",
-"isFc": false,
-"label": null,
-"link": "https://www.air-g.co.jp/",
-"members": [
-462,
-540,
-593
-],
-"note": "",
-"start": "24:55",
-"status": null,
-"title": "AIR-G'「アーティストフラッシュ」"
-},
 "s2377": {
 "artists": [
 585
@@ -55563,26 +55583,6 @@
 "start": "24:55",
 "status": null,
 "title": "AIR-G'「アーティストフラッシュ」"
-},
-"s2379": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-11-30",
-"end": "25:15",
-"isFc": false,
-"label": null,
-"link": "https://www.menkoi-tv.co.jp/mms/top.html",
-"members": [
-496,
-541,
-708
-],
-"note": "※コメント",
-"start": "24:45",
-"status": null,
-"title": "岩手めんこいテレビ「BEATNIKS」"
 },
 "s2381": {
 "artists": [
@@ -55682,24 +55682,6 @@
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
 },
-"s2387": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-11-30",
-"end": "25:29",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs.jp/nishinokazebrand/",
-"members": [
-647
-],
-"note": "",
-"start": "24:59",
-"status": null,
-"title": "MBS「西乃風ブラン堂」"
-},
 "s2388": {
 "artists": [
 29
@@ -55753,7 +55735,142 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
+},
+"s2396": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-05",
+"end": "26:15",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/otonoasobiba/",
+"members": [
+541,
+708
+],
+"note": "",
+"start": "25:45",
+"status": null,
+"title": "関西テレビ「オトノアソビバ」"
+},
+"s2397": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-12",
+"end": "26:15",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/otonoasobiba/",
+"members": [
+541,
+708
+],
+"note": "",
+"start": "25:45",
+"status": null,
+"title": "関西テレビ「オトノアソビバ」"
+},
+"s2398": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-01",
+"end": "14:30",
+"isFc": false,
+"label": null,
+"link": "http://www.rokinawa.co.jp/",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "14:20",
+"status": null,
+"title": "ラジオ沖縄「気ままにウィークリー」"
+},
+"s2399": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-04",
+"end": "16:50",
+"isFc": false,
+"label": null,
+"link": "https://rkk.jp/raditen/",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "12:10",
+"status": null,
+"title": "熊本放送「ラジてん」"
+},
+"s2400": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-06",
+"end": "22:55",
+"isFc": false,
+"label": null,
+"link": "https://fmfukuoka.co.jp/program/tt/",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "22:30",
+"status": null,
+"title": "FM福岡「TREASURE TIMES」"
+},
+"s2406": {
+"artists": [
+36,
+585
+],
+"category": "TV",
+"date": "2026-12-06",
+"end": "26:24",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/",
+"members": [
+67,
+450,
+462,
+496,
+515,
+524,
+540,
+541,
+543,
+591,
+592,
+593,
+609,
+620,
+621,
+625,
+631,
+644,
+654,
+665,
+708,
+709
+],
+"note": "※関西ローカル",
+"start": "24:55",
+"status": null,
+"title": "関西テレビ「Livejack 2026 SMASH BEAT SP」"
 }
 },
-"versionDir": "2611301800-hhbvrIk5iY4ZdtLe"
+"versionDir": "2612011800-bdqyTmQ7yHqs3F4y"
 }

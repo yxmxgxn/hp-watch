@@ -221,6 +221,7 @@
 "442": "小関舞",
 "483": "浅倉樹々",
 "5": "譜久村聖",
+"539": "島倉りか",
 "550": "森戸知沙希",
 "57": "佐々木莉佳子",
 "59": "稲場愛香"
@@ -3347,6 +3348,22 @@
 "status": null,
 "title": "梅棒21st STAGE『ラヴ・オール!!』石田亜佑美出演！"
 },
+"h535c2943a68ab74e": {
+"artists": [
+539
+],
+"category": "BIRTHDAY",
+"date": "2028-08-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/rika_shimakura/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は島倉りかの誕生日です！"
+},
 "h535f5da1cd59211c": {
 "artists": [
 33
@@ -3685,6 +3702,38 @@
 "start": "17:00",
 "status": null,
 "title": "FM岡山「PASSAGE」"
+},
+"h5dffec0fec216f86": {
+"artists": [
+5
+],
+"category": "WEB",
+"date": "2026-11-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://nishispo.nishinippon.co.jp/article/1061639",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "西スポWEB OTTO！"
+},
+"h5e231f01aa663982": {
+"artists": [
+539
+],
+"category": "BIRTHDAY",
+"date": "2026-08-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/rika_shimakura/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は島倉りかの誕生日です！"
 },
 "h5e6799a0907f9123": {
 "artists": [
@@ -4119,6 +4168,22 @@
 "status": null,
 "title": "Podcast「松岡茉優の\"HALOOPS\"Journey」"
 },
+"h6b30922dc96efb0e": {
+"artists": [
+40
+],
+"category": "RELEASE",
+"date": "2026-12-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7721/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "配信｜「アイリス・センチ・メモリアル」"
+},
 "h6bbcf8f7c94920d0": {
 "artists": [
 40
@@ -4134,6 +4199,22 @@
 "start": "13:00",
 "status": null,
 "title": "KBCラジオ「PAO～N」"
+},
+"h6c60c00b5df66a3e": {
+"artists": [
+40
+],
+"category": "BIRTHDAY",
+"date": "2028-12-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/karin_miyamoto/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は宮本佳林の誕生日です！"
 },
 "h6c72f4d37486fe66": {
 "artists": [
@@ -5790,6 +5871,22 @@
 "start": "09:50",
 "status": null,
 "title": "仙台放送 「みやぎお仕事バラエティ スゴ！ジョブ！」"
+},
+"h9f33eb5b10cfb982": {
+"artists": [
+539
+],
+"category": "BIRTHDAY",
+"date": "2027-08-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/rika_shimakura/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は島倉りかの誕生日です！"
 },
 "h9f6228f1cfcfd626": {
 "artists": [
@@ -9289,7 +9386,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/231fd1b8af23960b089cb3f159eb25dcd7b09ec6e310ab42748585951bb927ab/",
 "members": [],
 "note": "大崎ブライトコアホール（東京）",
 "start": null,
@@ -9305,7 +9402,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/231fd1b8af23960b089cb3f159eb25dcd7b09ec6e310ab42748585951bb927ab/",
 "members": [],
 "note": "大崎ブライトコアホール（東京）",
 "start": null,
@@ -9633,22 +9730,6 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
-"s2391": {
-"artists": [
-5
-],
-"category": "WEB",
-"date": "2026-11-30",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://nishispo.nishinippon.co.jp/article/1061639",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "西スポWEB OTTO！"
-},
 "s787": {
 "artists": [
 10
@@ -9810,5 +9891,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2611301800-hhbvrIk5iY4ZdtLe"
+"versionDir": "2612011800-bdqyTmQ7yHqs3F4y"
 }
