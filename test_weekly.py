@@ -172,6 +172,28 @@ check("data-from" not in html_feed and 'class="rk"' not in html_feed, "フィー
 page_js = rss.TODAY_JS
 check("data-from" in page_js and "hidden" in page_js and "[hidden]{display:none!important}" in rss.TODAY_CSS, "今日の予定のページ: 時刻まで隠す JS と CSS")
 
+# フィードは、最初に出したあと、編集しない。番組のリンクは、すべての番組に付ける（回ごとのリンクは、ページだけ）
+import datetime as _dt
+_JST = _dt.timezone(_dt.timedelta(hours=9))
+_progs2 = {rss.program_key("TV", "ベストアーティスト2026"): {"name": "ベストアーティスト2026", "tver": "https://tver.jp/series/srabc123"}}
+_srcs2 = [{"name": "x", "match": ["ベストアーティスト"], "youtube": "https://www.youtube.com/@best"}]
+mi = rss.media_item("hp", "https://helloproject.com", tv_single, SeasonRk(), _dt.datetime(2026, 11, 27, 12, 0, tzinfo=_JST), False, {}, _progs2, _srcs2)
+check("https://tver.jp/series/srabc123" in mi["html"] and "https://www.youtube.com/@best" in mi["html"], "記事: TVer の番組ページ・YouTube のチャンネルなど、番組のリンクを、単発の番組にも付ける")
+mi0 = rss.media_item("hp", "https://helloproject.com", tv_single, SeasonRk(), _dt.datetime(2026, 11, 27, 12, 0, tzinfo=_JST), False, {})
+check("tver.jp" not in mi0["html"], "記事: 番組のリンクが分からない番組には、何も付けない")
+_ctx2 = {"manual": {f"hp-media-{rss.media_keys(tv_single)[0]}": {"links": [{"label": "TVer", "url": "https://tver.jp/episodes/epx"}]}}, "programs": _progs2, "sources": _srcs2, "regulars": set()}
+tv_today = item("日本テレビ「ベストアーティスト2026」", "TV", "2026-11-27", "", "16:00")
+st_path = os.path.join(tempfile.mkdtemp(), "rss_today_hp.json")
+n5 = _dt.datetime(2026, 11, 27, 5, 30, tzinfo=_JST)
+it1 = rss.today_items("hp", "https://helloproject.com", [tv_today], n5, SeasonRk(), _ctx2, st_path)
+check(len(it1) == 1 and "tver.jp/series/srabc123" in it1[0]["html"] and "epx" not in it1[0]["html"], "今日の予定のフィード: 番組のリンクは入る。回ごとのリンク（TVer のエピソード）は入らない")
+tv_today2 = item("日本テレビ「ベストアーティスト2026」", "TV", "2026-11-27", "", "16:00"); tv_add = item("日本テレビ「ZIP!」", "TV", "2026-11-27", "", "06:00")
+it2 = rss.today_items("hp", "https://helloproject.com", [tv_today2, tv_add], n5 + _dt.timedelta(hours=3), SeasonRk(), _ctx2, st_path)
+check(it2[0]["html"] == it1[0]["html"] and it2[0]["title"] == it1[0]["title"], "今日の予定のフィード: 最初に作ったあとは、予定が増えても、編集しない")
+it3 = rss.today_items("hp", "https://helloproject.com", [tv_today], _dt.datetime(2026, 11, 28, 4, 0, tzinfo=_JST), SeasonRk(), _ctx2, st_path)
+check([i["guid"] for i in it3] == ["hp-today-2026-11-27"], "今日の予定のフィード: その日の5:00になるまで、その日の記事は作らない（前の日までの分は、そのまま）")
+check(json.load(open(st_path, encoding="utf-8"))["items"]["hp-today-2026-11-27"]["html"] == it1[0]["html"], "今日の予定のフィード: 作った記事を、状態に保存する")
+
 # 公式の局名の書き方が違う局（「FM石川」と「エフエム石川」。2026年11月に、FM石川に radiko のリンクが付かなかった）
 for official, sid in (("FM石川", "HELLOFIVE"), ("エフエム石川", "HELLOFIVE"), ("FM山陰", "FM-SANIN"), ("秋田放送", "ABS"), ("信越放送", "SBC"), ("IBC岩手放送", "IBC"), ("AIR-G’", "AIR-G"), ("tbc東北放送", "TBC")):
     check(rk0.station_ids(f"{official}「番組」") == [sid], f"radiko の局: 公式の「{official}」→ {sid}")
