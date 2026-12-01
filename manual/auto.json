@@ -16,9 +16,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-h2adb7cf972513958",
@@ -36,9 +36,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-h9405411399a4977d",
@@ -46,7 +46,7 @@
    "until": "2026-12-01",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epi2b18vv2",
      "ep": {
       "date": "2026-11-23",
@@ -57,8 +57,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "hp-media-hbf1fdb7963af005f",
@@ -76,9 +76,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-28",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-hcd022677b2949ce2",
@@ -96,9 +96,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-28",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "jproom-media-h9405411399a4977d",
@@ -106,7 +106,7 @@
    "until": "2026-12-01",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epi2b18vv2",
      "ep": {
       "date": "2026-11-23",
@@ -117,8 +117,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "jproom-media-hd50b2753cb4ac11f",
@@ -136,9 +136,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "upfront-media-h2350df1c6733500d",
@@ -156,9 +156,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "upfront-media-hc769127472bcd603",
@@ -176,9 +176,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-28",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "upfront-media-hd50b2753cb4ac11f",
@@ -196,9 +196,9 @@
     }
    ],
    "source": "auto",
-   "found": "2026-11-29",
+   "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-h8f82379f546da558",
@@ -206,7 +206,7 @@
    "until": "2026-12-02",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epi2b18vv2",
      "ep": {
       "date": "2026-11-23",
@@ -217,8 +217,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "hp-media-hf3f3e6fd50dc8bab",
@@ -226,7 +226,7 @@
    "until": "2026-12-02",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epphglw1bd",
      "ep": {
       "date": "2026-11-30",
@@ -237,8 +237,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "jproom-media-h8f82379f546da558",
@@ -246,7 +246,7 @@
    "until": "2026-12-02",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epi2b18vv2",
      "ep": {
       "date": "2026-11-23",
@@ -257,8 +257,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "hp-media-h37e529b6efd722ff",
@@ -266,7 +266,7 @@
    "until": "2026-12-03",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epi2b18vv2",
      "ep": {
       "date": "2026-11-23",
@@ -277,8 +277,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "hp-media-h8311937232f28824",
@@ -298,7 +298,7 @@
    "source": "auto",
    "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-hb889bc02e7ee422b",
@@ -318,7 +318,7 @@
    "source": "auto",
    "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-hccd9431f6070e3f8",
@@ -326,7 +326,7 @@
    "until": "2026-12-03",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epo53fw4sw",
      "ep": {
       "date": "2026-11-25",
@@ -337,8 +337,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "jproom-media-h37e529b6efd722ff",
@@ -346,7 +346,7 @@
    "until": "2026-12-03",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epi2b18vv2",
      "ep": {
       "date": "2026-11-23",
@@ -357,8 +357,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "jproom-media-h8311937232f28824",
@@ -378,7 +378,7 @@
    "source": "auto",
    "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
+   "rule": 5
   },
   {
    "guid": "hp-media-h4f363fd428dc7b93",
@@ -386,7 +386,7 @@
    "until": "2026-12-04",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epjvi19z05",
      "ep": {
       "date": "2026-11-30",
@@ -397,8 +397,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "hp-media-hbb5d31a89d7e3875",
@@ -406,7 +406,7 @@
    "until": "2026-12-04",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epjvi19z05",
      "ep": {
       "date": "2026-11-30",
@@ -417,8 +417,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "jproom-media-h4f363fd428dc7b93",
@@ -426,7 +426,7 @@
    "until": "2026-12-04",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epjvi19z05",
      "ep": {
       "date": "2026-11-30",
@@ -437,28 +437,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
-  },
-  {
-   "guid": "jproom-media-h723e63ed5f85e87d",
-   "air": "2026-12-01",
-   "until": "2026-12-04",
-   "links": [
-    {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/epxtrfn820",
-     "ep": {
-      "date": "2026-11-24",
-      "kind": "air",
-      "title": "BEYOOOOONDSの魅力を石田先輩熱弁＆横山剣さん降臨！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "prev",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   },
   {
    "guid": "jproom-media-hbb5d31a89d7e3875",
@@ -466,7 +446,7 @@
    "until": "2026-12-04",
    "links": [
     {
-     "label": "TVer（近い日の回）",
+     "label": "TVer",
      "url": "https://tver.jp/episodes/epjvi19z05",
      "ep": {
       "date": "2026-11-30",
@@ -477,8 +457,8 @@
    ],
    "source": "auto",
    "found": "2026-12-01",
-   "match": "near",
-   "rule": 4
+   "match": "exact",
+   "rule": 5
   }
  ]
 }
