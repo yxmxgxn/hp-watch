@@ -272,7 +272,7 @@ def media_who(x, pm):
     return selectable.who_of(list(x.get("artistsSearch") or []) + list(x.get("membersSearch") or []), pm)
 
 
-def media_item(site, base, x, rk, now, late, pm):
+def media_item(site, base, x, rk, now, late, pm, programs=None, sources=()):
     s = x.get("schedule") or {}
     cat = x["category"]
     title = hpwatch.text_of(x.get("title")).strip()
@@ -294,6 +294,10 @@ def media_item(site, base, x, rk, now, late, pm):
         rl, notes = radiko_links(x, title, start, rk)
         links += rl
         paras += notes
+    if programs is not None:   # 番組のリンク（TVer の番組ページ・Spotify・YouTube のチャンネルなど）。分かっている番組だけ、最初に出すときに付ける
+        station, prog = split_station(cat, title)
+        have = {u for _, u in links}
+        links += [(n, u) for n, u in standing_links(cat, prog, [x], rk, programs, sources) if u not in have]
     gcal = (x.get("calendar") or {}).get("google")
     if gcal and not late:
         links.append(("Googleカレンダーに追加", gcal))
@@ -317,7 +321,7 @@ def media_item(site, base, x, rk, now, late, pm):
     }
 
 
-def update_media(site, base, schedules, profiles, state_path, now, rk):
+def update_media(site, base, schedules, profiles, state_path, now, rk, programs=None, sources=()):
     """新しく載った MEDIA の予定を状態ファイルの記事に足す。戻り値: (記事, 新しい状態)"""
     state = None
     if os.path.exists(state_path):
@@ -361,7 +365,7 @@ def update_media(site, base, schedules, profiles, state_path, now, rk):
                 continue
         elif late and not (x["category"] in ("WEB", "MAGAZINE") and x["date"] >= late_from):
             continue  # 放送日を過ぎてから載ったテレビ・ラジオは出さない
-        new.append(media_item(site, base, x, rk, now, late, pm))
+        new.append(media_item(site, base, x, rk, now, late, pm, programs, sources))
 
     cutoff = (now.date() - dt.timedelta(days=SEEN_DAYS)).isoformat()
     seen = {k: d for k, d in seen.items() if d >= cutoff}
@@ -515,8 +519,8 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
             # gate（今日の予定のページ）: タイムフリーは、確実に聴ける時刻（data-from）まで、ブラウザが隠す（JS が無ければ、そのまま出る）
             lines.append(('<span class="rk">' + " ".join(rl) + "</span>") if gate else " ".join(rl))
     ctx = ctx or {}
-    # 毎週の番組は、放送の前から入れておくリンク（TVer の番組・Spotify・YouTube など）も出す
-    if ctx.get("programs") is not None and _is_weekly(r["items"][0], ctx.get("regulars") or set()):
+    # 番組のリンク（TVer の番組・Spotify・YouTube のチャンネルなど。分かっている番組だけ）。毎週の番組も、単発も、すべての行に出す
+    if ctx.get("programs") is not None:
         sl = [f"<a href={quoteattr(u)}>{escape(n)}</a>" for n, u in standing_links(r["cat"], r["prog"], r["items"], rk, ctx["programs"], ctx.get("sources") or ())]
         if sl:
             lines.append(" ".join(sl))
@@ -566,33 +570,51 @@ def today_days(site, base, schedules, now, rk, ctx=None, back=PAGE_BACK, ahead=P
     return out
 
 
-def today_items(site, base, schedules, now, rk, ctx=None):
-    """直近 TODAY_DAYS 日の「今日の予定」。JSON から毎回作り直す（過去の日の予定もJSONに残っている）"""
+def today_items(site, base, schedules, now, rk, ctx=None, state_path=None):
+    """直近 TODAY_DAYS 日の「今日の予定」。**最初に作ったあとは、編集しない**（state_path に、その日の記事を保存して、そのまま返す）。
+    今日の分は、TODAY_HOUR 時に（その時刻の最初の作り直しで）作る。過去の分で、まだ保存が無いものは、今ある JSON から作って保存する。
+    回ごとのリンク（TVer・手で入れた分）は、フィードに入れない（今日の予定のページだけ）。リーダーは最初の記事を持ち続けるので、
+    最新の内容は、記事の先頭のリンクから、ページで見る"""
     by_date = {}
     for x in schedules:
         if x.get("date"):
             by_date.setdefault(x["date"], []).append(x)
+    frozen = {}
+    if state_path and os.path.exists(state_path):
+        with open(state_path, encoding="utf-8") as f:
+            frozen = (json.load(f) or {}).get("items") or {}
+    feed_ctx = {**(ctx or {}), "manual": None}   # フィードには、回ごとのリンクを入れない
     out = []
     for i in range(TODAY_DAYS):
         day = now.date() - dt.timedelta(days=i)
         d = day.isoformat()
+        guid = f"{site}-today-{d}"
+        if guid in frozen:
+            out.append(frozen[guid])
+            continue
+        if i == 0 and now.hour < TODAY_HOUR:
+            continue   # 今日の記事は、TODAY_HOUR 時になってから作る
         rows = today_rows(by_date.get(d) or [])
         if not rows:
             continue
         html = (f"<p><a href={quoteattr(today_page_url(site, d))}>最新の内容を見る</a>（リーダーの記事は、あとから付くリンクが、反映されないことがあります）</p>"
-                "<ul>" + "".join(today_row_html(r, base, rk, site, ctx) for r in rows) + "</ul>"
+                "<ul>" + "".join(today_row_html(r, base, rk, site, feed_ctx) for r in rows) + "</ul>"
                 "<p>ラジオの radiko のリンクは、番組のページ（最新回・過去の放送回の一覧）と、その局のその回のタイムフリー（放送後1週間。放送が終わって、しばらくたつまでは、まだ聴けないことがあります）です。放送回があるかは、番組のページで、ご確認ください。</p>")
         cats = sorted({r["cat"] for r in rows if r["cat"]})
-        out.append({
-            "guid": f"{site}-today-{d}",
+        frozen[guid] = {
+            "guid": guid,
             "sort": d,
             "title": f"{md(d)}の予定（{len(rows)}件）",
             "link": f"{base}/schedule/",
-            "date": dt.datetime.combine(day, dt.time(TODAY_HOUR), JST),
+            "date": dt.datetime.combine(day, dt.time(TODAY_HOUR), JST).isoformat(),
             "html": html,
             "categories": cats,
             "groups": [],
-        })
+        }
+        out.append(frozen[guid])
+    if state_path:
+        keep = {f"{site}-today-{(now.date() - dt.timedelta(days=i)).isoformat()}" for i in range(TODAY_DAYS)}
+        save_state(state_path, {"items": {g: v for g, v in frozen.items() if g in keep}})
     return out
 
 
@@ -696,26 +718,6 @@ def manual_links(e):
     return [(lab or "リンク", u) for lab, u in links if u.startswith("https://")]
 
 
-def apply_manual(items, manual):
-    """記事の本文の後ろに、メモ・ゲスト・リンクを足す（状態ファイルの本文は変えない）"""
-    out = []
-    for i in items:
-        e = manual.get(i["guid"])
-        if not e:
-            out.append(i)
-            continue
-        extra = ""
-        if e.get("note"):
-            extra += f"<p>{escape(e['note'])}</p>"
-        if e.get("guest"):
-            extra += f"<p>ゲスト: {escape(e['guest'])}</p>"
-        links = manual_links(e)
-        if links:
-            extra += "<ul>" + "".join(f"<li><a href={quoteattr(u)}>{escape(lab)}</a></li>" for lab, u in links) + "</ul>"
-        out.append({**i, "html": i["html"] + extra})
-    return out
-
-
 WEEKLY = []        # 毎週・毎月の番組の、1回分ずつ（data/weekly.json になる。build_site が足す）
 WEEKLY_BACK = 14   # 今日から何日前まで
 WEEKLY_AHEAD = 10  # 今日から何日先まで
@@ -761,12 +763,11 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     news, news_state, news_found = stamp_news([news_item(site, base, x, pm) for x in raw],
                                   os.path.join(state_dir, f"rss_news_{site}.json"), stamp)
 
-    state_path = os.path.join(state_dir, f"rss_media_{site}.json")
-    media, state, media_found = update_media(site, base, schedules, profiles, state_path, stamp, rk)
-    manual = load_manual(now)
-    media = apply_manual(media, manual)
     programs = load_programs()
     sources = load_sources()
+    state_path = os.path.join(state_dir, f"rss_media_{site}.json")
+    media, state, media_found = update_media(site, base, schedules, profiles, state_path, stamp, rk, programs, sources)
+    manual = load_manual(now)   # 回ごとのリンク（TVer・手で入れた分）は、今日の予定のページだけに出す。フィードは、最初に出したあとは、編集しない
     WEEKLY.extend(weekly_occurrences(site, cfg["label"], schedules, profiles, now, rk, programs, sources))
     ctx = {"manual": manual, "programs": programs, "sources": sources, "regulars": _regulars(profiles)}
 
@@ -778,7 +779,7 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     name = "全体" if cfg["by_group"] else "全員"
     write(os.path.join(out, path), rss_xml(
         f"{cfg['label']} 今日の予定", f"{base} のスケジュールから、その日の予定を毎朝1本にまとめたもの・非公式",
-        base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, schedules, now, rk, ctx))))
+        base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, schedules, now, rk, ctx, os.path.join(state_dir, f"rss_today_{site}.json")))))
     feeds.append({"site": site, "kind": "today", "name": name, "url": url})
     TODAY_PAGES[site] = today_days(site, base, schedules, now, rk, ctx)
 
