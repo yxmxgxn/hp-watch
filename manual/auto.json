@@ -221,26 +221,6 @@
    "rule": 4
   },
   {
-   "guid": "hp-media-hf3f3e6fd50dc8bab",
-   "air": "2026-11-29",
-   "until": "2026-12-02",
-   "links": [
-    {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/ep7mroqd3r",
-     "ep": {
-      "date": "2026-11-23",
-      "kind": "air",
-      "title": "浅倉樹々が登場「まだ水曜日」を深掘り！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "prev",
-   "rule": 4
-  },
-  {
    "guid": "jproom-media-h8f82379f546da558",
    "air": "2026-11-29",
    "until": "2026-12-02",
@@ -298,26 +278,6 @@
    "source": "auto",
    "found": "2026-12-01",
    "match": "exact",
-   "rule": 4
-  },
-  {
-   "guid": "hp-media-hb889bc02e7ee422b",
-   "air": "2026-11-30",
-   "until": "2026-12-03",
-   "links": [
-    {
-     "label": "TVer（先週分）",
-     "url": "https://tver.jp/episodes/ep7mroqd3r",
-     "ep": {
-      "date": "2026-11-23",
-      "kind": "air",
-      "title": "浅倉樹々が登場「まだ水曜日」を深掘り！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "prev",
    "rule": 4
   },
   {
