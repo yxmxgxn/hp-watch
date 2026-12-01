@@ -1189,6 +1189,7 @@ YT_CHANNELS = [
     ("miyamoto_karin", "https://www.youtube.com/@miyamotokarin", "person"),
     ("mai_ozeki", "https://www.youtube.com/@ozeki_mai", "person"),
     ("miki_fujimoto", "https://www.youtube.com/@hello_mikitty", "person"),
+    ("rika_shimakura", "https://www.youtube.com/@shimakurarika", "person"),   # JPROOM に移った（BEYOOOOONDS を卒業）
 ]
 YT_ID_RE = re.compile(r'<link rel="alternate" type="application/rss\+xml"[^>]*channel_id=(UC[\w-]{22})')
 YT_ID_RE2 = re.compile(r'"externalId":"(UC[\w-]{22})"')
