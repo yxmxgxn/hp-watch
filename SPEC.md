@@ -1,0 +1,155 @@
+# hello-rss 仕様（引き継ぎ用）
+
+ハロプロ関連の公式サイトの予定・お知らせを、RSS とページで読めるようにする、非公式のサイト（https://hello-rss.karin-archive.com/）。
+このファイルは、**今の仕様**と、**何を読んで（参照）、何を書くか（編集）**をまとめたもの。経緯は書かない。細かい説明は `README.md`。
+
+## 1. 全体の流れ
+
+```
+入力（読む）                 処理（GitHub Actions / Worker）            出力
+─────────────────────       ─────────────────────────────────         ─────────────────────
+公式サイトの JSON  ─────►   rss.py ─► public/（フィード・ページ・data/） ─► Cloudflare Worker が配る
+radiko の番組表・ページ ──►   tver.py ─► manual/auto.json（回ごとの TVer）  （hello-rss.karin-archive.com）
+TVer の検索（ブラウザ） ──►   episodes.py ─► manual/auto_episodes.json
+ポッドキャスト・YouTube RSS ► Worker の時計（cron）が、上の作業を決まった時刻に呼ぶ
+手で書く manual/*.json ───►
+```
+
+- **記憶（状態）は、`state/` のファイルだけ**。KV などは使わない。作業のたびに、`state/` をコミットする。
+- 配るのは、タイトルとリンクだけ（本文・画像は持たない）。
+- 公開用のファイル（`public/`）は、コミットしない。`rss.yml` が作って、Cloudflare に送る。
+
+## 2. ファイルと、読む・書く関係
+
+### 2-1. コード
+
+| ファイル | 役割 | 読む | 書く |
+|---|---|---|---|
+| `rss.py` | フィード・ページ・`data/` を作る。いちばん大きい | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json`、`state/youtube_channels.json`、`state/observe.jsonl` |
+| `hpwatch.py` | 公式サイトの JSON の取得と正規化（`rss.py` が使う） | 公式の JSON | `state/helloproject.json` などの記録 |
+| `radiko.py` | radiko の局・番組表・番組ページ・リンク作り | radiko の API | `state/radiko_seasons.json`（`rss.py` 経由） |
+| `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json`、`manual/import.json` | `manual/auto.json`、`manual/programs.json`（番組ページを足す） |
+| `episodes.py` | ポッドキャスト・YouTube のエピソードを、放送に結びつける | `manual/sources.json`、`manual/programs.json`、公式の予定 | `manual/auto_episodes.json`、`manual/episodes.json` |
+| `selectable.py` | 「選んで作る RSS」の元データと画面 | `rss.py` から受け取る記事 | `public/data/*.json`、`public/custom/` |
+| `sitemeta.py` | `<head>`・OGP・フッター・共通の文言 | なし | なし |
+| `watcher/src/index.js` | Worker の入口と「時計」（cron） | GitHub の API | GitHub の Actions を呼ぶ |
+| `watcher/src/custom.js` | `/custom.xml`（選んで作る RSS） | `public/data/` | なし |
+| `watcher/src/import.js` | `/import`（ダッシュボード。鍵つき） | `manual/*.json` | `manual/import.json` を GitHub に書き、`rss.yml` を呼ぶ |
+| `watcher/src/ameblo.js`・`youtube.js` | アメブロ・YouTube を、取りに来たときに取る（保存しない） | 公式の RSS | なし |
+| `watcher/src/report.js` | `/report`（このサイトについての連絡フォーム） | なし | 作者への通知 |
+
+### 2-2. 手で編集するファイル
+
+| ファイル | 中身 | 誰が読む |
+|---|---|---|
+| `manual/programs.json` | 番組ごとの TVer の番組ページ（`tver`）と、TVer に無い印（`no_tver`）。`tver.py` も、見つけたら足す | `rss.py`（番組のリンク）、`tver.py`、`episodes.py` |
+| `manual/sources.json` | 番組ごとの Spotify・ポッドキャスト（RSS）・YouTube・radiko のポッドキャスト。**公式の予定にある番組だけ** | `rss.py`（番組のリンク）、`episodes.py` |
+| `hp_people.txt` | アップフロントの「人」の選択肢を、ハロプロ関係の人に絞る名簿（1行に1人）。名簿に無い人の記事は、消えない | `rss.py`（アップフロントだけ） |
+| `radiko.py` の `ALIAS` | 公式の局名 → radiko の局 ID（書き方が違う局） | `radiko.py` |
+| `rss.py` の `YT_CHANNELS` | YouTube の公式チャンネルと、今の事務所に所属している人の個人チャンネル | `rss.py` |
+| `manual/import.json` | ダッシュボードが書く（回ごとのリンク・ゲスト・メモ）。期限は放送日の3日後 | `rss.py`、`tver.py` |
+
+### 2-3. 自動で書くファイル（手で触らない）
+
+| ファイル | 書く人 | 中身 |
+|---|---|---|
+| `manual/auto.json` | `tver.py` | 放送ごとの TVer のエピソード（`guid`・`air`・`until`・`links`・`match`・`rule`） |
+| `manual/auto_episodes.json`・`manual/episodes.json` | `episodes.py` | 放送ごとのポッドキャスト・YouTube のリンク／番組ごとの最新のエピソード |
+| `state/rss_media_{hp,jproom,upfront}.json` | `rss.py` | 新着（MEDIA）の記事。**最初に作ったときの本文を、そのまま持つ** |
+| `state/rss_today_{hp,jproom,upfront}.json` | `rss.py` | 今日の予定のフィードの記事（その日の分を、最初に作ったときのまま） |
+| `state/rss_news_*.json`・`rss_fc*.json`・`rss_helloshop.json` ほか | `rss.py` | お知らせ・ファンクラブ・ハロショなど、各フィードの記録 |
+| `state/radiko_seasons.json` | `rss.py` | 「局＋番組名」→ radiko の番組ページの番号（無かった番組は `""` と調べた日） |
+| `state/youtube_channels.json` | `rss.py` | YouTube のチャンネル ID（一覧に足したときの1回だけ引く） |
+| `state/helloproject.json`・`jproom.json` | `hpwatch.py` | 公式の予定の記録（単発・毎週・イベント） |
+| `state/observe.jsonl` | `rss.py` | 作り直しのたびの、公式の版と新着数の記録 |
+
+## 3. 出力（公開されるもの）
+
+- **フィード**（`/{site}/news/*.xml`・`/{site}/media/*.xml`・`/{site}/today.xml` ほか。`site` は `hp`・`jproom`・`upfront`。ファンクラブ・ハロショ・アメブロ・YouTube もある）。一覧は、トップページと `all.opml`。
+- **ページ**: `/`（一覧）、`/about/`、`/custom/`（選んで作る RSS）、`/today/`（ハロプロ）・`/today/jproom/`・`/today/upfront/`（今日の予定）、`/import`（ダッシュボード）。
+- **データ**（`/data/`）: `options.json`・`{site}-{kind}.json`（選んで作る RSS の元）、`weekly.json`（毎週の番組の1回分ずつ）、`sources.json`（番組ごとの行き先）、`watch.json`（公式の ETag）。
+- **Worker のルート**: `/custom.xml`（選んで作る RSS）、`/import`（ダッシュボード）、`/report`（連絡フォーム）。それ以外で、ファイルが無いパスは、トップへ 302。
+
+## 4. 作業と時刻（Cloudflare の Cron Trigger が呼ぶ。GitHub の cron は使わない）
+
+| 作業（`.github/workflows/`） | いつ | 何をする |
+|---|---|---|
+| `rss.yml` | 15分ごとの検知で、公式の JSON の ETag が変わったとき／ハロショが更新されたとき／毎朝 5:00 JST／ほかの作業が変更をコミットしたとき | `rss.py` を回して、`public/` を作り、Cloudflare に公開し、`state/` をコミット |
+| `tver.yml` | 5:00・12:00・18:00・23:30 JST（1日4回） | `tver.py`。変わったら、`manual/auto.json` をコミットして、`rss.yml` を呼ぶ |
+| `episodes.yml` | 同じ4回 | `episodes.py`。変わったら、コミットして、`rss.yml` を呼ぶ |
+
+- 公式（ハロプロ・JPROOM・アップフロント）は、**同じ版（`versionDir`）で、10分刻みで作り直される**。こちらの検知は15分ごとで、JSON のヘッダー（ETag）だけを見る。
+- 12:00・23:30 の呼び出しは、15分ごとの検知の実行の中で、時刻を見て呼ぶ（cron の数は3つのまま）。
+- 手で回すときは、`workflow_dispatch`（`gh api -X POST repos/yxmxgxn/hp-watch/actions/workflows/rss.yml/dispatches -f ref=main`）。
+
+## 5. 仕様（ルール）
+
+### 5-1. フィード
+- **最初に出したあとは、編集しない**。MEDIA の記事は、最初に見つけたときの本文を `state/` に保存して、そのまま出す。今日の予定の記事も、その日の分を、最初に作ったとき（5:00 JST 以降）のまま出す。
+- 今日の予定の記事の先頭に、「最新の内容を見る」（`/today/#d-日付` へのリンク）を付ける（リーダーは、最初の記事を持ち続けるため）。
+- **MEDIA**（TV・RADIO・MAGAZINE・WEB）: 新しく載った**単発**の予定（だいたい1週間前に載る）。毎週・毎月の番組は含めない。放送日を過ぎてから載ったテレビ・ラジオは出さない（WEB・雑誌は「掲載済」で出す）。
+
+### 5-2. リンクの種類と、付く場所
+| 種類 | 例 | フィードの記事 | 今日の予定のページ |
+|---|---|---|---|
+| **番組のリンク**（分かっている番組だけ。無ければ付けない） | TVer の番組ページ（`/series/…`）、radiko の番組ページ（`/r_seasons/…`）、Spotify・YouTube のチャンネル、radiko のポッドキャスト | 付く（最初に出すとき） | 付く（すべての行） |
+| **回ごとのリンク** | TVer のエピソード、手で入れた分、ポッドキャスト・YouTube のエピソード | **付かない** | 付く |
+| radiko のタイムフリー（その局のその回） | `https://radiko.jp/share/?sid=局&t=開始` | 付く（最初に出すとき） | 付く。**番組の終了の30分後まで、ブラウザが隠す**（`data-from`）。明日以降の行には出さない |
+
+生放送のリンクは、付けない（スマホで、スマホ版のトップに飛ぶため）。
+
+### 5-3. TVer（`tver.py`）
+- **探す項目**: 放送日から3日以内の、テレビの予定（新しく載った単発と、毎週・毎月の番組の1回分）。番組名で、TVer の検索ページをブラウザで読む。
+- **選び方**: 番組名と放送日が合う回。同じ日は `exact`（ラベル「TVer」）、前後の日は `near`（「TVer（近い日の回）」）。毎週の番組は、最速の局の放送の日時を基準に、回を決める（`cycle_pick`）。今週の回がまだ無いときは、直前の回を `prev`（「TVer（先週分）」）で付ける。
+- **TVer の検索結果の書式が変わったら**、放送日が1行も読めない。そのときは、昔の分を外さず、ログに警告を出す（`parse_row` を直す）。
+- **番組ページ**: 見つかったエピソードのページから、`/series/…` を取って、`manual/programs.json` の `tver` に足す。`no_tver: true` の番組は探さない。
+- 期限: 放送日の3日後（`until`）。選び方を変えたら、`RULE` の数字を上げる（昔の分を、1回、探し直す）。
+
+### 5-4. radiko（`radiko.py`）
+- **局**: 公式の局名（「FM石川「番組」」の「」の前）→ radiko の局 ID。`ALIAS` → 局名の一致 → 包含、の順。引けない局（JFN のネット・コミュニティ FM など）は、リンクなし。
+- **番組表**: 局ごとの週間番組表（`api.radiko.jp/program/v3/weekly/{局}.xml`）で、その時刻の番組を探す。番組表の外は、公式の時刻のまま。`ts_in_ng`（タイムフリー不可）の番組は、リンクなし。
+- **番組ページ**: 番組表の放送ごとの ID から、スマホ向けのエピソードのページ（`/mobile/events/ID`。スマホの UA で取る）を開き、中の `/r_seasons/番号` を読む。「局＋番組名（`(1)`・`(2)` の番号を除く）」ごとに、`state/radiko_seasons.json` に記憶する。無かった番組は、7日あとに探し直す。長時間の番組（`(1)(2)(3)` に分かれるもの）は、引けないことがある。
+- 番組ページの一覧は、キー局（最初に放送する局）の回が並ぶ（確認は1例）。
+- **地域**: 無料で聴けるのは、自分の地域の局だけ。ほかの地域は、エリアフリー（有料）。
+
+### 5-5. 今日の予定
+- 日ごとの行: 同じ番組・同じ時刻・同じ出演者で、局だけ違うものは、1行にまとめる。
+- フィード（`today.xml`）: 今日と過去6日分の7本。記事の時刻は、5:00 JST。
+- ページ: 今日（開く）、これから（明日〜3日後）、これまで（昨日〜7日前）。8日前より前と、4日後より先は載せない。
+
+### 5-6. ポッドキャスト・YouTube（`episodes.py`）
+- `manual/sources.json` の番組ごとに、公開されたエピソードを、放送の日付に結びつける（題名の日付、番組専用のチャンネルは説明欄の1行目）。ない回は、直前の回を「先週分」で付ける。
+
+## 6. 決まった方針（まだ作っていないもの）
+
+1. **TVer・radiko の「先週分」「前の回」「近い日の回」をやめる**。番組のリンクがあるので、見たい人は、そこへ行く。
+2. **ポッドキャスト・YouTube は、チャンネルのリンクだけ**にする（回ごとのリンクと「先週分」はやめる）。`episodes.py`・`episodes.yml`・`manual/auto_episodes.json` は、いらなくなる。
+3. **ダッシュボードは、TVer と radiko の「番組のリンク」を入れる用途だけ**にする（回ごとのリンク・ゲスト・メモは、やめる）。入れた分は、今日の予定に反映する。
+4. **「今、見られる・聴けるもの」のページ**（slug は `/now/` を提案）を、今日の予定とは**別に**作る。TVer 単発・TVer 毎週・radiko 単発・radiko 毎週。TVer は期限まで（毎週は、次の回が出たら置き換え）。radiko は、期限（放送後1週間）まで（毎週は、放送後に置き換え）。**radiko は地域ごとに聴ける局が違う**ので、番組ごとに1行にまとめて、局を並べる（遅れ局のリンクも付ける）。3サイトで同じ番組が重複するので、サイト別にするか、まとめるかは、未決。
+5. **TVer の番組ページを、これから出る番組についても、前もって探す**（新着に入る前に、番組のリンクを付けておく）。新しい番組（TVer に回がまだ無い）は、付かなくてよい。
+6. 遅れ局と TVer の関係（TVer が、遅れ局の放送より先に上がることがある）は、実データで数えてから決める。放送前に付くことも許す。
+
+## 7. 作業の約束
+
+- **変更ごとに、PR を作る**。**マージは、「マージして」と言われてから**。マージのあとは、`rss.yml`（必要なら `tver.yml`・`episodes.yml`）を回して、**新しいコードでしか出ない条件**で、本番を確かめる。
+- GitHub は、`gh api`（REST）を使う。PR の作成・マージ・作業の呼び出し、すべて。`gh pr` などは使えない。マージは、スカッシュ（`merge_method=squash`）。
+- PR の枝は、毎回、新しいもの（`ccr-…-N`）。強制 push は、しない。
+- コミットメッセージと PR の本文に、モデル名を書かない。コミットの末尾は `Claude-Session: …` だけ。PR の本文の末尾は `🤖 Generated with [Claude Code](https://claude.com/claude-code)` と、セッションの URL。
+- 秘密（`GH_TOKEN`・`GH_DATA_TOKEN`・`DASHBOARD_KEY`・Webhook）は、Worker の Secret。**値は、チャットにも、ファイルにも出さない**。
+- 一時ファイルは、作業用の置き場（scratchpad）に置く。リポジトリには入れない。ファイルを消すコマンド（`rm`）は、避ける。
+- 公開の文書（`README.md`・`/about/`・このファイル）に、内部の JSON の名前を出しすぎない（このファイルは、引き継ぎ用で、例外）。
+
+## 8. テスト・確認の方法
+
+```
+python3 test_weekly.py      # ページ・リンク・今日の予定・radiko（ネットワーク不要）
+python3 test_tver.py        # TVer の読み取りと選び方
+python3 test_episodes.py    # ポッドキャスト・YouTube
+node watcher/test.mjs       # Worker（時計・選んで作る RSS・ダッシュボード・連絡フォーム）。公式の実データに依存する1件が、時刻によって揺れる
+python3 rss.py --out OUT --state-dir ST   # 通しで作る（ST は state/ のコピーを使う。公式・radiko を実際に取る。数分）
+TVER_CHROMIUM=/opt/pw-browsers/chromium python3 tver.py --list   # 探す項目だけを出す（ブラウザなし）
+```
+
+- 本番の確認: `curl -s https://hello-rss.karin-archive.com/today/` や `/hp/today.xml` の中身を読む。ブラウザの確認は、Playwright（`page.clock.install(time=…)` で時刻を変えられる）。
+- GitHub の Actions の結果: `gh api repos/yxmxgxn/hp-watch/actions/runs` ほか。
+- スマホの radiko アプリ・Inoreader など、実機での挙動は、この環境では確かめられない。
