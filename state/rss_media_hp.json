@@ -2,6 +2,54 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"BEYOOOOONDS：清野桃々姫"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-01T21:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-h9f68ad09daaec9ee",
+"html": "<p>出演: BEYOOOOONDS：清野桃々姫</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.1242.com/nanami/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=LFR&amp;t=20261221010000\">radiko タイムフリー（ニッポン放送・無料で聴けるのは関東）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E6%94%BE%E9%80%81%E3%80%8C%E3%83%9F%E3%83%AA%E3%82%A2%E3%83%89%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9+presents%E4%B8%83%E6%B5%B7%E3%81%86%E3%82%89%E3%82%89%E3%81%AE%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%83%BC%E3%83%A0%E3%80%8D&amp;dates=20261221T010000%2F20261221T013000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.1242.com/nanami/",
+"name": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」",
+"sort": "2026-12-20 25:00",
+"title": "[RADIO] 12/20(日) 25:00 ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」",
+"who": [
+"beyooooonds",
+"momohime_kiyono"
+]
+},
+{
+"categories": [
+"RADIO",
+"BEYOOOOONDS：清野桃々姫"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-01T21:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-h5f308b86415c9cc6",
+"html": "<p>出演: BEYOOOOONDS：清野桃々姫</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.1242.com/nanami/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=LFR&amp;t=20261214010000\">radiko タイムフリー（ニッポン放送・無料で聴けるのは関東）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E6%94%BE%E9%80%81%E3%80%8C%E3%83%9F%E3%83%AA%E3%82%A2%E3%83%89%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9+presents%E4%B8%83%E6%B5%B7%E3%81%86%E3%82%89%E3%82%89%E3%81%AE%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB%E3%83%BC%E3%83%A0%E3%80%8D&amp;dates=20261214T010000%2F20261214T013000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.1242.com/nanami/",
+"name": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」",
+"sort": "2026-12-13 25:00",
+"title": "[RADIO] 12/13(日) 25:00 ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」",
+"who": [
+"beyooooonds",
+"momohime_kiyono"
+]
+},
+{
+"categories": [
 "TV",
 "Juice=Juice",
 "BEYOOOOONDS"
@@ -3011,6 +3059,7 @@
 "h5b3e5491197dc088": "2026-11-19",
 "h5c7f6e85fd23f778": "2026-11-25",
 "h5e3e705c65aec466": "2026-11-25",
+"h5f308b86415c9cc6": "2026-12-13",
 "h605a8d2175f80687": "2026-10-16",
 "h609bf02fd85b367c": "2026-11-26",
 "h6213d06345d06879": "2026-12-01",
@@ -3087,6 +3136,7 @@
 "h9d99b4c0bf45b802": "2026-10-20",
 "h9d9f3114ec696738": "2026-11-23",
 "h9e547db2a1719e5f": "2026-10-27",
+"h9f68ad09daaec9ee": "2026-12-20",
 "h9faa6bc1418474a1": "2026-10-27",
 "h9fb328bc4f9203f3": "2026-11-26",
 "ha10208ba5b102820": "2026-10-04",
@@ -3249,6 +3299,8 @@
 "s2118": "2026-11-27",
 "s2188": "2026-11-19",
 "s2189": "2026-11-26",
+"s2210": "2026-12-13",
+"s2211": "2026-12-20",
 "s2214": "2026-11-23",
 "s2231": "2026-11-27",
 "s2242": "2026-11-24",

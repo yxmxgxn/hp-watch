@@ -32,6 +32,20 @@
 },
 "items": [
 {
+"cat": "グッズ",
+"categories": [
+"グッズ"
+],
+"date": "2026-12-01T21:00:00+09:00",
+"fcgroups": [],
+"guid": "mline-9ZMPBqnAtKkmaype",
+"html": "<p>グッズ ・ 2026.12.01</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=9ZMPBqnAtKkmaype\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=9ZMPBqnAtKkmaype",
+"name": "【M-line club 12月通信販売開始】",
+"sort": "2026-12-0199",
+"title": "2026.12.01 [グッズ] 【M-line club 12月通信販売開始】"
+},
+{
 "cat": "FCイベント",
 "categories": [
 "FCイベント"
@@ -4672,21 +4686,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=WaGyWS8SsVu1ddgy",
 "sort": "2025-06-0249",
 "title": "2025.06.02 [ニュース] 宮崎由加に関するご報告"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2025-06-02T12:00:00+09:00",
-"fcgroups": [
-"miyazakiyuka"
-],
-"guid": "mline-QSAtbZ81GyxpYWpH",
-"html": "<p>ニュース ・ 2025.06.02</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=QSAtbZ81GyxpYWpH\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=QSAtbZ81GyxpYWpH",
-"sort": "2025-06-0248",
-"title": "2025.06.02 [ニュース] 【宮崎由加】M-line clubサービスに関するお知らせ"
 }
 ],
 "people": [
