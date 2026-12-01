@@ -3,9 +3,9 @@
 // GitHub の定期実行は数時間遅れたり飛ばされたりするので使わない。記憶（KV など）は持たない。
 //
 //   */15 * * * *  ハロプロ・JPROOM は、公式のJSONの ETag（中身のハッシュ）が前回の作り直しと違えば、ハロショは、フィードの Last-Modified が直近17分以内なら、rss.yml を呼ぶ
-//   0 20 * * *    05:00 JST  rss.yml（今日の予定）・tver.yml（放送後の TVer のリンクを探す）・episodes.yml（ポッドキャスト・YouTube のエピソードを結びつける）
-//   0 9 * * *     18:00 JST  hpwatch.yml（スケジュールの Discord 通知）と profiles.yml（プロフィール）と tver.yml と episodes.yml を別々に呼ぶ
-//   12:00 と 23:30 JST  tver.yml と episodes.yml だけ（上の15分おきの実行の中で、時刻を見て呼ぶ。cron の数は増やさない）。
+//   0 20 * * *    05:00 JST  rss.yml（今日の予定）・tver.yml（放送後の TVer のリンクを探す）・
+//   0 9 * * *     18:00 JST  hpwatch.yml（スケジュールの Discord 通知）と profiles.yml（プロフィール）と tver.yml を別々に呼ぶ
+//   12:00 と 23:30 JST  tver.yml だけ（上の15分おきの実行の中で、時刻を見て呼ぶ。cron の数は増やさない）。
 //                     TVer・ポッドキャスト・YouTube は、5:00・12:00・18:00・23:30 の1日4回（最大の待ち時間が6時間半ほど）
 //
 // 呼ぶ側が二重に呼ばれても困らない（どの作業も、新しい分だけを処理する）。呼び出しに失敗したら、そのたびに Discord に知らせる。
@@ -29,12 +29,12 @@ const OFFICIAL = {
 const UA = "Mozilla/5.0 (hp-watch; cloudflare cron)";
 const DETECT = "*/15 * * * *";
 const WINDOW_MS = 17 * 60 * 1000; // 15分おきの実行 ＋ 少しの余裕
-// 5:00 と 18:00 のほかに、TVer・ポッドキャスト・YouTube を探す時刻（日本時間。15分おきの実行の時刻と合う分だけ）
+// 5:00 と 18:00 のほかに、TVer を探す時刻（日本時間。15分おきの実行の時刻と合う分だけ）
 const EXTRA_JST = ["12:00", "23:30"];
-const EXTRA_JOBS = ["tver.yml", "episodes.yml"];
+const EXTRA_JOBS = ["tver.yml"];
 const FIXED = {
-  "0 20 * * *": ["rss.yml", "tver.yml", "episodes.yml"],
-  "0 9 * * *": ["hpwatch.yml", "profiles.yml", "tver.yml", "episodes.yml"],
+  "0 20 * * *": ["rss.yml", "tver.yml"],
+  "0 9 * * *": ["hpwatch.yml", "profiles.yml", "tver.yml"],
 };
 
 // ページが最後に更新された時刻。直近 WINDOW_MS 以内なら Date、そうでなければ null
