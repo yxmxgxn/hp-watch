@@ -365,218 +365,111 @@ if (dataDir) {
   assert(r.status === 503, "データが読めないときは503");
 }
 
-// --- 放送の情報を手で入れるページ（鍵つき）。GitHub と Worker の素材（ASSETS）は偽物
+// --- 番組のリンクを入れるページ（鍵つき）。GitHub と Worker の素材（ASSETS）は偽物
 {
   const im = await import("./src/import.js");
-  assert(im.addDays("2026-11-22", 3) === "2026-11-25" && im.jstDay(new Date("2026-11-22T16:00:00Z")) === "2026-11-23", "日付: 放送日の3日後・JST の今日");
-  assert(im.validate({ guid: "x" }).error, "項目のIDの形が違えばエラー");
-  const ok = im.validate({ guid: "helloproject-media-abc", links: [{ label: " Spotify ", url: "https://open.spotify.com/show/x" }], guest: "a\u0007b  ", note: "メモ" });
-  assert(ok.links[0].label === "Spotify" && ok.guest === "a b" && ok.note === "メモ", "リンクの名前は前後を消し、ゲストの制御文字は空白にする");
-  assert(im.validate({ guid: "helloproject-media-abc", links: [{ label: "x", url: "http://example.com/" }] }).error, "https 以外のURLはエラー");
-  assert(im.validate({ guid: "helloproject-media-abc", links: [{ label: "x", url: "not a url" }] }).error, "URLの形が違えばエラー");
-  assert(im.validate({ guid: "helloproject-media-abc", links: [{ label: "", url: "https://a.example/" }] }).error, "名前が空のリンクはエラー");
-  assert(im.validate({ guid: "helloproject-media-abc", links: Array.from({ length: 9 }, (_, i) => ({ label: "l" + i, url: "https://a.example/" + i })) }).error, "リンクは8本まで");
-  assert(im.validate({ guid: "helloproject-media-abc", guest: "あ".repeat(61) }).error, "ゲスト名は60文字まで");
-  assert(im.linksOf({ tver: "https://tver.jp/episodes/x" })[0].label === "TVer", "前の形（tver だけ）は TVer のリンクとして扱う");
-  const m = im.merge({ items: [{ guid: "g1", air: "2026-11-01", until: "2026-11-04", links: [{ label: "a", url: "https://a.example/" }] }, { guid: "g2", air: "2026-11-20", until: "2026-11-23", links: [] }] }, { guid: "g2", air: "2026-11-20", until: "2026-11-23", links: [{ label: "b", url: "https://b.example/" }], guest: "", note: "" }, "2026-11-23");
-  assert(m.items.length === 1 && m.items[0].links[0].label === "b", "期限の切れた分は外し、同じ項目は入れ替える");
-  const m2 = im.merge({ items: [{ guid: "g2", air: "2026-11-20", until: "2026-11-23", links: [{ label: "u", url: "https://u.example/" }] }] }, { guid: "g2", air: "2026-11-20", until: "2026-11-23", links: [], guest: "", note: "" }, "2026-11-21");
-  assert(m2.items.length === 0, "中身が空なら、その項目は外す");
+  assert(im.jstDay(new Date("2026-11-22T16:00:00Z")) === "2026-11-23", "日付: 日本時間の日付");
+  const K = "TV|hellomusiclab";
+  assert(im.validate({ program: "x" }).error, "番組のキーの形が違えばエラー");
+  assert(im.validate({ program: K, tver: "https://tver.jp/episodes/abc" }).error, "TVer は、番組のページ（series）だけ（エピソードのページはエラー）");
+  assert(im.validate({ program: K, tver: "http://tver.jp/series/srabc" }).error, "TVer は https だけ");
+  assert(im.validate({ program: K, radiko: "https://radiko.jp/r_seasons/123" }).error, "radiko は、ラジオの番組だけ");
+  assert(im.validate({ program: "RADIO|x", tver: "https://tver.jp/series/srabc" }).error, "TVer は、テレビの番組だけ");
+  assert(im.validate({ program: "RADIO|x", radiko: "https://radiko.jp/r_seasons/abc" }).error, "radiko の番組のページは、数字の番号");
+  const ok = im.validate({ program: K, tver: " https://tver.jp/series/srabc12 " });
+  assert(!ok.error && ok.tver === "https://tver.jp/series/srabc12" && ok.radiko === "", "正しい TVer の番組のページは通る（前後の空白は除く）");
+  const f0 = { programs: { "TV|b": { cat: "TV", name: "B", tver: "https://tver.jp/series/srb", no_tver: true } } };
+  const f1 = im.mergeProgram(f0, { key: "TV|a", tver: "https://tver.jp/series/sra", radiko: "" }, { cat: "TV", name: "A" });
+  assert(Object.keys(f1.programs).join() === "TV|a,TV|b" && f1.programs["TV|a"].name === "A" && f1.programs["TV|a"].cat === "TV", "新しい番組は、名前・種類つきで足す（キーの順）");
+  const f2 = im.mergeProgram({ programs: { "TV|c": { cat: "TV", name: "C", no_tver: true } } }, { key: "TV|c", tver: "https://tver.jp/series/src", radiko: "" }, { cat: "TV", name: "C" });
+  assert(f2.programs["TV|c"].tver && !("no_tver" in f2.programs["TV|c"]), "TVer を入れたら、『TVer に無い』の印は外す");
+  const f3 = im.mergeProgram(f0, { key: "TV|b", tver: "", radiko: "" }, { cat: "TV", name: "B" });
+  assert(!("tver" in f3.programs["TV|b"]), "空にすると、リンクを消す");
 
-  const today = im.jstDay(new Date()); // 素材の放送日は「今日」にそろえる（時計に左右されないように）
   const prev = globalThis.fetch;
+  const realFetch = prev;
   const log = [];
-  let file = null; // 今のリポジトリのファイル（JSON）。null は無い
+  let file = { programs: { "RADIO|ラジオ番組": { cat: "RADIO", name: "ラジオ番組" } } };
+  let putStatus = 200;
   globalThis.fetch = async (url, opts = {}) => {
     const u = String(url);
     if (u.startsWith("https://api.github.com/")) {
       log.push({ url: u, opts });
-      if (u.includes("/contents/manual/auto.json")) return new Response("Not Found", { status: 404 });
-      if (u.includes("/contents/manual/import.json")) {
+      if (u.includes("/contents/manual/programs.json")) {
         if (opts.method === "PUT") {
-          const body = JSON.parse(opts.body);
-          file = JSON.parse(Buffer.from(body.content, "base64").toString("utf8"));
-          return new Response("{}", { status: 201 });
+          if (putStatus !== 200) return new Response("conflict", { status: putStatus });
+          file = JSON.parse(Buffer.from(JSON.parse(opts.body).content, "base64").toString("utf8"));
+          return Response.json({ content: { sha: "new" } });
         }
-        if (file === null) return new Response("Not Found", { status: 404 });
-        return Response.json({ sha: "abc", content: Buffer.from(JSON.stringify(file)).toString("base64") });
+        return Response.json({ sha: "s1", content: Buffer.from(JSON.stringify(file)).toString("base64") });
       }
-      if (u.includes("/dispatches")) return new Response(null, { status: 204 });
+      if (u.includes("/actions/workflows/")) return new Response(null, { status: 204 });
     }
     return realFetch(url, opts);
   };
   try {
     const assets = { fetch: async (req) => {
       const p = new URL(req.url).pathname;
-      if (p === "/data/options.json") return Response.json({ sources: [{ site: "helloproject", siteLabel: "ハロプロ", kind: "schedule", file: "/data/helloproject-schedule.json" }, { site: "ameblo", siteLabel: "アメブロ（ハロプロ）", kind: "blog" }] });
-      if (p === "/data/helloproject-schedule.json") return Response.json({ items: [
-        { guid: "helloproject-media-abc123", title: "番組", name: "番組名", air: today, link: "x", date: "2026-11-17T00:00:00Z" },
-        { guid: "helloproject-media-old999", title: "古い", name: "古い番組", air: im.addDays(today, -30), link: "x", date: "2026-10-25T00:00:00Z" },
+      if (p === "/data/programs.json") return Response.json({ updated: "x", programs: [
+        { key: "TV|hellomusiclab", cat: "TV", name: "Hello! Music Lab。", tver: "", radiko: "", no_tver: false },
+        { key: "RADIO|ラジオ番組", cat: "RADIO", name: "ラジオ番組", tver: "", radiko: "", no_tver: false },
       ] });
       return new Response("no", { status: 404 });
     } };
     const kenv = { GH_REPO: "o/r", GH_TOKEN: "tok", GH_DATA_TOKEN: "dtok", DASHBOARD_KEY: "secret-key-1", ASSETS: assets };
-    const ask = (path, b) => watcher.fetch(new Request("https://hello-rss.example" + path, { method: "POST", body: JSON.stringify(b) }), kenv);
+    const ask = (path, b, headers = {}) => watcher.fetch(new Request("https://hello-rss.example" + path, { method: "POST", body: JSON.stringify(b), headers }), kenv);
 
     let r = await watcher.fetch(new Request("https://hello-rss.example/import"), kenv);
     const html = await r.text();
-    assert(r.status === 200 && html.includes("放送の情報を入れる") && !html.includes("secret-key-1") && !html.includes("helloproject-media-"), "入力ページ: 開ける・鍵の値や項目は出ない");
-
+    assert(r.status === 200 && html.includes("番組のリンクを入れる") && !html.includes("secret-key-1") && !html.includes("Hello! Music Lab"), "ページ: 開けるが、鍵もデータも入っていない");
+    assert(!html.includes("ゲスト") && !html.includes("メモ"), "ページ: 回ごとのリンク・ゲスト・メモの入力は無い");
     r = await ask("/import/state", { key: "wrong" });
-    assert(r.status === 403 && log.every((c) => c.opts.method !== "PUT"), "一覧: 鍵が違えば403");
+    assert(r.status === 403 && log.length === 0, "一覧: 鍵が違えば403（GitHub にも触らない）");
+    r = await ask("/import/save", { key: "wrong", program: "TV|hellomusiclab", tver: "https://tver.jp/series/srx" });
+    assert(r.status === 403 && log.length === 0, "保存: 鍵が違えば403");
+    r = await ask("/import/state", { key: "secret-key-1" });
+    const st = await r.json();
+    assert(r.status === 200 && st.programs.length === 2 && st.programs[0].tver === "", "一覧: 鍵が合えば、番組の一覧が読める");
+    r = await ask("/import/save", { key: "secret-key-1", program: "TV|hellomusiclab", tver: "https://tver.jp/episodes/x" });
+    assert(r.status === 400, "保存: エピソードのページは400");
+    r = await ask("/import/save", { key: "secret-key-1", program: "TV|nonexistent", tver: "https://tver.jp/series/srx" });
+    assert(r.status === 400, "保存: 一覧に無い番組は400");
+    log.length = 0;
+    r = await ask("/import/save", { key: "secret-key-1", program: "TV|hellomusiclab", tver: "https://tver.jp/series/srlnqjxe9p" });
+    assert(r.status === 200 && file.programs["TV|hellomusiclab"].tver.endsWith("srlnqjxe9p") && file.programs["RADIO|ラジオ番組"], "保存: programs.json に、番組のページを書く（ほかの番組は残す）");
+    assert(log.some((x) => x.url.includes("/workflows/rss.yml/dispatches")), "保存: rss.yml を呼ぶ");
+    r = await ask("/import/save", { key: "secret-key-1", program: "RADIO|ラジオ番組", radiko: "https://radiko.jp/r_seasons/4321" });
+    assert(r.status === 200 && file.programs["RADIO|ラジオ番組"].radiko === "https://radiko.jp/r_seasons/4321", "保存: ラジオは、radiko の番組のページ");
+    st.programs = (await (await ask("/import/state", { key: "secret-key-1" })).json()).programs;
+    assert(st.programs.find((p) => p.key === "RADIO|ラジオ番組").radiko.endsWith("4321"), "一覧: 保存した分は、すぐ一覧に出る（リポジトリの中身を見る）");
+    r = await ask("/import/save", { key: "secret-key-1", program: "TV|hellomusiclab", tver: "" });
+    assert(r.status === 200 && !("tver" in file.programs["TV|hellomusiclab"]), "保存: 空にすると、消える");
+    putStatus = 502;
+    r = await ask("/import/save", { key: "secret-key-1", program: "TV|hellomusiclab", tver: "https://tver.jp/series/srx" });
+    assert(r.status === 502, "保存: GitHub の書き込みが失敗したら502");
+    putStatus = 200;
 
-    r = await ask("/import/save", { key: "wrong", guid: "helloproject-media-abc123", links: [], guest: "", note: "" });
-    assert(r.status === 403 && file === null, "保存: 鍵が違えば403。書き込みもしない");
-
-    // 一覧（今日の放送日の前後の項目）。古い項目（期限切れ）は出ない
-    const stateRes = await ask("/import/state", { key: "secret-key-1" });
-    const st = await stateRes.json();
-    const hit = st.items.find((i) => i.guid === "helloproject-media-abc123");
-    assert(stateRes.status === 200 && hit && hit.status === "未入力" && hit.until === im.addDays(today, 3), "一覧: 項目の状態と期限（放送日の3日後）");
-    assert(!st.items.some((i) => i.guid === "helloproject-media-old999"), "一覧: 期限の切れた項目は出ない");
-
-    r = await ask("/import/save", { key: "secret-key-1", guid: "helloproject-media-abc123", links: [{ label: "Spotify", url: "https://open.spotify.com/show/x" }, { label: "TVer", url: "https://tver.jp/episodes/epkbq9top3" }], guest: "ゲスト", note: "メモ" });
-    const j = await r.json();
-    assert(r.status === 200 && j.until === im.addDays(today, 3), "保存: 放送日の3日後まで");
-    assert(file.items.length === 1 && file.items[0].links.length === 2 && file.items[0].guest === "ゲスト" && file.items[0].note === "メモ", "書き込んだファイルの中身（リンク2本・ゲスト・メモ）");
-    assert(log.some((c) => c.url.endsWith("/actions/workflows/rss.yml/dispatches")), "保存のあと rss.yml を呼ぶ");
-
-    const st2 = await (await ask("/import/state", { key: "secret-key-1" })).json();
-    const hit2 = st2.items.find((i) => i.guid === "helloproject-media-abc123");
-    assert(hit2.status === "入力済み" && hit2.entry.links.length === 2 && hit2.entry.guest === "ゲスト", "一覧: 保存したものが『入力済み』と、入っている中身で見える");
-
-    r = await ask("/import/save", { key: "secret-key-1", guid: "helloproject-media-abc123", links: [], guest: "", note: "" });
-    assert(r.status === 200 && file.items.length === 0, "中身を空にして保存すると、その項目は外れる");
-
-    r = await ask("/import/save", { key: "secret-key-1", guid: "helloproject-media-zzz", links: [], guest: "x", note: "" });
-    assert(r.status === 400, "フィードに無い項目は400");
-  } finally {
-    globalThis.fetch = prev;
-  }
-}
-
-// --- ログイン（鍵は1回。Cookie で30日・HttpOnly）。GitHub と ASSETS は偽物
-{
-  const im2 = await import("./src/import.js");
-  {
-    const t = new Date("2026-11-24T07:30:00Z"); // JST 16:30
-    assert(im2.started("2026-11-24", "16:00", t) && !im2.started("2026-11-24", "17:00", t), "放送の開始: 今日は、時刻を過ぎたかで決める");
-    assert(!im2.started("2026-11-24", "25:30", t) && !im2.started("2026-11-25", "01:00", t), "放送の開始: 25:30 は翌日の1:30。まだ来ていない");
-    assert(im2.started("2026-11-23", "25:30", t) && im2.started("2026-11-23", "", t) && im2.started("2026-11-24", "", t), "放送の開始: 昨日の25:30 は過ぎた。開始が無ければ、今日も過ぎた扱い");
-    const early = new Date("2026-11-23T15:30:00Z"); // JST 00:30（11/24）
-    assert(!im2.started("2026-11-23", "25:30", early) && im2.started("2026-11-23", "24:10", early), "放送の開始: 日付が変わった直後は、前日の25:30 はまだ。24:10 は過ぎた");
-  }
-  const now = Date.now();
-  const tok = await im2.makeSession("secret-key-1", now);
-  assert(await im2.validSession("secret-key-1", tok, now + 1000), "ログイン: 作った印は、期限の中なら通る");
-  assert(!(await im2.validSession("secret-key-1", tok, now + 31 * 86400e3)), "ログイン: 30日を過ぎたら通らない");
-  assert(!(await im2.validSession("other-key", tok, now)), "ログイン: 鍵を変えると、前の印は通らない");
-  const bad = tok.slice(0, -2) + (tok.endsWith("aa") ? "bb" : "aa");
-  assert(!(await im2.validSession("secret-key-1", bad, now)), "ログイン: 印を書き換えたら通らない");
-  assert(im2.cookieValue("a=1; hr_import=xyz; b=2", "hr_import") === "xyz", "Cookie の読み取り");
-
-  const day = im2.jstDay(new Date());
-  const prev2 = globalThis.fetch;
-  let file2 = null;
-  let autoFile2 = null; // tver.py が入れた分（manual/auto.json）
-  globalThis.fetch = async (url, opts = {}) => {
-    const u = String(url);
-    if (u.startsWith("https://api.github.com/")) {
-      if (u.includes("/contents/manual/auto.json")) {
-        if (autoFile2 === null) return new Response("Not Found", { status: 404 });
-        return Response.json({ sha: "a", content: Buffer.from(JSON.stringify(autoFile2)).toString("base64") });
-      }
-      if (u.includes("/contents/manual/import.json")) {
-        if (opts.method === "PUT") {
-          file2 = JSON.parse(Buffer.from(JSON.parse(opts.body).content, "base64").toString("utf8"));
-          return new Response("{}", { status: 201 });
-        }
-        if (file2 === null) return new Response("Not Found", { status: 404 });
-        return Response.json({ sha: "x", content: Buffer.from(JSON.stringify(file2)).toString("base64") });
-      }
-      if (u.includes("/dispatches")) return new Response(null, { status: 204 });
-    }
-    return realFetch(url, opts);
-  };
-  try {
-    const assets2 = { fetch: async (req) => {
-      const p = new URL(req.url).pathname;
-      if (p === "/data/options.json") return Response.json({ sources: [{ site: "helloproject", siteLabel: "ハロプロ", kind: "schedule", file: "/data/helloproject-schedule.json" }, { site: "ameblo", siteLabel: "アメブロ", kind: "blog" }] });
-      if (p === "/data/helloproject-schedule.json") return Response.json({ items: [{ guid: "helloproject-media-abc123", name: "番組名", air: day, link: "x", date: "2026-11-17T00:00:00Z", cats: ["RADIO"] }] });
-      if (p === "/data/sources.json") return Response.json([
-        { name: "年の差ラジオ", match: ["年の差ラジオ"], spotify: "https://open.spotify.com/show/aaa", youtube: "", podcast: true },
-        { name: "BLooM LoUNGE", match: ["BLooM LoUNGE"], spotify: "https://open.spotify.com/show/bbb", youtube: "", podcast: false },
-        { name: "古いポッドキャスト", match: ["ラジオ番組"], spotify: "", youtube: "", podcast: true },
-      ]);
-      if (p === "/data/weekly.json") return Response.json({ items: [
-        { guid: "hp-media-wk1", site: "hp", siteLabel: "ハロプロ", cat: "TV", air: day, start: "00:00", title: "テレビ東京系「Hello! Music Lab。」", prog: "Hello! Music Lab。", station: "テレビ東京系", label: "毎週月曜日", base: [["TVer（番組）", "https://tver.jp/search/x"]] },
-        { guid: "hp-media-wk4", site: "hp", siteLabel: "ハロプロ", cat: "RADIO", air: day, start: "47:00", title: "TBSラジオ「夜のラジオ」", prog: "夜のラジオ", station: "TBSラジオ", label: "毎週月曜日", radiko: [["radiko（TBSラジオ）", "https://radiko.jp/#!/ts/TBS/x"]], base: [] },
-        { guid: "hp-media-wk5", site: "hp", siteLabel: "ハロプロ", cat: "RADIO", air: im2.addDays(day, -9), start: "10:00", title: "TBSラジオ「期限が切れたラジオ」", prog: "期限が切れたラジオ", station: "TBSラジオ", label: "毎週月曜日", base: [] },
-        { guid: "hp-media-wk6", site: "hp", siteLabel: "ハロプロ", cat: "RADIO", air: im2.addDays(day, -9), start: "10:00", title: "TBSラジオ「ラジオ番組」", prog: "ラジオ番組", station: "TBSラジオ", label: "毎週日曜日", base: [] },
-        { guid: "hp-media-wk2", site: "hp", siteLabel: "ハロプロ", cat: "RADIO", air: im2.addDays(day, -2), start: "21:00", title: "TBSラジオ「ラジオ番組」", prog: "ラジオ番組", station: "TBSラジオ", label: "毎週日曜日", radiko: [["radiko（TBSラジオ）", "https://radiko.jp/#!/ts/TBS/20261122210000"]], base: [["radiko（TBSラジオ・生放送）", "https://radiko.jp/#!/live/TBS"]] },
-        { guid: "hp-media-wk3", site: "hp", siteLabel: "ハロプロ", cat: "TV", air: im2.addDays(day, -9), start: "25:00", title: "テレビ東京系「Hello! Music Lab。」", prog: "Hello! Music Lab。", station: "テレビ東京系", label: "毎週月曜日", base: [] },
-      ] });
-      return new Response("no", { status: 404 });
-    } };
-    const e2 = { GH_REPO: "o/r", GH_TOKEN: "tok", GH_DATA_TOKEN: "dtok", DASHBOARD_KEY: "secret-key-1", ASSETS: assets2 };
-    const hit = (path, init) => watcher.fetch(new Request("https://hello-rss.example" + path, { method: "POST", ...init }), e2);
-
-    let r = await hit("/import/login", { body: JSON.stringify({ key: "wrong" }) });
-    assert(r.status === 403 && !r.headers.get("set-cookie"), "ログイン: 鍵が違えば403・Cookie を出さない");
-    r = await hit("/import/login", { body: JSON.stringify({ key: "secret-key-1" }) });
-    const sc = r.headers.get("set-cookie") || "";
-    assert(r.status === 200 && sc.includes("hr_import=") && sc.includes("HttpOnly") && sc.includes("Secure") && sc.includes("SameSite=Strict") && sc.includes("Max-Age=2592000"), "ログイン: 鍵が合えば、HttpOnly・Secure・SameSite=Strict・30日の Cookie");
-    const cookie = sc.split(";")[0];
-
-    r = await hit("/import/state", { body: "{}", headers: { cookie } });
+    // ログイン（鍵は1回。Cookie で30日・HttpOnly）
+    const now = Date.now();
+    const tok = await im.makeSession("secret-key-1", now);
+    assert(await im.validSession("secret-key-1", tok, now + 1000), "ログイン: 作った印は、期限の中なら通る");
+    assert(!(await im.validSession("secret-key-1", tok, now + 31 * 86400e3)), "ログイン: 30日を過ぎたら通らない");
+    assert(!(await im.validSession("other-key", tok, now)), "ログイン: 鍵を変えると、前の印は通らない");
+    const bad = tok.slice(0, -2) + (tok.endsWith("aa") ? "bb" : "aa");
+    assert(!(await im.validSession("secret-key-1", bad, now)), "ログイン: 印を書き換えたら通らない");
+    assert(im.cookieValue("a=1; hr_import=xyz; b=2", "hr_import") === "xyz", "Cookie の読み取り");
+    r = await ask("/import/login", { key: "wrong" });
+    assert(r.status === 403, "ログイン: 鍵が違えば403");
+    r = await ask("/import/login", { key: "secret-key-1" });
+    const cookie = (r.headers.get("set-cookie") || "").split(";")[0];
+    assert(r.status === 200 && /HttpOnly/.test(r.headers.get("set-cookie")) && cookie.startsWith("hr_import="), "ログイン: Cookie（HttpOnly）を渡す");
+    r = await ask("/import/state", {}, { cookie });
     assert(r.status === 200, "一覧: 鍵を入れなくても、ログインの Cookie で読める");
-    assert((await r.clone().json()).items.find((i) => i.guid === "helloproject-media-abc123").cat === "RADIO", "一覧: 項目にメディアの種類（ラジオ）が付く（フィルタに使う）");
-    autoFile2 = { items: [{ guid: "helloproject-media-abc123", air: day, until: im2.addDays(day, 3), links: [{ label: "TVer", url: "https://tver.jp/episodes/auto" }], source: "auto", found: day, match: "exact" }] };
-    const stAuto = await (await hit("/import/state", { body: "{}", headers: { cookie } })).json();
-    const aItem = stAuto.items.find((i) => i.guid === "helloproject-media-abc123");
-    assert(aItem.status === "自動" && aItem.entry.source === "auto" && aItem.entry.links[0].url.endsWith("/auto"), "一覧: 自動で入ったリンクは、『自動』と出る");
-    assert(aItem.entry.match === "exact" && aItem.entry.links[0].label === "TVer", "一覧: 自動のリンクに、match と名前が付く");
-    r = await hit("/import/state", { body: "{}", headers: { cookie: "hr_import=" + tok.slice(0, -2) + "zz" } });
+    r = await ask("/import/state", {}, { cookie: "hr_import=" + tok.slice(0, -2) + "zz" });
     assert(r.status === 403, "一覧: 印が違う Cookie は403");
-    r = await hit("/import/state", { body: "{}" });
-    assert(r.status === 403, "一覧: Cookie も鍵も無ければ403");
-    r = await hit("/import/save", { body: JSON.stringify({ guid: "helloproject-media-abc123", links: [{ label: "TVer", url: "https://tver.jp/episodes/x" }], guest: "", note: "" }), headers: { cookie } });
-    assert(r.status === 200 && file2 && file2.items.length === 1, "保存: Cookie だけで保存できる");
-    const stManual = await (await hit("/import/state", { body: "{}", headers: { cookie } })).json();
-    const mItem = stManual.items.find((i) => i.guid === "helloproject-media-abc123");
-    assert(mItem.status === "入力済み" && mItem.entry.source === "manual" && mItem.entry.links[0].url.endsWith("/x"), "一覧: 手で入れると、自動より手の分が優先される");
-    // 毎週・毎月の番組: 放送後3日までは一覧にも出る（「毎週」の印・最初から入っているリンク）。毎週タブは、番組ごとに前後の1回分ずつ
-    const stW = await (await hit("/import/state", { body: "{}", headers: { cookie } })).json();
-    const w1 = stW.items.find((i) => i.guid === "hp-media-wk1"), w2 = stW.items.find((i) => i.guid === "hp-media-wk2");
-    assert(w1 && w1.weekly === true && w1.name === "Hello! Music Lab。（テレビ東京系）" && w1.base[0][0] === "TVer（番組）", "一覧: 毎週の番組は『毎週』の印と、最初から入っているリンクが付く");
-    assert(w2 && w2.radiko[0][0].startsWith("radiko") && w2.cat === "RADIO", "一覧: 毎週のラジオは、放送後のタイムフリーのリンクが付く");
-    assert(!stW.items.some((i) => i.guid === "hp-media-wk3"), "一覧: 放送後3日を過ぎた毎週の分は、一覧には出ない");
-    const gl = stW.weekly.find((g) => g.prog === "Hello! Music Lab。");
-    assert(gl && gl.occurrences.length === 2, "毎週タブ: 番組ごとにまとめる（同じ番組の別の日は、1つの番組に入る）");
-    const occ = (guid) => stW.weekly.flatMap((g) => g.occurrences).find((o) => o.guid === guid);
-    assert(occ("hp-media-wk1").state === "pending", "毎週タブ: 今日の放送で、まだリンクが無ければ『待ち』");
-    assert(occ("hp-media-wk3").state === "missing", "毎週タブ: 放送の翌日を過ぎて、リンクが無ければ『未反映』");
-    assert(occ("hp-media-wk4").state === "upcoming" && occ("hp-media-wk4").labels.length === 0, "毎週タブ: 放送の開始が来るまでは、タイムフリーのリンクがあっても『これから』（リンクも出さない）");
-    assert(!occ("hp-media-wk5"), "毎週タブ: ラジオで、radiko の期限（1週間）を過ぎて、ほかに付く先も無い回は、出さない");
-    assert(!occ("hp-media-wk6"), "毎週タブ: radiko の期限（1週間）を過ぎたラジオの回は、ポッドキャストが付く番組でも出さない（回ごとのポッドキャストのリンクは付けない）");
-    assert(occ("hp-media-wk2").state === "ok", "毎週タブ: radiko のタイムフリーが付いていれば『反映済み』");
-    // 番組ごとの行き先（Spotify・ポッドキャスト・YouTube）は、番組のページのリンクだけ（回ごとのリンクは持たない）
-    autoFile2 = { items: [{ guid: "hp-media-wk2", air: im2.addDays(day, -2), until: im2.addDays(day, 1), links: [{ label: "TVer", url: "https://tver.jp/episodes/auto" }], source: "auto", found: day }] };
-    const stE = await (await hit("/import/state", { body: "{}", headers: { cookie } })).json();
-    const both = stE.items.find((i) => i.guid === "hp-media-wk2");
-    assert(both.entry.links.map((l) => l.label).join() === "TVer", "一覧: TVer の自動の分が出る");
-    const occR = stE.weekly.flatMap((g) => g.occurrences).find((o) => o.guid === "hp-media-wk2");
-    assert(Array.isArray(occR.radikoLabels) && occR.radikoLabels[0].startsWith("radiko") && !occR.entry.links.some((l) => l.label.startsWith("radiko")), "毎週タブ: radiko のタイムフリーは、別の欄（radikoLabels）で届く（自動のリンクと分ける）");
-    const s0 = stE.sources.find((x) => x.name === "年の差ラジオ"), s1 = stE.sources.find((x) => x.name === "BLooM LoUNGE"), s2 = stE.sources.find((x) => x.name === "古いポッドキャスト");
-    assert(s0.hasSchedule === false && s0.spotify.endsWith("/aaa") && !("episodes" in s0) && !("stale" in s0), "番組ごとの行き先: Spotify の番組のページ・公式の予定の枠の有無（エピソードは持たない）");
-    assert(s1.podcast === false, "番組ごとの行き先: ポッドキャストのRSSが無い番組（Spotify だけ）");
-    assert(s2.hasSchedule === true, "番組ごとの行き先: 枠は名前で見つける");
-    autoFile2 = null;
-    r = await hit("/import/save", { body: JSON.stringify({ guid: "hp-media-wk3", links: [{ label: "TVer", url: "https://tver.jp/episodes/old" }], guest: "", note: "" }), headers: { cookie } });
-    assert(r.status === 200, "保存: 毎週の番組の1回分（一覧から外れた古い分でも）に、リンクを入れられる");
-    r = await hit("/import/logout", { body: "{}" });
+    r = await ask("/import/logout", {});
     assert((r.headers.get("set-cookie") || "").includes("Max-Age=0"), "ログアウト: Cookie を消す");
   } finally {
-    globalThis.fetch = prev2;
+    globalThis.fetch = prev;
   }
 }

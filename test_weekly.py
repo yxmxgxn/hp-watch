@@ -52,6 +52,20 @@ check(rss.standing_links("TV", "Hello! Music Lab。", [tv_weekly], FakeRk(), pro
 check(rss.standing_links("TV", "NHKの番組", [tv_weekly], FakeRk(), progs) == [], "TVer に無い番組には、何も入れない")
 check(rss.standing_links("MAGAZINE", "B.L.T.", [mag_monthly], FakeRk(), progs) == [], "雑誌には、何も入れない")
 
+# 手で入れた radiko の番組のページ（programs.json の radiko）: ラジオにだけ付く。あれば、自動で引いた番組のページは出さない
+progs_rk = {rss.program_key("RADIO", "Music Palette♪"): {"name": "Music Palette♪", "radiko": "https://radiko.jp/r_seasons/4321"},
+            rss.program_key("TV", "Hello! Music Lab。"): {"name": "Hello! Music Lab。", "radiko": "https://radiko.jp/r_seasons/9"}}
+check(("radiko（番組ページ）", "https://radiko.jp/r_seasons/4321") in rss.standing_links("RADIO", "Music Palette♪", [radio], FakeRk(), progs_rk), "ラジオの番組に、手で入れた radiko の番組のページが付く")
+check(rss.standing_links("TV", "Hello! Music Lab。", [tv_weekly], FakeRk(), progs_rk) == [], "テレビには、radiko の番組のページは付かない")
+check(rss.has_radiko_page("RADIO", "Music Palette♪", progs_rk) and not rss.has_radiko_page("RADIO", "別の番組", progs_rk) and not rss.has_radiko_page("TV", "Hello! Music Lab。", progs_rk) and not rss.has_radiko_page("RADIO", "x", None), "手で入れた radiko の番組のページがあるか（あれば、自動の分は出さない）")
+
+# 番組のリンクを入れる番組の一覧（テレビ・ラジオ。今日の前後。毎週も単発も）
+import datetime as _dt
+rss.PROGRAM_LIST.clear()
+rss.collect_programs([tv_weekly, tv_single, radio, mag_monthly, other, item("TBSラジオ「遠い番組」", "RADIO", "2026-09-01")], _dt.datetime(2026, 11, 25, 12, 0))
+check(sorted(p["name"] for p in rss.PROGRAM_LIST.values()) == ["Hello! Music Lab。", "Music Palette♪", "ベストアーティスト2026"], "番組の一覧: テレビ・ラジオの、今日の前後の番組（雑誌・イベント・遠い日付は入らない）")
+check(rss.program_key("TV", "Hello! Music Lab。") in rss.PROGRAM_LIST and rss.PROGRAM_LIST[rss.program_key("TV", "Hello! Music Lab。")]["cat"] == "TV", "番組の一覧: キーは、programs.json と同じ")
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
