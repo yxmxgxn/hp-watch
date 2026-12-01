@@ -70,24 +70,24 @@ assert(gh().length === 0 && s.errors.length === 2, "今年のJSONが取れなけ
 official = { version: "V1", etags: { [NEWS]: '"n1"', [SCHED]: '"s1"' } };
 
 calls = []; await run("0 9 * * *", env, at(90));
-assert(JSON.stringify(gh()) === '["hpwatch.yml","profiles.yml","tver.yml","episodes.yml"]', "18:00 JST は hpwatch.yml・profiles.yml・tver.yml・episodes.yml を別々に呼ぶ");
+assert(JSON.stringify(gh()) === '["hpwatch.yml","profiles.yml","tver.yml"]', "18:00 JST は hpwatch.yml・profiles.yml・tver.yml を別々に呼ぶ");
 
 calls = []; await run("0 20 * * *", env, at(90));
-assert(JSON.stringify(gh()) === '["rss.yml","tver.yml","episodes.yml"]', "05:00 JST は rss.yml・tver.yml・episodes.yml");
+assert(JSON.stringify(gh()) === '["rss.yml","tver.yml"]', "05:00 JST は rss.yml・tver.yml");
 
-// 12:00 と 23:30（JST）は、15分おきの実行の中で、tver.yml・episodes.yml も呼ぶ（5:00・18:00 と合わせて、1日4回）
+// 12:00 と 23:30（JST）は、15分おきの実行の中で、tver.yml も呼ぶ（5:00・18:00 と合わせて、1日4回）
 {
   const jst = (hm) => new Date(`2026-11-19T${hm}:00+09:00`);
   for (const hm of ["12:00", "23:30"]) {
     calls = []; await run("*/15 * * * *", kenvOf(watched('"n1"', '"s1"')), jst(hm));
-    assert(JSON.stringify(gh()) === '["tver.yml","episodes.yml"]', `${hm} JST の更新の検知の回は、tver.yml・episodes.yml も呼ぶ（公式が変わっていなければ、その2つだけ）`);
+    assert(JSON.stringify(gh()) === '["tver.yml"]', `${hm} JST の更新の検知の回は、tver.yml も呼ぶ（公式が変わっていなければ、それだけ）`);
   }
   for (const hm of ["12:15", "11:45", "23:45", "00:00"]) {
     calls = []; await run("*/15 * * * *", kenvOf(watched('"n1"', '"s1"')), jst(hm));
-    assert(gh().length === 0, `${hm} JST は、tver.yml・episodes.yml を呼ばない`);
+    assert(gh().length === 0, `${hm} JST は、tver.yml を呼ばない`);
   }
   calls = []; await run("*/15 * * * *", kenvOf(watched('"n1"', '"s0"')), jst("12:00"));
-  assert(JSON.stringify(gh().sort()) === '["episodes.yml","rss.yml","tver.yml"]', "12:00 に公式も変わっていれば、rss.yml も呼ぶ");
+  assert(JSON.stringify(gh().sort()) === '["rss.yml","tver.yml"]', "12:00 に公式も変わっていれば、rss.yml も呼ぶ");
 }
 
 calls = []; await run("0 3 * * *", env, at(5));
@@ -96,7 +96,7 @@ assert(calls.length === 0, "知らない時刻の cron は何もしない");
 // 失敗: 401 はやり直さず、Discord に知らせる（毎時の最初の15分だけ）
 githubStatus = 401; calls = [];
 s = await run("0 9 * * *", env, new Date("2026-11-19T09:00:00Z"));
-assert(s.failed.length === 4 && gh().length === 4, "401 はやり直さない（4作業×1回）");
+assert(s.failed.length === 3 && gh().length === 3, "401 はやり直さない（3作業×1回）");
 assert(calls.filter((x) => x.url.includes("discord")).length === 1, "失敗を Discord に1回知らせる");
 calls = []; await run("*/15 * * * *", kenvOf(watched('"n1"', '"s0"')), at(5)); // 更新の検知で呼ぶ回。時刻（:30 など）に関係なく知らせる
 assert(calls.filter((x) => x.url.includes("discord")).length === 1, "どの時刻の失敗でも Discord に知らせる");
@@ -136,7 +136,7 @@ assert(calls.filter((x) => x.url.includes("discord")).length === 0, "知らせ�
 // 500 は3回までやり直す
 githubStatus = 500; calls = [];
 s = await run("0 20 * * *", env, new Date("2026-11-19T20:30:00Z"));
-assert(gh().length === 9 && s.failed.length === 3, "500 は3回までやり直す（3作業×3回）");
+assert(gh().length === 6 && s.failed.length === 2, "500 は3回までやり直す（2作業×3回）");
 official = null;
 
 for (const path of ["/no/such.xml", "/hp/", "/rss.xml", "/hp/news/juice.xml"]) {
@@ -391,7 +391,7 @@ if (dataDir) {
     const u = String(url);
     if (u.startsWith("https://api.github.com/")) {
       log.push({ url: u, opts });
-      if (u.includes("/contents/manual/auto.json") || u.includes("/contents/manual/auto_episodes.json") || u.includes("/contents/manual/episodes.json")) return new Response("Not Found", { status: 404 });
+      if (u.includes("/contents/manual/auto.json")) return new Response("Not Found", { status: 404 });
       if (u.includes("/contents/manual/import.json")) {
         if (opts.method === "PUT") {
           const body = JSON.parse(opts.body);
@@ -479,19 +479,9 @@ if (dataDir) {
   const prev2 = globalThis.fetch;
   let file2 = null;
   let autoFile2 = null; // tver.py が入れた分（manual/auto.json）
-  let epsFile2 = null; // episodes.py が入れた分（manual/auto_episodes.json）
-  let latestFile2 = null; // 番組ごとの最新のエピソード（manual/episodes.json）
   globalThis.fetch = async (url, opts = {}) => {
     const u = String(url);
     if (u.startsWith("https://api.github.com/")) {
-      if (u.includes("/contents/manual/auto_episodes.json")) {
-        if (epsFile2 === null) return new Response("Not Found", { status: 404 });
-        return Response.json({ sha: "e", content: Buffer.from(JSON.stringify(epsFile2)).toString("base64") });
-      }
-      if (u.includes("/contents/manual/episodes.json")) {
-        if (latestFile2 === null) return new Response("Not Found", { status: 404 });
-        return Response.json({ sha: "l", content: Buffer.from(JSON.stringify(latestFile2)).toString("base64") });
-      }
       if (u.includes("/contents/manual/auto.json")) {
         if (autoFile2 === null) return new Response("Not Found", { status: 404 });
         return Response.json({ sha: "a", content: Buffer.from(JSON.stringify(autoFile2)).toString("base64") });
@@ -568,27 +558,20 @@ if (dataDir) {
     assert(occ("hp-media-wk3").state === "missing", "毎週タブ: 放送の翌日を過ぎて、リンクが無ければ『未反映』");
     assert(occ("hp-media-wk4").state === "upcoming" && occ("hp-media-wk4").labels.length === 0, "毎週タブ: 放送の開始が来るまでは、タイムフリーのリンクがあっても『これから』（リンクも出さない）");
     assert(!occ("hp-media-wk5"), "毎週タブ: ラジオで、radiko の期限（1週間）を過ぎて、ほかに付く先も無い回は、出さない");
-    assert(occ("hp-media-wk6").state === "missing", "毎週タブ: ポッドキャストが付く番組は、1週間を過ぎても『未反映』（あとから付くことがある）");
+    assert(!occ("hp-media-wk6"), "毎週タブ: radiko の期限（1週間）を過ぎたラジオの回は、ポッドキャストが付く番組でも出さない（回ごとのポッドキャストのリンクは付けない）");
     assert(occ("hp-media-wk2").state === "ok", "毎週タブ: radiko のタイムフリーが付いていれば『反映済み』");
-    // ポッドキャスト・YouTube の自動の分は、TVer の自動の分と、リンクをまとめる。毎週タブにも反映される
-    epsFile2 = { items: [{ guid: "hp-media-wk3", air: im2.addDays(day, -9), until: im2.addDays(day, 5), links: [{ label: "ポッドキャスト", url: "https://pod.example/ep", ep: { date: im2.addDays(day, -8), kind: "pub", title: "#1", titled: im2.addDays(day, -9) } }], source: "podcast", found: day },
-                         { guid: "hp-media-wk2", air: im2.addDays(day, -2), until: im2.addDays(day, 12), links: [{ label: "YouTube", url: "https://www.youtube.com/watch?v=zzz" }], source: "youtube", found: day }] };
-    latestFile2 = { updated: day, programs: { "年の差ラジオ": [{ title: "#216 募金箱", link: "https://pod.example/216", date: day }], "古いポッドキャスト": [{ title: "#1", link: "", date: im2.addDays(day, -20) }] } };
+    // 番組ごとの行き先（Spotify・ポッドキャスト・YouTube）は、番組のページのリンクだけ（回ごとのリンクは持たない）
     autoFile2 = { items: [{ guid: "hp-media-wk2", air: im2.addDays(day, -2), until: im2.addDays(day, 1), links: [{ label: "TVer", url: "https://tver.jp/episodes/auto" }], source: "auto", found: day }] };
     const stE = await (await hit("/import/state", { body: "{}", headers: { cookie } })).json();
     const both = stE.items.find((i) => i.guid === "hp-media-wk2");
-    assert(both.entry.links.map((l) => l.label).join() === "TVer,YouTube", "一覧: TVer と YouTube の自動の分は、リンクをまとめる");
-    const occE = stE.weekly.flatMap((g) => g.occurrences).find((o) => o.guid === "hp-media-wk3");
-    assert(occE.state === "ok" && occE.labels.includes("ポッドキャスト"), "毎週タブ: ポッドキャストの自動の分で、『反映済み』になる");
-    const podLink = occE.entry.links.find((l) => l.label === "ポッドキャスト");
-    assert(podLink.ep.kind === "pub" && podLink.ep.titled === im2.addDays(day, -9) && podLink.ep.date === im2.addDays(day, -8), "毎週タブ: どの回か（ep: 公開日・題名の日付）が、リンクに付いて届く（放送日とのずれを見せるのに使う）");
+    assert(both.entry.links.map((l) => l.label).join() === "TVer", "一覧: TVer の自動の分が出る");
     const occR = stE.weekly.flatMap((g) => g.occurrences).find((o) => o.guid === "hp-media-wk2");
     assert(Array.isArray(occR.radikoLabels) && occR.radikoLabels[0].startsWith("radiko") && !occR.entry.links.some((l) => l.label.startsWith("radiko")), "毎週タブ: radiko のタイムフリーは、別の欄（radikoLabels）で届く（自動のリンクと分ける）");
     const s0 = stE.sources.find((x) => x.name === "年の差ラジオ"), s1 = stE.sources.find((x) => x.name === "BLooM LoUNGE"), s2 = stE.sources.find((x) => x.name === "古いポッドキャスト");
-    assert(s0.episodes.length === 1 && s0.stale === false && s0.hasSchedule === false && s0.spotify.endsWith("/aaa"), "番組ごとの行き先: 最新のエピソード・Spotify の番組のページ・公式の予定の枠の有無");
-    assert(s1.podcast === false && s1.stale === false && s1.episodes.length === 0, "番組ごとの行き先: ポッドキャストのRSSが無い番組（Spotify だけ）は、古いとは言わない");
-    assert(s2.stale === true && s2.hasSchedule === true, "番組ごとの行き先: 8日以上エピソードが無いポッドキャストは『古い』・枠は名前で見つける");
-    autoFile2 = null; epsFile2 = null; latestFile2 = null;
+    assert(s0.hasSchedule === false && s0.spotify.endsWith("/aaa") && !("episodes" in s0) && !("stale" in s0), "番組ごとの行き先: Spotify の番組のページ・公式の予定の枠の有無（エピソードは持たない）");
+    assert(s1.podcast === false, "番組ごとの行き先: ポッドキャストのRSSが無い番組（Spotify だけ）");
+    assert(s2.hasSchedule === true, "番組ごとの行き先: 枠は名前で見つける");
+    autoFile2 = null;
     r = await hit("/import/save", { body: JSON.stringify({ guid: "hp-media-wk3", links: [{ label: "TVer", url: "https://tver.jp/episodes/old" }], guest: "", note: "" }), headers: { cookie } });
     assert(r.status === 200, "保存: 毎週の番組の1回分（一覧から外れた古い分でも）に、リンクを入れられる");
     r = await hit("/import/logout", { body: "{}" });

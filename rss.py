@@ -47,7 +47,7 @@ MEDIA（media）
   data/{site}-{kind}.json, data/options.json, custom/index.html … Worker（watcher/src/custom.js）が読む（selectable.py）
   data/watch.json                                  … 作り直しで使った公式のJSONの ETag。Worker が、変わったときだけ rss.yml を呼ぶのに使う
 
-手で入れた分・自動で入った分（manual/import.json・manual/auto.json・manual/auto_episodes.json）は、期限（TVer は放送日から3日、ポッドキャスト・YouTube は14日）の内の記事の後ろに足す（load_manual・apply_manual）。
+手で入れた分・自動で入った分（manual/import.json・manual/auto.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual・apply_manual）。
 毎週の番組の行き先（manual/programs.json・manual/sources.json）は、毎週の番組の行に、放送の前から付ける（standing_links）。
 """
 import argparse
@@ -428,7 +428,7 @@ def program_key(cat, prog):
 
 def load_programs():
     """番組ごとの、決まった行き先。{番組のキー: {"name", "tver"（番組のページ）, "podcast"（RSS）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）}}。
-    tver は tver.py が、見つけたら足す。ほかは手で書く（ポッドキャスト・YouTube の自動が読む）"""
+    tver は tver.py が、見つけたら足す。ほかは手で書く"""
     if not os.path.exists(PROGRAMS_PATH):
         return {}
     with open(PROGRAMS_PATH, encoding="utf-8") as f:
@@ -524,7 +524,7 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
         sl = [f"<a href={quoteattr(u)}>{escape(n)}</a>" for n, u in standing_links(r["cat"], r["prog"], r["items"], rk, ctx["programs"], ctx.get("sources") or ())]
         if sl:
             lines.append(" ".join(sl))
-    # 手で入れた分・自動で入った分（TVer・ポッドキャスト・YouTube など）。同じ行にまとめた局の分も、まとめて出す
+    # 手で入れた分・自動で入った分（TVer など）。同じ行にまとめた局の分も、まとめて出す
     manual = ctx.get("manual")
     for it in r["items"] if manual else []:
         e = manual.get(f"{site}-media-{media_keys(it)[0]}")
@@ -681,7 +681,6 @@ MANUAL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual",
 
 
 AUTO_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "auto.json")  # tver.py が自動で入れた分
-EPISODES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "auto_episodes.json")  # episodes.py が自動で入れた分（ポッドキャスト・YouTube）
 
 
 def _load_entries(path, today):
@@ -697,9 +696,6 @@ def load_manual(now):
     手で入れた分が優先。手で入れた分にリンクが無いときだけ、自動のリンクを補う"""
     today = now.date().isoformat()
     auto = _load_entries(AUTO_PATH, today)
-    for guid, e in _load_entries(EPISODES_PATH, today).items():  # 同じ項目の、TVer とポッドキャスト・YouTube は、リンクをまとめる
-        a = auto.get(guid)
-        auto[guid] = {**a, "links": (a.get("links") or []) + (e.get("links") or []), "until": max(str(a.get("until")), str(e.get("until")))} if a else e
     manual = _load_entries(MANUAL_PATH, today)
     merged = dict(auto)
     for guid, e in manual.items():
@@ -1334,7 +1330,7 @@ ABOUT_BODY = (
     "<li><b>ファンクラブ</b>（Hello! Project オフィシャルファンクラブ・M-line club）: ニュース。</li>"
     "<li><b>ハロショ</b>: 新着情報。</li>"
     "<li><b>アメブロ・YouTube</b>: 公式が出している RSS（ハロプロのブログ、公式チャンネルと、今の事務所に所属している人の個人チャンネル）。</li>"
-    "<li>放送のあとに付くリンクのために、radiko・TVer・ポッドキャスト・YouTube も見ています。</li>"
+    "<li>放送のあとに付くリンクのために、radiko・TVer も見ています（ポッドキャスト・YouTube は、番組のリンクだけです）。</li>"
     "</ul>"
     "<h3>どういう仕組みか</h3><ul>"
     "<li>公式が更新されたかを15分おきに確かめて、変わったときだけ、フィードを作り直します。「今日の予定」は、毎朝5時にも作ります。</li>"
@@ -1359,7 +1355,7 @@ ABOUT_BODY = (
     "その代わり、<b>題名にその人の名前があるか</b>で絞っています。名前を書かない記事・ニックネームだけの記事は、漏れることがありますが、まれです。</li>"
     "</ul>"
     "<h3>放送のあとに付くリンク</h3>"
-    "<p>放送が終わると、記事の後ろに、見られるリンク（TVer・radiko・ポッドキャスト・YouTube など）が付くことがあります。"
+    "<p>放送が終わると、記事の後ろに、見られるリンク（TVer・radiko など）が付くことがあります。"
     "毎週の番組には、放送の前から、TVer の番組のページ、Spotify・YouTube の番組のページが付きます。</p>"
 )
 
@@ -1383,6 +1379,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/01", "ポッドキャスト・YouTube は、回ごとのリンクをやめて、番組のリンクだけにしました"),
     ("2026/11/24", "ひな形完成"),
 ]
 
@@ -1495,7 +1492,7 @@ def today_page(site, now):
         tabs += f"<a href={quoteattr(href)}" + (' class="on"' if k == site else "") + f">{escape(SITES[k]['label'])}</a>"
     body = [
         f"<h1>今日の予定（{escape(label)}）</h1>",
-        f'<p class="mute">今日の前後の予定です。TVer・radiko・ポッドキャスト・YouTube のリンクは、見つかったら付きます。ラジオの radiko のタイムフリーは、放送が終わって、しばらくたってから出ます（このページは、サイトを作り直すたびに、最新になります。更新: {now:%Y-%m-%d %H:%M} JST）。</p>',
+        f'<p class="mute">今日の前後の予定です。TVer・radiko のリンクは、見つかったら付きます。ポッドキャスト・YouTube は、番組のリンクだけです。ラジオの radiko のタイムフリーは、放送が終わって、しばらくたってから出ます（このページは、サイトを作り直すたびに、最新になります。更新: {now:%Y-%m-%d %H:%M} JST）。</p>',
         f'<nav class="tabs">{tabs}</nav>',
         f'<h2>今日 {escape(md(now.date().isoformat()))}</h2>',
         _day_block(today[0], open_=True) if today else "<p>今日の予定は、ありません。</p>",
@@ -1509,7 +1506,7 @@ def today_page(site, now):
         '<!doctype html><html lang="ja"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         + sitemeta.head_tags(f"今日の予定（{label}） ― {sitemeta.SITE_NAME}",
-                             f"{label}の、今日の前後（{PAGE_BACK}日前から{PAGE_AHEAD}日後まで）の予定。TVer・radiko・ポッドキャスト・YouTube のリンクつき。",
+                             f"{label}の、今日の前後（{PAGE_BACK}日前から{PAGE_AHEAD}日後まで）の予定。TVer・radiko のリンクつき。",
                              "/today/" if site == "hp" else f"/today/{site}/")
         + f"<style>{INDEX_CSS}{TODAY_CSS}</style></head>"
         '<body><main class="today">' + "".join(body) + sitemeta.footer_html()

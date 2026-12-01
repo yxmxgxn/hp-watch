@@ -8,8 +8,6 @@
 
 const FILE = "manual/import.json";
 const AUTO_FILE = "manual/auto.json"; // tver.py が自動で入れた分（読むだけ）
-const EPISODES_FILE = "manual/auto_episodes.json"; // episodes.py が自動で入れた分（ポッドキャスト・YouTube。読むだけ）
-const LATEST_FILE = "manual/episodes.json"; // 番組ごとの最新のエピソード（episodes.py。読むだけ）
 const DAYS_AFTER = 3;   // 放送日から何日まで出すか
 const WINDOW_DAYS = 10; // 一覧に出す放送日の前後（日）
 const MAX_LINKS = 8;
@@ -217,13 +215,8 @@ async function state(req, env, now) {
   }
   const cur = await readFile(env);
   const autoCur = await readFile(env, AUTO_FILE);
-  const epsCur = await readFile(env, EPISODES_FILE);
   const live = (f) => new Map(((f.file && f.file.items) || []).filter((e) => e.until >= today).map((e) => [e.guid, e]));
   const manual = live(cur), auto = live(autoCur);
-  for (const [guid, e] of live(epsCur)) {
-    const a = auto.get(guid);
-    auto.set(guid, a ? { ...a, links: [...(a.links || []), ...(e.links || [])], found: a.found || e.found } : e);
-  }
   const resolve = (guid) => {
     const e = manual.get(guid), a = auto.get(guid);
     if (e) {
@@ -244,9 +237,8 @@ async function state(req, env, now) {
   for (const it of items) Object.assign(it, resolve(it.guid));
   items.sort((a, b) => a.air.localeCompare(b.air) || a.name.localeCompare(b.name));
 
-  // 番組ごとの行き先（Spotify・ポッドキャスト・YouTube）と、最新のエピソード。公式の予定に枠が無い番組（ポッドキャストだけの番組）も、ここで見る
+  // 番組ごとの行き先（Spotify・ポッドキャスト・YouTube）。公式の予定に枠が無い番組（ポッドキャストだけの番組）も、ここで見る
   const srcList = (await readOptional(env, "/data/sources.json")) || [];
-  const latestAll = ((await readFile(env, LATEST_FILE)).file || {}).programs || {};
   const norm = (x) => String(x || "").normalize("NFKC").toLowerCase().replace(/[\s\p{P}\p{S}_]+/gu, "");
   const srcKeys = srcList.map((src) => ({ src, keys: (src.match || []).map(norm).filter(Boolean) }));
   // 毎週タブ: 番組ごとに、前後の1回分ずつと、リンクが付いているか
@@ -258,13 +250,11 @@ async function state(req, env, now) {
     const labels = [...radikoLabels, ...((r.entry && r.entry.links) || []).map((l) => l.label)];
     const expected = w.cat === "MAGAZINE" ? false : true; // 雑誌・連載は、リンクを期待しない
     const hasLink = labels.length > 0 || (r.entry && (r.entry.guest || r.entry.note));
-    // ポッドキャスト・YouTube が付く番組は、1週間を過ぎても、あとからリンクが付くことがある
-    const later = srcKeys.some(({ src, keys }) => (src.podcast || src.youtube) && keys.some((k) => norm(w.prog).includes(k)));
     let state_ = "ok";
     if (!begun) state_ = "upcoming";
     else if (!hasLink) {
       if (!expected) state_ = "none";
-      else if (w.cat === "RADIO" && !later && w.air < addDays(today, -RADIKO_DAYS)) continue; // radiko のタイムフリーの期限を過ぎて、ほかに付く先も無い回は、出さない
+      else if (w.cat === "RADIO" && w.air < addDays(today, -RADIKO_DAYS)) continue; // radiko のタイムフリーの期限を過ぎた回は、出さない
       else state_ = w.air >= addDays(today, -1) ? "pending" : "missing";
     }
     const key = `${w.siteLabel}|${w.cat}|${w.prog}`;
@@ -273,10 +263,7 @@ async function state(req, env, now) {
   }
   const sources = srcKeys.map(({ src, keys }) => {
     const occ = weeklyAll.filter((w) => keys.some((k) => norm(w.prog).includes(k)));
-    const eps = latestAll[src.name] || [];
-    const newest = eps.length ? eps[0].date : "";
-    return { name: src.name, spotify: src.spotify || "", youtube: src.youtube || "", podcast: !!src.podcast, hasSchedule: occ.length > 0, episodes: eps, newest,
-             stale: !!src.podcast && (!newest || newest < addDays(today, -8)) };
+    return { name: src.name, spotify: src.spotify || "", youtube: src.youtube || "", radiko_podcast: src.radiko_podcast || "", podcast: !!src.podcast, hasSchedule: occ.length > 0 };
   });
   const weekly = [...groups.values()];
   for (const g of weekly) g.occurrences.sort((a, b) => a.air.localeCompare(b.air) || a.start.localeCompare(b.start));
@@ -503,9 +490,7 @@ function renderWeekly() {
 function renderSources() {
   const box = $("slist");
   box.textContent = "";
-  let stale = 0;
   sources.forEach((src) => {
-    if (src.stale) stale++;
     const card = document.createElement("div"); card.className = "card";
     const t = document.createElement("div"); t.className = "t"; t.textContent = src.name;
     const b = document.createElement("span"); b.className = "badge"; b.textContent = src.hasSchedule ? "公式の予定に枠あり" : "公式の予定に枠なし";
@@ -518,28 +503,9 @@ function renderSources() {
     add("YouTube（チャンネル）", src.youtube);
     if (!src.spotify && !src.youtube && !src.radiko_podcast) links.textContent = "";
     if (links.childNodes.length) card.appendChild(links);
-    const st = document.createElement("div"); st.className = "occ";
-    if (src.podcast) {
-      const m = document.createElement("span"); m.className = "m " + (src.stale ? "st-missing" : "st-ok");
-      m.textContent = src.stale ? "✗ 8日以上、新しいエピソードが無い" : "✓ ポッドキャストあり";
-      st.appendChild(m);
-    } else if (src.youtube) {
-      st.textContent = "YouTube は、放送日に公開された動画を、自動で結びつける"; st.style.color = "var(--mute)";
-    } else {
-      st.textContent = "ポッドキャストの公開RSSなし（Spotify の番組のページだけ）"; st.style.color = "var(--mute)";
-    }
-    card.appendChild(st);
-    (src.episodes || []).slice(0, 3).forEach((e) => {
-      const row = document.createElement("div"); row.className = "occ";
-      const d = document.createElement("span"); d.className = "d"; d.textContent = md2(String(e.date || "").slice(0, 10));
-      const s = document.createElement("span"); s.className = "s";
-      if (e.link) { const a = document.createElement("a"); a.href = e.link; a.target = "_blank"; a.rel = "noopener"; a.textContent = e.title; s.appendChild(a); } else s.textContent = e.title;
-      row.append(d, s);
-      card.appendChild(row);
-    });
     box.appendChild(card);
   });
-  $("scount").textContent = sources.length ? sources.length + "番組。新しいエピソードが8日以上無いもの: " + stale : "番組ごとの行き先は、まだありません";
+  $("scount").textContent = sources.length ? sources.length + "番組" : "番組ごとの行き先は、まだありません";
 }
 
 function showTab(t) {
