@@ -3,6 +3,54 @@
 {
 "categories": [
 "TV",
+"Juice=Juice",
+"BEYOOOOONDS"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-01T15:00:00+09:00",
+"general": false,
+"groups": [
+"36",
+"585"
+],
+"guid": "hp-media-h8f6610cce0c2fbc8",
+"html": "<p>出演: Juice=Juice、BEYOOOOONDS</p><p>※関西ローカル</p><ul><li><a href=\"https://www.ktv.jp/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E9%96%A2%E8%A5%BF%E3%83%86%E3%83%AC%E3%83%93%E3%80%8CLivejack+2026+SMASH+BEAT+SP%E3%80%8D&amp;dates=20261207T005500%2F20261207T022400&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.ktv.jp/",
+"name": "関西テレビ「Livejack 2026 SMASH BEAT SP」",
+"sort": "2026-12-06 24:55",
+"title": "[TV] 12/6(日) 24:55 関西テレビ「Livejack 2026 SMASH BEAT SP」",
+"who": [
+"juicejuice",
+"beyooooonds",
+"ruru_dambara",
+"rei_inoue",
+"kokoro_maeda",
+"momohime_kiyono",
+"yume_kudou",
+"shiori_nishida",
+"minami_okamura",
+"saya_eguchi",
+"riai_matsunaga",
+"miyo_hirai",
+"honoka_kobayashi",
+"utano_satoyoshi",
+"kisaki_ebata",
+"ichika_arisawa",
+"sakura_ishiyama",
+"risa_irie",
+"mifu_kawashima",
+"akari_endo",
+"niina_hayashi",
+"mano_otsubo",
+"hana_kojima",
+"yuna_sugiyama"
+]
+},
+{
+"categories": [
+"TV",
 "BEYOOOOONDS：江口紗耶・小島はな"
 ],
 "cats": [
@@ -3017,6 +3065,7 @@
 "h8dfec8d5794caca3": "2026-10-08",
 "h8ebb62c0aeed0d9b": "2026-10-23",
 "h8f17c43af2e586ba": "2026-10-07",
+"h8f6610cce0c2fbc8": "2026-12-06",
 "h8ffd9980e537b7b0": "2026-12-03",
 "h9069814ee6c8acd1": "2026-12-07",
 "h908c4bfa0c13c308": "2026-12-03",
@@ -3283,6 +3332,7 @@
 "s2397": "2026-12-12",
 "s2398": "2026-12-01",
 "s2399": "2026-12-04",
-"s2400": "2026-12-06"
+"s2400": "2026-12-06",
+"s2406": "2026-12-06"
 }
 }
