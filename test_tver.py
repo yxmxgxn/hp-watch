@@ -35,51 +35,40 @@ rows = [
     tver.parse_row("/episodes/c", "別の番組\nx\nテレビ朝日 11月21日(土)放送分\n終了予定"),
 ]
 check(tver.pick(rows, "二畳半レコード", air) == "/episodes/a", "番組名と放送日が合うものを選ぶ")
-check(tver.pick(rows, "二畳半レコード", dt.date(2026, 11, 22)) == "/episodes/a", "放送日が1日違いでも選ぶ")
+check(tver.pick(rows, "二畳半レコード", dt.date(2026, 11, 22)) is None, "放送日が1日違えば選ばない（近い日の回は付けない）")
 check(tver.pick(rows, "二畳半レコード", dt.date(2026, 11, 25)) is None, "放送日が2日以上違えば選ばない（前の週は選ばない）")
 check(tver.pick(rows, "TANTO MUSIK", air) is None, "番組名が合わない結果は選ばない")
 check(tver.pick([tver.parse_row("/episodes/z", "キタコイ\nx\nHBC 11月21日(土)放送分\n")], "キタコイ", air) == "/episodes/z", "局名の書き方が違っても、番組名と日で選ぶ")
 # 年をまたぐ
 check(tver.nearest(dt.date(2027, 1, 1), 12, 31) == dt.date(2026, 12, 31), "年をまたぐ放送日（1/1 に 12/31）")
-check(tver.pick([tver.parse_row("/episodes/y", "年末番組\nx\nA局 12月31日(木)放送分\n")], "年末番組", dt.date(2027, 1, 1)) == "/episodes/y", "年をまたいでも選べる")
+check(tver.pick([tver.parse_row("/episodes/y", "年末番組\nx\nA局 1月1日(金)放送分\n")], "年末番組", dt.date(2027, 1, 1)) == "/episodes/y", "年が変わった日でも選べる")
 
-# 毎週の番組: 地方局の遅れ放送（放送日の WEEKLY_BACK 日前までの、いちばん新しいエピソード。前の週の同じ回は選ばない）
-B = tver.WEEKLY_BACK
+# 毎週の番組でも、単発（開始時刻が無いもの）は、同じ日の回だけ選ぶ
 rowsw = [tver.parse_row("/episodes/e1", "Hello! Music Lab。\nx\nテレ東 11月16日(月)放送分\n"),
          tver.parse_row("/episodes/e0", "Hello! Music Lab。\nx\nテレ東 11月9日(月)放送分\n")]
-check(B == 6, "遅れ放送を拾う日数は6日（前の週の同じ回は7日前）")
-check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 18)) is None, "単発は、2日以上ずれたら選ばない（水曜の遅れ放送には、選ばない）")
-check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 18), back=B) == "/episodes/e1", "毎週の番組は、水曜の遅れ放送に、月曜のエピソードを選ぶ")
-check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 16), back=B) == "/episodes/e1", "毎週の番組でも、同じ日のエピソードがあれば、それを選ぶ")
-check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 23), back=B) is None, "毎週の番組は、ちょうど7日前（前の週の回）を、選ばない（公開期間が切れて、見られない）")
-check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 25), back=B) is None, "毎週の番組でも、7日以上前のエピソードは選ばない")
-# 杜の都musicSPACE: 11/24（火）の回に、前の週（11/17）の回を選んでいた
+check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 18)) is None, "水曜の遅れ放送には、月曜のエピソードを選ばない（近い日の回は付けない）")
+check(tver.pick(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 16)) == "/episodes/e1", "同じ日のエピソードがあれば、それを選ぶ")
 rows_m = [tver.parse_row("/episodes/old", "杜の都musicSPACE\nx\n仙台放送 11月17日(火)放送分\n"),
           tver.parse_row("/episodes/new", "杜の都musicSPACE\nx\n仙台放送 11月24日(火)放送分\n")]
-check(tver.pick_match(rows_m, "杜の都musicSPACE", dt.date(2026, 11, 24), back=B) == ("/episodes/new", True), "その日の回があれば、それを選ぶ（完全に合った＝exact）")
-check(tver.pick_match(rows_m[:1], "杜の都musicSPACE", dt.date(2026, 11, 24), back=B) == (None, False), "その日の回がまだ無いとき、前の週の回は選ばない（昔は選んでいた）")
-check(tver.pick_match(rowsw, "Hello! Music Lab。", dt.date(2026, 11, 18), back=B) == ("/episodes/e1", False), "遅れ放送で選んだものは、exact ではない（本当の回が上がったら、差し替える）")
-
-# 前後1日は「近い日の回」（深夜の日付のずれ・TVer より後に放送する局）。同じ日の回だけが exact
-rows_d = [tver.parse_row("/episodes/prev", "番組X\nx\nA局 11月23日(月)放送分\n"), tver.parse_row("/episodes/next", "番組X\nx\nA局 11月25日(水)放送分\n")]
 d24 = dt.date(2026, 11, 24)
-check(tver.pick_match(rows_d[:1], "番組X", d24) == ("/episodes/prev", False) and tver.pick_match(rows_d[1:], "番組X", d24) == ("/episodes/next", False), "前の日・次の日の回は、選ぶが、exact ではない（近い日の回）")
-check(tver.pick_match(rows_d, "番組X", d24)[0] == "/episodes/prev" and tver.pick_match(list(reversed(rows_d)), "番組X", d24)[0] == "/episodes/prev", "前後1日で迷ったら、TVer に先に上がっている前の日の回を選ぶ（並びに関係なく）")
+check(tver.pick(rows_m, "杜の都musicSPACE", d24) == "/episodes/new", "その日の回があれば、それを選ぶ")
+check(tver.pick(rows_m[:1], "杜の都musicSPACE", d24) is None, "その日の回がまだ無いとき、前の週の回は選ばない")
+rows_d = [tver.parse_row("/episodes/prev", "番組X\nx\nA局 11月23日(月)放送分\n"), tver.parse_row("/episodes/next", "番組X\nx\nA局 11月25日(水)放送分\n")]
+check(tver.pick(rows_d, "番組X", d24) is None, "前の日・次の日の回は選ばない")
 rows_s = rows_d + [tver.parse_row("/episodes/same", "番組X\nx\nA局 11月24日(火)放送分\n")]
-check(tver.pick_match(rows_s, "番組X", d24) == ("/episodes/same", True), "同じ日の回があれば、それを選ぶ（exact）")
-# 自動の分の書き方: 近い日の回は、名前で分ける
+check(tver.pick(rows_s, "番組X", d24) == "/episodes/same", "同じ日の回があれば、それを選ぶ")
 it0 = {"guid": "g1", "air": d24}
-e_ex, e_ne = tver.make_entry(it0, "/episodes/a", True, d24), tver.make_entry(it0, "/episodes/b", False, d24)
-check(e_ex["rule"] == tver.RULE == 4, "自動の分: 選び方の版を残す（版が違う昔の分は、1回、探し直す）")
-check(e_ex["links"][0]["label"] == "TVer" and e_ex["match"] == "exact" and e_ne["links"][0]["label"] == "TVer（近い日の回）" and e_ne["match"] == "near", "自動の分: 同じ日の回は『TVer』、近い日の回は『TVer（近い日の回）』（match も残す）")
+e_ex = tver.make_entry(it0, "/episodes/a", d24)
+check(e_ex["rule"] == tver.RULE == 5, "自動の分: 選び方の版を残す（版が違う昔の分は、1回、探し直す）")
+check(e_ex["links"][0]["label"] == "TVer" and e_ex["match"] == "exact", "自動の分: 『TVer』・match は exact")
 
 # どの回か（ep）: エピソードの題名・日付をリンクに持たせる
 r_ep = tver.parse_row("/episodes/z", "杜の都musicSPACE\nBEYOOOOONDSの魅力を石田先輩熱弁＆横山剣さん降臨！\n仙台放送 11月24日(火)放送分\n12月2日(水)0:55 終了予定")
 check(r_ep["sub"].startswith("BEYOOOOONDS") and r_ep["title"] == "杜の都musicSPACE" and tver.parse_row("/e", "番組\nA局 11月1日(日)放送分")["sub"] == "", "検索結果の行: エピソードの題名も持つ（放送日の行は、題名にしない）")
-row_p, d_p, ex_p = tver.pick_row([r_ep], "杜の都musicSPACE", dt.date(2026, 11, 25), back=6)
-check(row_p["href"] == "/episodes/z" and d_p == dt.date(2026, 11, 24) and ex_p is False, "選んだ行と、その回の日付も返す（前の日の回＝近い日）")
-e_ep = tver.make_entry({"guid": "g", "air": dt.date(2026, 11, 25)}, "/episodes/z", False, dt.date(2026, 11, 25), d_p, r_ep["sub"])
-check(e_ep["links"][0]["ep"] == {"date": "2026-11-24", "kind": "air", "title": r_ep["sub"][:60]} and "ep" not in tver.make_entry({"guid": "g", "air": dt.date(2026, 11, 25)}, "/episodes/z", True, dt.date(2026, 11, 25))["links"][0], "自動の分: リンクに、どの回か（日付・題名）を持つ（無ければ付けない）")
+row_p, d_p = tver.pick_row([r_ep], "杜の都musicSPACE", dt.date(2026, 11, 24))
+check(row_p["href"] == "/episodes/z" and d_p == dt.date(2026, 11, 24), "選んだ行と、その回の日付も返す")
+e_ep = tver.make_entry({"guid": "g", "air": dt.date(2026, 11, 24)}, "/episodes/z", dt.date(2026, 11, 24), d_p, r_ep["sub"])
+check(e_ep["links"][0]["ep"] == {"date": "2026-11-24", "kind": "air", "title": r_ep["sub"][:60]} and "ep" not in tver.make_entry({"guid": "g", "air": dt.date(2026, 11, 25)}, "/episodes/z", dt.date(2026, 11, 25))["links"][0], "自動の分: リンクに、どの回か（日付・題名）を持つ（無ければ付けない）")
 
 # 毎週の番組を、最速の局の放送の日時で、回に決める（西乃風ブラン堂: MBS が最速。MBS より前の放送は、1つ前の回）
 D = dt.date
@@ -98,8 +87,8 @@ n6 = tver.parse_row("/episodes/w", "ある番組\n2002年放送 テレビ朝日"
 check(n6["month"] is None, "新しい書式: 年だけの放送（昔の番組）は、日付なし")
 check(tver.parse_row("/episodes/v", "1時間5分\n番組\n題\n11/25(水)放送 TBS\n終了まで3時間").get("ends_soon") is True and not tver.parse_row("/episodes/v", "番組\n題\n11/25(水)放送 TBS\n終了まで3日").get("ends_soon"), "新しい書式: 終了まで◯時間（12時間未満）は、まもなく終わる印。◯日は、まだ先")
 r_new = [tver.parse_row("/episodes/a", "21分\nふるさとの未来\n新しい回\n11/25(水)放送 TBS\n終了まで1週間以上"), tver.parse_row("/episodes/b", "21分\nふるさとの未来\n前の回\n11/18(水)放送 TBS\n終了まで1週間以上")]
-row_new, _d_new, ex_new = tver.pick_row(r_new, "ふるさとの未来", D(2026, 11, 25))
-check(row_new["href"] == "/episodes/a" and ex_new is True, "新しい書式でも、番組名と放送日で回を選べる")
+row_new, _d_new = tver.pick_row(r_new, "ふるさとの未来", D(2026, 11, 25))
+check(row_new["href"] == "/episodes/a", "新しい書式でも、番組名と放送日で回を選べる")
 
 rows_n = [tver.parse_row("/episodes/e215", "西乃風ブラン堂\n＃215「温泉」\nMBS 11月23日(月)放送分\n配信終了まで1週間以上"),
           tver.parse_row("/episodes/e214", "西乃風ブラン堂\n＃214「ホテル」\nMBS 11月16日(月)放送分\n配信終了まで1週間以上"),
@@ -117,16 +106,13 @@ check(r_rcc[0]["href"] == "/episodes/e214" and r_rcc[2] is False, "MBS の放送
 check(cp(ctx_n[3])[0]["href"] == "/episodes/e214", "MBS より前の放送（RSK 11/22）は、1つ前の回")
 check(cp(ctx_n[4])[0]["href"] == "/episodes/e215" and cp(ctx_n[5])[0]["href"] == "/episodes/e215", "MBS より後の放送（テレビ山口・テレビ高知）は、その回（近い日の回）")
 r_next = cp(O(D(2026, 11, 30), "24:59", "MBS"))
-check(r_next[0]["href"] == "/episodes/e215" and r_next[3] >= tver.PREV_GAP, "来週の回がまだ上がっていないとき、最新の回との間隔が1週間以上になる（先週分にする）")
+check(r_next[0]["href"] == "/episodes/e215" and r_next[2] is False, "来週の回がまだ上がっていないとき、最新の回は exact ではない（付けない）")
 check(tver.cycle_pick(rows_n, "西乃風ブラン堂", O(D(2026, 11, 2), "05:00", "RSK山陽放送"), ctx_n, NOW) is None, "どの回より前の放送には、回が無い")
 soon = [tver.parse_row("/episodes/old", "西乃風ブラン堂\nx\nMBS 11月16日(月)放送分\n11月25日(水)20:00 終了予定")]
 check(tver.cycle_pick(soon, "西乃風ブラン堂", ctx_n[0], ctx_n, NOW) is None, "配信がまもなく終わる回は選ばない（開いたら、見られない）")
 check(tver.air_time(D(2026, 11, 23), "24:59") == dt.datetime(2026, 11, 24, 0, 59) and tver.air_time(D(2026, 11, 23), "") is None, "放送の日時: 24:59 は翌日の0:59。開始が無ければ None")
 check(tver.same_station("MBS", "MBS") and tver.same_station("テレビ東京系", "テレビ東京") and not tver.same_station("MBS", "RCCテレビ"), "局の名前の合わせ方")
 check(not tver.same_station("テレ東", "BSテレ東") and tver.same_station("BSテレ東", "BSテレ東") and tver.same_station("BS12", "BS12 トゥエルビ"), "BS の局と、地上波の局は、別の局（テレ東とBSテレ東）")
-e_pv = tver.make_entry({"guid": "g", "air": D(2026, 11, 25)}, "/episodes/e215", False, D(2026, 11, 25), D(2026, 11, 18), "x", 7.0)
-e_pl = tver.make_entry({"guid": "g", "air": D(2026, 11, 27)}, "/episodes/e215", False, D(2026, 11, 27), D(2026, 11, 13), "x", 14.0)
-check(e_pv["links"][0]["label"] == "TVer（先週分）" and e_pv["match"] == "prev" and e_pl["links"][0]["label"] == "TVer（前の回）" and e_pl["match"] == "prev", "直前の回: 1週間前後は『TVer（先週分）』、10日以上前は『TVer（前の回）』（match: prev）")
 with tempfile.TemporaryDirectory() as d4:
     p4 = os.path.join(d4, "programs.json")
     json.dump({"programs": {"TV|a": {"name": "カナフルTV", "cat": "TV", "no_tver": True}, "TV|b": {"name": "キタコイ", "cat": "TV"}}}, open(p4, "w", encoding="utf-8"))
