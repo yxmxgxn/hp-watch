@@ -32,6 +32,38 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-01T16:00:00+09:00",
+"fcgroups": [
+"kumaiyurina"
+],
+"guid": "mline-ha2f1ac1ec996",
+"html": "<p>FCイベント ・ 2026.12.01</p><p><a href=\"https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp10000\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp10000",
+"name": "スペシャル会員ポイントプレゼント【チケット10000】情報更新！",
+"sort": "2026-12-0199",
+"title": "2026.12.01 [FCイベント] スペシャル会員ポイントプレゼント【チケット10000】情報更新！"
+},
+{
+"cat": "チケット",
+"categories": [
+"チケット"
+],
+"date": "2026-12-01T16:00:00+09:00",
+"fcgroups": [
+"kumaiyurina"
+],
+"guid": "mline-Jd2a6YMVLKBzW7jI",
+"html": "<p>チケット ・ 2026.12.01</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=Jd2a6YMVLKBzW7jI\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Jd2a6YMVLKBzW7jI",
+"name": "★M-line club会員限定★熊井友理奈オンライン対話型イベント「café ENJOY! #5」開催決定！",
+"sort": "2026-12-0198",
+"title": "2026.12.01 [チケット] ★M-line club会員限定★熊井友理奈オンライン対話型イベント「café ENJOY! #5」開催決定！"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4655,36 +4687,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=QSAtbZ81GyxpYWpH",
 "sort": "2025-06-0248",
 "title": "2025.06.02 [ニュース] 【宮崎由加】M-line clubサービスに関するお知らせ"
-},
-{
-"cat": "グッズ",
-"categories": [
-"グッズ"
-],
-"date": "2025-05-15T12:00:00+09:00",
-"fcgroups": [
-"tsujinozomi"
-],
-"guid": "mline-ybIULDdQYHJtw0VZ",
-"html": "<p>グッズ ・ 2025.05.15</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=ybIULDdQYHJtw0VZ\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=ybIULDdQYHJtw0VZ",
-"sort": "2025-05-1543",
-"title": "2025.05.15 [グッズ] 『石川梨華・辻希美ファンクラブイベント2025～I LOVE 4期～』オリジナルグッズ公開！"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2025-05-13T12:00:00+09:00",
-"fcgroups": [
-"miyazakiyuka"
-],
-"guid": "mline-hcd10f2f0b40a",
-"html": "<p>コンテンツ ・ 2025.05.13</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=kL8MDAZhBI85yQd4&amp;ccid=24&amp;gid=35&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=kL8MDAZhBI85yQd4&ccid=24&gid=35&@rst=all",
-"sort": "2025-05-1347",
-"title": "2025.05.13 [コンテンツ] #ミヤザキ日記を更新しました。"
 }
 ],
 "people": [
