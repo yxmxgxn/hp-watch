@@ -158,12 +158,13 @@ def same_station(a, b):
     return x in y or y in x
 
 
+PREV_GAP = 6.5   # 放送が、その回の最初の放送から、これ以上（日）あとなら、その回は先週の回（今週の回がまだ TVer に上がっていない）。付けない
 SOON_HOURS = 12
 SOON = dt.timedelta(hours=SOON_HOURS)   # 配信が、これより早く終わる回は、選ばない（開いたら、見られない）
 
 
 def cycle_pick(rows, program, occ, ctx, now):
-    """毎週の番組の1回分 occ（air・start・station）に、時刻で回を決める。戻り値: (行, 回の日付, exact) または None。
+    """毎週の番組の1回分 occ（air・start・station）に、時刻で回を決める。戻り値: (行, 回の日付, exact, 最初の放送からの日数) または None。
     TVer の行の局が、その回を最初に放送する局（最速の局）。その局の放送の日時（ctx＝同じ番組の1回分の一覧の中の、同じ局・回の日付の前後1日）を、
     その回の最初の放送とする（無ければ、回の日付の0時）。occ の放送が、その日時より前なら、1つ前の回にする（最速の局より前の放送は、前の回）。
     後なら、いちばん新しい、始まった回。配信がまもなく終わる回は選ばない。exact は、最速の局そのもの、または、回と同じ日の放送"""
@@ -198,7 +199,7 @@ def cycle_pick(rows, program, occ, ctx, now):
         return None
     first, r, d = best
     exact = same_station(occ["station"], r["station"]) and abs((occ["air"] - d).days) <= 1 or occ["air"] == d
-    return r, d, exact
+    return r, d, exact, (t - first).total_seconds() / 86400
 
 
 def load_entries(path, today):
@@ -439,9 +440,9 @@ def main():
                 for it in its:
                     if it.get("weekly") and it.get("start"):
                         res = cycle_pick(rows, prog, it, weekly_all, now) if rows else None
-                        row, ep_d, exact = res if res else (None, None, False)
-                        if not exact:
-                            row = None   # 遅れて放送する局の分は付けない（同じ回を、最初に放送する局と同じ日に放送する分だけ）
+                        row, ep_d, _exact, gap = res if res else (None, None, False, None)
+                        if row and gap >= PREV_GAP:
+                            row = None   # 今週の回がまだ上がっていない（最新の回は先週の回）。付けない。遅れて放送する局の分は、同じ回なので付ける
                     else:
                         row, ep_d = pick_row(rows, prog, it["air"])
                     href = row["href"] if row else None

@@ -106,7 +106,7 @@ check(r_rcc[0]["href"] == "/episodes/e214" and r_rcc[2] is False, "MBS の放送
 check(cp(ctx_n[3])[0]["href"] == "/episodes/e214", "MBS より前の放送（RSK 11/22）は、1つ前の回")
 check(cp(ctx_n[4])[0]["href"] == "/episodes/e215" and cp(ctx_n[5])[0]["href"] == "/episodes/e215", "MBS より後の放送（テレビ山口・テレビ高知）は、その回（近い日の回）")
 r_next = cp(O(D(2026, 11, 30), "24:59", "MBS"))
-check(r_next[0]["href"] == "/episodes/e215" and r_next[2] is False, "来週の回がまだ上がっていないとき、最新の回は exact ではない（付けない）")
+check(r_next[0]["href"] == "/episodes/e215" and r_next[3] >= tver.PREV_GAP, "来週の回がまだ上がっていないとき、最新の回との間隔が1週間以上になる（先週の回なので付けない）")
 check(tver.cycle_pick(rows_n, "西乃風ブラン堂", O(D(2026, 11, 2), "05:00", "RSK山陽放送"), ctx_n, NOW) is None, "どの回より前の放送には、回が無い")
 soon = [tver.parse_row("/episodes/old", "西乃風ブラン堂\nx\nMBS 11月16日(月)放送分\n11月25日(水)20:00 終了予定")]
 check(tver.cycle_pick(soon, "西乃風ブラン堂", ctx_n[0], ctx_n, NOW) is None, "配信がまもなく終わる回は選ばない（開いたら、見られない）")
