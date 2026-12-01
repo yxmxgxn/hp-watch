@@ -221,6 +221,26 @@
    "rule": 4
   },
   {
+   "guid": "hp-media-hf3f3e6fd50dc8bab",
+   "air": "2026-11-29",
+   "until": "2026-12-02",
+   "links": [
+    {
+     "label": "TVer（近い日の回）",
+     "url": "https://tver.jp/episodes/epphglw1bd",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "ハロラボ。なんでも一斉アンケート"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "near",
+   "rule": 4
+  },
+  {
    "guid": "jproom-media-h8f82379f546da558",
    "air": "2026-11-29",
    "until": "2026-12-02",
@@ -272,6 +292,26 @@
       "date": "2026-11-30",
       "kind": "air",
       "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-01",
+   "match": "exact",
+   "rule": 4
+  },
+  {
+   "guid": "hp-media-hb889bc02e7ee422b",
+   "air": "2026-11-30",
+   "until": "2026-12-03",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epphglw1bd",
+     "ep": {
+      "date": "2026-11-30",
+      "kind": "air",
+      "title": "ハロラボ。なんでも一斉アンケート"
      }
     }
    ],
