@@ -107,12 +107,42 @@ check(cp(ctx_n[3])[0]["href"] == "/episodes/e214", "MBS より前の放送（RSK
 check(cp(ctx_n[4])[0]["href"] == "/episodes/e215" and cp(ctx_n[5])[0]["href"] == "/episodes/e215", "MBS より後の放送（テレビ山口・テレビ高知）は、その回（近い日の回）")
 r_next = cp(O(D(2026, 11, 30), "24:59", "MBS"))
 check(r_next[0]["href"] == "/episodes/e215" and r_next[3] >= tver.PREV_GAP, "来週の回がまだ上がっていないとき、最新の回との間隔が1週間以上になる（先週の回なので付けない）")
+r_lead = cp(O(D(2026, 11, 28), "10:58", "RCCテレビ"))
+check(r_lead[0]["href"] == "/episodes/e215" and r_lead[3] < tver.PREV_GAP, "遅れ局の放送は、放送の前（今日は11/25。RCC は11/28）でも、TVer に上がっている回に結べる（最速の局の放送から4日あと）")
 check(tver.cycle_pick(rows_n, "西乃風ブラン堂", O(D(2026, 11, 2), "05:00", "RSK山陽放送"), ctx_n, NOW) is None, "どの回より前の放送には、回が無い")
 soon = [tver.parse_row("/episodes/old", "西乃風ブラン堂\nx\nMBS 11月16日(月)放送分\n11月25日(水)20:00 終了予定")]
 check(tver.cycle_pick(soon, "西乃風ブラン堂", ctx_n[0], ctx_n, NOW) is None, "配信がまもなく終わる回は選ばない（開いたら、見られない）")
 check(tver.air_time(D(2026, 11, 23), "24:59") == dt.datetime(2026, 11, 24, 0, 59) and tver.air_time(D(2026, 11, 23), "") is None, "放送の日時: 24:59 は翌日の0:59。開始が無ければ None")
 check(tver.same_station("MBS", "MBS") and tver.same_station("テレビ東京系", "テレビ東京") and not tver.same_station("MBS", "RCCテレビ"), "局の名前の合わせ方")
 check(not tver.same_station("テレ東", "BSテレ東") and tver.same_station("BSテレ東", "BSテレ東") and tver.same_station("BS12", "BS12 トゥエルビ"), "BS の局と、地上波の局は、別の局（テレ東とBSテレ東）")
+
+# 前もって探す番組（これから放送される・番組のページがまだ無い）
+with tempfile.TemporaryDirectory() as dp:
+    td = dt.date(2026, 12, 2)
+    json.dump({"items": [
+        {"guid": "a", "sort": "2026-12-05 21:00", "cats": ["TV"], "name": "HBCテレビ「新番組A」"},
+        {"guid": "b", "sort": "2026-12-03 21:00", "cats": ["TV"], "name": "HBCテレビ「持っている番組」"},
+        {"guid": "c", "sort": "2026-12-04 21:00", "cats": ["TV"], "name": "HBCテレビ「TVerに無い番組」"},
+        {"guid": "d", "sort": "2026-12-20 21:00", "cats": ["TV"], "name": "HBCテレビ「遠い番組」"},
+        {"guid": "e", "sort": "2026-12-04 21:00", "cats": ["RADIO"], "name": "TBSラジオ「ラジオ」"},
+        {"guid": "f", "sort": "2026-12-03 10:00", "cats": ["TV"], "name": "HBCテレビ「最近探した番組」"},
+        {"guid": "g", "sort": "2026-11-28 10:00", "cats": ["TV"], "name": "HBCテレビ「過去の番組」"}]}, open(os.path.join(dp, "rss_media_hp.json"), "w", encoding="utf-8"))
+    progf = os.path.join(dp, "programs.json")
+    json.dump({"programs": {"TV|持っている番組": {"name": "持っている番組", "cat": "TV", "tver": "https://tver.jp/series/srabc"},
+                            "TV|TVerに無い番組": {"name": "TVerに無い番組", "cat": "TV", "no_tver": True}}}, open(progf, "w", encoding="utf-8"))
+    wk = [{"guid": "w1", "air": dt.date(2026, 12, 2), "station": "MBS", "program": "毎週の番組", "weekly": True},
+          {"guid": "w2", "air": dt.date(2026, 12, 9), "station": "MBS", "program": "毎週の番組", "weekly": True},
+          {"guid": "w3", "air": dt.date(2026, 12, 1), "station": "MBS", "program": "昨日の番組", "weekly": True}]
+    tried = {tver.norm("最近探した番組"): "2026-12-01"}
+    got = tver.prefetch_targets(dp, td, wk, progf, tried)
+    check(got == ["毎週の番組", "新番組A"], "前もって探す番組: これから10日以内に放送される・番組のページが無い・TVer に無い印も無い・最近探していない（放送が近い順）")
+    check("最近探した番組" not in got and "持っている番組" not in got and "TVerに無い番組" not in got and "遠い番組" not in got and "ラジオ" not in got, "前もって探す番組: 持っている・TVer に無い・最近探した・遠い・ラジオは除く")
+    check(tver.prefetch_targets(dp, td, wk, progf, {tver.norm("最近探した番組"): "2026-11-28"}).count("最近探した番組") == 1, "前もって探す番組: 探してから3日たてば、探し直す")
+    check("毎週の番組" not in tver.prefetch_targets(dp, td, wk, progf, tried, exclude=["毎週の番組"]), "前もって探す番組: 今日の探す項目にある番組は、除く（同じ番組を2回探さない）")
+    tp = os.path.join(dp, "tried.json")
+    check(tver.save_tried(tp, {"x": "2026-12-02", "old": "2026-10-01"}, td) is True and tver.load_tried(tp) == {"x": "2026-12-02"} and tver.save_tried(tp, {"x": "2026-12-02"}, td) is False, "記録: 書く（古い分は忘れる）。変わらなければ書かない")
+check(tver.LEAD_DAYS == 6, "遅れ局の放送は、放送の6日前から付ける")
+
 with tempfile.TemporaryDirectory() as d4:
     p4 = os.path.join(d4, "programs.json")
     json.dump({"programs": {"TV|a": {"name": "カナフルTV", "cat": "TV", "no_tver": True}, "TV|b": {"name": "キタコイ", "cat": "TV"}}}, open(p4, "w", encoding="utf-8"))

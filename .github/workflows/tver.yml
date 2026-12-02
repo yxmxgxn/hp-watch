@@ -1,6 +1,6 @@
 name: tver
 
-# 放送のあとの TVer のリンクを、自動で探して manual/auto.json に入れる（tver.py）。
+# 放送のあとの TVer のリンクを、自動で探して manual/auto.json に入れる（tver.py）。これから放送される番組の、番組のページ（series）も、前もって探す（manual/programs.json・manual/tver_prefetch.json）。
 # 毎朝 05:00 と 18:00（JST）に、Cloudflare の Cron Trigger（watcher/src/index.js）から呼ばれる。GitHub の cron（schedule）は使わない。
 # 見つかって変わったら、コミットして rss.yml を呼ぶ（フィードに反映する）。手で動かすときは workflow_dispatch
 on:
@@ -42,7 +42,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add manual/auto.json manual/programs.json
+          git add manual/auto.json manual/programs.json manual/tver_prefetch.json
           if git diff --cached --quiet; then
             echo "no change"
             exit 0
