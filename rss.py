@@ -1381,6 +1381,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/02", "今日の予定と、いま見られる・聴けるものを、サイトごとに行き来できるようにしました。トップページから、どちらにも行けます"),
     ("2026/12/02", "トップページと選んで作る RSS の名前を、公式の名前（ハロー！プロジェクト・J.P ROOM・アップフロントクリエイトなど）にしました。トップページには、公式の URL をのせました。選んで作る RSS の、できたURLの確認は、10件にしました"),
     ("2026/12/02", "アップフロントの今日の予定・いま見られる・聴けるものは、ハロプロ関係の人が出る予定だけにしました。選んで作る RSS の、サイトと種類の並びを直しました"),
     ("2026/12/02", "「いま見られる・聴けるもの」を、ハロプロ・JPROOM・アップフロントに分けて、番組名の後ろに出演者を付けました"),
@@ -1502,6 +1503,7 @@ def today_page(site, now):
         f"<h1>今日の予定（{escape(label)}）</h1>",
         f'<p class="mute">今日の前後の予定です。TVer・radiko のリンクは、見つかったら付きます。ポッドキャスト・YouTube は、番組のリンクだけです。ラジオの radiko のタイムフリーは、放送が終わって、しばらくたってから出ます（このページは、サイトを作り直すたびに、最新になります。更新: {now:%Y-%m-%d %H:%M} JST）。</p>',
         f'<nav class="tabs">{tabs}</nav>',
+        f'<p><a href={quoteattr(now_page_url(site)[len(sitemeta.SITE_URL.rstrip("/")):])}>いま見られる・聴けるもの（{escape(label)}）</a>も、あります。</p>',
         f'<h2>今日 {escape(md(now.date().isoformat()))}</h2>',
         _day_block(today[0], open_=True) if today else "<p>今日の予定は、ありません。</p>",
         f'<details class="grp"><summary>これから（明日〜{PAGE_AHEAD}日後）</summary><div class="inner">'
@@ -1791,6 +1793,7 @@ def index_html(feeds, now, sources=()):
         '<p><a href="all.opml">全部まとめて登録する（OPML）</a></p>',
         '<p><a href="custom/">好きな人・グループ・カテゴリだけの RSS を作る</a></p>',
         '<p><a href="today/"><b>今日の予定</b></a>（7日前から3日後まで。リンクは、いつでも最新です）</p>',
+        '<p><a href="now/"><b>いま見られる・聴けるもの</b></a>（TVer で見られる回と、radiko のタイムフリーで聴ける局。番組ごと）</p>',
         '<p><a href="about/"><b>このサイトについて</b></a>（どのサイトを読んでいるか・仕組み・フィードの説明）</p>',
     ]
     for site in SITES:
