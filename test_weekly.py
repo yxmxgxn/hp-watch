@@ -132,6 +132,14 @@ check("<summary>ハロプロ お知らせ" not in _idx and "<summary>JPROOM" not
 check(rss.SITES["hp"]["official"] == "ハロー！プロジェクト" and rss.FC_SITES["mline"]["official"] == "M-line clubオフィシャルファンクラブ", "選んで作る RSS: 厳密な名前")
 check("it.slice(0,10)" in _sel.PAGE and "it.slice(0,5)" not in _sel.PAGE, "選んで作る RSS: できたURLの確認は、10件")
 
+
+# 今日の予定 ⇄ いま見られる・聴けるもの: サイトごとに、相互にリンクする。トップページは、どちらにもリンクする
+for _s in ("hp", "jproom"):
+    rss.TODAY_PAGES[_s] = [{"date": "2026-12-02", "offset": 0, "title": "t", "html": "<ul></ul>"}]
+check('href="/now/jproom/"' in rss.today_page("jproom", _now) and 'href="/now/"' in rss.today_page("hp", _now), "今日の予定: 同じサイトの『いま見られる・聴けるもの』へのリンク")
+check('href="/today/jproom/"' in rss.now_page("jproom", _now) and 'href="/today/"' in rss.now_page("hp", _now), "いま見られる・聴けるもの: 同じサイトの『今日の予定』へのリンク")
+check('href="today/"' in _idx and 'href="now/"' in _idx, "トップページ: 今日の予定と、いま見られる・聴けるものへのリンク")
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
