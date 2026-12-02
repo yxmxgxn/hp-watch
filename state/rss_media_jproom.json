@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"TV",
+"譜久村聖"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-02T18:00:00+09:00",
+"general": false,
+"groups": [
+"5"
+],
+"guid": "jproom-media-h61d2c71b7fc7993f",
+"html": "<p>出演: 譜久村聖</p><p>※コメント</p><ul><li><a href=\"https://www.zf-web.com/tv/news/hidamino/post.html\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%81%8E%E3%81%B5%E3%83%81%E3%83%A3%E3%83%B3%E3%80%8C%E3%83%92%E3%83%80%E3%83%9F%E3%83%8E%E3%80%8D&amp;dates=20261209T180000%2F20261209T182500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.zf-web.com/tv/news/hidamino/post.html",
+"name": "ぎふチャン「ヒダミノ」",
+"sort": "2026-12-09 18:00",
+"title": "[TV] 12/9(水) 18:00 ぎふチャン「ヒダミノ」",
+"who": [
+"mizuki_fukumura"
+]
+},
+{
+"categories": [
 "RADIO",
 "譜久村聖"
 ],
@@ -1204,6 +1227,7 @@
 "h59e8a833f7ca4c2b": "2026-11-04",
 "h5cca2e693e400f8e": "2026-11-21",
 "h5d9410a15994d090": "2026-11-23",
+"h61d2c71b7fc7993f": "2026-12-09",
 "h62f676d122dca51d": "2026-11-21",
 "h646d6922040030dc": "2026-10-03",
 "h64eefd7063f4a56a": "2026-11-21",
@@ -1319,6 +1343,7 @@
 "s2271": "2026-11-22",
 "s2316": "2026-12-05",
 "s2317": "2026-11-28",
+"s2319": "2026-12-09",
 "s2358": "2026-12-09",
 "s2360": "2026-12-19",
 "s2361": "2026-12-22",
