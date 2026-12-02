@@ -33,6 +33,9 @@ jobs:
 
       - name: フィードを作る
         id: build
+        env:
+          # radiko の番組表と合わない番組（公式の局が間違っているかも）を知らせる。無ければ、標準出力だけ
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python rss.py --out public --state-dir state
 
       - name: Cloudflare に公開
