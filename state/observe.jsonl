@@ -1837,3 +1837,6 @@
 {"site": "hp", "version": "2612022010-zUrdi9zygGYmrMoV", "versionTime": "2026-12-02T20:10:00+09:00", "runAt": "2026-12-02T20:19:04+09:00", "news": 0, "media": 0}
 {"site": "jproom", "version": "2612022010-zUrdi9zygGYmrMoV", "versionTime": "2026-12-02T20:10:00+09:00", "runAt": "2026-12-02T20:19:04+09:00", "news": 0, "media": 0}
 {"site": "upfront", "version": "2612022020-fXWVmL6ZUTG2jKfq", "versionTime": "2026-12-02T20:20:00+09:00", "runAt": "2026-12-02T20:19:04+09:00", "news": 0, "media": 0}
+{"site": "hp", "version": "2612022100-MJfTuTvRSjQAoiZ2", "versionTime": "2026-12-02T21:00:00+09:00", "runAt": "2026-12-02T21:00:41+09:00", "news": 1, "media": 0}
+{"site": "jproom", "version": "2612022100-MJfTuTvRSjQAoiZ2", "versionTime": "2026-12-02T21:00:00+09:00", "runAt": "2026-12-02T21:00:41+09:00", "news": 0, "media": 0}
+{"site": "upfront", "version": "2612022100-MJfTuTvRSjQAoiZ2", "versionTime": "2026-12-02T21:00:00+09:00", "runAt": "2026-12-02T21:00:41+09:00", "news": 0, "media": 0}
