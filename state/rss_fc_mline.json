@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "チケット",
+"categories": [
+"チケット"
+],
+"date": "2026-12-02T18:00:00+09:00",
+"fcgroups": [
+"inabamanaka"
+],
+"guid": "mline-aiYWvTVZaaFs1iP2",
+"html": "<p>チケット ・ 2026.12.02</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=aiYWvTVZaaFs1iP2\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=aiYWvTVZaaFs1iP2",
+"name": "『稲場愛香 Live Tour 2027 ～LOVElectric～』 FC2次受付のお知らせ",
+"sort": "2026-12-0299",
+"title": "2026.12.02 [チケット] 『稲場愛香 Live Tour 2027 ～LOVElectric～』 FC2次受付のお知らせ"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4672,21 +4688,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=b5DxFaW9AKWWSEL1",
 "sort": "2025-10-2036",
 "title": "2025.10.20 [FCイベント] 「保田圭・矢口真里ファンクラブイベント2025～ケメコの部屋×スナック真里さん～」 ご入場についての大切なご案内"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2025-10-08T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-qz0Vp0KDug9NSGEH",
-"html": "<p>FCイベント ・ 2025.10.08</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=qz0Vp0KDug9NSGEH\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=qz0Vp0KDug9NSGEH",
-"sort": "2025-10-0835",
-"title": "2025.10.08 [FCイベント] 「保田圭・矢口真里ファンクラブイベント2025～ケメコの部屋×スナック真里さん～」 当日券予約受付のお知らせ"
 }
 ],
 "people": [
