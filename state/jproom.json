@@ -64,14 +64,14 @@
 "start": "2026-12-05",
 "title": "M-line Special 2026 Autumn 〜NOCTURNE FINALE〜"
 },
-"/karin_miyamoto/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/": {
+"/karin_miyamoto/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/": {
 "artists": [
 40
 ],
-"end": "2026-12-01",
-"link": "/karin_miyamoto/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"start": "2026-10-17",
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"end": "2027-02-14",
+"link": "/karin_miyamoto/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/",
+"start": "2027-02-13",
+"title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
 },
 "/kiki_asakura/event/5e21b459e039f9490fe17ec9847863d6eddb35bd8093d2eb4b38aaada179f08f/": {
 "artists": [
@@ -2529,6 +2529,22 @@
 "status": null,
 "title": "ラブライブ！シリーズ『スクールアイドルミュージカル』出演！"
 },
+"h37f4c0a6766fbb4f": {
+"artists": [
+40
+],
+"category": "CONCERT",
+"date": "2027-02-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/",
+"members": [],
+"note": "第一ホテル両国「清澄」（東京）",
+"start": "19:00",
+"status": null,
+"title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
+},
 "h38c2b891124308a8": {
 "artists": [
 40
@@ -3428,6 +3444,22 @@
 "status": null,
 "title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
+"h5429031eb00a1944": {
+"artists": [
+40
+],
+"category": "CONCERT",
+"date": "2027-02-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/",
+"members": [],
+"note": "第一ホテル両国「清澄」（東京）",
+"start": "16:15",
+"status": null,
+"title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
+},
 "h55a606acccf240de": {
 "artists": [
 40
@@ -4103,6 +4135,22 @@
 "start": "13:00",
 "status": null,
 "title": "ラブライブ！シリーズ『スクールアイドルミュージカル』出演！"
+},
+"h67cbae9b44006283": {
+"artists": [
+40
+],
+"category": "CONCERT",
+"date": "2027-02-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/",
+"members": [],
+"note": "第一ホテル両国「清澄」（東京）",
+"start": "14:00",
+"status": null,
+"title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
 },
 "h6922dd5bad7a4872": {
 "artists": [
@@ -7346,6 +7394,22 @@
 "status": null,
 "title": "IBC岩手放送「ミッドナイトシャッフル」"
 },
+"hd1b9493f7ca1a6ae": {
+"artists": [
+40
+],
+"category": "CONCERT",
+"date": "2027-02-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/",
+"members": [],
+"note": "第一ホテル両国「清澄」（東京）",
+"start": "17:00",
+"status": null,
+"title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
+},
 "hd1d7efe3374e29fa": {
 "artists": [
 5,
@@ -8629,7 +8693,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8649,7 +8713,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9730,6 +9794,118 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
+"s2401": {
+"artists": [
+40
+],
+"category": "TICKET",
+"date": "2027-01-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/",
+"members": [],
+"note": "2/13(土)・2/14(日) 第一ホテル両国「清澄」（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」「Parfait Party」"
+},
+"s2408": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "14:50",
+"isFc": false,
+"label": null,
+"link": "https://kbc.co.jp/wish_plus/",
+"members": [],
+"note": "※生出演",
+"start": "13:50",
+"status": null,
+"title": "九州朝日放送「地元応援live Wish＋」"
+},
+"s2409": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "25:59",
+"isFc": false,
+"label": null,
+"link": "https://www.nib.jp/air/",
+"members": [],
+"note": "※コメント",
+"start": "25:29",
+"status": null,
+"title": "長崎国際テレビ「AIR」"
+},
+"s2412": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-03",
+"end": "10:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmsaga.co.jp/",
+"members": [],
+"note": "※コメント",
+"start": "07:30",
+"status": null,
+"title": "FM佐賀「Gat's Morning!」"
+},
+"s2413": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-07",
+"end": "16:00",
+"isFc": false,
+"label": null,
+"link": "https://kbc.co.jp/pao-n/",
+"members": [],
+"note": "※14時台～生出演予定。",
+"start": "13:00",
+"status": null,
+"title": "KBCラジオ「PAO～N」"
+},
+"s2414": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-07",
+"end": "17:00",
+"isFc": false,
+"label": null,
+"link": "https://rkb.jp/radio/waffle/",
+"members": [],
+"note": "※16時頃～生出演予定。\n※RKB毎日放送1階サテライトスタジオにて観覧可能。",
+"start": "13:00",
+"status": null,
+"title": "RKBラジオ「#さえのわっふる」"
+},
+"s2422": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-09",
+"end": "25:00",
+"isFc": false,
+"label": null,
+"link": "https://www.nack5.co.jp/program/shuka_radio/",
+"members": [],
+"note": "※コメント",
+"start": "24:30",
+"status": null,
+"title": "NACK5「斉藤朱夏 しゅかラジ！」"
+},
 "s787": {
 "artists": [
 10
@@ -9891,5 +10067,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612011800-bdqyTmQ7yHqs3F4y"
+"versionDir": "2612021800-583lyLSkYa9A8wVL"
 }
