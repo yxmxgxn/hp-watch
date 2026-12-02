@@ -106,6 +106,19 @@ check("radiko（番組ページ）" in html_now and "r_seasons/777" in html_now 
 check("リンク無し" not in html_now, "いま見られる: TVer のリンクが無い番組は出さない")
 rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
 
+
+# アップフロント: ハロプロ関係の人（名簿）が出る予定だけ
+import selectable as _sel
+_pm = {"1": ("ai_takahashi", "高橋愛", "person"), "2": ("hasegawa_moemi", "長谷川萌美", "person"), "3": ("jyoujyougundan", "上々軍団", "group")}
+_ro = {_sel.compact_name("高橋愛")}
+check(rss.hello_related({"membersSearch": [1]}, _pm, _ro) and rss.hello_related({"artistsSearch": [3], "membersSearch": [2, 1]}, _pm, _ro), "ハロプロ関係: 名簿の人が1人でも出れば、入れる")
+check(not rss.hello_related({"membersSearch": [2]}, _pm, _ro) and not rss.hello_related({"artistsSearch": [3]}, _pm, _ro) and not rss.hello_related({}, _pm, _ro), "ハロプロ関係: 名簿に無い人だけ・誰も付いていない予定は、入れない")
+
+
+# 選んで作る RSS: サイトと種類の並び順（ハロプロ → JPROOM → アップフロント → ハロプロFC → M-line → ハロショ → アメブロ → YouTube。お知らせ → スケジュール）
+_ord = _sel.ordered_sources([{"site": s, "kind": k} for s, k in [("youtube", "video"), ("ameblo", "blog"), ("helloproject", "schedule"), ("up-front-create", "news"), ("helloproject", "news"), ("helloshop", "news"), ("upfc-m-line", "news"), ("upfc-helloproject", "news"), ("jp-r", "news")]])
+check([(s["site"], s["kind"]) for s in _ord] == [("helloproject", "news"), ("helloproject", "schedule"), ("jp-r", "news"), ("up-front-create", "news"), ("upfc-helloproject", "news"), ("upfc-m-line", "news"), ("helloshop", "news"), ("ameblo", "blog"), ("youtube", "video")], "選ぶ画面の並び順")
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")

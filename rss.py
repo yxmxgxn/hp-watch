@@ -732,6 +732,12 @@ def collect_programs(schedules, now):
             PROGRAM_LIST.setdefault(program_key(cat, prog), {"key": program_key(cat, prog), "cat": cat, "name": prog})
 
 
+def hello_related(x, pm, roster):
+    """ハロプロ関係の人（名簿 roster）が出る予定か。出演の人（グループ・メンバー）のうち、1人でも名簿にいれば True。誰も付いていない予定は、False"""
+    ids = list(x.get("artistsSearch") or []) + list(x.get("membersSearch") or [])
+    return any(selectable.compact_name((pm.get(str(i)) or (None, ""))[1]) in roster for i in ids)
+
+
 def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     base = cfg["base"]
     stamp = now.replace(minute=0, second=0)  # 記事の時刻（こちらが見つけた時刻）。分・秒は0にそろえる
@@ -748,6 +754,9 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     news, news_state, news_found = stamp_news([news_item(site, base, x, pm) for x in raw],
                                   os.path.join(state_dir, f"rss_news_{site}.json"), stamp)
 
+    # アップフロントは、ハロプロ以外の人（歌手・俳優など）も所属しているので、今日の予定・いま見られる・聴けるもの は、ハロプロ関係の人（名簿 hp_people.txt）が出る予定だけにする
+    roster = selectable.load_roster(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hp_people.txt")) if site == "upfront" else None
+    view = [x for x in schedules if hello_related(x, pm, roster)] if roster else schedules
     programs = load_programs()
     sources = load_sources()
     state_path = os.path.join(state_dir, f"rss_media_{site}.json")
@@ -764,16 +773,15 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     name = "全体" if cfg["by_group"] else "全員"
     write(os.path.join(out, path), rss_xml(
         f"{cfg['label']} 今日の予定", f"{base} のスケジュールから、その日の予定を毎朝1本にまとめたもの・非公式",
-        base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, schedules, now, rk, ctx, os.path.join(state_dir, f"rss_today_{site}.json")))))
+        base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, view, now, rk, ctx, os.path.join(state_dir, f"rss_today_{site}.json")))))
     feeds.append({"site": site, "kind": "today", "name": name, "url": url})
-    TODAY_PAGES[site] = today_days(site, base, schedules, now, rk, ctx)
-    collect_now(site, schedules, profiles, now, rk, manual, programs)
+    TODAY_PAGES[site] = today_days(site, base, view, now, rk, ctx)
+    collect_now(site, view, profiles, now, rk, manual, programs)
 
     # 選択式フィードの元データ（人・グループは、プロフィールの順。種別: group・unit はグループ、member・solo は人）
     who_info = list(pm.values())
     # アップフロントは、ハロプロ以外の人（歌手・俳優など）も所属しているので、「人」の選択肢は、ハロプロ関係の人の名簿（hp_people.txt）の人に絞る。
     # 記事のデータは絞らない（名簿に無い人の記事も、全部・言葉の検索には出る）
-    roster = selectable.load_roster(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hp_people.txt")) if site == "upfront" else None
     keep = (lambda n: selectable.compact_name(n) in roster) if roster else None
     sources = [
         selectable.make_source(out, site, cfg["label"], "news", "お知らせ", news, who_info,
@@ -1370,6 +1378,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/02", "アップフロントの今日の予定・いま見られる・聴けるものは、ハロプロ関係の人が出る予定だけにしました。選んで作る RSS の、サイトと種類の並びを直しました"),
     ("2026/12/02", "「いま見られる・聴けるもの」を、ハロプロ・JPROOM・アップフロントに分けて、番組名の後ろに出演者を付けました"),
     ("2026/12/02", "「いま見られる・聴けるもの」のページ（/now/）を作りました。TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめています"),
     ("2026/12/01", "番組のリンク（TVer・radiko の番組のページ）を、手で入れられるようにしました"),
