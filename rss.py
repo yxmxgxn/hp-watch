@@ -78,9 +78,10 @@ LIMIT = 50  # 1フィードに出す記事数
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
 SITES = {
-    "hp": {"label": "ハロプロ", "base": "https://helloproject.com", "by_group": True},
-    "jproom": {"label": "JPROOM", "base": "https://www.jp-r.co.jp", "by_group": False},
-    "upfront": {"label": "アップフロント", "base": "https://up-front-create.com", "by_group": False},
+    "hp": {"label": "ハロプロ", "base": "https://helloproject.com", "by_group": True, "official": "ハロー！プロジェクト",
+           "urls": {"news": "https://helloproject.com/news/", "media": "https://helloproject.com/schedule/", "today": "https://helloproject.com/schedule/"}},
+    "jproom": {"label": "JPROOM", "base": "https://www.jp-r.co.jp", "by_group": False, "official": "J.P ROOM", "urls": {"*": "https://www.jp-r.co.jp/"}},
+    "upfront": {"label": "アップフロント", "base": "https://up-front-create.com", "by_group": False, "official": "アップフロントクリエイト", "urls": {"*": "https://up-front-create.com/"}},
 }
 KINDS = {"news": "お知らせ", "media": "MEDIA", "today": "今日の予定"}
 
@@ -784,9 +785,9 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     # 記事のデータは絞らない（名簿に無い人の記事も、全部・言葉の検索には出る）
     keep = (lambda n: selectable.compact_name(n) in roster) if roster else None
     sources = [
-        selectable.make_source(out, site, cfg["label"], "news", "お知らせ", news, who_info,
+        selectable.make_source(out, site, cfg["official"], "news", "お知らせ", news, who_info,
                                [(k, CAT_LABELS[k]) for k in ("NEWS", "EVENT")], who_keep=keep),
-        selectable.make_source(out, site, cfg["label"], "schedule", "スケジュール（新しく載った出演）", media, who_info,
+        selectable.make_source(out, site, cfg["official"], "schedule", "スケジュール（新しく載った出演）", media, who_info,
                                [(k, CAT_LABELS[k]) for k in MEDIA_CATS], who_all=True, who_keep=keep),
     ]
 
@@ -813,6 +814,7 @@ FC_ITEM_RE = re.compile(
 FC_SITES = {
     "fc": {
         "label": "ハロプロFC", "title": "ファンクラブ ニュース", "path": "/helloproject",
+        "official": "Hello! Projectオフィシャルファンクラブ", "url": "https://www.upfc.jp/helloproject/news_list.php",
         "note": "Hello! Project オフィシャルファンクラブのニュース。公式のタブどおりに分けています（ニュースだけは、タブには無い分類です）。",
         "cats": [("news", "ニュース"), ("event", "イベント"), ("concert", "コンサート"), ("goods", "グッズ"), ("stream", "配信"), ("other", "その他")],
         "who": [("morningmusume", "MORNING", "モーニング娘。'26"), ("angerme", "ANGERME", "アンジュルム"),
@@ -823,6 +825,7 @@ FC_SITES = {
     },
     "mline": {
         "label": "M-line club FC", "title": "M-line club ファンクラブ ニュース", "path": "/m-line",
+        "official": "M-line clubオフィシャルファンクラブ", "url": "https://www.upfc.jp/m-line/news_list.php",
         "note": "M-line club オフィシャルファンクラブのニュース。公式のタブどおりに分けています（ニュースだけは、タブには無い分類です）。人ごとに見たいときは「好きな人・グループ・カテゴリだけの RSS」で選べます。",
         "cats": [("news", "ニュース"), ("fcevent", "FCイベント"), ("ticket", "チケット"), ("goods", "グッズ"), ("contents", "コンテンツ"), ("other", "その他")],
         "who": None,
@@ -988,7 +991,7 @@ def build_fc(out, state_dir, feed_base, stamp, site):
     print(f"{site} news: 記事{len(items)} 新規{found}{'（初回）' if state is None else ''}")
     rows = [dict(i, who=i.get("fcgroups") or [], cats=[slug_of[i["cat"]]] if i["cat"] in slug_of else [],
                  general=not i.get("fcgroups")) for i in items]
-    source = selectable.make_source(out, site, cfg["label"], "news", "ニュース", rows,
+    source = selectable.make_source(out, site, cfg["official"], "news", "ファンクラブニュース", rows,
                                     [(slug, name, cfg["who_type"]) for slug, _, name in people], cfg["cats"], who_all=True)
     return feeds, [source]
 
@@ -1111,7 +1114,7 @@ def build_shop(out, state_dir, now):
         print(f"warn: helloshop: {e}（前回の状態で書く）", file=sys.stderr)
         items, new_state, found = state["items"], None, 0
     source = selectable.make_source(
-        out, "helloshop", "ハロショ", "news", "新着情報（タイトルだけ）", items,
+        out, "helloshop", "ハロー！プロジェクト オフィシャルショップ", "news", "新着情報（タイトルだけ）", items,
         [(k, n, "group") for k, n in SHOP_WHO], SHOP_CATS, who_all=True,
         note="ハロショの公式のRSSから溜めた記事の、タイトルだけを返します（本文・画像は返しません）。最初は直近30日分から始まります。")
     if new_state is not None:
@@ -1378,6 +1381,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/02", "トップページと選んで作る RSS の名前を、公式の名前（ハロー！プロジェクト・J.P ROOM・アップフロントクリエイトなど）にしました。トップページには、公式の URL をのせました。選んで作る RSS の、できたURLの確認は、10件にしました"),
     ("2026/12/02", "アップフロントの今日の予定・いま見られる・聴けるものは、ハロプロ関係の人が出る予定だけにしました。選んで作る RSS の、サイトと種類の並びを直しました"),
     ("2026/12/02", "「いま見られる・聴けるもの」を、ハロプロ・JPROOM・アップフロントに分けて、番組名の後ろに出演者を付けました"),
     ("2026/12/02", "「いま見られる・聴けるもの」のページ（/now/）を作りました。TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめています"),
@@ -1794,7 +1798,9 @@ def index_html(feeds, now, sources=()):
             group = [f for f in feeds if f["site"] == site and f["kind"] == kind]
             if not group:
                 continue
-            out.append(f'<details class="sec"><summary>{escape(SITES[site]["label"])} {KINDS[kind]}</summary><p>{escape(KIND_NOTE[kind])}</p><ul>')
+            u = SITES[site]["urls"].get(kind) or SITES[site]["urls"].get("*") or SITES[site]["base"]
+            out.append(f'<details class="sec"><summary>{escape(SITES[site]["official"])} {KINDS[kind]}</summary>'
+                       f'<p>{escape(KIND_NOTE[kind])}（公式: <a href={quoteattr(u)}>{escape(u)}</a>）</p><ul>')
             for f in group:
                 out.append(feed_li(f))
             out.append("</ul></details>")
@@ -1802,7 +1808,8 @@ def index_html(feeds, now, sources=()):
         fc = [f for f in feeds if f["site"] == fsite]
         if not fc:
             continue
-        out.append(f'<details class="sec"><summary>{escape(cfg["title"])}</summary><p>{escape(cfg["note"])}</p>')
+        out.append(f'<details class="sec"><summary>{escape(cfg["official"])} ファンクラブニュース</summary>'
+                   f'<p>{escape(cfg["note"])}（公式: <a href={quoteattr(cfg["url"])}>{escape(cfg["url"])}</a>）</p>')
         for part, label in (("category", "タブ"), ("group", "グループ別")):
             group = [f for f in fc if f.get("part") == part]
             if group:
@@ -1832,10 +1839,10 @@ def index_html(feeds, now, sources=()):
             u = f"https://www.youtube.com/feeds/videos.xml?channel_id={w['channels'][0]}"
             out.append(f'<li><a href={quoteattr(u)}>{escape(w["label"])}</a><code>{escape(u)}</code></li>')
         out.append("</ul></details>")
-    out.append('<details class="sec"><summary>ハロショ（公式のRSSがあります）</summary>'
-               "<p>ハロー！プロジェクト オフィシャルショップは、公式がRSSを出しています（本文・画像つき）。"
+    out.append('<details class="sec"><summary>ハロー！プロジェクト オフィシャルショップ（公式のRSSがあります）</summary>'
+               "<p>ハロー！プロジェクト オフィシャルショップ（<a href=\"https://www.helloshop.info/\">https://www.helloshop.info/</a>）は、公式がRSSを出しています（本文・画像つき）。"
                "タイトルだけにしたいときや、グループ・カテゴリ・人名で絞りたいときは、"
-               '<a href="custom/">選んで作る RSS</a> の「ハロショ」が使えます。</p><ul>'
+               '<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ」が使えます。</p><ul>'
                '<li><a href="https://www.helloshop.info/feed">新着情報（全部）</a><code>https://www.helloshop.info/feed</code></li>'
                '<li><a href="https://www.helloshop.info/category/goods/feed">グッズ情報</a><code>https://www.helloshop.info/category/goods/feed</code></li>'
                '<li><a href="https://www.helloshop.info/category/photo/feed">生写真情報</a><code>https://www.helloshop.info/category/photo/feed</code></li>'

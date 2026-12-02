@@ -119,6 +119,19 @@ check(not rss.hello_related({"membersSearch": [2]}, _pm, _ro) and not rss.hello_
 _ord = _sel.ordered_sources([{"site": s, "kind": k} for s, k in [("youtube", "video"), ("ameblo", "blog"), ("helloproject", "schedule"), ("up-front-create", "news"), ("helloproject", "news"), ("helloshop", "news"), ("upfc-m-line", "news"), ("upfc-helloproject", "news"), ("jp-r", "news")]])
 check([(s["site"], s["kind"]) for s in _ord] == [("helloproject", "news"), ("helloproject", "schedule"), ("jp-r", "news"), ("up-front-create", "news"), ("upfc-helloproject", "news"), ("upfc-m-line", "news"), ("helloshop", "news"), ("ameblo", "blog"), ("youtube", "video")], "選ぶ画面の並び順")
 
+# トップページ・選んで作る RSS: 公式の厳密な名前と、公式の URL
+import selectable as _sel
+_feeds = [{"site": s, "kind": k, "name": "x", "url": f"https://e.example/{s}/{k}.xml"} for s in ("hp", "jproom", "upfront") for k in ("news", "media", "today")]
+_feeds += [{"site": s, "kind": "news", "name": "x", "url": f"https://e.example/{s}.xml", "part": "category"} for s in rss.FC_SITES]
+_idx = rss.index_html(_feeds, _dt.datetime(2026, 12, 2, 12, 0), [])
+for _name in ("ハロー！プロジェクト お知らせ", "ハロー！プロジェクト MEDIA", "J.P ROOM お知らせ", "アップフロントクリエイト お知らせ", "Hello! Projectオフィシャルファンクラブ ファンクラブニュース", "M-line clubオフィシャルファンクラブ ファンクラブニュース", "ハロー！プロジェクト オフィシャルショップ"):
+    check(f"<summary>{_name}" in _idx, f"トップページ: 『{_name}』の見出し")
+for _u in ("https://helloproject.com/news/", "https://helloproject.com/schedule/", "https://www.jp-r.co.jp/", "https://up-front-create.com/", "https://www.upfc.jp/helloproject/news_list.php", "https://www.upfc.jp/m-line/news_list.php", "https://www.helloshop.info/"):
+    check(f'<a href="{_u}">' in _idx, f"トップページ: 公式の URL {_u}")
+check("<summary>ハロプロ お知らせ" not in _idx and "<summary>JPROOM" not in _idx, "トップページ: 略称は使わない")
+check(rss.SITES["hp"]["official"] == "ハロー！プロジェクト" and rss.FC_SITES["mline"]["official"] == "M-line clubオフィシャルファンクラブ", "選んで作る RSS: 厳密な名前")
+check("it.slice(0,10)" in _sel.PAGE and "it.slice(0,5)" not in _sel.PAGE, "選んで作る RSS: できたURLの確認は、10件")
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
