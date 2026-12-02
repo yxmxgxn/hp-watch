@@ -359,6 +359,26 @@
    "found": "2026-12-02",
    "match": "exact",
    "rule": 5
+  },
+  {
+   "guid": "upfront-media-hb8888a1a0a7700ee",
+   "air": "2026-12-02",
+   "until": "2026-12-05",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/eph02se1eo",
+     "ep": {
+      "date": "2026-12-02",
+      "kind": "air",
+      "title": "水曜（1）平成歌姫！飯田保田＆鈴木ママトーク"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
   }
  ]
 }
