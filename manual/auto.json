@@ -281,6 +281,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h441d0753c3d9c1ed",
+   "air": "2026-12-02",
+   "until": "2026-12-05",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcsw6xhnx",
+     "ep": {
+      "date": "2026-12-02",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　準決勝第３試合"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h4cc43a0408970bfc",
    "air": "2026-12-02",
    "until": "2026-12-05",
@@ -401,6 +421,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h3f33eef637fed5c7",
+   "air": "2026-12-03",
+   "until": "2026-12-06",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcsw6xhnx",
+     "ep": {
+      "date": "2026-12-02",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　準決勝第３試合"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-hc6925e6c2cad3753",
    "air": "2026-12-05",
    "until": "2026-12-08",
@@ -472,6 +512,26 @@
       "date": "2026-11-30",
       "kind": "air",
       "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h8fe123fa32d73eed",
+   "air": "2026-12-07",
+   "until": "2026-12-10",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcsw6xhnx",
+     "ep": {
+      "date": "2026-12-02",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　準決勝第３試合"
      }
     }
    ],
