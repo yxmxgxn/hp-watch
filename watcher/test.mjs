@@ -183,7 +183,7 @@ if (dataDir) {
   r = await get("?site=hp&kind=news&who=angerme");
   x = await r.text();
   const hpNews = data("helloproject-news");
-  assert(items(x) > 0 && x.includes("<title>ハロプロ お知らせ ― アンジュルム</title>") && guids(x).every((g) => hpNews.find((i) => i.guid === g).who.includes("angerme")), "who=angerme: アンジュルムの記事だけ・題名に選んだ名前");
+  assert(items(x) > 0 && x.includes("<title>ハロー！プロジェクト お知らせ ― アンジュルム</title>") && guids(x).every((g) => hpNews.find((i) => i.guid === g).who.includes("angerme")), "who=angerme: アンジュルムの記事だけ・題名に選んだ名前");
   r = await get("?site=hp&kind=news&who=angerme,juicejuice&cat=EVENT");
   x = await r.text();
   assert(x.includes("アンジュルム・Juice=Juice（イベント）") && guids(x).every((g) => { const i = hpNews.find((j) => j.guid === g); return i.cats.includes("EVENT") && (i.who.includes("angerme") || i.who.includes("juicejuice")); }), "複数のグループ × カテゴリ: どれか＋両方");
@@ -191,7 +191,7 @@ if (dataDir) {
   assert(r.status === 200 && (await r.text()).includes("譜久村聖"), "JPROOM（個人）");
   const ml = options.find((q) => q.site === "upfc-m-line").who[0];
   r = await get(`?site=mline&kind=news&who=${ml.key}&cat=ticket,goods`);
-  assert(r.status === 200 && (await r.text()).includes(`M-line club FC ニュース ― ${ml.label}（チケット・グッズ）`), "M-line（個人）× カテゴリ");
+  assert(r.status === 200 && (await r.text()).includes(`M-line clubオフィシャルファンクラブ ファンクラブニュース ― ${ml.label}（チケット・グッズ）`), "M-line（個人）× カテゴリ");
   r = await get("?site=fc&kind=news&cat=goods");
   assert(r.status === 200, "ファンクラブのニュース");
   r = await get("?site=hp&kind=schedule&cat=RADIO");
@@ -200,7 +200,7 @@ if (dataDir) {
   // --- A: 全体のものだけ（特定の人・グループに紐づかない）
   r = await get("?site=hp&kind=news&general=1");
   x = await r.text();
-  assert(items(x) > 0 && guids(x).every((g) => hpNews.find((i) => i.guid === g).general) && x.includes("<title>ハロプロ お知らせ ― 全体のもの</title>"), "全体のものだけ（general=1）");
+  assert(items(x) > 0 && guids(x).every((g) => hpNews.find((i) => i.guid === g).general) && x.includes("<title>ハロー！プロジェクト お知らせ ― 全体のもの</title>"), "全体のものだけ（general=1）");
   r = await get("?site=hp&kind=news&general=1&cat=EVENT");
   x = await r.text();
   assert(guids(x).every((g) => { const i = hpNews.find((j) => j.guid === g); return i.general && i.cats.includes("EVENT"); }) && x.includes("全体のもの（イベント）"), "全体のもの × カテゴリ");
@@ -209,7 +209,7 @@ if (dataDir) {
   // 全体のものを除く（general=0）: タグが付いた記事だけ
   r = await get("?site=hp&kind=news&who=angerme&general=0");
   x = await r.text();
-  assert(items(x) > 0 && guids(x).every((g) => { const i = hpNews.find((j) => j.guid === g); return i.who.includes("angerme") && !i.general; }) && x.includes("<title>ハロプロ お知らせ ― アンジュルム 全体のものを除く</title>"), "全体のものを除く（general=0）＋グループ: そのグループだけのタグの記事");
+  assert(items(x) > 0 && guids(x).every((g) => { const i = hpNews.find((j) => j.guid === g); return i.who.includes("angerme") && !i.general; }) && x.includes("<title>ハロー！プロジェクト お知らせ ― アンジュルム 全体のものを除く</title>"), "全体のものを除く（general=0）＋グループ: そのグループだけのタグの記事");
   r = await get("?site=hp&kind=news&who=angerme");
   assert(items(await r.text()) >= items(await (await get("?site=hp&kind=news&who=angerme&general=0")).text()), "除かないときは、全体のものも入る（除いたときより多いか同じ）");
   r = await get("?site=hp&kind=news&general=0");
@@ -224,7 +224,7 @@ if (dataDir) {
   r = await get("?site=hp&kind=news&q=" + encodeURIComponent("ocha norma"));
   x = await r.text();
   assert(items(x) > 0 && guids(x).every((g) => /ocha/.test(norm(hpNews.find((i) => i.guid === g).name)) && /norma/.test(norm(hpNews.find((i) => i.guid === g).name))), "含む言葉: 大文字小文字をそろえ、スペース区切りは全部を含む");
-  assert(x.includes("<title>ハロプロ お知らせ ― 「ocha norma」</title>"), "題名: キーワードだけのときは「全部」を付けない");
+  assert(x.includes("<title>ハロー！プロジェクト お知らせ ― 「ocha norma」</title>"), "題名: キーワードだけのときは「全部」を付けない");
   r = await get("?site=hp&kind=news&x=" + encodeURIComponent("OCHA"));
   x = await r.text();
   assert(items(x) > 0 && guids(x).every((g) => !norm(hpNews.find((i) => i.guid === g).name).includes("ocha")) && x.includes("除く「OCHA」"), "含まない言葉: 含むものを除く");
@@ -241,7 +241,7 @@ if (dataDir) {
   assert(r.status === 400, "言葉が多すぎる（6個）は400");
   r = await get("?site=hp&kind=news&x=" + "あ".repeat(61));
   assert(r.status === 400, "言葉が長すぎる（61文字）は400");
-  assert(await titleOf("?site=hp&kind=news&who=angerme&cat=EVENT&q=" + encodeURIComponent("ツアー") + "&x=" + encodeURIComponent("抽選")) === "ハロプロ お知らせ ― アンジュルム（イベント） 「ツアー」 除く「抽選」", "題名: 全部指定");
+  assert(await titleOf("?site=hp&kind=news&who=angerme&cat=EVENT&q=" + encodeURIComponent("ツアー") + "&x=" + encodeURIComponent("抽選")) === "ハロー！プロジェクト お知らせ ― アンジュルム（イベント） 「ツアー」 除く「抽選」", "題名: 全部指定");
 
   // --- C: ハロショ（公式のRSSから溜めた記事を、タイトルだけで返す）
   r = await get("?site=helloshop&kind=news");

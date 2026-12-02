@@ -78,9 +78,10 @@ LIMIT = 50  # 1フィードに出す記事数
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
 SITES = {
-    "hp": {"label": "ハロプロ", "base": "https://helloproject.com", "by_group": True},
-    "jproom": {"label": "JPROOM", "base": "https://www.jp-r.co.jp", "by_group": False},
-    "upfront": {"label": "アップフロント", "base": "https://up-front-create.com", "by_group": False},
+    "hp": {"label": "ハロプロ", "base": "https://helloproject.com", "by_group": True, "official": "ハロー！プロジェクト",
+           "urls": {"news": "https://helloproject.com/news/", "media": "https://helloproject.com/schedule/", "today": "https://helloproject.com/schedule/"}},
+    "jproom": {"label": "JPROOM", "base": "https://www.jp-r.co.jp", "by_group": False, "official": "J.P ROOM", "urls": {"*": "https://www.jp-r.co.jp/"}},
+    "upfront": {"label": "アップフロント", "base": "https://up-front-create.com", "by_group": False, "official": "アップフロントクリエイト", "urls": {"*": "https://up-front-create.com/"}},
 }
 KINDS = {"news": "お知らせ", "media": "MEDIA", "today": "今日の予定"}
 
@@ -550,6 +551,11 @@ PAGE_BACK = 7      # 今日の予定のページ: 何日前から（フィード
 PAGE_AHEAD = 3     # 今日の予定のページ: 何日先まで
 
 
+def now_page_url(site):
+    """いま見られる・聴けるもの（ハロプロは /now/、ほかは /now/{サイト}/）の URL"""
+    return sitemeta.SITE_URL.rstrip("/") + ("/now/" if site == "hp" else f"/now/{site}/")
+
+
 def today_page_url(site, day=None):
     """今日の予定のページ（ハロプロは /today/、ほかは /today/{サイト}/）の URL。day があれば、その日の位置へ"""
     path = "/today/" if site == "hp" else f"/today/{site}/"
@@ -727,6 +733,12 @@ def collect_programs(schedules, now):
             PROGRAM_LIST.setdefault(program_key(cat, prog), {"key": program_key(cat, prog), "cat": cat, "name": prog})
 
 
+def hello_related(x, pm, roster):
+    """ハロプロ関係の人（名簿 roster）が出る予定か。出演の人（グループ・メンバー）のうち、1人でも名簿にいれば True。誰も付いていない予定は、False"""
+    ids = list(x.get("artistsSearch") or []) + list(x.get("membersSearch") or [])
+    return any(selectable.compact_name((pm.get(str(i)) or (None, ""))[1]) in roster for i in ids)
+
+
 def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     base = cfg["base"]
     stamp = now.replace(minute=0, second=0)  # 記事の時刻（こちらが見つけた時刻）。分・秒は0にそろえる
@@ -743,6 +755,9 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     news, news_state, news_found = stamp_news([news_item(site, base, x, pm) for x in raw],
                                   os.path.join(state_dir, f"rss_news_{site}.json"), stamp)
 
+    # アップフロントは、ハロプロ以外の人（歌手・俳優など）も所属しているので、今日の予定・いま見られる・聴けるもの は、ハロプロ関係の人（名簿 hp_people.txt）が出る予定だけにする
+    roster = selectable.load_roster(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hp_people.txt")) if site == "upfront" else None
+    view = [x for x in schedules if hello_related(x, pm, roster)] if roster else schedules
     programs = load_programs()
     sources = load_sources()
     state_path = os.path.join(state_dir, f"rss_media_{site}.json")
@@ -759,21 +774,20 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     name = "全体" if cfg["by_group"] else "全員"
     write(os.path.join(out, path), rss_xml(
         f"{cfg['label']} 今日の予定", f"{base} のスケジュールから、その日の予定を毎朝1本にまとめたもの・非公式",
-        base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, schedules, now, rk, ctx, os.path.join(state_dir, f"rss_today_{site}.json")))))
+        base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, view, now, rk, ctx, os.path.join(state_dir, f"rss_today_{site}.json")))))
     feeds.append({"site": site, "kind": "today", "name": name, "url": url})
-    TODAY_PAGES[site] = today_days(site, base, schedules, now, rk, ctx)
-    collect_now(site, schedules, profiles, now, rk, manual, programs)
+    TODAY_PAGES[site] = today_days(site, base, view, now, rk, ctx)
+    collect_now(site, view, profiles, now, rk, manual, programs)
 
     # 選択式フィードの元データ（人・グループは、プロフィールの順。種別: group・unit はグループ、member・solo は人）
     who_info = list(pm.values())
     # アップフロントは、ハロプロ以外の人（歌手・俳優など）も所属しているので、「人」の選択肢は、ハロプロ関係の人の名簿（hp_people.txt）の人に絞る。
     # 記事のデータは絞らない（名簿に無い人の記事も、全部・言葉の検索には出る）
-    roster = selectable.load_roster(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hp_people.txt")) if site == "upfront" else None
     keep = (lambda n: selectable.compact_name(n) in roster) if roster else None
     sources = [
-        selectable.make_source(out, site, cfg["label"], "news", "お知らせ", news, who_info,
+        selectable.make_source(out, site, cfg["official"], "news", "お知らせ", news, who_info,
                                [(k, CAT_LABELS[k]) for k in ("NEWS", "EVENT")], who_keep=keep),
-        selectable.make_source(out, site, cfg["label"], "schedule", "スケジュール（新しく載った出演）", media, who_info,
+        selectable.make_source(out, site, cfg["official"], "schedule", "スケジュール（新しく載った出演）", media, who_info,
                                [(k, CAT_LABELS[k]) for k in MEDIA_CATS], who_all=True, who_keep=keep),
     ]
 
@@ -800,6 +814,7 @@ FC_ITEM_RE = re.compile(
 FC_SITES = {
     "fc": {
         "label": "ハロプロFC", "title": "ファンクラブ ニュース", "path": "/helloproject",
+        "official": "Hello! Projectオフィシャルファンクラブ", "url": "https://www.upfc.jp/helloproject/news_list.php",
         "note": "Hello! Project オフィシャルファンクラブのニュース。公式のタブどおりに分けています（ニュースだけは、タブには無い分類です）。",
         "cats": [("news", "ニュース"), ("event", "イベント"), ("concert", "コンサート"), ("goods", "グッズ"), ("stream", "配信"), ("other", "その他")],
         "who": [("morningmusume", "MORNING", "モーニング娘。'26"), ("angerme", "ANGERME", "アンジュルム"),
@@ -810,6 +825,7 @@ FC_SITES = {
     },
     "mline": {
         "label": "M-line club FC", "title": "M-line club ファンクラブ ニュース", "path": "/m-line",
+        "official": "M-line clubオフィシャルファンクラブ", "url": "https://www.upfc.jp/m-line/news_list.php",
         "note": "M-line club オフィシャルファンクラブのニュース。公式のタブどおりに分けています（ニュースだけは、タブには無い分類です）。人ごとに見たいときは「好きな人・グループ・カテゴリだけの RSS」で選べます。",
         "cats": [("news", "ニュース"), ("fcevent", "FCイベント"), ("ticket", "チケット"), ("goods", "グッズ"), ("contents", "コンテンツ"), ("other", "その他")],
         "who": None,
@@ -975,7 +991,7 @@ def build_fc(out, state_dir, feed_base, stamp, site):
     print(f"{site} news: 記事{len(items)} 新規{found}{'（初回）' if state is None else ''}")
     rows = [dict(i, who=i.get("fcgroups") or [], cats=[slug_of[i["cat"]]] if i["cat"] in slug_of else [],
                  general=not i.get("fcgroups")) for i in items]
-    source = selectable.make_source(out, site, cfg["label"], "news", "ニュース", rows,
+    source = selectable.make_source(out, site, cfg["official"], "news", "ファンクラブニュース", rows,
                                     [(slug, name, cfg["who_type"]) for slug, _, name in people], cfg["cats"], who_all=True)
     return feeds, [source]
 
@@ -1098,7 +1114,7 @@ def build_shop(out, state_dir, now):
         print(f"warn: helloshop: {e}（前回の状態で書く）", file=sys.stderr)
         items, new_state, found = state["items"], None, 0
     source = selectable.make_source(
-        out, "helloshop", "ハロショ", "news", "新着情報（タイトルだけ）", items,
+        out, "helloshop", "ハロー！プロジェクト オフィシャルショップ", "news", "新着情報（タイトルだけ）", items,
         [(k, n, "group") for k, n in SHOP_WHO], SHOP_CATS, who_all=True,
         note="ハロショの公式のRSSから溜めた記事の、タイトルだけを返します（本文・画像は返しません）。最初は直近30日分から始まります。")
     if new_state is not None:
@@ -1365,6 +1381,9 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/02", "トップページと選んで作る RSS の名前を、公式の名前（ハロー！プロジェクト・J.P ROOM・アップフロントクリエイトなど）にしました。トップページには、公式の URL をのせました。選んで作る RSS の、できたURLの確認は、10件にしました"),
+    ("2026/12/02", "アップフロントの今日の予定・いま見られる・聴けるものは、ハロプロ関係の人が出る予定だけにしました。選んで作る RSS の、サイトと種類の並びを直しました"),
+    ("2026/12/02", "「いま見られる・聴けるもの」を、ハロプロ・JPROOM・アップフロントに分けて、番組名の後ろに出演者を付けました"),
     ("2026/12/02", "「いま見られる・聴けるもの」のページ（/now/）を作りました。TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめています"),
     ("2026/12/01", "番組のリンク（TVer・radiko の番組のページ）を、手で入れられるようにしました"),
     ("2026/12/01", "TVer は、同じ放送日の回だけ付けるようにしました（近い日の回・先週分・前の回はやめました。遅れて放送する局にも、同じ回を付けます）"),
@@ -1519,7 +1538,7 @@ def collect_now(site, schedules, profiles, now, rk, manual, programs):
         station, prog = split_station(cat, title)
         if not prog:
             continue
-        base = {"key": program_key(cat, prog), "name": prog, "weekly": _is_weekly(x, regulars), "air": d}
+        base = {"site": site, "key": program_key(cat, prog), "name": prog, "weekly": _is_weekly(x, regulars), "air": d, "who": perf_of(x)}
         if cat == "TV":
             e = (manual or {}).get(f"{site}-media-{media_keys(x)[0]}") or {}
             for l in e.get("links") or []:
@@ -1546,6 +1565,9 @@ def collect_now(site, schedules, profiles, now, rk, manual, programs):
 
 NOW_CSS = """
 main.now h1{margin-bottom:6px}
+main.now .tabs{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 16px}
+main.now .tabs a{text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
+main.now .tabs a.on{font-weight:700;border-bottom-color:var(--accent)}
 main.now h2{font-size:1.1rem;margin:22px 0 6px}
 main.now h3{font-size:1rem;margin:14px 0 4px}
 main.now ul{list-style:none;padding:0;margin:4px 0}
@@ -1574,6 +1596,12 @@ NOW_JS = r"""
 """
 
 
+def _with_who(name, who):
+    """番組名（A・B）。「番組」内「コーナー」は、かぎかっこごと出す（今日の予定と同じ）。出演者は、公式のタグどおり"""
+    shown = f"「{name}」" if ("「" in name or "」" in name) else name
+    return f"{shown}（{'・'.join(who)}）" if who else shown
+
+
 def _now_programs_html(groups, programs, kind):
     """groups: [(名前, key, [行のHTML])]。番組ごとに1つの li"""
     out = []
@@ -1582,22 +1610,32 @@ def _now_programs_html(groups, programs, kind):
         links = []
         if kind == "tv" and str(cfg.get("tver") or "").startswith("https://"):
             links.append(("TVer（番組）", cfg["tver"]))
-        shown = f"「{name}」" if ("「" in name or "」" in name) else name   # 「番組」内「コーナー」は、かぎかっこごと出す（今日の予定と同じ）
-        head = f"<b>{escape(shown)}</b>" + "".join(f" <a href={quoteattr(u)}>{escape(n)}</a>" for n, u in links)
+        head = f"<b>{escape(name)}</b>" + "".join(f" <a href={quoteattr(u)}>{escape(n)}</a>" for n, u in links)
         out.append(f'<li class="{"rkprog" if kind == "radio" else "tvprog"}">{head}' + "".join(rows) + "</li>")
     return "<ul>" + "".join(out) + "</ul>" if out else "<p>いまは、ありません。</p>"
 
 
-def now_page(now):
-    """今、見られる（TVer）・聴ける（radiko）ものの一覧（/now/）。テレビ・ラジオ、単発・毎週に分ける。サイトは、まとめる（同じ番組は1つ）。
+def now_page(site, now):
+    """今、見られる（TVer）・聴ける（radiko）ものの一覧（ハロプロは /now/、ほかは /now/{サイト}/）。テレビ・ラジオ、単発・毎週に分ける。サイトごとに作る（サイトをまたいで同じ番組があれば、それぞれに出る）。
+    番組名の後ろに、出演者（公式のタグ）を（A・B）の形で付ける。
     TVer は、自動で入った回ごとのリンクの期限（放送から3日）まで。毎週の番組は、いちばん新しい回だけ（次の回が出たら、置き換わる）。
     radiko は、タイムフリーの期限（放送から1週間）まで。毎週の番組は、局ごとに、いちばん新しい放送だけ。局は、番組ごとに並べる"""
+    label = SITES[site]["label"]
+    tabs = ""
+    for k in SITES:
+        href = now_page_url(k)[len(sitemeta.SITE_URL.rstrip("/")):]
+        tabs += f"<a href={quoteattr(href)}" + (' class="on"' if k == site else "") + f">{escape(SITES[k]['label'])}</a>"
     programs = load_programs()
+    now_tv = [r for r in NOW_TV if r["site"] == site]
+    now_radio = [r for r in NOW_RADIO if r["site"] == site]
     # --- TVer
-    weekly_keys = {r["key"] for r in NOW_TV + NOW_RADIO if r["weekly"]}   # サイトによって単発・毎週の見方が違う番組は、毎週にそろえる
+    weekly_keys = {r["key"] for r in now_tv + now_radio if r["weekly"]}   # 回によって単発・毎週の見方が違う番組は、毎週にそろえる
     tv = {}
-    for r in NOW_TV:
-        tv.setdefault((r["key"] in weekly_keys, r["key"]), {"name": r["name"], "rows": {}})["rows"][r["url"]] = r
+    for r in now_tv:
+        tv.setdefault((r["key"] in weekly_keys, r["key"]), {"name": r["name"], "rows": {}, "who": []})["rows"][r["url"]] = r
+        for w in r.get("who") or []:
+            if w not in tv[(r["key"] in weekly_keys, r["key"])]["who"]:
+                tv[(r["key"] in weekly_keys, r["key"])]["who"].append(w)
     tv_groups = {True: [], False: []}
     for (weekly, key), g in tv.items():
         rows = sorted(g["rows"].values(), key=lambda r: ((r.get("ep") or {}).get("date") or r["air"], r["air"]), reverse=True)
@@ -1609,11 +1647,14 @@ def now_page(now):
             when = f"{md(ep['date'])}放送分" if ep.get("date") else f"{md(r['air'])}放送"
             sub = f"　{escape(ep['title'])}" if ep.get("title") else ""
             lines.append(f'<div class="ep"><a href={quoteattr(r["url"])}>{escape(r["label"])} {escape(when)}</a>{sub}</div>')
-        tv_groups[weekly].append((g["name"], key, lines, rows[0]["air"]))
+        tv_groups[weekly].append((_with_who(g["name"], g["who"]), key, lines, rows[0]["air"]))
     # --- radiko
     rk_ = {}
-    for r in NOW_RADIO:
-        rk_.setdefault((r["key"] in weekly_keys, r["key"]), {"name": r["name"], "occ": {}})["occ"][r["url"]] = r
+    for r in now_radio:
+        rk_.setdefault((r["key"] in weekly_keys, r["key"]), {"name": r["name"], "occ": {}, "who": []})["occ"][r["url"]] = r
+        for w in r.get("who") or []:
+            if w not in rk_[(r["key"] in weekly_keys, r["key"])]["who"]:
+                rk_[(r["key"] in weekly_keys, r["key"])]["who"].append(w)
     rk_groups = {True: [], False: []}
     for (weekly, key), g in rk_.items():
         occ = list(g["occ"].values())
@@ -1631,7 +1672,7 @@ def now_page(now):
             area = f"（無料で聴けるのは{escape(r['area'])}）" if r["area"] else ""
             lines.append(f'<div class="occ"><a href={quoteattr(r["url"])} data-from={quoteattr(r["from"])} data-until={quoteattr(r["until"])}>'
                          f'{escape(r["station"])} {escape(md(r["air"]))} {escape(r["start"])}〜</a>{area}</div>')
-        rk_groups[weekly].append((g["name"], key, lines, occ[0]["air"]))
+        rk_groups[weekly].append((_with_who(g["name"], g["who"]), key, lines, occ[0]["air"]))
     def section(groups, kind):
         parts = []
         for weekly, label in ((False, "単発"), (True, "毎週・毎月")):
@@ -1639,10 +1680,11 @@ def now_page(now):
             parts.append(f"<h3>{label}</h3>" + _now_programs_html([(n, k, rows) for n, k, rows, _ in gs], programs, kind))
         return "".join(parts)
     body = [
-        "<h1>いま見られる・聴けるもの</h1>",
+        f"<h1>いま見られる・聴けるもの（{escape(label)}）</h1>",
         '<p class="mute">放送のあとに、TVer で見られるもの・radiko のタイムフリーで聴けるものを、番組ごとにまとめています。'
-        "毎週の番組は、いちばん新しい回だけです。同じ番組は、サイトをまたいでまとめています。"
-        f'<a href="/today/">今日の予定</a>は、日ごとの予定です（このページの更新: {now:%Y-%m-%d %H:%M} JST）。</p>',
+        "毎週の番組は、いちばん新しい回だけです。番組名の後ろの（　）は、出演者です。"
+        f'<a href={quoteattr(today_page_url(site)[len(sitemeta.SITE_URL.rstrip("/")):])}>今日の予定</a>は、日ごとの予定です（このページの更新: {now:%Y-%m-%d %H:%M} JST）。</p>',
+        f'<nav class="tabs">{tabs}</nav>',
         "<h2>TVer</h2>",
         '<p class="mute">自動で探した、番組名と放送日が合う回です（放送から約3日。TVer での配信期間は、番組によります）。</p>',
         section(tv_groups, "tv"),
@@ -1654,8 +1696,9 @@ def now_page(now):
     return (
         '<!doctype html><html lang="ja"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
-        + sitemeta.head_tags(f"いま見られる・聴けるもの ― {sitemeta.SITE_NAME}",
-                             "放送のあとに、TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめたページ。", "/now/")
+        + sitemeta.head_tags(f"いま見られる・聴けるもの（{label}） ― {sitemeta.SITE_NAME}",
+                             f"{label}の、放送のあとに、TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめたページ。",
+                             "/now/" if site == "hp" else f"/now/{site}/")
         + f"<style>{INDEX_CSS}{NOW_CSS}</style></head>"
         '<body><main class="now">' + "".join(body) + sitemeta.footer_html()
         + f"</main><script>{NOW_JS}</script></body></html>\n"
@@ -1755,7 +1798,9 @@ def index_html(feeds, now, sources=()):
             group = [f for f in feeds if f["site"] == site and f["kind"] == kind]
             if not group:
                 continue
-            out.append(f'<details class="sec"><summary>{escape(SITES[site]["label"])} {KINDS[kind]}</summary><p>{escape(KIND_NOTE[kind])}</p><ul>')
+            u = SITES[site]["urls"].get(kind) or SITES[site]["urls"].get("*") or SITES[site]["base"]
+            out.append(f'<details class="sec"><summary>{escape(SITES[site]["official"])} {KINDS[kind]}</summary>'
+                       f'<p>{escape(KIND_NOTE[kind])}（公式: <a href={quoteattr(u)}>{escape(u)}</a>）</p><ul>')
             for f in group:
                 out.append(feed_li(f))
             out.append("</ul></details>")
@@ -1763,7 +1808,8 @@ def index_html(feeds, now, sources=()):
         fc = [f for f in feeds if f["site"] == fsite]
         if not fc:
             continue
-        out.append(f'<details class="sec"><summary>{escape(cfg["title"])}</summary><p>{escape(cfg["note"])}</p>')
+        out.append(f'<details class="sec"><summary>{escape(cfg["official"])} ファンクラブニュース</summary>'
+                   f'<p>{escape(cfg["note"])}（公式: <a href={quoteattr(cfg["url"])}>{escape(cfg["url"])}</a>）</p>')
         for part, label in (("category", "タブ"), ("group", "グループ別")):
             group = [f for f in fc if f.get("part") == part]
             if group:
@@ -1793,10 +1839,10 @@ def index_html(feeds, now, sources=()):
             u = f"https://www.youtube.com/feeds/videos.xml?channel_id={w['channels'][0]}"
             out.append(f'<li><a href={quoteattr(u)}>{escape(w["label"])}</a><code>{escape(u)}</code></li>')
         out.append("</ul></details>")
-    out.append('<details class="sec"><summary>ハロショ（公式のRSSがあります）</summary>'
-               "<p>ハロー！プロジェクト オフィシャルショップは、公式がRSSを出しています（本文・画像つき）。"
+    out.append('<details class="sec"><summary>ハロー！プロジェクト オフィシャルショップ（公式のRSSがあります）</summary>'
+               "<p>ハロー！プロジェクト オフィシャルショップ（<a href=\"https://www.helloshop.info/\">https://www.helloshop.info/</a>）は、公式がRSSを出しています（本文・画像つき）。"
                "タイトルだけにしたいときや、グループ・カテゴリ・人名で絞りたいときは、"
-               '<a href="custom/">選んで作る RSS</a> の「ハロショ」が使えます。</p><ul>'
+               '<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ」が使えます。</p><ul>'
                '<li><a href="https://www.helloshop.info/feed">新着情報（全部）</a><code>https://www.helloshop.info/feed</code></li>'
                '<li><a href="https://www.helloshop.info/category/goods/feed">グッズ情報</a><code>https://www.helloshop.info/category/goods/feed</code></li>'
                '<li><a href="https://www.helloshop.info/category/photo/feed">生写真情報</a><code>https://www.helloshop.info/category/photo/feed</code></li>'
@@ -1860,7 +1906,9 @@ def main():
     for site in SITES:   # 今日の予定のページ（ハロプロは /today/、ほかは /today/{サイト}/）
         if site in TODAY_PAGES:
             write(os.path.join(args.out, "today/index.html" if site == "hp" else f"today/{site}/index.html"), today_page(site, now))
-    write(os.path.join(args.out, "now/index.html"), now_page(now))
+    for site in SITES:   # いま見られる・聴けるもの（ハロプロは /now/、ほかは /now/{サイト}/）
+        if site in TODAY_PAGES:
+            write(os.path.join(args.out, "now/index.html" if site == "hp" else f"now/{site}/index.html"), now_page(site, now))
     write(os.path.join(args.out, "all.opml"), opml(feeds))
     selectable.write_options(args.out, sources)
     # 番組のリンクを入れる番組の一覧（テレビ・ラジオ）。手で入れるページが読む（今入っている TVer・radiko の番組のページも載せる）

@@ -82,6 +82,7 @@ class NowRk:
 _now = _dt.datetime(2026, 12, 2, 12, 0)
 rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
 nr_new = item("TBSラジオ「毎週ラジオ」", "RADIO", "2026-12-01", "毎週火曜日", "21:00")
+nr_new["tags"] = ["つばきファクトリー：浅倉樹々", "BEYOOOOONDS"]
 nr_old = item("TBSラジオ「毎週ラジオ」", "RADIO", "2026-11-26", "毎週木曜日", "21:00")
 nr_exp = item("TBSラジオ「期限切れ」", "RADIO", "2026-11-20", "", "21:00")
 nr_single = item("TBSラジオ「単発ラジオ」", "RADIO", "2026-11-30", "", "10:00")
@@ -92,7 +93,11 @@ mnl = {guid_tv: {"links": [{"label": "TVer", "url": "https://tver.jp/episodes/ab
 rss.collect_now("hp", [nr_new, nr_old, nr_exp, nr_single, ntv, ntv_none], {}, _now, NowRk(), mnl, {})
 check(len(rss.NOW_TV) == 1 and rss.NOW_TV[0]["url"].endswith("abc"), "いま見られる: TVer は、自動で入った回ごとのリンクがある予定だけ")
 check({r["air"] for r in rss.NOW_RADIO} == {"2026-12-01", "2026-11-26", "2026-11-30"}, "いま見られる: ラジオは、放送から7日以内のタイムフリーだけ（期限切れは入らない）")
-html_now = rss.now_page(_now)
+rss.collect_now("jproom", [nr_single], {}, _now, NowRk(), {}, {})   # ほかのサイトの分は、混ざらない
+html_now = rss.now_page("hp", _now)
+html_jp = rss.now_page("jproom", _now)
+check("毎週ラジオ（つばきファクトリー：浅倉樹々・BEYOOOOONDS）" in html_now, "いま見られる: 番組名の後ろに、出演者（A・B）が付く")
+check(html_now.count("単発ラジオ") == 1 and html_jp.count("単発ラジオ") == 1 and "毎週ラジオ" not in html_jp, "いま見られる: サイトごとに分ける（同じ番組が両方にあれば、それぞれに出る。ほかのサイトの分は混ざらない）")
 check("Hello! Music Lab。" in html_now and "TVer 11/30(月)放送分" in html_now and "回の題名" in html_now, "いま見られる: TVer の回（放送日・題名）が出る")
 weekly_block = html_now.split("毎週ラジオ")[1].split("</li>")[0]
 check(html_now.count("毎週ラジオ") == 1 and "12/1(火)" in weekly_block and "11/26(木)" not in weekly_block, "いま見られる: 毎週のラジオは、局ごとに、いちばん新しい放送だけ")
@@ -100,6 +105,32 @@ check(html_now.count("data-from=") == 4 and "data-until=" in html_now, "いま�
 check("radiko（番組ページ）" in html_now and "r_seasons/777" in html_now and "無料で聴けるのは関東" in html_now, "いま見られる: 番組のページと、無料で聴けるエリアが出る")
 check("リンク無し" not in html_now, "いま見られる: TVer のリンクが無い番組は出さない")
 rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
+
+
+# アップフロント: ハロプロ関係の人（名簿）が出る予定だけ
+import selectable as _sel
+_pm = {"1": ("ai_takahashi", "高橋愛", "person"), "2": ("hasegawa_moemi", "長谷川萌美", "person"), "3": ("jyoujyougundan", "上々軍団", "group")}
+_ro = {_sel.compact_name("高橋愛")}
+check(rss.hello_related({"membersSearch": [1]}, _pm, _ro) and rss.hello_related({"artistsSearch": [3], "membersSearch": [2, 1]}, _pm, _ro), "ハロプロ関係: 名簿の人が1人でも出れば、入れる")
+check(not rss.hello_related({"membersSearch": [2]}, _pm, _ro) and not rss.hello_related({"artistsSearch": [3]}, _pm, _ro) and not rss.hello_related({}, _pm, _ro), "ハロプロ関係: 名簿に無い人だけ・誰も付いていない予定は、入れない")
+
+
+# 選んで作る RSS: サイトと種類の並び順（ハロプロ → JPROOM → アップフロント → ハロプロFC → M-line → ハロショ → アメブロ → YouTube。お知らせ → スケジュール）
+_ord = _sel.ordered_sources([{"site": s, "kind": k} for s, k in [("youtube", "video"), ("ameblo", "blog"), ("helloproject", "schedule"), ("up-front-create", "news"), ("helloproject", "news"), ("helloshop", "news"), ("upfc-m-line", "news"), ("upfc-helloproject", "news"), ("jp-r", "news")]])
+check([(s["site"], s["kind"]) for s in _ord] == [("helloproject", "news"), ("helloproject", "schedule"), ("jp-r", "news"), ("up-front-create", "news"), ("upfc-helloproject", "news"), ("upfc-m-line", "news"), ("helloshop", "news"), ("ameblo", "blog"), ("youtube", "video")], "選ぶ画面の並び順")
+
+# トップページ・選んで作る RSS: 公式の厳密な名前と、公式の URL
+import selectable as _sel
+_feeds = [{"site": s, "kind": k, "name": "x", "url": f"https://e.example/{s}/{k}.xml"} for s in ("hp", "jproom", "upfront") for k in ("news", "media", "today")]
+_feeds += [{"site": s, "kind": "news", "name": "x", "url": f"https://e.example/{s}.xml", "part": "category"} for s in rss.FC_SITES]
+_idx = rss.index_html(_feeds, _dt.datetime(2026, 12, 2, 12, 0), [])
+for _name in ("ハロー！プロジェクト お知らせ", "ハロー！プロジェクト MEDIA", "J.P ROOM お知らせ", "アップフロントクリエイト お知らせ", "Hello! Projectオフィシャルファンクラブ ファンクラブニュース", "M-line clubオフィシャルファンクラブ ファンクラブニュース", "ハロー！プロジェクト オフィシャルショップ"):
+    check(f"<summary>{_name}" in _idx, f"トップページ: 『{_name}』の見出し")
+for _u in ("https://helloproject.com/news/", "https://helloproject.com/schedule/", "https://www.jp-r.co.jp/", "https://up-front-create.com/", "https://www.upfc.jp/helloproject/news_list.php", "https://www.upfc.jp/m-line/news_list.php", "https://www.helloshop.info/"):
+    check(f'<a href="{_u}">' in _idx, f"トップページ: 公式の URL {_u}")
+check("<summary>ハロプロ お知らせ" not in _idx and "<summary>JPROOM" not in _idx, "トップページ: 略称は使わない")
+check(rss.SITES["hp"]["official"] == "ハロー！プロジェクト" and rss.FC_SITES["mline"]["official"] == "M-line clubオフィシャルファンクラブ", "選んで作る RSS: 厳密な名前")
+check("it.slice(0,10)" in _sel.PAGE and "it.slice(0,5)" not in _sel.PAGE, "選んで作る RSS: できたURLの確認は、10件")
 
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")

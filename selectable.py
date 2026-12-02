@@ -140,8 +140,19 @@ def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_in
     return src
 
 
+# 選ぶ画面の、サイトと種類の並び順（サイトの順。同じサイトの中は、お知らせ → スケジュール）
+SOURCE_ORDER = ["helloproject", "jp-r", "up-front-create", "upfc-helloproject", "upfc-m-line", "helloshop", "ameblo", "youtube"]
+
+
+def ordered_sources(sources):
+    def key(s):
+        i = SOURCE_ORDER.index(s["site"]) if s["site"] in SOURCE_ORDER else len(SOURCE_ORDER)
+        return (i, 0 if s["kind"] == "news" else 1)
+    return sorted(sources, key=key)
+
+
 def write_options(out, sources):
-    write(os.path.join(out, "data/options.json"), json.dumps({"sources": list(sources)}, ensure_ascii=False, separators=(",", ":")))
+    write(os.path.join(out, "data/options.json"), json.dumps({"sources": ordered_sources(sources)}, ensure_ascii=False, separators=(",", ":")))
     head = sitemeta.head_tags("ハロプロ 選んで作るRSS ― " + sitemeta.SITE_NAME,
                               "ハロプロの RSS を、人・グループ・カテゴリ・言葉で選んで作るページです（非公式）。", "/custom/")
     head += f"<style>{sitemeta.FOOTER_CSS}</style>"
@@ -162,6 +173,7 @@ fieldset{border:1px solid var(--line);border-radius:8px;margin:16px 0;padding:8p
 legend{font-weight:700;padding:0 6px}
 label{display:inline-flex;align-items:center;gap:6px;margin:2px 14px 2px 0;cursor:pointer}
 .grid{display:flex;flex-wrap:wrap}
+#sources{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}#sources label{margin:2px 0}
 details{margin-top:8px}summary{cursor:pointer;color:var(--mute)}
 .out{background:var(--card);border-radius:8px;padding:12px 14px;margin-top:20px}
 input[type=text]{width:100%;box-sizing:border-box;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,monospace}
@@ -246,7 +258,7 @@ async function preview(u){
     const r=await fetch(u), body=await r.text(); if(my!==seq)return;
     if(!r.ok){$('preview').innerHTML='<li>'+esc(body)+'</li>';return}
     const xml=new DOMParser().parseFromString(body,'application/xml'), it=[...xml.querySelectorAll('item')];
-    $('preview').innerHTML=it.length?it.slice(0,5).map(i=>{const t=esc(i.querySelector('title').textContent),l=(i.querySelector('link')||{}).textContent||'';return '<li>'+(/^https?:/.test(l)?'<a href="'+esc(l)+'" target="_blank" rel="noopener noreferrer">'+t+'</a>':t)+'</li>'}).join(''):'<li>該当する記事がありません</li>';
+    $('preview').innerHTML=it.length?it.slice(0,10).map(i=>{const t=esc(i.querySelector('title').textContent),l=(i.querySelector('link')||{}).textContent||'';return '<li>'+(/^https?:/.test(l)?'<a href="'+esc(l)+'" target="_blank" rel="noopener noreferrer">'+t+'</a>':t)+'</li>'}).join(''):'<li>該当する記事がありません</li>';
   }catch(e){if(my===seq)$('preview').innerHTML='<li>確認できませんでした</li>'}
 }
 $('q').addEventListener('input',update);
