@@ -82,6 +82,7 @@ class NowRk:
 _now = _dt.datetime(2026, 12, 2, 12, 0)
 rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
 nr_new = item("TBSラジオ「毎週ラジオ」", "RADIO", "2026-12-01", "毎週火曜日", "21:00")
+nr_new["tags"] = ["つばきファクトリー：浅倉樹々", "BEYOOOOONDS"]
 nr_old = item("TBSラジオ「毎週ラジオ」", "RADIO", "2026-11-26", "毎週木曜日", "21:00")
 nr_exp = item("TBSラジオ「期限切れ」", "RADIO", "2026-11-20", "", "21:00")
 nr_single = item("TBSラジオ「単発ラジオ」", "RADIO", "2026-11-30", "", "10:00")
@@ -92,7 +93,11 @@ mnl = {guid_tv: {"links": [{"label": "TVer", "url": "https://tver.jp/episodes/ab
 rss.collect_now("hp", [nr_new, nr_old, nr_exp, nr_single, ntv, ntv_none], {}, _now, NowRk(), mnl, {})
 check(len(rss.NOW_TV) == 1 and rss.NOW_TV[0]["url"].endswith("abc"), "いま見られる: TVer は、自動で入った回ごとのリンクがある予定だけ")
 check({r["air"] for r in rss.NOW_RADIO} == {"2026-12-01", "2026-11-26", "2026-11-30"}, "いま見られる: ラジオは、放送から7日以内のタイムフリーだけ（期限切れは入らない）")
-html_now = rss.now_page(_now)
+rss.collect_now("jproom", [nr_single], {}, _now, NowRk(), {}, {})   # ほかのサイトの分は、混ざらない
+html_now = rss.now_page("hp", _now)
+html_jp = rss.now_page("jproom", _now)
+check("毎週ラジオ（つばきファクトリー：浅倉樹々・BEYOOOOONDS）" in html_now, "いま見られる: 番組名の後ろに、出演者（A・B）が付く")
+check(html_now.count("単発ラジオ") == 1 and html_jp.count("単発ラジオ") == 1 and "毎週ラジオ" not in html_jp, "いま見られる: サイトごとに分ける（同じ番組が両方にあれば、それぞれに出る。ほかのサイトの分は混ざらない）")
 check("Hello! Music Lab。" in html_now and "TVer 11/30(月)放送分" in html_now and "回の題名" in html_now, "いま見られる: TVer の回（放送日・題名）が出る")
 weekly_block = html_now.split("毎週ラジオ")[1].split("</li>")[0]
 check(html_now.count("毎週ラジオ") == 1 and "12/1(火)" in weekly_block and "11/26(木)" not in weekly_block, "いま見られる: 毎週のラジオは、局ごとに、いちばん新しい放送だけ")
