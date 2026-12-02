@@ -543,6 +543,9 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
 
 
 TODAY_PAGES = {}   # サイト → 今日の予定のページの、日ごとの中身（build_site が足す）
+NOW_TV = []        # 今、見られる TVer の回（/now/ のページ。build_site が足す）
+NOW_RADIO = []     # 今、聴ける radiko のタイムフリー（同上）
+NOW_DAYS = 7       # radiko のタイムフリーは、放送から1週間
 PAGE_BACK = 7      # 今日の予定のページ: 何日前から（フィードの記事と同じ7日）
 PAGE_AHEAD = 3     # 今日の予定のページ: 何日先まで
 
@@ -759,6 +762,7 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
         base + cfg.get("schedule_path", "/schedule/"), url, newest(today_items(site, base, schedules, now, rk, ctx, os.path.join(state_dir, f"rss_today_{site}.json")))))
     feeds.append({"site": site, "kind": "today", "name": name, "url": url})
     TODAY_PAGES[site] = today_days(site, base, schedules, now, rk, ctx)
+    collect_now(site, schedules, profiles, now, rk, manual, programs)
 
     # 選択式フィードの元データ（人・グループは、プロフィールの順。種別: group・unit はグループ、member・solo は人）
     who_info = list(pm.values())
@@ -1322,6 +1326,7 @@ ABOUT_BODY = (
     "<h3>どういうフィードか</h3><ul>"
     "<li><b>お知らせ</b>: 公式のお知らせが載った日に、1回だけ配ります。グループ別と全体があります。</li>"
     "<li><b>MEDIA（出演）</b>: テレビ・ラジオ・雑誌・WEB に、新しく載った出演の予定です（だいたい1週間前）。毎週・毎月の番組は含めません。ラジオには radiko のリンクが付きます。</li>"
+    "<li><b>いま見られる・聴けるもの</b>: <a href=\"/now/\">/now/</a>。放送のあとに、TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめたページです。毎週の番組は、いちばん新しい回だけです。</li>"
     "<li><b>今日の予定</b>: その日の予定を、毎朝1本にまとめます。毎週の番組も含めて全部です。サイトの<a href=\"/today/\">今日の予定のページ</a>では、7日前から3日後まで、リンクがいつでも最新で見られます（リーダーの記事は、あとから付くリンクが反映されないことがあるので）。</li>"
     "<li><b>ファンクラブ</b>: ニュースを、タブ別（ニュース・イベント・コンサート・グッズなど）とグループ別に配ります。"
     "更新の印が無いので、動かすたびに「すべて」の一覧を見て、新しい記事を足します。グループ別は、そのグループのページの一覧に載っているかで決めます。</li>"
@@ -1360,6 +1365,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/02", "「いま見られる・聴けるもの」のページ（/now/）を作りました。TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめています"),
     ("2026/12/01", "番組のリンク（TVer・radiko の番組のページ）を、手で入れられるようにしました"),
     ("2026/12/01", "TVer は、同じ放送日の回だけ付けるようにしました（近い日の回・先週分・前の回はやめました。遅れて放送する局にも、同じ回を付けます）"),
     ("2026/12/01", "ポッドキャスト・YouTube は、回ごとのリンクをやめて、番組のリンクだけにしました"),
@@ -1494,6 +1500,165 @@ def today_page(site, now):
         + f"<style>{INDEX_CSS}{TODAY_CSS}</style></head>"
         '<body><main class="today">' + "".join(body) + sitemeta.footer_html()
         + f"</main><script>{TODAY_JS}</script></body></html>\n"
+    )
+
+
+def collect_now(site, schedules, profiles, now, rk, manual, programs):
+    """今、見られる・聴けるもの（/now/ のページの元）を、NOW_TV・NOW_RADIO に足す。今日から NOW_DAYS 日前までの、テレビ・ラジオの予定が対象。
+    テレビは、自動で入った TVer の回ごとのリンク（manual）。ラジオは、局ごとのタイムフリー（番組表で確かめたもの）と、番組のページ"""
+    today = now.date()
+    regulars = _regulars(profiles)
+    for x in schedules:
+        cat, d = x.get("category"), x.get("date")
+        if cat not in ("TV", "RADIO") or not d:
+            continue
+        air = dt.date.fromisoformat(d)
+        if not (today - dt.timedelta(days=NOW_DAYS) <= air <= today):
+            continue
+        title = hpwatch.text_of(x.get("title")).strip()
+        station, prog = split_station(cat, title)
+        if not prog:
+            continue
+        base = {"key": program_key(cat, prog), "name": prog, "weekly": _is_weekly(x, regulars), "air": d}
+        if cat == "TV":
+            e = (manual or {}).get(f"{site}-media-{media_keys(x)[0]}") or {}
+            for l in e.get("links") or []:
+                u = str(l.get("url") or "")
+                if u.startswith("https://tver.jp/"):
+                    NOW_TV.append({**base, "url": u, "label": str(l.get("label") or "TVer"), "ep": l.get("ep") or {}})
+            continue
+        start = (x.get("schedule") or {}).get("start") or ""
+        if not start or x.get("status"):
+            continue
+        ft = radiko.ft_of(d, start)
+        override = ((programs or {}).get(base["key"]) or {}).get("radiko") if has_radiko_page("RADIO", prog, programs) else ""
+        for sid in rk.station_ids(title):
+            p = rk.lookup(sid, ft)
+            if not p or p.get("ts_ng"):
+                continue
+            until = dt.datetime.strptime(p["ft"], "%Y%m%d%H%M%S") + dt.timedelta(days=NOW_DAYS)
+            if until < now.replace(tzinfo=None):
+                continue   # タイムフリーの期限が切れた
+            NOW_RADIO.append({**base, "sid": sid, "station": rk.name(sid), "area": rk.free_area(sid), "start": start,
+                              "url": radiko.timefree_url(sid, p["ft"]), "from": radiko.ready_at(p, p["ft"]),
+                              "until": until.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "page": override or rk.season_url(sid, p) or ""})
+
+
+NOW_CSS = """
+main.now h1{margin-bottom:6px}
+main.now h2{font-size:1.1rem;margin:22px 0 6px}
+main.now h3{font-size:1rem;margin:14px 0 4px}
+main.now ul{list-style:none;padding:0;margin:4px 0}
+main.now li{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
+main.now .occ,main.now .ep{margin:2px 0 0 1em;font-size:.95rem}
+main.now [hidden]{display:none!important}
+"""
+
+NOW_JS = r"""
+// radiko のタイムフリーは、聴ける時刻（data-from）になるまで・期限（data-until）を過ぎたら、隠す。聴けるものが無い番組は、番組ごと隠す（JS が無ければ、全部出る）
+(function () {
+  function show() {
+    var now = Date.now();
+    document.querySelectorAll("[data-from]").forEach(function (a) {
+      a.hidden = Date.parse(a.getAttribute("data-from")) > now || Date.parse(a.getAttribute("data-until")) < now;
+    });
+    document.querySelectorAll("li.rkprog").forEach(function (li) {
+      var any = false;
+      li.querySelectorAll("[data-from]").forEach(function (a) { if (!a.hidden) any = true; });
+      li.hidden = !any;
+    });
+  }
+  show();
+  setInterval(show, 300000);
+})();
+"""
+
+
+def _now_programs_html(groups, programs, kind):
+    """groups: [(名前, key, [行のHTML])]。番組ごとに1つの li"""
+    out = []
+    for name, key, rows in groups:
+        cfg = programs.get(key) or {}
+        links = []
+        if kind == "tv" and str(cfg.get("tver") or "").startswith("https://"):
+            links.append(("TVer（番組）", cfg["tver"]))
+        shown = f"「{name}」" if ("「" in name or "」" in name) else name   # 「番組」内「コーナー」は、かぎかっこごと出す（今日の予定と同じ）
+        head = f"<b>{escape(shown)}</b>" + "".join(f" <a href={quoteattr(u)}>{escape(n)}</a>" for n, u in links)
+        out.append(f'<li class="{"rkprog" if kind == "radio" else "tvprog"}">{head}' + "".join(rows) + "</li>")
+    return "<ul>" + "".join(out) + "</ul>" if out else "<p>いまは、ありません。</p>"
+
+
+def now_page(now):
+    """今、見られる（TVer）・聴ける（radiko）ものの一覧（/now/）。テレビ・ラジオ、単発・毎週に分ける。サイトは、まとめる（同じ番組は1つ）。
+    TVer は、自動で入った回ごとのリンクの期限（放送から3日）まで。毎週の番組は、いちばん新しい回だけ（次の回が出たら、置き換わる）。
+    radiko は、タイムフリーの期限（放送から1週間）まで。毎週の番組は、局ごとに、いちばん新しい放送だけ。局は、番組ごとに並べる"""
+    programs = load_programs()
+    # --- TVer
+    weekly_keys = {r["key"] for r in NOW_TV + NOW_RADIO if r["weekly"]}   # サイトによって単発・毎週の見方が違う番組は、毎週にそろえる
+    tv = {}
+    for r in NOW_TV:
+        tv.setdefault((r["key"] in weekly_keys, r["key"]), {"name": r["name"], "rows": {}})["rows"][r["url"]] = r
+    tv_groups = {True: [], False: []}
+    for (weekly, key), g in tv.items():
+        rows = sorted(g["rows"].values(), key=lambda r: ((r.get("ep") or {}).get("date") or r["air"], r["air"]), reverse=True)
+        if weekly:
+            rows = rows[:1]
+        lines = []
+        for r in rows:
+            ep = r.get("ep") or {}
+            when = f"{md(ep['date'])}放送分" if ep.get("date") else f"{md(r['air'])}放送"
+            sub = f"　{escape(ep['title'])}" if ep.get("title") else ""
+            lines.append(f'<div class="ep"><a href={quoteattr(r["url"])}>{escape(r["label"])} {escape(when)}</a>{sub}</div>')
+        tv_groups[weekly].append((g["name"], key, lines, rows[0]["air"]))
+    # --- radiko
+    rk_ = {}
+    for r in NOW_RADIO:
+        rk_.setdefault((r["key"] in weekly_keys, r["key"]), {"name": r["name"], "occ": {}})["occ"][r["url"]] = r
+    rk_groups = {True: [], False: []}
+    for (weekly, key), g in rk_.items():
+        occ = list(g["occ"].values())
+        if weekly:   # 局ごとに、いちばん新しい放送だけ
+            best = {}
+            for r in occ:
+                if r["sid"] not in best or (r["air"], r["start"]) > (best[r["sid"]]["air"], best[r["sid"]]["start"]):
+                    best[r["sid"]] = r
+            occ = list(best.values())
+        occ.sort(key=lambda r: (r["air"], r["start"], r["station"]), reverse=True)
+        lines = []
+        for page in dict.fromkeys(r["page"] for r in occ if r["page"]):   # 番組のページ（ふつうは1つ。局が違っても、同じ番組は同じページ）
+            lines.append(f'<div class="occ"><a href={quoteattr(page)}>radiko（番組ページ）</a></div>')
+        for r in occ:
+            area = f"（無料で聴けるのは{escape(r['area'])}）" if r["area"] else ""
+            lines.append(f'<div class="occ"><a href={quoteattr(r["url"])} data-from={quoteattr(r["from"])} data-until={quoteattr(r["until"])}>'
+                         f'{escape(r["station"])} {escape(md(r["air"]))} {escape(r["start"])}〜</a>{area}</div>')
+        rk_groups[weekly].append((g["name"], key, lines, occ[0]["air"]))
+    def section(groups, kind):
+        parts = []
+        for weekly, label in ((False, "単発"), (True, "毎週・毎月")):
+            gs = sorted(groups[weekly], key=lambda g: (g[3], g[0]), reverse=True)
+            parts.append(f"<h3>{label}</h3>" + _now_programs_html([(n, k, rows) for n, k, rows, _ in gs], programs, kind))
+        return "".join(parts)
+    body = [
+        "<h1>いま見られる・聴けるもの</h1>",
+        '<p class="mute">放送のあとに、TVer で見られるもの・radiko のタイムフリーで聴けるものを、番組ごとにまとめています。'
+        "毎週の番組は、いちばん新しい回だけです。同じ番組は、サイトをまたいでまとめています。"
+        f'<a href="/today/">今日の予定</a>は、日ごとの予定です（このページの更新: {now:%Y-%m-%d %H:%M} JST）。</p>',
+        "<h2>TVer</h2>",
+        '<p class="mute">自動で探した、番組名と放送日が合う回です（放送から約3日。TVer での配信期間は、番組によります）。</p>',
+        section(tv_groups, "tv"),
+        "<h2>radiko（タイムフリー）</h2>",
+        f'<p class="mute">放送から{NOW_DAYS}日以内。局ごとに、その局の放送です。無料で聴けるのは、自分の地域の局だけです（ほかの地域は、エリアフリー〔有料〕が必要）。'
+        "番組が終わって30分たつまでは、リンクを出しません。</p>",
+        section(rk_groups, "radio"),
+    ]
+    return (
+        '<!doctype html><html lang="ja"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+        + sitemeta.head_tags(f"いま見られる・聴けるもの ― {sitemeta.SITE_NAME}",
+                             "放送のあとに、TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめたページ。", "/now/")
+        + f"<style>{INDEX_CSS}{NOW_CSS}</style></head>"
+        '<body><main class="now">' + "".join(body) + sitemeta.footer_html()
+        + f"</main><script>{NOW_JS}</script></body></html>\n"
     )
 
 
@@ -1695,6 +1860,7 @@ def main():
     for site in SITES:   # 今日の予定のページ（ハロプロは /today/、ほかは /today/{サイト}/）
         if site in TODAY_PAGES:
             write(os.path.join(args.out, "today/index.html" if site == "hp" else f"today/{site}/index.html"), today_page(site, now))
+    write(os.path.join(args.out, "now/index.html"), now_page(now))
     write(os.path.join(args.out, "all.opml"), opml(feeds))
     selectable.write_options(args.out, sources)
     # 番組のリンクを入れる番組の一覧（テレビ・ラジオ）。手で入れるページが読む（今入っている TVer・radiko の番組のページも載せる）

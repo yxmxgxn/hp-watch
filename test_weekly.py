@@ -66,6 +66,41 @@ rss.collect_programs([tv_weekly, tv_single, radio, mag_monthly, other, item("TBS
 check(sorted(p["name"] for p in rss.PROGRAM_LIST.values()) == ["Hello! Music Lab。", "Music Palette♪", "ベストアーティスト2026"], "番組の一覧: テレビ・ラジオの、今日の前後の番組（雑誌・イベント・遠い日付は入らない）")
 check(rss.program_key("TV", "Hello! Music Lab。") in rss.PROGRAM_LIST and rss.PROGRAM_LIST[rss.program_key("TV", "Hello! Music Lab。")]["cat"] == "TV", "番組の一覧: キーは、programs.json と同じ")
 
+
+# いま見られる・聴けるもの（/now/）
+class NowRk:
+    def station_ids(self, title):
+        return ["TBS", "IBC"] if "ラジオ" in title else []
+    def name(self, sid):
+        return {"TBS": "TBSラジオ", "IBC": "IBCラジオ"}[sid]
+    def free_area(self, sid):
+        return {"TBS": "関東", "IBC": "岩手"}[sid]
+    def lookup(self, sid, ft):
+        return {"ft": ft, "to": ft, "title": "t", "id": "1", "ts_ng": False, "corner": False}
+    def season_url(self, sid, p):
+        return "https://radiko.jp/r_seasons/777"
+_now = _dt.datetime(2026, 12, 2, 12, 0)
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
+nr_new = item("TBSラジオ「毎週ラジオ」", "RADIO", "2026-12-01", "毎週火曜日", "21:00")
+nr_old = item("TBSラジオ「毎週ラジオ」", "RADIO", "2026-11-26", "毎週木曜日", "21:00")
+nr_exp = item("TBSラジオ「期限切れ」", "RADIO", "2026-11-20", "", "21:00")
+nr_single = item("TBSラジオ「単発ラジオ」", "RADIO", "2026-11-30", "", "10:00")
+ntv = item("テレビ東京系「Hello! Music Lab。」", "TV", "2026-12-01", "毎週月曜日", "25:00")
+ntv_none = item("日本テレビ「リンク無し」", "TV", "2026-12-01", "", "16:00")
+guid_tv = f"hp-media-{rss.media_keys(ntv)[0]}"
+mnl = {guid_tv: {"links": [{"label": "TVer", "url": "https://tver.jp/episodes/abc", "ep": {"date": "2026-11-30", "title": "回の題名"}}]}}
+rss.collect_now("hp", [nr_new, nr_old, nr_exp, nr_single, ntv, ntv_none], {}, _now, NowRk(), mnl, {})
+check(len(rss.NOW_TV) == 1 and rss.NOW_TV[0]["url"].endswith("abc"), "いま見られる: TVer は、自動で入った回ごとのリンクがある予定だけ")
+check({r["air"] for r in rss.NOW_RADIO} == {"2026-12-01", "2026-11-26", "2026-11-30"}, "いま見られる: ラジオは、放送から7日以内のタイムフリーだけ（期限切れは入らない）")
+html_now = rss.now_page(_now)
+check("Hello! Music Lab。" in html_now and "TVer 11/30(月)放送分" in html_now and "回の題名" in html_now, "いま見られる: TVer の回（放送日・題名）が出る")
+weekly_block = html_now.split("毎週ラジオ")[1].split("</li>")[0]
+check(html_now.count("毎週ラジオ") == 1 and "12/1(火)" in weekly_block and "11/26(木)" not in weekly_block, "いま見られる: 毎週のラジオは、局ごとに、いちばん新しい放送だけ")
+check(html_now.count("data-from=") == 4 and "data-until=" in html_now, "いま見られる: タイムフリーに、聴ける時刻・期限をつける（ブラウザが隠す）")
+check("radiko（番組ページ）" in html_now and "r_seasons/777" in html_now and "無料で聴けるのは関東" in html_now, "いま見られる: 番組のページと、無料で聴けるエリアが出る")
+check("リンク無し" not in html_now, "いま見られる: TVer のリンクが無い番組は出さない")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
