@@ -116,7 +116,10 @@ def ft_of(date, start):
 
 
 class Radiko:
-    def __init__(self, season_cache=None):
+    def __init__(self, season_cache=None, fixes=None):
+        self.official = {}                  # 公式の番組名 → その番組を放送するとされている局（lookup で確かめた局）。通知の候補から、除く
+        self.mismatches = {}                # 番組表と合わなかった（公式の番組, 局）→ {"official": 公式の時刻, "radiko": 番組表の番組名}。通知に使う
+        self._fixes = list(fixes or [])    # 公式の読み替え（manual/radio_fixes.json）。公式の局が間違っているとき、正しい局に読み替える
         self._season_path = season_cache   # 番組のページの記憶（state/radiko_seasons.json）。無ければ、記憶しない
         self._seasons = {}                 # 「局|番組名」→ {"id": 番組のページの番号（無ければ ""）, "at": 調べた日}
         self._seasons_dirty = False
@@ -165,6 +168,33 @@ class Radiko:
             if sid:
                 ids.append(sid)
         return ids
+
+    def fixed(self, sid, prog):
+        """公式の読み替え。公式が、この番組をこの局（sid）の放送としているが、間違っているとき、正しい局のリスト（[to, ...]）。読み替えが無ければ None。
+        公式の局の放送には、リンクを付けない。正しい局の放送は、その局の番組表から探す（airings）"""
+        for f in self._fixes:
+            if f.get("from") == sid and title_match(f.get("program"), prog) is True:
+                return list(f.get("to") or [])
+        return None
+
+    def airings(self, sid, prog, lo_ft, hi_ft):
+        """その局の番組表で、番組名が合う放送（開始が lo_ft 以上 hi_ft 以下。タイムフリー可のもの）。公式の読み替えで、正しい局の放送を探すのに使う"""
+        return [p for p in self._progs(sid)
+                if lo_ft <= p["ft"] <= hi_ft and not p["ts_ng"] and title_match(prog, p["title"]) is True]
+
+    def candidates(self, prog, exclude=()):
+        """公式の局では合わなかった番組を、ほかの全局の番組表から探す（通知に出す候補。自動では使わない）。
+        戻り値: [(局ID, 曜日（月〜日）, 開始 HH:MM, 件数, 番組表の番組名)]"""
+        self._load_stations()
+        out = []
+        for sid in sorted(self._stations or {}):
+            if sid in exclude or sid in self.official.get(prog, ()):   # 公式が、すでにその番組の局としているところは、出さない
+                continue
+            hits = [q for q in self._progs(sid) if not q["ts_ng"] and title_match(prog, q["title"], strict=True) is True]
+            if hits:
+                t = dt.datetime.strptime(hits[0]["ft"], "%Y%m%d%H%M%S")
+                out.append((sid, "月火水木金土日"[t.weekday()], t.strftime("%H:%M"), len(hits), hits[0]["title"]))
+        return out
 
     def free_area(self, sid):
         """無料で聴ける範囲。radiko の都道府県ごとの局一覧（47本）から作る。取れなければ空"""
@@ -258,6 +288,8 @@ class Radiko:
                None（番組表の範囲内なのに番組が無い・番組名が合わない＝リンクを付けない）
                {"ft": ft, "unchecked": True}（番組表の範囲外・取れない＝公式の時刻のまま）"""
         p = self._lookup(sid, ft)
+        if prog:
+            self.official.setdefault(prog, set()).add(sid)
         if not prog or not p or p.get("unchecked"):
             return p
         m = title_match(prog, p["title"])
@@ -274,6 +306,7 @@ class Radiko:
             return {"ft": q["ft"], "to": q["to"], "title": q["title"], "id": q["id"], "ts_ng": q["ts_ng"], "corner": False}
         if m is None:
             return p   # 書き方が違うだけかもしれない（片方が英字だけ）。近くに合う番組も無いので、そのまま使う
+        self.mismatches.setdefault((prog, sid), {"official": ft, "radiko": p["title"]})
         print(f"warn: radiko の番組表と合わない: {sid} {ft[4:8]} {ft[8:12]} 公式「{prog}」／radiko「{p['title']}」（リンクなし）", file=sys.stderr)
         return None
 
@@ -301,7 +334,7 @@ def _fold(s):
     return re.sub(r"[^0-9a-zァ-ヺー一-龥]", "", s)
 
 
-def title_match(official, radiko_title):
+def title_match(official, radiko_title, strict=False):
     """公式の番組名と、radiko の番組名が、同じ番組か。True（合う）／False（違う番組）／None（確かめられない。片方が英字だけで、書き方が違うだけかもしれない）。
     合う: 片方がもう片方を含む・共通の部分が4文字以上かつ短いほうの半分以上（短い名前は、6割以上）"""
     a, b = _fold(PART.sub("", radiko_title or "")), _fold(official)
@@ -312,7 +345,7 @@ def title_match(official, radiko_title):
     from difflib import SequenceMatcher
     n = SequenceMatcher(None, a, b).find_longest_match(0, len(a), 0, len(b)).size
     m = min(len(a), len(b))
-    if n >= max(4, m * 0.5) or (m <= 5 and n >= m * 0.6):
+    if n >= max(4, m * (0.8 if strict else 0.5)) or (m <= 5 and n >= m * 0.6):   # strict: 他の局を探す候補用（短い共通部分だけの、違う番組を出さない）
         return True
     ascii_ = lambda x: re.fullmatch(r"[0-9a-z]*", x) is not None
     return None if ascii_(a) != ascii_(b) else False

@@ -184,6 +184,49 @@ rss.collect_now("hp", [item("TBSラジオ「ずれたラジオ」", "RADIO", "20
 check(rss.NOW_RADIO and all(r["start"] == "20:00" and r["url"].endswith("t=20261201200000") for r in rss.NOW_RADIO), "いま見られる: 公式の時刻が番組表とずれていたら、番組表の開始の時刻（リンクも、その時刻）")
 rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
 
+
+# 公式の読み替え（公式の局が間違っている番組）
+class FixRk(NowRk):
+    def station_ids(self, title):
+        return ["RKK"] if "ステーション" in title else ["TBS"]
+    def name(self, sid):
+        return {"RKK": "RKKラジオ", "KRY": "KRY山口放送", "TBS": "TBSラジオ"}[sid]
+    def free_area(self, sid):
+        return {"RKK": "熊本", "KRY": "山口", "TBS": "関東"}[sid]
+    def lookup(self, sid, ft, prog=None):
+        return None if sid == "RKK" else super().lookup(sid, ft, prog)   # 公式の局（RKK）の番組表には、無い
+    def fixed(self, sid, prog):
+        return ["KRY"] if sid == "RKK" and "ステーション" in prog else None
+    def airings(self, sid, prog, lo, hi):
+        return [{"ft": "20261127210000", "to": "20261127213000", "title": "ステーション", "id": "9", "ts_ng": False},
+                {"ft": "20261204210000", "to": "20261204213000", "title": "ステーション", "id": "10", "ts_ng": False}]
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+_fx = item("RKKラジオ「ステーション」", "RADIO", "2026-11-30", "毎週月曜日", "23:30")
+rss.collect_now("hp", [_fx], {}, _now, FixRk(), {}, {})
+check({(r["station"], r["start"]) for r in rss.NOW_RADIO} == {("KRY山口放送", "21:00")} and {r["air"] for r in rss.NOW_RADIO} == {"2026-11-27", "2026-12-04"}, "公式の読み替え: 公式の局（RKK）の放送は出さず、正しい局（KRY）の放送を、その局の番組表から出す（今日までの分）")
+check(rss.radiko_link_list([_fx], FixRk()) == [] and rss.radiko_links(_fx, "RKKラジオ「ステーション」", "23:30", FixRk())[0] == [], "公式の読み替え: 公式の局の放送には、リンクを付けない（違う番組に結ばない）")
+_rkf = _rk.Radiko(None, [{"program": "アンジュルムステーション1422", "from": "RKK", "to": ["KRY"]}])
+check(_rkf.fixed("RKK", "アンジュルムステーション1422") == ["KRY"] and _rkf.fixed("KRY", "アンジュルムステーション1422") is None and _rkf.fixed("RKK", "別の番組") is None, "公式の読み替え: 番組名と公式の局が合うときだけ")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+
+
+# 番組表と合わない番組の通知（自動では使わず、手で読み替え表に足す）
+import io, contextlib
+class MmRk:
+    mismatches = {("アンジュルムステーション1422", "RKK"): {"official": "20261130233000", "radiko": "FRUITS ZIPPER"}}
+    def name(self, sid): return {"RKK": "RKKラジオ", "KRY": "KRY山口放送"}[sid]
+    def candidates(self, prog, exclude=()): return [("KRY", "金", "21:00", 2, "アンジュルムステーション１４２２")]
+with tempfile.TemporaryDirectory() as _d:
+    _buf = io.StringIO()
+    with contextlib.redirect_stdout(_buf):
+        _n1 = rss.radio_mismatch_notice(MmRk(), _d, _dt.date(2026, 12, 2))
+        _n2 = rss.radio_mismatch_notice(MmRk(), _d, _dt.date(2026, 12, 3))
+        _n3 = rss.radio_mismatch_notice(MmRk(), _d, _dt.date(2026, 12, 10))
+    _out = _buf.getvalue()
+    check(_n1 == 1 and _n2 == 0 and _n3 == 1, "番組表と合わない番組の通知: 新しいものだけ。同じ番組は、7日あとに、もう一度")
+    check("KRY山口放送（KRY） 毎週金曜 21:00〜" in _out and '"from": "RKK", "to": ["KRY"]' in _out and "RKKラジオ 11/30 23:30" in _out, "番組表と合わない番組の通知: 公式の局・時刻・ほかの局の候補・読み替え表に足す1行")
+check(_rk.title_match("アンジュルムステーション1422", "ステーションらんでぶ～", strict=True) is False and _rk.title_match("アンジュルムステーション1422", "アンジュルムステーション１４２２", strict=True) is True, "ほかの局の候補: 短い共通部分だけの、違う番組は出さない")
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
