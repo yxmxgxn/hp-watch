@@ -75,7 +75,7 @@ class NowRk:
         return {"TBS": "TBSラジオ", "IBC": "IBCラジオ"}[sid]
     def free_area(self, sid):
         return {"TBS": "関東", "IBC": "岩手"}[sid]
-    def lookup(self, sid, ft):
+    def lookup(self, sid, ft, prog=None):
         return {"ft": ft, "to": ft, "title": "t", "id": "1", "ts_ng": False, "corner": False}
     def season_url(self, sid, p):
         return "https://radiko.jp/r_seasons/777"
@@ -139,6 +139,50 @@ for _s in ("hp", "jproom"):
 check('href="/now/jproom/"' in rss.today_page("jproom", _now) and 'href="/now/"' in rss.today_page("hp", _now), "今日の予定: 同じサイトの『いま見られる・聴けるもの』へのリンク")
 check('href="/today/jproom/"' in rss.now_page("jproom", _now) and 'href="/today/"' in rss.now_page("hp", _now), "いま見られる・聴けるもの: 同じサイトの『今日の予定』へのリンク")
 check('href="today/"' in _idx and 'href="now/"' in _idx, "トップページ: 今日の予定と、いま見られる・聴けるものへのリンク")
+
+
+# radiko の番組名の確認（公式の時刻が1時間ずれていて、違う番組に結ばれるのを防ぐ）
+import radiko as _rk
+_tm = _rk.title_match
+check(_tm("PASSAGE", "Happy Our Party!") is False and _tm("アンジュルムステーション1422", "ＦＲＵＩＴＳ　ＺＩＰＰＥＲ　月足天音  「あまねきのねえ、聞いて？」（仮）") is False, "radiko の番組名: 違う番組は、違うと分かる")
+check(_tm("杉作J太郎のファニーナイト」内「ハロー！プロジェクト つばきファクトリーの『Our Days for You』", "杉作Ｊ太郎のファニーナイト①") is True and _tm("推しマシ", "チュウモリ『推シマシ』") is True and _tm("あさcafé", "あさCafe") is True, "radiko の番組名: 全角半角・ひらがな／カタカナ・番号・飾りの違いは、同じ番組")
+check(_tm("モーニング娘。'26のモーニング女学院～放課後ミーティング～", "モーニング娘。’26のモーニング女学院～放課後ミーティング～ 小田さくら 卒業スペシャル") is True and _tm("ボンソワ モンシュエル〜山﨑愛生のメイボンソワ〜", "モーニング娘。’２６　山崎愛生のメイボンソワ") is True, "radiko の番組名: 副題・異体字の違いは、同じ番組")
+check(_tm("MUSIC GARDEN", "オールナイトニッポン MUSIC 10") is not True and _tm("アーティストフラッシュ", "ARTIST FLASH") is None and _tm("HELLO FIVE BOX", "ハローファイブBOX") is None, "radiko の番組名: 英字だけ・書き方が違うだけのものは、確かめられない（None）。MUSIC だけが同じでは、同じ番組にしない")
+class _P:
+    def __init__(s, rows): s.rows = rows
+class _Rk(_rk.Radiko):
+    def __init__(self, rows): super().__init__(None); self._weekly = {"X": rows}
+_rows = [{"ft": "20261126150000", "to": "20261126160000", "title": "PASSAGE", "id": "1", "ts_ng": False},
+         {"ft": "20261126160000", "to": "20261126170000", "title": "Happy Our Party!", "id": "2", "ts_ng": False},
+         {"ft": "20261126170000", "to": "20261126180000", "title": "ニュース", "id": "3", "ts_ng": False}]
+_r = _Rk(_rows)
+_got = _r.lookup("X", "20261126160000", "PASSAGE")
+check(_got and _got["title"] == "PASSAGE" and _got["ft"] == "20261126150000", "radiko の番組表: 公式の時刻が1時間ずれていたら、番組名が合う番組（15:00）を使う")
+check(_r.lookup("X", "20261126170000", "アンジュルムステーション1422") is None, "radiko の番組表: 近くに合う番組が無く、違う番組だと分かれば、リンクなし")
+check(_r.lookup("X", "20261126160000")["title"] == "Happy Our Party!", "radiko の番組表: 番組名を渡さなければ、これまでどおり（その時刻の番組）")
+
+
+# いま見られる・聴けるもの: グループごとの静的なページ（ハロプロだけ）
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+_profs = {"1": {"nameJa": "アンジュルム", "slug": "angerme", "type": "group"}, "2": {"nameJa": "つばきファクトリー", "slug": "tsubaki", "type": "group"}, "3": {"nameJa": "伊勢鈴蘭", "slug": "ise", "type": "member"}}
+_ga = item("TBSラジオ「アンジュルムのラジオ」", "RADIO", "2026-12-01", "毎週火曜日", "21:00"); _ga["artistsSearch"] = [1]; _ga["membersSearch"] = [3]
+_gb = item("TBSラジオ「つばきのラジオ」", "RADIO", "2026-12-01", "毎週火曜日", "22:00"); _gb["artistsSearch"] = [2]
+rss.collect_now("hp", [_ga, _gb], _profs, _now, NowRk(), {}, {})
+_all, _ang = rss.now_page("hp", _now), rss.now_page("hp", _now, "angerme")
+check("アンジュルムのラジオ" in _all and "つばきのラジオ" in _all and 'href="/now/group/angerme/"' in _all and 'href="/now/group/tsubaki/"' in _all, "いま見られる: ハロプロは、グループごとのページへのリンクが付く（出演のあるグループだけ）")
+check("アンジュルムのラジオ" in _ang and "つばきのラジオ" not in _ang and "いま見られる・聴けるもの（ハロプロ・アンジュルム）" in _ang, "いま見られる: グループのページは、そのグループの番組だけ")
+check('href="/now/group/' not in rss.now_page("jproom", _now), "いま見られる: ハロプロ以外は、グループごとには分けない")
+check("伊勢鈴蘭" not in rss.NOW_GROUPS["hp"].values() and set(rss.NOW_GROUPS["hp"]) == {"angerme", "tsubaki"}, "いま見られる: グループだけ（メンバーは入れない）")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+
+
+class ShiftRk(NowRk):
+    def lookup(self, sid, ft, prog=None):
+        return {"ft": "20261201200000", "to": "20261201210000", "title": "x", "id": "1", "ts_ng": False, "corner": False}   # 公式は21:00、番組表は20:00
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+rss.collect_now("hp", [item("TBSラジオ「ずれたラジオ」", "RADIO", "2026-12-01", "毎週火曜日", "21:00")], {}, _now, ShiftRk(), {}, {})
+check(rss.NOW_RADIO and all(r["start"] == "20:00" and r["url"].endswith("t=20261201200000") for r in rss.NOW_RADIO), "いま見られる: 公式の時刻が番組表とずれていたら、番組表の開始の時刻（リンクも、その時刻）")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
 
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
@@ -220,7 +264,7 @@ radiko._get, radiko.time.sleep = _orig_get, _orig_sleep
 
 # ラジオの行・記事のリンク: 番組のページ。引けない番組は、その回のタイムフリー
 class SeasonRk(FakeRk):
-    def lookup(self, sid, ft):
+    def lookup(self, sid, ft, prog=None):
         return {"ft": ft, "title": "番組", "id": "1", "ts_ng": False, "corner": False}
     def season_url(self, sid, p):
         return {"TBS": "https://radiko.jp/r_seasons/1", "CRK": None, "FMT": "https://radiko.jp/r_seasons/1"}.get(sid)
@@ -248,7 +292,7 @@ check(len(lk2) == 1 and lk2[0][0].startswith("radiko タイムフリー（ラジ
 
 # 今日の予定のページ: タイムフリーは、確実に聴けるようになる時刻（番組の終了の30分後）まで、ブラウザが隠す。フィードは、隠さない
 class GateRk(SeasonRk):
-    def lookup(self, sid, ft):
+    def lookup(self, sid, ft, prog=None):
         return {"ft": ft, "to": "20261127140000", "title": "番組", "id": "1", "ts_ng": False, "corner": False}
 check(radiko.ready_at({"to": "20261127140000"}, "20261127133000") == "2026-11-27T14:30:00+09:00", "タイムフリーが確実に聴ける時刻: 番組の終了の30分後")
 check(radiko.ready_at({"ft": "x"}, "20261127133000") == "2026-11-27T15:00:00+09:00", "番組表の外で終了が分からないときは、開始の1時間後を終了とみなす")
