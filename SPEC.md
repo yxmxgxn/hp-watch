@@ -27,12 +27,12 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `rss.py` | フィード・ページ・`data/` を作る。いちばん大きい | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json`、`state/youtube_channels.json`、`state/observe.jsonl` |
 | `hpwatch.py` | 公式サイトの JSON の取得と正規化（`rss.py` が使う） | 公式の JSON | `state/helloproject.json` などの記録 |
 | `radiko.py` | radiko の局・番組表・番組ページ・リンク作り | radiko の API | `state/radiko_seasons.json`（`rss.py` 経由） |
-| `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json`、`manual/import.json` | `manual/auto.json`、`manual/programs.json`（番組ページを足す） |
+| `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json` | `manual/auto.json`、`manual/programs.json`（番組ページを足す） |
 | `selectable.py` | 「選んで作る RSS」の元データと画面 | `rss.py` から受け取る記事 | `public/data/*.json`、`public/custom/` |
 | `sitemeta.py` | `<head>`・OGP・フッター・共通の文言 | なし | なし |
 | `watcher/src/index.js` | Worker の入口と「時計」（cron） | GitHub の API | GitHub の Actions を呼ぶ |
 | `watcher/src/custom.js` | `/custom.xml`（選んで作る RSS） | `public/data/` | なし |
-| `watcher/src/import.js` | `/import`（ダッシュボード。鍵つき） | `manual/*.json` | `manual/import.json` を GitHub に書き、`rss.yml` を呼ぶ |
+| `watcher/src/import.js` | `/import`（ダッシュボード。鍵つき。テレビ・ラジオの番組の、TVer・radiko の番組のページを入れる） | `data/programs.json`、`manual/programs.json` | `manual/programs.json` を GitHub に書き、`rss.yml` を呼ぶ |
 | `watcher/src/ameblo.js`・`youtube.js` | アメブロ・YouTube を、取りに来たときに取る（保存しない） | 公式の RSS | なし |
 | `watcher/src/report.js` | `/report`（このサイトについての連絡フォーム） | なし | 作者への通知 |
 
@@ -45,7 +45,6 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `hp_people.txt` | アップフロントの「人」の選択肢を、ハロプロ関係の人に絞る名簿（1行に1人）。名簿に無い人の記事は、消えない | `rss.py`（アップフロントだけ） |
 | `radiko.py` の `ALIAS` | 公式の局名 → radiko の局 ID（書き方が違う局） | `radiko.py` |
 | `rss.py` の `YT_CHANNELS` | YouTube の公式チャンネルと、今の事務所に所属している人の個人チャンネル | `rss.py` |
-| `manual/import.json` | ダッシュボードが書く（回ごとのリンク・ゲスト・メモ）。期限は放送日の3日後 | `rss.py`、`tver.py` |
 
 ### 2-3. 自動で書くファイル（手で触らない）
 
@@ -64,7 +63,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 
 - **フィード**（`/{site}/news/*.xml`・`/{site}/media/*.xml`・`/{site}/today.xml` ほか。`site` は `hp`・`jproom`・`upfront`。ファンクラブ・ハロショ・アメブロ・YouTube もある）。一覧は、トップページと `all.opml`。
 - **ページ**: `/`（一覧）、`/about/`、`/custom/`（選んで作る RSS）、`/today/`（ハロプロ）・`/today/jproom/`・`/today/upfront/`（今日の予定）、`/import`（ダッシュボード）。
-- **データ**（`/data/`）: `options.json`・`{site}-{kind}.json`（選んで作る RSS の元）、`weekly.json`（毎週の番組の1回分ずつ）、`sources.json`（番組ごとの行き先）、`watch.json`（公式の ETag）。
+- **データ**（`/data/`）: `options.json`・`{site}-{kind}.json`（選んで作る RSS の元）、`programs.json`（番組のリンクを入れる番組の一覧）、`watch.json`（公式の ETag）。
 - **Worker のルート**: `/custom.xml`（選んで作る RSS）、`/import`（ダッシュボード）、`/report`（連絡フォーム）。それ以外で、ファイルが無いパスは、トップへ 302。
 
 ## 4. 作業と時刻（Cloudflare の Cron Trigger が呼ぶ。GitHub の cron は使わない）
@@ -89,7 +88,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | 種類 | 例 | フィードの記事 | 今日の予定のページ |
 |---|---|---|---|
 | **番組のリンク**（分かっている番組だけ。無ければ付けない） | TVer の番組ページ（`/series/…`）、radiko の番組ページ（`/r_seasons/…`）、Spotify・YouTube のチャンネル、radiko のポッドキャスト | 付く（最初に出すとき） | 付く（すべての行） |
-| **回ごとのリンク** | TVer のエピソード、手で入れた分| **付かない** | 付く |
+| **回ごとのリンク** | TVer のエピソード | **付かない** | 付く |
 | radiko のタイムフリー（その局のその回） | `https://radiko.jp/share/?sid=局&t=開始` | 付く（最初に出すとき） | 付く。**番組の終了の30分後まで、ブラウザが隠す**（`data-from`）。明日以降の行には出さない |
 
 生放送のリンクは、付けない（スマホで、スマホ版のトップに飛ぶため）。
@@ -117,7 +116,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 
 1. 【済】**TVer の「先週分」「前の回」「近い日の回」をやめた**（同じ日の回だけ付ける）。radiko には、もともと無い（タイムフリーは放送後1週間まで）。
 2. 【済】**ポッドキャスト・YouTube は、チャンネルのリンクだけ**にした（回ごとのリンクと「先週分」をやめた。`episodes.py`・`episodes.yml`・`manual/auto_episodes.json`・`manual/episodes.json` は削除）。`sources.json` の `podcast`・`youtube_channel` は、いまは使っていない
-3. **ダッシュボードは、TVer と radiko の「番組のリンク」を入れる用途だけ**にする（回ごとのリンク・ゲスト・メモは、やめる）。入れた分は、今日の予定に反映する。
+3. 【済】**ダッシュボードは、TVer と radiko の「番組のリンク」を入れる用途だけ**にした（回ごとのリンク・ゲスト・メモ・`manual/import.json` はやめた）。入れた分は、今日の予定に反映する。
 4. **「今、見られる・聴けるもの」のページ**（slug は `/now/` を提案）を、今日の予定とは**別に**作る。TVer 単発・TVer 毎週・radiko 単発・radiko 毎週。TVer は期限まで（毎週は、次の回が出たら置き換え）。radiko は、期限（放送後1週間）まで（毎週は、放送後に置き換え）。**radiko は地域ごとに聴ける局が違う**ので、番組ごとに1行にまとめて、局を並べる（遅れ局のリンクも付ける）。3サイトで同じ番組が重複するので、サイト別にするか、まとめるかは、未決。
 5. **TVer の番組ページを、これから出る番組についても、前もって探す**（新着に入る前に、番組のリンクを付けておく）。新しい番組（TVer に回がまだ無い）は、付かなくてよい。
 6. 遅れ局と TVer の関係（TVer が、遅れ局の放送より先に上がることがある）は、実データで数えてから決める。放送前に付くことも許す。

@@ -2,13 +2,12 @@
 
   python tver.py [--state-dir state] [--out manual/auto.json] [--max-search 25] [--list]
 
-放送日から3日（手で入れる分と同じ期限）のテレビの予定（新しく載った単発の予定と、毎週・毎月の番組の1回分）について、番組名で TVer を検索し、
+放送日から3日のテレビの予定（新しく載った単発の予定と、毎週・毎月の番組の1回分）について、番組名で TVer を検索し、
 「番組名が合う」「放送日が合う」エピソードのリンクを入れる。見つからなければ何も入れない（次の実行でまた探す）。
-放送日が合う: 前後1日まで。毎週の番組は、地方局の遅れ放送もあるので、放送日の8日前までのエピソードのうち、いちばん新しいもの。
+放送日が合う: 同じ放送日の回だけ（毎週の番組は、最速の局の放送を基準に、遅れ局にも同じ回を付ける）。
 TVer にある番組が見つかったら、その番組の TVer の検索のページを manual/programs.json に残す（毎週の番組に、放送の前から入れておくリンク）。
 - 検索は、番組名ごとに1回（同じ番組の別の日は、まとめて1回）。1回の実行で最大 max-search 回。間は2秒あける。画像・フォントは読まない
 - 取るのは、エピソードのURLと、結果の行の番組名・放送局・放送日だけ（説明・画像・サムネイルは取らない）
-- 手で入れた分（manual/import.json）が優先。手で入れた分にリンクが無いときだけ、rss.py が自動の分を補う
 - 検索のページは JavaScript で描かれるので、ブラウザ（Playwright）で読む。--list は、探す項目を出すだけ（ブラウザは使わない）
 """
 import argparse
@@ -381,7 +380,6 @@ def merge_auto(old, found, today, drop=()):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--state-dir", default="state")
-    ap.add_argument("--manual", default="manual/import.json")
     ap.add_argument("--out", default="manual/auto.json")
     ap.add_argument("--programs", default="manual/programs.json")
     ap.add_argument("--max-search", type=int, default=25)
@@ -389,13 +387,12 @@ def main():
     args = ap.parse_args()
 
     today = dt.datetime.now(JST).date()
-    manual = load_entries(args.manual, today)
     auto = load_entries(args.out, today)
     # 探し終わった項目: 手で入れた分と、今の版（RULE）で、同じ日の回が合った自動の分。昔の版の分（近い日の回・先週分など）は、
     # 1回、探し直す（合う回が無ければ外す）
     settled = lambda e: has_link(e) and e.get("match") == "exact" and e.get("rule") == RULE
-    known = {g for g, e in manual.items() if has_link(e)} | {g for g, e in auto.items() if settled(e)}
-    recheck = {g for g, e in auto.items() if has_link(e) and not settled(e) and g not in manual}
+    known = {g for g, e in auto.items() if settled(e)}
+    recheck = {g for g, e in auto.items() if has_link(e) and not settled(e)}
     todo = items_to_check(args.state_dir, today, known)
     seen = {it["guid"] for it in todo}
     weekly_all = weekly_tv_items(today)   # 前後14日。回の決め方（最速の局の放送の日時）に使う。探すのは、そのうち3日前までの分

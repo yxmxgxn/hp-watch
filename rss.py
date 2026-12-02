@@ -47,7 +47,7 @@ MEDIA（media）
   data/{site}-{kind}.json, data/options.json, custom/index.html … Worker（watcher/src/custom.js）が読む（selectable.py）
   data/watch.json                                  … 作り直しで使った公式のJSONの ETag。Worker が、変わったときだけ rss.yml を呼ぶのに使う
 
-手で入れた分・自動で入った分（manual/import.json・manual/auto.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual・apply_manual）。
+自動で入った分（manual/auto.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual・apply_manual）。
 毎週の番組の行き先（manual/programs.json・manual/sources.json）は、毎週の番組の行に、放送の前から付ける（standing_links）。
 """
 import argparse
@@ -236,7 +236,7 @@ def md(date):
     return f"{d.month}/{d.day}({WEEK[d.weekday()]})"
 
 
-def radiko_links(x, title, start, rk):
+def radiko_links(x, title, start, rk, skip_page=False):
     """ラジオの radiko のリンク [(文字, URL)] と、注意書き。番組のページ（最新回・過去の放送回の一覧。引けた番組だけ）と、その局のその回のタイムフリーの両方。
     地方局の遅れ放送は、番組のページの「最新」と回が違うことがあるので、その局のその回に直接行けるタイムフリーも付ける"""
     pages, frees, notes = [], [], []
@@ -248,7 +248,7 @@ def radiko_links(x, title, start, rk):
             notes.append(f"{name}: radiko のタイムフリーの対象外です")
             continue
         season = rk.season_url(sid, p)
-        if season and season not in [u for _, u in pages]:
+        if season and not skip_page and season not in [u for _, u in pages]:
             pages.append(("radiko 番組ページ", season))
         text = f"radiko タイムフリー（{name}{'・無料で聴けるのは' + area if area else ''}）"
         if p.get("corner"):
@@ -291,7 +291,7 @@ def media_item(site, base, x, rk, now, late, pm, programs=None, sources=()):
         paras.append(note)
     links = [("番組ページ", link)] if link else []
     if cat == "RADIO" and start and not x.get("status"):
-        rl, notes = radiko_links(x, title, start, rk)
+        rl, notes = radiko_links(x, title, start, rk, skip_page=has_radiko_page(cat, split_station(cat, title)[1], programs))
         links += rl
         paras += notes
     if programs is not None:   # 番組のリンク（TVer の番組ページ・Spotify・YouTube のチャンネルなど）。分かっている番組だけ、最初に出すときに付ける
@@ -426,6 +426,11 @@ def program_key(cat, prog):
     return f"{cat}|{norm_name(prog)}"
 
 
+def has_radiko_page(cat, prog, programs):
+    """手で入れた radiko の番組のページがある番組か（あれば、自動で引いた番組のページは出さない）"""
+    return cat == "RADIO" and str(((programs or {}).get(program_key(cat, prog)) or {}).get("radiko") or "").startswith("https://")
+
+
 def load_programs():
     """番組ごとの、決まった行き先。{番組のキー: {"name", "tver"（番組のページ）, "podcast"（RSS）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）}}。
     tver は tver.py が、見つけたら足す。ほかは手で書く"""
@@ -463,15 +468,17 @@ def standing_links(cat, prog, items, rk, programs, sources=()):
     out = []
     cfg = programs.get(program_key(cat, prog)) or {}
     src = source_for(prog, sources) or {}
-    for field, label in (("tver", "TVer（番組）"), ("spotify", "Spotify（全エピソード）"), ("radiko_podcast", "radikoポッドキャスト（全エピソード）"),
+    for field, label in (("tver", "TVer（番組）"), ("radiko", "radiko（番組ページ）"), ("spotify", "Spotify（全エピソード）"), ("radiko_podcast", "radikoポッドキャスト（全エピソード）"),
                          ("youtube", "YouTube（チャンネル）")):
         u = str(cfg.get(field) or src.get(field) or "")
+        if field == "radiko" and cat != "RADIO":
+            continue
         if u.startswith("https://"):
             out.append((label, u))
     return list(dict.fromkeys(out))
 
 
-def radiko_link_list(items, rk, timefree=True, ready=None):
+def radiko_link_list(items, rk, timefree=True, ready=None, skip_page=False):
     """ラジオの予定の radiko のリンク [(名前, URL)]。タイムフリーに出来るものだけ。
     「radiko（番組ページ）」（最新回・過去の放送回の一覧。引けた番組だけ。同じ番組は1つにまとめる。ページが2つ以上あるときだけ局名を付ける）と、
     「radiko（局名）」（その局のその回のタイムフリー。地方局の遅れ放送でも、その局の放送そのものに行ける）。
@@ -485,7 +492,7 @@ def radiko_link_list(items, rk, timefree=True, ready=None):
             p = rk.lookup(sid, ft)
             if p and not p.get("ts_ng"):
                 season = rk.season_url(sid, p)
-                if season:
+                if season and not skip_page:
                     pages.setdefault(season, sid)
                 frees.setdefault(radiko.timefree_url(sid, p["ft"]), sid)
                 if ready is not None:
@@ -514,7 +521,7 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
     if r["cat"] == "RADIO" and r["start"] and not r["status"]:   # まだ放送していない日（timefree=False）は、番組のページだけ
         ready = {}
         rl = [f"<a href={quoteattr(u)}" + (f" data-from={quoteattr(ready[u])}" if gate and u in ready else "") + f">{escape(n)}</a>"
-              for n, u in radiko_link_list(r["items"], rk, timefree=timefree, ready=ready)]
+              for n, u in radiko_link_list(r["items"], rk, timefree=timefree, ready=ready, skip_page=has_radiko_page(r["cat"], r["prog"], (ctx or {}).get("programs")))]
         if rl:
             # gate（今日の予定のページ）: タイムフリーは、確実に聴ける時刻（data-from）まで、ブラウザが隠す（JS が無ければ、そのまま出る）
             lines.append(('<span class="rk">' + " ".join(rl) + "</span>") if gate else " ".join(rl))
@@ -524,15 +531,11 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
         sl = [f"<a href={quoteattr(u)}>{escape(n)}</a>" for n, u in standing_links(r["cat"], r["prog"], r["items"], rk, ctx["programs"], ctx.get("sources") or ())]
         if sl:
             lines.append(" ".join(sl))
-    # 手で入れた分・自動で入った分（TVer など）。同じ行にまとめた局の分も、まとめて出す
+    # 自動で入った分（TVer の回ごとのリンク）。同じ行にまとめた局の分も、まとめて出す
     manual = ctx.get("manual")
     for it in r["items"] if manual else []:
         e = manual.get(f"{site}-media-{media_keys(it)[0]}")
         if e:
-            if e.get("note"):
-                lines.append(escape(e["note"]))
-            if e.get("guest"):
-                lines.append(f"ゲスト: {escape(e['guest'])}")
             ls = manual_links(e)
             if ls:
                 lines.append(" ".join(f"<a href={quoteattr(u)}>{escape(lab)}</a>" for lab, u in ls))
@@ -676,10 +679,7 @@ def emit_feeds(site, cfg, kind, items, profiles, out, feed_base, site_link):
     return feeds
 
 
-# ---------- 手で入れる分（manual/import.json。ダッシュボードから入れる。放送日から3日を過ぎたら出さない） ----------
-MANUAL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "import.json")
-
-
+# ---------- 自動で入った分（manual/auto.json。tver.py が入れる。放送日から3日を過ぎたら出さない） ----------
 AUTO_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "auto.json")  # tver.py が自動で入れた分
 
 
@@ -692,18 +692,8 @@ def _load_entries(path, today):
 
 
 def load_manual(now):
-    """まだ期限の内の、手で入れた分と、自動で入った分（tver.py）。戻り値: 記事のguid → 入れた内容
-    手で入れた分が優先。手で入れた分にリンクが無いときだけ、自動のリンクを補う"""
-    today = now.date().isoformat()
-    auto = _load_entries(AUTO_PATH, today)
-    manual = _load_entries(MANUAL_PATH, today)
-    merged = dict(auto)
-    for guid, e in manual.items():
-        a = auto.get(guid)
-        if a and not (e.get("links") or e.get("tver")) and a.get("links"):
-            e = {**e, "links": a["links"]}
-        merged[guid] = e
-    return merged
+    """まだ期限の内の、自動で入った分（tver.py の、回ごとの TVer のリンク）。戻り値: 記事のguid → 入れた内容"""
+    return _load_entries(AUTO_PATH, now.date().isoformat())
 
 
 def manual_links(e):
@@ -714,33 +704,24 @@ def manual_links(e):
     return [(lab or "リンク", u) for lab, u in links if u.startswith("https://")]
 
 
-WEEKLY = []        # 毎週・毎月の番組の、1回分ずつ（data/weekly.json になる。build_site が足す）
-WEEKLY_BACK = 14   # 今日から何日前まで
-WEEKLY_AHEAD = 10  # 今日から何日先まで
+PROGRAM_LIST = {}   # 番組のキー → {"key", "cat", "name"}（手で入れるページが、番組のリンクを入れる番組の一覧。data/programs.json になる。build_site が足す）
+PROGRAM_BACK = 14   # 今日から何日前の予定まで
+PROGRAM_AHEAD = 10  # 今日から何日先の予定まで
 
 
-def weekly_occurrences(site, label, schedules, profiles, now, rk, programs, sources=()):
-    """毎週・毎月などの番組の、今日の前後の1回分ずつ。guid は MEDIA と同じ形（{site}-media-{ハッシュ}）なので、手で入れた分・自動の分と、
-    同じ仕組みで結べる。ラジオは、聴ける radiko のリンク（番組のページ・その回のタイムフリー。放送後1週間まで）も付ける"""
+def collect_programs(schedules, now):
+    """今日の前後の、テレビ・ラジオの予定（毎週も単発も）の番組を、PROGRAM_LIST に足す"""
     today = now.date()
-    lo, hi = today - dt.timedelta(days=WEEKLY_BACK), today + dt.timedelta(days=WEEKLY_AHEAD)
-    out = []
-    for x in weekly_candidates(schedules, profiles):
-        d = dt.date.fromisoformat(x["date"])
-        if not (lo <= d <= hi):
+    lo, hi = today - dt.timedelta(days=PROGRAM_BACK), today + dt.timedelta(days=PROGRAM_AHEAD)
+    for x in schedules:
+        cat = x.get("category")
+        if cat not in ("TV", "RADIO") or not x.get("date"):
             continue
-        s_ = x.get("schedule") or {}
-        cat = x["category"]
-        title = hpwatch.text_of(x.get("title")).strip()
-        station, prog = split_station(cat, title)
-        o = {"guid": f"{site}-media-{media_keys(x)[0]}", "site": site, "siteLabel": label, "cat": cat, "air": x["date"],
-             "start": s_.get("start") or "", "title": title, "prog": prog, "station": station, "label": s_.get("label") or ""}
-        if rk is not None:  # radiko を引かない呼び出し（エピソードを探すだけのもの）では、リンクは付けない
-            if cat == "RADIO" and o["start"] and not x.get("status") and today - dt.timedelta(days=7) <= d <= today:
-                o["radiko"] = [[n, u] for n, u in radiko_link_list([x], rk)]  # 放送後に付くタイムフリー
-            o["base"] = [[n, u] for n, u in standing_links(cat, prog, [x], rk, programs, sources)]  # 放送の前から入れておくリンク
-        out.append(o)
-    return out
+        if not (lo <= dt.date.fromisoformat(x["date"]) <= hi):
+            continue
+        _station, prog = split_station(cat, hpwatch.text_of(x.get("title")).strip())
+        if prog:
+            PROGRAM_LIST.setdefault(program_key(cat, prog), {"key": program_key(cat, prog), "cat": cat, "name": prog})
 
 
 def build_site(site, cfg, out, state_dir, feed_base, now, rk):
@@ -764,7 +745,7 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     state_path = os.path.join(state_dir, f"rss_media_{site}.json")
     media, state, media_found = update_media(site, base, schedules, profiles, state_path, stamp, rk, programs, sources)
     manual = load_manual(now)   # 回ごとのリンク（TVer・手で入れた分）は、今日の予定のページだけに出す。フィードは、最初に出したあとは、編集しない
-    WEEKLY.extend(weekly_occurrences(site, cfg["label"], schedules, profiles, now, rk, programs, sources))
+    collect_programs(schedules, now)
     ctx = {"manual": manual, "programs": programs, "sources": sources, "regulars": _regulars(profiles)}
 
     feeds = emit_feeds(site, cfg, "news", news, profiles, out, feed_base, f"{base}/news/")
@@ -1379,6 +1360,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）
 CHANGELOG = [
+    ("2026/12/01", "番組のリンク（TVer・radiko の番組のページ）を、手で入れられるようにしました"),
     ("2026/12/01", "TVer は、同じ放送日の回だけ付けるようにしました（近い日の回・先週分・前の回はやめました。遅れて放送する局にも、同じ回を付けます）"),
     ("2026/12/01", "ポッドキャスト・YouTube は、回ごとのリンクをやめて、番組のリンクだけにしました"),
     ("2026/11/24", "ひな形完成"),
@@ -1715,13 +1697,13 @@ def main():
             write(os.path.join(args.out, "today/index.html" if site == "hp" else f"today/{site}/index.html"), today_page(site, now))
     write(os.path.join(args.out, "all.opml"), opml(feeds))
     selectable.write_options(args.out, sources)
-    # 番組ごとの行き先（Spotify・ポッドキャスト・YouTube）の一覧。手で入れるページの「毎週」が読む（RSS のURLなどは載せない）
-    write(os.path.join(args.out, "data/sources.json"), json.dumps(
-        [{"name": p.get("name"), "match": p.get("match") or [], "spotify": p.get("spotify") or "", "youtube": p.get("youtube") or "",
-          "podcast": bool(p.get("podcast")), "radiko_podcast": p.get("radiko_podcast") or ""} for p in load_sources()], ensure_ascii=False, separators=(",", ":")))
-    # 毎週・毎月の番組の、1回分ずつ。手で入れるページの「毎週」が読む
-    write(os.path.join(args.out, "data/weekly.json"), json.dumps(
-        {"updated": now.isoformat(), "items": sorted(WEEKLY, key=lambda o: (o["air"], o["start"], o["guid"]))},
+    # 番組のリンクを入れる番組の一覧（テレビ・ラジオ）。手で入れるページが読む（今入っている TVer・radiko の番組のページも載せる）
+    progs_now = load_programs()
+    write(os.path.join(args.out, "data/programs.json"), json.dumps(
+        {"updated": now.isoformat(), "programs": sorted(
+            [{**p, "tver": str((progs_now.get(p["key"]) or {}).get("tver") or ""), "radiko": str((progs_now.get(p["key"]) or {}).get("radiko") or ""),
+              "no_tver": bool((progs_now.get(p["key"]) or {}).get("no_tver"))} for p in PROGRAM_LIST.values()],
+            key=lambda p: (p["cat"], p["name"]))},
         ensure_ascii=False, separators=(",", ":")))
     # 公式のJSONの ETag（今回の作り直しで使ったもの）。Worker が、公式の今の ETag と比べて、変わったときだけ rss.yml を呼ぶ
     write(os.path.join(args.out, "data/watch.json"), json.dumps(hpwatch.ETAGS, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
