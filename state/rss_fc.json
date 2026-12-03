@@ -11,6 +11,58 @@
 },
 "items": [
 {
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-03T18:00:00+09:00",
+"fcgroups": [
+"angerme",
+"beyooooonds",
+"juicejuice",
+"morningmusume",
+"ochanorma",
+"rosychronicle",
+"tsubakifactory"
+],
+"guid": "fc-qrjJ3RL3RQq1TNGU",
+"html": "<p>配信 ・ 2026.12.03</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=qrjJ3RL3RQq1TNGU\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=qrjJ3RL3RQq1TNGU",
+"name": "「FCクリスマスイベント2025スペシャル配信」決定！",
+"sort": "2026-12-0399",
+"title": "2026.12.03 [配信] 「FCクリスマスイベント2025スペシャル配信」決定！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-03T18:00:00+09:00",
+"fcgroups": [
+"morningmusume"
+],
+"guid": "fc-h98180291f149",
+"html": "<p>ニュース ・ 2026.12.03</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=MV4fjwjzY2vExZkI&amp;ccid=15&amp;gid=3&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=MV4fjwjzY2vExZkI&ccid=15&gid=3&@rst=all",
+"name": "モーニング娘。’26　18期メンバーWebトーク「四つ葉ラジオ」を更新しました。",
+"sort": "2026-12-0398",
+"title": "2026.12.03 [ニュース] モーニング娘。’26　18期メンバーWebトーク「四つ葉ラジオ」を更新しました。"
+},
+{
+"cat": "コンサート",
+"categories": [
+"コンサート"
+],
+"date": "2026-12-03T18:00:00+09:00",
+"fcgroups": [],
+"guid": "fc-1qLKpLfdNdPJFnGL",
+"html": "<p>コンサート ・ 2026.12.03</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=1qLKpLfdNdPJFnGL\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=1qLKpLfdNdPJFnGL",
+"name": "Hello! Project会員の皆様へ、『Berryz工房 Special  Live 2027』 FC NEXT先行受付のお知らせ",
+"sort": "2026-12-0397",
+"title": "2026.12.03 [コンサート] Hello! Project会員の皆様へ、『Berryz工房 Special  Live 2027』 FC NEXT先行受付のお知らせ"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
