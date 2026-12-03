@@ -34,16 +34,6 @@
 "start": "2027-03-27",
 "title": "イベント「カーボンニュートラルを考える 2027 by SATOYAMA & SATOUMI movement」開催決定！！"
 },
-"/angerme/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/": {
-"artists": [
-29,
-676
-],
-"end": "2026-12-02",
-"link": "/angerme/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
-"start": "2026-12-02",
-"title": "アンジュルム 2026秋 FINAL 風林火山・極"
-},
 "/beyooooonds/event/069a5ee813b618cd97118749c5bb075b37473af75b0a4fcbd091807b0ac93fee/": {
 "artists": [
 585
@@ -487,16 +477,6 @@
 "link": "/rosychronicle/event/603fccb379bf2c215982dbd34c52a9b9364a1347514f761b46992b2b05eda5ae/",
 "start": "2027-01-07",
 "title": "Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
-},
-"/rosychronicle/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/": {
-"artists": [
-29,
-676
-],
-"end": "2026-12-02",
-"link": "/rosychronicle/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
-"start": "2026-12-02",
-"title": "アンジュルム 2026秋 FINAL 風林火山・極"
 },
 "/rosychronicle/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/": {
 "artists": [
@@ -2003,6 +1983,40 @@
 "status": null,
 "title": "岩手めんこいテレビ「BEATNIKS」"
 },
+"h00206df703aae063": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-06-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "COMTEC PORTBASE（愛知）",
+"start": "15:30",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
+},
 "h005319274b70781f": {
 "artists": [
 676
@@ -2041,6 +2055,50 @@
 "start": "21:00",
 "status": null,
 "title": "RKB毎日放送「カリメン」"
+},
+"h0091c2c69d5b1fea": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp DiverCity(TOKYO)（東京）",
+"start": "18:30",
+"status": null,
+"title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
 "h00a60be6846043b2": {
 "artists": [
@@ -2577,6 +2635,34 @@
 "status": null,
 "title": "3-Talk Room"
 },
+"h01afbbd1687095b3": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "福岡国際会議場 メインホール（福岡）",
+"start": "16:30",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "h01bee16c0cc8aaf8": {
 "artists": [
 36
@@ -2595,32 +2681,6 @@
 "start": "09:50",
 "status": null,
 "title": "テレビ新広島「ひろしま満点ママ!!」"
-},
-"h01c5dafc2e926225": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-04",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "福岡市民ホール 大ホール（福岡）",
-"start": "13:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h01c88df113e8c2f7": {
 "artists": [
@@ -2868,52 +2928,6 @@
 "status": null,
 "title": "ロージークロニクル 夏イベント 2026～ハロプロクロニクル～"
 },
-"h02c853577f6467ca": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp DiverCity(TOKYO)（東京）",
-"start": "18:30",
-"status": null,
-"title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
-},
 "h02f425d8e39ef73c": {
 "artists": [
 36
@@ -3028,42 +3042,6 @@
 "start": "24:28",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
-},
-"h03591c27a09b00a9": {
-"artists": [
-42
-],
-"category": "STREAM",
-"date": "2026-07-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://helloproject-stream.com/item_detail.php?@uid=DsxfQTQA8syr0y0Z",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "※配信開始",
-"start": "18:00",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "h0372d114f26aa6a2": {
 "artists": [
@@ -3349,32 +3327,6 @@
 "status": null,
 "title": "今日は清野桃々姫（BEYOOOOONDS）の22歳の誕生日です！"
 },
-"h0473d12036bfeec7": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-26",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "シンフォニアテクノロジー響ホール伊勢（三重）",
-"start": "17:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h04753d157d4518ae": {
 "artists": [
 3
@@ -3609,31 +3561,39 @@
 "status": null,
 "title": "大分放送「フライトPark ～ 出発時刻は夕方4時30分！」"
 },
-"h068d20d664f04400": {
+"h0674dd8453ccfc70": {
 "artists": [
-29
+42
 ],
-"category": "CONCERT",
-"date": "2026-10-04",
+"category": "TICKET",
+"date": "2026-07-18",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
 "members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
 ],
-"note": "福岡市民ホール 大ホール（福岡）",
-"start": "17:00",
+"note": "8/2(日) 名古屋ボトムライン（愛知）公演",
+"start": null,
 "status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
+"title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h0690506ce8e5d14c": {
 "artists": [
@@ -3694,6 +3654,34 @@
 "start": null,
 "status": null,
 "title": "anan"
+},
+"h06f3279a2eb4579a": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "水戸市民会館 グロービスホール（茨城）",
+"start": "15:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h070037acd2775963": {
 "artists": [
@@ -4393,58 +4381,6 @@
 "status": null,
 "title": "AFTER GAME"
 },
-"h0a99278dc04b6e17": {
-"artists": [
-3,
-42,
-676
-],
-"category": "MAGAZINE",
-"date": "2026-09-17",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "",
-"members": [
-13,
-300,
-516,
-601,
-611,
-612,
-630,
-643,
-655,
-656,
-666,
-667,
-668,
-678,
-679,
-681,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710,
-711
-],
-"note": "※Ｗ表紙・中ページ：モーニング娘。'26",
-"start": null,
-"status": null,
-"title": "CDジャーナル2026秋号"
-},
 "h0a9ebbb8af539a60": {
 "artists": [
 676
@@ -4706,6 +4642,34 @@
 "status": null,
 "title": "ハロー！プロジェクトモバイル ハロー！ラジオ「ろこの部屋」"
 },
+"h0bebc23df7691e26": {
+"artists": [
+29
+],
+"category": "STREAM",
+"date": "2026-10-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/item_detail.php?@uid=x3d9sFsY3Sw58Bkx",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※配信開始",
+"start": null,
+"status": null,
+"title": "ANGERME DVD MAGAZINE Vol.49～上國料萌衣卒業メモリアル～ その2"
+},
 "h0c03d7d8be03cab1": {
 "artists": [
 3
@@ -4725,6 +4689,34 @@
 "start": "16:30",
 "status": null,
 "title": "FM福岡「Hyper Night Program GOW !!」"
+},
+"h0c07654007f92137": {
+"artists": [
+29
+],
+"category": "WEB",
+"date": "2026-06-20",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://www.skyperfectv.co.jp/program/detail/?uid=c31395299",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※同時配信\n※見逃し1週間配信",
+"start": "17:00",
+"status": null,
+"title": "スカパー！番組配信「ソロフェス！2026MVP ご褒美特番『アンジュルム学園』」"
 },
 "h0c12d91f8fa00fb1": {
 "artists": [
@@ -4773,32 +4765,6 @@
 "status": null,
 "title": "RCCテレビ「イマナマ！」"
 },
-"h0c42f4f57368af63": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-08-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c0f94e86de441acedfce668d9342245662fa58f125a7b5e841523c0d848a644e/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "SUMMER FES LIVEアリーナ (六本木ヒルズアリーナ) （東京）",
-"start": null,
-"status": null,
-"title": "テレビ朝日・六本木ヒルズ SUMMER FES"
-},
 "h0c8ae39a3e33e1a2": {
 "artists": [
 36
@@ -4826,6 +4792,40 @@
 "start": null,
 "status": null,
 "title": "GFEST."
+},
+"h0ca205319753eaad": {
+"artists": [
+42
+],
+"category": "TICKET",
+"date": "2026-07-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/masaki_satou/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "8/11(火) 梅田クラブクアトロ（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h0cb27e0a29d54a8c": {
 "artists": [
@@ -4962,6 +4962,68 @@
 "status": null,
 "title": "MAQUIAweb"
 },
+"h0cd5cd1027325713": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-09-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "森のホール21 大ホール（千葉）",
+"start": "18:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
+"h0cff0a5e4e806e3a": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-11-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "福岡BEAT STATION（福岡）",
+"start": "17:45",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
 "h0d0543895e07d3fc": {
 "artists": [
 3
@@ -4989,6 +5051,34 @@
 "start": "14:15",
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
+},
+"h0d58cf20de59ca6e": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-11-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "札幌市教育文化会館 大ホール（北海道）",
+"start": "18:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h0dabb9436e47b22e": {
 "artists": [
@@ -5111,52 +5201,6 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
-"h0e4b6b76cc9b20ee": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp DiverCity(TOKYO)（東京）",
-"start": "15:45",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 12月 ～光星～"
-},
 "h0e74c1fc0f32303d": {
 "artists": [
 3
@@ -5194,6 +5238,68 @@
 "status": null,
 "title": "今日は斉藤円香（OCHA NORMA）の26歳の誕生日です！"
 },
+"h0e796f9e8aac1b7e": {
+"artists": [
+42
+],
+"category": "TICKET",
+"date": "2026-07-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "7/25(土) 小樽GOLD STONE（北海道）公演",
+"start": null,
+"status": null,
+"title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
+},
+"h0eab474700da3379": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-09-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "シンフォニアテクノロジー響ホール伊勢（三重）",
+"start": "17:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
 "h0eb9593caa816cf5": {
 "artists": [
 676
@@ -5229,32 +5335,6 @@
 "start": "19:00",
 "status": null,
 "title": "MBC南日本放送「てゲてゲ」"
-},
-"h0ed43619802bbe32": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-11-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "長野市芸術館 メインホール（長野）",
-"start": "15:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h0ef1cbee089e0d94": {
 "artists": [
@@ -5322,6 +5402,68 @@
 "status": null,
 "title": "発売日｜ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
+"h0f12001126d3666e": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-06-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp DiverCity(TOKYO)（東京）",
+"start": "18:15",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
+},
+"h0f498a1b03cd19a1": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "仙台サンプラザホール（宮城）",
+"start": "15:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "h0f51eb25993b6d35": {
 "artists": [
 634
@@ -5360,52 +5502,6 @@
 "start": "13:40",
 "status": null,
 "title": "FM愛媛「Groovy Radio Caravan」"
-},
-"h0fe9e06df43a8def": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-08-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/rosychronicle/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "9/12(土) Zepp DiverCity(TOKYO)（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "h100444b77b2c48d1": {
 "artists": [
@@ -5523,6 +5619,34 @@
 "start": "16:00",
 "status": null,
 "title": "MBSラジオ「森たけしのスカタンラジオ」"
+},
+"h107797e53079fc9c": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-11-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "12/2(水) ぴあアリーナMM（神奈川）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 FINAL 風林火山・極"
 },
 "h108e809662c30e4b": {
 "artists": [
@@ -5937,6 +6061,34 @@
 "status": null,
 "title": "ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
+"h11ac3d1b53a97369": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-07-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/399a4db4d13570ee0eccf57a094f3e9da4de0b970ae1ce81a951ba57fd2106c3/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "池袋・サンシャインシティ 噴水広場（東京）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念 ミニライブ＆お見送り会"
+},
 "h11d122ca9a4f0b10": {
 "artists": [
 477
@@ -6012,6 +6164,34 @@
 "start": null,
 "status": null,
 "title": "今日は前田こころ（BEYOOOOONDS）の26歳の誕生日です！"
+},
+"h123519712f32eeff": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "9/22(火) Niterra日本特殊陶業市民会館 フォレストホール（愛知）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h1240f13a4b46efe8": {
 "artists": [
@@ -6154,42 +6334,6 @@
 "status": null,
 "title": "3-Talk Room"
 },
-"h126e20a1b65e7679": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-11-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "広島LIVE VANQUISH（広島）",
-"start": "16:15",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
-},
 "h127c13d3736220ed": {
 "artists": [
 36
@@ -6230,6 +6374,50 @@
 "status": null,
 "title": "岩手めんこいテレビ「BEATNIKS」"
 },
+"h12ae38b859419af9": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp DiverCity(TOKYO)（東京）",
+"start": "18:30",
+"status": null,
+"title": "ロージークロニクル ライブツアー2026 ～BOOKMARK～"
+},
 "h12e07f35f314e9bc": {
 "artists": [
 477
@@ -6247,6 +6435,40 @@
 "start": "16:00",
 "status": null,
 "title": "FM香川「JOY-U CLUB」"
+},
+"h12eb5bc84ec8fd54": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-10-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "HEAVEN'S ROCK KUMAGAYA VJ-1（埼玉）",
+"start": "15:00",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h13168de1e8af3390": {
 "artists": [
@@ -6340,6 +6562,50 @@
 "start": "05:30",
 "status": null,
 "title": "テレビ埼玉「V-Clips」"
+},
+"h1378dfba79f978d5": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/helloprokenshusei/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
 },
 "h139e013af65f6132": {
 "artists": [
@@ -6714,63 +6980,6 @@
 "start": "14:00",
 "status": null,
 "title": "FM滋賀「キャッチ！」"
-},
-"h1505850f7eb63518": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h152f27ad8b7e1f43": {
 "artists": [
@@ -7246,20 +7455,33 @@
 "status": null,
 "title": "HBCラジオ「気分上昇ワイド ナルミッツ！！！」"
 },
-"h175f7b5a3bae8d19": {
+"h174a75c50a50e8f5": {
 "artists": [
-42
+3,
+42,
+676
 ],
-"category": "CONCERT",
-"date": "2026-10-17",
+"category": "MAGAZINE",
+"date": "2026-09-17",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"link": "",
 "members": [
-666,
+13,
+300,
+516,
+601,
+611,
+612,
+630,
+643,
+655,
+656,
+667,
 668,
-678,
+679,
+681,
 682,
 683,
 684,
@@ -7275,12 +7497,13 @@
 702,
 703,
 704,
-710
+710,
+711
 ],
-"note": "HEAVEN'S ROCK KUMAGAYA VJ-1（埼玉）",
-"start": "15:00",
+"note": "※Ｗ表紙・中ページ：モーニング娘。'26",
+"start": null,
 "status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"title": "CDジャーナル2026秋号"
 },
 "h177eb4b5da2ffe63": {
 "artists": [
@@ -7625,32 +7848,6 @@
 "status": null,
 "title": "今日は岡村美波（BEYOOOOONDS）の23歳の誕生日です！"
 },
-"h1907898e2cfa3792": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "10/17(土) 仙台サンプラザホール（宮城）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
 "h190cb8781832ddf7": {
 "artists": [
 634
@@ -7668,32 +7865,6 @@
 "start": "09:30",
 "status": null,
 "title": "FM岡山「Fresh Morning OKAYAMA」"
-},
-"h1934cb44928799d8": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "福岡国際会議場 メインホール（福岡）",
-"start": "18:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h195037a8c1004e85": {
 "artists": [
@@ -7713,6 +7884,68 @@
 "start": "10:00",
 "status": null,
 "title": "ぎふチャン「Music Tune」"
+},
+"h1952b661c634ea81": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "広島LIVE VANQUISH（広島）",
+"start": "16:15",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
+"h1974f927290aaa24": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-07-27",
+"end": "27:20",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-tokyo.co.jp/melodix_premium/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": "26:50",
+"status": null,
+"title": "テレビ東京「プレミアMelodiX!」"
 },
 "h197c889f09a6d33d": {
 "artists": [
@@ -8032,63 +8265,6 @@
 "status": null,
 "title": "OCHA NORMA 窪田七海バースデーイベント2026"
 },
-"h1ac67eeed532b992": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "TICKET",
-"date": "2026-10-04",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/helloproject30th/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "10/20(火)・21(日)・11/18(水)・19(木) スタァライト劇場【旧：飛行船シアター】（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "h1ac710de0182bb83": {
 "artists": [
 36
@@ -8202,32 +8378,6 @@
 "start": null,
 "status": null,
 "title": "B.L.T. SUMMER CANDY 2026"
-},
-"h1ba3b79c09f28b0a": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-06-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "千歳市民文化センター 北ガス文化ホール 大ホール（北海道）",
-"start": "17:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h1bad574a73a44840": {
 "artists": [
@@ -8627,32 +8777,6 @@
 "status": null,
 "title": "福島テレビ「MUSIC TIME」"
 },
-"h1ca87891fa9d7dac": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
-"start": "18:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "h1cc26a5c9e1b54ce": {
 "artists": [
 634
@@ -8695,32 +8819,6 @@
 "start": null,
 "status": null,
 "title": "今日は井上春華（モーニング娘。'26）の20歳の誕生日です！"
-},
-"h1cf9cabf3ce5f796": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "10/12(月) 倉敷市民会館（岡山）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h1d3fc4293f055c70": {
 "artists": [
@@ -8894,52 +8992,6 @@
 "status": null,
 "title": "モーニング娘。'26 櫻井梨央バースデーイベント"
 },
-"h1e2c7239fbd8e2fc": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-08-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "9/6(日) Zepp Namba（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 9月 ～新風～"
-},
 "h1e39f674c9ac7a2c": {
 "artists": [
 585
@@ -8975,63 +9027,6 @@
 "start": null,
 "status": null,
 "title": "エムハロイベント vol.11 ～石川梨華×モーニング娘。'26 弓桁朱琴～"
-},
-"h1e9463ad31d1af19": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h1e9f90ff271c264e": {
 "artists": [
@@ -9111,52 +9106,6 @@
 "start": "17:15",
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 SPRING ～Overdrive CHAllenge～"
-},
-"h1ed49587e8c6a497": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-09-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp Namba(OSAKA)（大阪）",
-"start": "18:15",
-"status": null,
-"title": "ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "h1ee132e5358af0a8": {
 "artists": [
@@ -9326,6 +9275,34 @@
 "start": "09:50",
 "status": null,
 "title": "関西テレビ「よ～いドン！」"
+},
+"h1fe67d52dfd772f7": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-07-24",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/1e1f153d20b9121f4303155b96ed55d1ab8deee9ccc785374723d4bb378280cd/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ダイバーシティ東京（東京）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念 ミニライブ＆お見送り会"
 },
 "h1ff3c97eb8fb35ac": {
 "artists": [
@@ -9562,65 +9539,6 @@
 "status": null,
 "title": "ハロー！プロジェクト 体験レッスン2026"
 },
-"h21c7da046ee93ce8": {
-"artists": [
-3,
-29,
-477,
-676
-],
-"category": "RELEASE",
-"date": "2026-07-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7690/",
-"members": [
-13,
-300,
-481,
-516,
-518,
-519,
-525,
-567,
-571,
-588,
-590,
-601,
-605,
-607,
-610,
-611,
-612,
-618,
-619,
-626,
-628,
-630,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-663,
-664,
-667,
-669,
-670,
-671,
-677,
-679,
-681,
-711
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "配信｜「ニンミンフレンズ」"
-},
 "h21e4998d1b2df7ce": {
 "artists": [
 42
@@ -9743,6 +9661,34 @@
 "status": null,
 "title": "『MORE! MORE! EP』発売記念 2ショットチェキ撮影会・個別サイン会・個別お話し会"
 },
+"h226be002d4c04d5d": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/angerme/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "9/29(火) 森のホール21 大ホール（千葉）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
 "h229789b77087bcf7": {
 "artists": [
 36
@@ -9763,32 +9709,6 @@
 "status": null,
 "title": "KBCラジオ「サカタン Wonderland」"
 },
-"h22abc9a5535b736d": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
-"start": "15:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h22c346c5a19da47a": {
 "artists": [
 36
@@ -9806,6 +9726,62 @@
 "start": null,
 "status": null,
 "title": "ヤンマガWeb「週刊！ハロプロ写真館」"
+},
+"h230ba2c5b044b9c0": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "10/4(日) 福岡市民ホール 大ホール（福岡）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
+"h230ba2c5b044b9c0#2": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "10/18(日) 水戸市民会館 グロービスホール（茨城）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h233a59b2c8d2cceb": {
 "artists": [
@@ -9844,32 +9820,6 @@
 "start": "11:40",
 "status": null,
 "title": "ABS秋田放送「ZIP！SUNDAY」"
-},
-"h23a8621ac770ee47": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-17",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "仙台サンプラザホール（宮城）",
-"start": "18:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h23be3d882a647c86": {
 "artists": [
@@ -10294,6 +10244,34 @@
 "status": null,
 "title": "今日は工藤由愛（Juice=Juice）の24歳の誕生日です！"
 },
+"h2572759d4f5ac66d": {
+"artists": [
+29
+],
+"category": "RELEASE",
+"date": "2026-08-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7696/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "配信｜「おいないさ、伊勢」"
+},
 "h259cfd81ffec68a4": {
 "artists": [
 477
@@ -10311,52 +10289,6 @@
 "start": "22:00",
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
-},
-"h25c9b2c027a67d7a": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp DiverCity(TOKYO)（東京）",
-"start": "18:30",
-"status": null,
-"title": "ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "h25dbabaaed9390cc": {
 "artists": [
@@ -10414,6 +10346,24 @@
 "start": "25:20",
 "status": null,
 "title": "富山テレビ放送「bms BBT MUSIC SELECTION」"
+},
+"h25e5eb1a6318637c": {
+"artists": [
+29
+],
+"category": "BIRTHDAY",
+"date": "2026-10-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/angerme/hikari_yoshida/",
+"members": [
+666
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は吉田光里（アンジュルム）の15歳の誕生日です！"
 },
 "h2602cedf4a25bc3b": {
 "artists": [
@@ -10732,42 +10682,6 @@
 "status": null,
 "title": "CanCam.jp"
 },
-"h27c47db800a8893a": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-10-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "柏PALOOZA（千葉）",
-"start": "13:30",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
-},
 "h27c944f7cae83f64": {
 "artists": [
 477
@@ -10785,52 +10699,6 @@
 "start": null,
 "status": null,
 "title": "つばきファクトリー 小野瑞歩バースデーイベント2026"
-},
-"h280d04ef67af53bc": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-05-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/be145874ec1d58193ecfe1ed74fcfa4fa7bfed07/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "LINE CUBE SHIBUYA（東京）",
-"start": "16:15",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 ～春の公開実力診断テスト～"
 },
 "h281d6ca9351ac81b": {
 "artists": [
@@ -10867,42 +10735,6 @@
 "start": "22:00",
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
-},
-"h28401989f506a123": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-07-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "小樽GOLD STONE（北海道）",
-"start": "18:15",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h284b99a87c288966": {
 "artists": [
@@ -11188,42 +11020,6 @@
 "status": null,
 "title": "BEYOOOOONDS CONCERT 2026 [IT'S SHOOOOOWTIME ENCOOOOORE！]"
 },
-"h299e2eca20fa7488": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-07-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "新宿ReNY（東京）",
-"start": "15:45",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
-},
 "h29a65f95f340d77e": {
 "artists": [
 36
@@ -11438,32 +11234,6 @@
 "status": null,
 "title": "CanCam.jp"
 },
-"h2b0f1eea1c00768c": {
-"artists": [
-29
-],
-"category": "RELEASE",
-"date": "2026-12-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7711/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "ブルーレイディスク｜「ANGERME 2026 Spring final 陰と陽 DUALITY」"
-},
 "h2b34827da09c68c6": {
 "artists": [
 585,
@@ -11483,32 +11253,6 @@
 "start": null,
 "status": null,
 "title": "ハロー！プロジェクトモバイル ハロー！ラジオ「ろこの部屋」"
-},
-"h2b401a7c8ca24bd5": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-06-14",
-"end": "15:00",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-asahi.co.jp/ch/contents/variety/0806/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "※再放送",
-"start": "13:30",
-"status": null,
-"title": "CSテレ朝チャンネル1「アンジュルム 10th Anniversary tour 2025春 「桜梅桃李」上國料萌衣 FINAL ～お先はまっキラ！～」"
 },
 "h2b40e2dd51649a17": {
 "artists": [
@@ -11673,32 +11417,6 @@
 "status": null,
 "title": "POP GALAXY 2026"
 },
-"h2c3a507cebbcf1e6": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-17",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "NHK大阪ホール（大阪）",
-"start": "14:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "h2c3b7b3c45deac2c": {
 "artists": [
 3
@@ -11812,41 +11530,33 @@
 "status": null,
 "title": "発売日｜モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
 },
-"h2cfb46ea330d3dc1": {
+"h2ce867b5f50fddf6": {
 "artists": [
-42
+29
 ],
 "category": "CONCERT",
-"date": "2026-10-25",
+"date": "2026-09-20",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
 "members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
 666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
+677,
+678
 ],
-"note": "名古屋Electric Lady Land（愛知）",
+"note": "NHK大阪ホール（大阪）",
 "start": "14:30",
 "status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h2d3a53f43cd89781": {
 "artists": [
@@ -12209,6 +11919,34 @@
 "status": null,
 "title": "14thシングル発売記念forTUNE musicイベント"
 },
+"h2f815ab70b1865a5": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "10/12(月) 倉敷市民会館（岡山）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
 "h2fc56862cea13db9": {
 "artists": [
 36
@@ -12337,32 +12075,6 @@
 "start": "16:50",
 "status": null,
 "title": "関西テレビ「newsランナー」"
-},
-"h303aa3a1c9cc25ac": {
-"artists": [
-29
-],
-"category": "RELEASE",
-"date": "2026-08-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7684/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "写真集｜アンジュルム川名凜 フォトブック 「ケロちゃん カエル大好きノート」"
 },
 "h305337f3265b2c47": {
 "artists": [
@@ -12525,52 +12237,6 @@
 "status": null,
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
-"h30aaf5f899e95a03": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-12-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "COMTEC PORTBASE（愛知）",
-"start": "15:45",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 12月 ～光星～"
-},
 "h30b13273c42061ed": {
 "artists": [
 676
@@ -12649,32 +12315,6 @@
 "status": null,
 "title": "発売日｜ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
-"h30c44c7d7a957495": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "仙台サンプラザホール（宮城）",
-"start": "15:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "h30d546fd3c51a22f": {
 "artists": [
 477
@@ -12750,63 +12390,6 @@
 "start": null,
 "status": null,
 "title": "今日は林仁愛（Juice=Juice）の15歳の誕生日です！"
-},
-"h316a351d96c7c7dd": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h316c70d5c8674620": {
 "artists": [
@@ -13254,42 +12837,6 @@
 "status": null,
 "title": "今日は窪田七海（OCHA NORMA）の22歳の誕生日です！"
 },
-"h332bfe21bed8f53b": {
-"artists": [
-42
-],
-"category": "TICKET",
-"date": "2026-11-14",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/1(火) KT Zepp Yokohama （神奈川）公演",
-"start": null,
-"status": null,
-"title": "発売日｜宮本佳林 5周年記念LIVE TOUR 2026 〜ぼくのかんがえたさいきょうの「宮本佳林MAX」〜"
-},
 "h33361e534cc5cf3c": {
 "artists": [
 3
@@ -13335,6 +12882,68 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
+},
+"h33b12cd0f466beca": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-08-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "名古屋ボトムライン（愛知）",
+"start": "15:30",
+"status": null,
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
+},
+"h33b2877dcc47cbf0": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-08-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ベルサール飯田橋ファースト（東京）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念PCSCイベント"
 },
 "h33d225feff5ac20b": {
 "artists": [
@@ -13446,6 +13055,34 @@
 "start": null,
 "status": null,
 "title": "ちゃやまちアイドルパーク2026"
+},
+"h345773c57664ec2f": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-06-20",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-asahi.co.jp/ch/contents/variety/0876/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": "17:00",
+"status": null,
+"title": "CSテレ朝チャンネル1「ソロフェス！2026MVP ご褒美特番『アンジュルム学園』」"
 },
 "h34698c5599da0e95": {
 "artists": [
@@ -13701,6 +13338,34 @@
 "status": null,
 "title": "NACK5「ALL The Feels」"
 },
+"h361280052a6fb80a": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-02",
+"end": "05:40",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "05:30",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
+},
 "h361e64b92804696b": {
 "artists": [
 585
@@ -13955,6 +13620,50 @@
 "status": null,
 "title": "77thシングル発売記念 チェキ・サイン・トーク会"
 },
+"h37bdc772858a3548": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-11-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/5(土) Zepp Namba(OSAKA)（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
+},
 "h37be037649a927bc": {
 "artists": [
 3,
@@ -14097,63 +13806,6 @@
 "start": "17:30",
 "status": null,
 "title": "ロージークロニクル ライブツアー2026秋 ～Blueprint～"
-},
-"h386fa3cde97adfe8": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h387ca3cf32b9552b": {
 "artists": [
@@ -14385,32 +14037,6 @@
 "status": null,
 "title": "BS日テレ「アイ、語らせてください！」"
 },
-"h39ce24939ff66aaa": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
-"start": "18:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h39dae082f373fde2": {
 "artists": [
 676
@@ -14428,6 +14054,57 @@
 "start": null,
 "status": null,
 "title": "今日は吉田姫杷（ロージークロニクル）の21歳の誕生日です！"
+},
+"h39df15750d82ecd5": {
+"artists": [
+29,
+36,
+477
+],
+"category": "EVENT",
+"date": "2026-08-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/3b771607965d12134f1d3bc2f18a2cd348afc4c9/",
+"members": [
+67,
+450,
+481,
+515,
+518,
+519,
+525,
+543,
+567,
+590,
+607,
+609,
+610,
+618,
+619,
+620,
+621,
+625,
+626,
+628,
+631,
+639,
+644,
+647,
+654,
+663,
+666,
+669,
+670,
+671,
+677,
+678
+],
+"note": "国営ひたち海浜公園（茨城）",
+"start": null,
+"status": null,
+"title": "LuckyFes'26"
 },
 "h3a0bfd24122ef926": {
 "artists": [
@@ -14474,6 +14151,40 @@
 "start": "18:00",
 "status": null,
 "title": "＜ハロショ大阪二人会 第四十二席＞～BEYOOOOONDS江口紗耶＆里吉うたの～トークイベント"
+},
+"h3a7813b7c87421cd": {
+"artists": [
+42
+],
+"category": "RELEASE",
+"date": "2026-11-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7705/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "DVD｜「Hello! Project 研修生発表会 2026 6月 〜若葉〜」"
 },
 "h3ab227ccaaaa1e43": {
 "artists": [
@@ -14526,42 +14237,6 @@
 "status": null,
 "title": "FM GUNMA「tiny tiny」"
 },
-"h3abcbc07013cfb81": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-08-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "梅田クラブクアトロ（大阪）",
-"start": "18:15",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
-},
 "h3ac1f07e2e3f733e": {
 "artists": [
 634
@@ -14579,78 +14254,6 @@
 "start": "15:49",
 "status": null,
 "title": "RSK山陽放送「いまドキッ！」"
-},
-"h3ac8f2048fdd702d": {
-"artists": [
-42
-],
-"category": "STREAM",
-"date": "2026-08-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://helloproject-stream.com/item_detail.php?@uid=DsxfQTQA8syr0y0Z",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "※配信終了日",
-"start": null,
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
-},
-"h3ad6e7bb45678635": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-07-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "小樽GOLD STONE（北海道）",
-"start": "15:30",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h3ae8a2dae4c8f60b": {
 "artists": [
@@ -14679,6 +14282,34 @@
 "start": null,
 "status": null,
 "title": "発売日｜Juice=Juice Room Tour 2026 「5ROOMS」"
+},
+"h3b15c04f8f850f81": {
+"artists": [
+29
+],
+"category": "RELEASE",
+"date": "2026-12-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7711/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "ブルーレイディスク｜「ANGERME 2026 Spring final 陰と陽 DUALITY」"
 },
 "h3b48be91516810a9": {
 "artists": [
@@ -14848,6 +14479,34 @@
 "start": "19:00",
 "status": null,
 "title": "RSK山陽放送「キューン！MUSIC」"
+},
+"h3b9ba8d0a935f69d": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://t.pia.jp/pia/search_all.do?kw=336-876",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "9/26(土) シンフォニアテクノロジー響ホール伊勢（三重）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h3baed490f7e46e6b": {
 "artists": [
@@ -15024,32 +14683,6 @@
 "status": null,
 "title": "MUSIC ON! TV「Juice=Juice 10th ANNIVERSARY ～We are Juice=Juice!～＜#2＞」"
 },
-"h3c8f7eb377679192": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-26",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "シンフォニアテクノロジー響ホール伊勢（三重）",
-"start": "14:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h3cae872d4c065f9c": {
 "artists": [
 585
@@ -15108,52 +14741,6 @@
 "status": null,
 "title": "KBCラジオ「ポジモン！」"
 },
-"h3cd19d553b235a01": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-12-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp Namba(OSAKA)（大阪）",
-"start": "15:30",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 12月 ～光星～"
-},
 "h3ce30c6e099caf2c": {
 "artists": [
 3
@@ -15198,24 +14785,6 @@
 "start": null,
 "status": null,
 "title": "OCHA NORMA香港公演2026"
-},
-"h3cfe3db71be05326": {
-"artists": [
-42
-],
-"category": "BIRTHDAY",
-"date": "2028-04-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/helloprokenshusei/aoi_sakamoto/",
-"members": [
-678
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は坂本葵花（ハロプロ研修生）の15歳の誕生日です！"
 },
 "h3d1aa5a568c22c7d": {
 "artists": [
@@ -15263,63 +14832,6 @@
 "status": null,
 "title": "メ～テレ「ドデスカ！」"
 },
-"h3d95780162f391e0": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "h3da5655473c92768": {
 "artists": [
 676
@@ -15345,6 +14857,40 @@
 "start": null,
 "status": null,
 "title": "発売日｜ロージークロニクル ライブツアー2026秋 ～Blueprint～"
+},
+"h3dc72a2f1206ca31": {
+"artists": [
+42
+],
+"category": "STREAM",
+"date": "2026-07-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/item_detail.php?@uid=DsxfQTQA8syr0y0Z",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "※配信開始",
+"start": "18:00",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "h3de77a9cd327c55c": {
 "artists": [
@@ -15642,52 +15188,6 @@
 "start": "17:45",
 "status": null,
 "title": "BEYOOOOONDS CONCERT TOUR 2026 SPRING [BEYOSCOOOOOPE]"
-},
-"h3f6f93872905173f": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-11-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/5(土) Zepp Namba(OSAKA)（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
 },
 "h3f8395aca425dd1d": {
 "artists": [
@@ -16028,6 +15528,24 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
+"h4141e4259e1e6bec": {
+"artists": [
+29
+],
+"category": "BIRTHDAY",
+"date": "2028-04-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/angerme/aoi_sakamoto/",
+"members": [
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は坂本葵花（アンジュルム）の15歳の誕生日です！"
+},
 "h414e64f2606c9490": {
 "artists": [
 36
@@ -16046,6 +15564,65 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪二人会 第四十席＞～Juice=Juice有澤一華＆石山咲良～ トークイベント"
+},
+"h4176cd2caab104db": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-11-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h419be8e15fdb97ec": {
 "artists": [
@@ -16084,52 +15661,6 @@
 "start": "24:00",
 "status": null,
 "title": "とちぎテレビ「SOUND30」"
-},
-"h41b967b2223689ae": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-09-27",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "COMTEC PORTBASE（愛知）",
-"start": "15:45",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 9月 ～新風～"
 },
 "h41bfe312f88a5d63": {
 "artists": [
@@ -16283,6 +15814,34 @@
 "start": null,
 "status": null,
 "title": "今日は小田さくら（モーニング娘。'26）の29歳の誕生日です！"
+},
+"h4239e20608478da8": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "NHK大阪ホール（大阪）",
+"start": "14:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h426124565e006b30": {
 "artists": [
@@ -16758,20 +16317,28 @@
 "status": null,
 "title": "今日は大野愛莉（ハロプロ研修生）の13歳の誕生日です！"
 },
-"h45b6fa15277e0ff8": {
+"h45f730063007910b": {
 "artists": [
-42
+42,
+676
 ],
 "category": "CONCERT",
-"date": "2026-11-29",
+"date": "2026-12-05",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
 "members": [
-666,
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
 668,
-678,
 682,
 683,
 684,
@@ -16789,10 +16356,10 @@
 704,
 710
 ],
-"note": "広島LIVE VANQUISH（広島）",
-"start": "13:00",
+"note": "Zepp Namba(OSAKA)（大阪）",
+"start": "18:15",
 "status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
 "h461392c14b07620c": {
 "artists": [
@@ -16811,32 +16378,6 @@
 "start": null,
 "status": null,
 "title": "今日は野中美希（モーニング娘。'26）の28歳の誕生日です！"
-},
-"h467a1fe2b137b757": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-08-30",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "9/20(日) NHK大阪ホール（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h46868f2a84fd9eeb": {
 "artists": [
@@ -16857,32 +16398,6 @@
 "start": "23:30",
 "status": null,
 "title": "西日本放送「アイドルしか勝たん！」"
-},
-"h47268343833abd30": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-11-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "長野市芸術館 メインホール（長野）",
-"start": "18:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h4744301a59028ccf": {
 "artists": [
@@ -16939,24 +16454,6 @@
 "start": "11:59",
 "status": null,
 "title": "HBCテレビ「グッチーな！」"
-},
-"h478ce1f9b0882e68": {
-"artists": [
-42
-],
-"category": "BIRTHDAY",
-"date": "2028-10-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/helloprokenshusei/hikari_yoshida/",
-"members": [
-666
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は吉田光里（ハロプロ研修生）の17歳の誕生日です！"
 },
 "h47975134efbcb1d9": {
 "artists": [
@@ -17051,6 +16548,24 @@
 "start": "17:45",
 "status": null,
 "title": "YBSラジオ「909Weekly Tune」"
+},
+"h47df5535fead0990": {
+"artists": [
+29
+],
+"category": "BIRTHDAY",
+"date": "2027-10-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/angerme/hikari_yoshida/",
+"members": [
+666
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は吉田光里（アンジュルム）の16歳の誕生日です！"
 },
 "h481962021c604f09": {
 "artists": [
@@ -18118,6 +17633,65 @@
 "status": null,
 "title": "つばきファクトリーの夏祭り2026～灼熱～"
 },
+"h4cbb2dd77c7b31b8": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-11-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h4cbb6d46f84b6e50": {
 "artists": [
 477
@@ -18138,32 +17712,6 @@
 "start": null,
 "status": null,
 "title": "14thシングル発売記念 WithLIVEオンライン個別お話し会"
-},
-"h4cee0f2ca5cc0e55": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "NHK大阪ホール（大阪）",
-"start": "17:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h4cee87cd9e57313b": {
 "artists": [
@@ -18330,42 +17878,6 @@
 "status": null,
 "title": "4thシングル発売記念 トーク&一言お話し会"
 },
-"h4dae9f3bac29f09c": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-06-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "COMTEC PORTBASE（愛知）",
-"start": "18:15",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
-},
 "h4df07d0853b6f616": {
 "artists": [
 477
@@ -18529,52 +18041,6 @@
 "start": null,
 "status": null,
 "title": "TJ Hiroshima 7月号"
-},
-"h4f4ebca6185c8469": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-11-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/5(土) Zepp Namba(OSAKA)（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
 "h4f5f7559d9ebaa64": {
 "artists": [
@@ -18822,6 +18288,46 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
+},
+"h50354bb10fd9f135": {
+"artists": [
+29,
+585
+],
+"category": "EVENT",
+"date": "2026-07-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/bff84ab1256176c4b4596906b862c555c4a95fc0dc1822a0bf98e94b41110632/",
+"members": [
+462,
+496,
+524,
+525,
+540,
+541,
+567,
+590,
+591,
+592,
+593,
+607,
+618,
+619,
+639,
+647,
+665,
+666,
+677,
+678,
+708,
+709
+],
+"note": "おおきにアリーナ舞洲 （大阪）",
+"start": null,
+"status": null,
+"title": "THANKS 10TH GIGA Special LIVE POPPIN BASE in GIGA"
 },
 "h504bb055d12a26ad": {
 "artists": [
@@ -19208,57 +18714,39 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
-"h52ee36879b8ccc93": {
+"h5384fe1bd7989d0a": {
 "artists": [
-29
+42
 ],
-"category": "EVENT",
-"date": "2026-07-21",
+"category": "CONCERT",
+"date": "2026-08-11",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/399a4db4d13570ee0eccf57a094f3e9da4de0b970ae1ce81a951ba57fd2106c3/",
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
 "members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
 ],
-"note": "池袋・サンシャインシティ 噴水広場（東京）",
-"start": null,
+"note": "梅田クラブクアトロ（大阪）",
+"start": "18:15",
 "status": null,
-"title": "37thシングル発売記念 ミニライブ＆お見送り会"
-},
-"h533e44230a352db5": {
-"artists": [
-29
-],
-"category": "STREAM",
-"date": "2026-10-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://helloproject-stream.com/item_detail.php?@uid=x3d9sFsY3Sw58Bkx",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "※配信開始",
-"start": null,
-"status": null,
-"title": "ANGERME DVD MAGAZINE Vol.49～上國料萌衣卒業メモリアル～ その2"
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h5392e55624d49f7c": {
 "artists": [
@@ -19402,6 +18890,40 @@
 "start": null,
 "status": null,
 "title": "ハロー！プロジェクトモバイル ハロー！ラジオ「ろこの部屋」"
+},
+"h544cb118a8f57d90": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-08-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "名古屋ボトムライン（愛知）",
+"start": "18:15",
+"status": null,
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h5453fb9c46e9e812": {
 "artists": [
@@ -19573,32 +19095,6 @@
 "status": null,
 "title": "14thシングル発売記念トーク&一言お話し会"
 },
-"h559f150ecd61c446": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-04-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "メガネのイタガキ文化ホール伊勢崎 大ホール（群馬）",
-"start": "18:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "h559fadd865daf01f": {
 "artists": [
 36
@@ -19660,32 +19156,6 @@
 "start": null,
 "status": null,
 "title": "今日は上村麗菜（ロージークロニクル）の17歳の誕生日です！"
-},
-"h55e274268740042f": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-09-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a9b3f5da705cc863fb187d1bffe4199d8e01b68fd391e53f3c30b73b2ef73bb0/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "千葉市蘇我スポーツ公園 （千葉）",
-"start": null,
-"status": null,
-"title": "【中止】ROCK IN JAPAN FESTIVAL 2026"
 },
 "h56188e6d95338255": {
 "artists": [
@@ -19845,6 +19315,65 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
 },
+"h56ddcd5a207b5038": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-10-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h56e58df9209d9e2b": {
 "artists": [
 585
@@ -19992,42 +19521,6 @@
 "start": null,
 "status": null,
 "title": "27th Ani-Com & Games Hong Kong 2026"
-},
-"h587601437dddc9f6": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-11-08",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "OSAKA MUSE（大阪）",
-"start": "17:45",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h588cb167b40c891a": {
 "artists": [
@@ -20224,32 +19717,6 @@
 "status": null,
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
-"h5906db02a3127c11": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-06-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/184353038b6d72da08ad0089495569441413cf22aeb70653f2260db0fdd54cd0/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "東京ガーデンシアター(東京)",
-"start": null,
-"status": null,
-"title": "ASIA CULTURE FESTIVAL 2026"
-},
 "h59128dcfcbd2e01b": {
 "artists": [
 477
@@ -20367,32 +19834,6 @@
 "status": null,
 "title": "NBCラジオ「MUSIC WOLF」"
 },
-"h59943388844a1fd2": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "水戸市民会館 グロービスホール（茨城）",
-"start": "18:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h59dd4e9d1351afcc": {
 "artists": [
 585
@@ -20439,32 +19880,6 @@
 "status": null,
 "title": "テレビ朝日「BREAK OUT」"
 },
-"h5a766ca769582492": {
-"artists": [
-29
-],
-"category": "RADIO",
-"date": "2026-08-06",
-"end": "16:00",
-"isFc": false,
-"label": null,
-"link": "https://lucky-ibaraki.com/ims/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "※コメント",
-"start": "13:00",
-"status": null,
-"title": "LuckyFM茨城放送「MUSIC STATE」"
-},
 "h5a7ac035c238c560": {
 "artists": [
 634
@@ -20484,6 +19899,62 @@
 "start": "25:29",
 "status": null,
 "title": "長崎国際テレビ「AIR」"
+},
+"h5aa2e8f6cc56dffd": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-11-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "長野市芸術館 メインホール（長野）",
+"start": "15:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
+"h5abbbde816956434": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ホクト文化ホール 中ホール（長野）",
+"start": "18:30",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h5ac3353ce33109ea": {
 "artists": [
@@ -20598,42 +20069,6 @@
 "status": null,
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
-"h5ad719a4560a2806": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-06-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "COMTEC PORTBASE（愛知）",
-"start": "15:30",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
-},
 "h5b2f890052e7d8fe": {
 "artists": [
 29
@@ -20710,32 +20145,6 @@
 "start": "21:45",
 "status": null,
 "title": "NHK-FM「ミュージックライン」"
-},
-"h5bb56f8468187e3f": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ホクト文化ホール 中ホール（長野）",
-"start": "15:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h5bd75ef8839833a8": {
 "artists": [
@@ -21200,32 +20609,6 @@
 "status": null,
 "title": "長崎国際テレビ「AIR」"
 },
-"h5d234f53099e6d9d": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-06-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "千歳市民文化センター 北ガス文化ホール 大ホール（北海道）",
-"start": "13:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "h5d3c287d2938347b": {
 "artists": [
 3
@@ -21243,6 +20626,40 @@
 "start": null,
 "status": null,
 "title": "今日は岡村ほまれ（モーニング娘。'26）の22歳の誕生日です！"
+},
+"h5d51b158d7a28bb8": {
+"artists": [
+42
+],
+"category": "EVENT",
+"date": "2026-05-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/35d46ebe4c85bcbc5a0ac3f43891990e76acfbd1/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "渋谷シダックスカルチャーホール（東京）",
+"start": null,
+"status": null,
+"title": "鈴木啓太バースデーイベント2026 ～集え！けいたまごクラブ！～"
 },
 "h5d6a493e3e3d87b5": {
 "artists": [
@@ -21661,63 +21078,6 @@
 "status": null,
 "title": "Hello! Project「NEW YEAR CELEBRATION 2027-OCHA NORMA-」"
 },
-"h5f2c924572c199e2": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "h5f48c7e887924bbc": {
 "artists": [
 36
@@ -21854,6 +21214,40 @@
 "status": null,
 "title": "RCC中国放送「ザ★横山雄二ショー」"
 },
+"h5fc8c2f4e60af93f": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-06-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp Namba(OSAKA)（大阪）",
+"start": "18:15",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
+},
 "h5fdedd8760afb839": {
 "artists": [
 477
@@ -21981,32 +21375,6 @@
 "status": null,
 "title": "つばきファクトリー 秋山眞緒バースデーイベント2026　〜永遠に咲く花〜"
 },
-"h602e766393732a1f": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-07-27",
-"end": "27:20",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-tokyo.co.jp/melodix_premium/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "",
-"start": "26:50",
-"status": null,
-"title": "テレビ東京「プレミアMelodiX!」"
-},
 "h604ab3b4fbd2bd5f": {
 "artists": [
 3
@@ -22070,6 +21438,40 @@
 "start": "05:45",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
+},
+"h6080bf77f9493d62": {
+"artists": [
+42
+],
+"category": "TICKET",
+"date": "2026-11-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/1(火) KT Zepp Yokohama （神奈川）公演",
+"start": null,
+"status": null,
+"title": "発売日｜宮本佳林 5周年記念LIVE TOUR 2026 〜ぼくのかんがえたさいきょうの「宮本佳林MAX」〜"
 },
 "h60855843537f78e4": {
 "artists": [
@@ -22158,6 +21560,24 @@
 "status": null,
 "title": "4thシングル発売記念 WithLIVEオンラインお話し会"
 },
+"h60e9d50bf56ceca6": {
+"artists": [
+29
+],
+"category": "BIRTHDAY",
+"date": "2028-10-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/angerme/hikari_yoshida/",
+"members": [
+666
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は吉田光里（アンジュルム）の17歳の誕生日です！"
+},
 "h6104e5534d5ed20c": {
 "artists": [
 36
@@ -22223,32 +21643,6 @@
 "start": "08:54",
 "status": null,
 "title": "YBSラジオ「909 weekly tune」"
-},
-"h61a51248e2072227": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "9/22(火) Niterra日本特殊陶業市民会館 フォレストホール（愛知）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h6210e580b0d20a3a": {
 "artists": [
@@ -22542,6 +21936,40 @@
 "start": "10:00",
 "status": null,
 "title": "RKBラジオ「Weekend Live あんたっちゃぶる」"
+},
+"h64a5a3d4efb8c7f5": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-12-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "KT Zepp Yokohama（神奈川）",
+"start": "18:00",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h64d1ed47f314c58c": {
 "artists": [
@@ -22905,6 +22333,65 @@
 "status": null,
 "title": "今日は吉田姫杷（ロージークロニクル）の20歳の誕生日です！"
 },
+"h6660b97c24039311": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-11-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h667fed274556aae0": {
 "artists": [
 29
@@ -22924,6 +22411,24 @@
 "start": "13:00",
 "status": null,
 "title": "CROSS FM「FRIDAY SPECIAL BAYSIDE SHOCK」"
+},
+"h668cfb7908273f26": {
+"artists": [
+29
+],
+"category": "BIRTHDAY",
+"date": "2027-04-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/angerme/aoi_sakamoto/",
+"members": [
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は坂本葵花（アンジュルム）の14歳の誕生日です！"
 },
 "h66a40ab80e40be3e": {
 "artists": [
@@ -23439,32 +22944,6 @@
 "status": null,
 "title": "今日は平山遊季（アンジュルム）の22歳の誕生日です！"
 },
-"h69678e1a4c4583f9": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
-"start": "18:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h69776152ce210741": {
 "artists": [
 676
@@ -23604,17 +23083,17 @@
 "status": null,
 "title": "ハロ！コン 2026"
 },
-"h69dfb54e85ca6337": {
+"h69d519e7ec0b31e1": {
 "artists": [
 42,
 676
 ],
-"category": "CONCERT",
-"date": "2026-09-12",
+"category": "TICKET",
+"date": "2026-08-29",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
+"link": "https://eplus.jp/rosychronicle/",
 "members": [
 571,
 588,
@@ -23625,9 +23104,7 @@
 646,
 660,
 664,
-666,
 668,
-678,
 682,
 683,
 684,
@@ -23645,10 +23122,10 @@
 704,
 710
 ],
-"note": "Zepp DiverCity(TOKYO)（東京）",
-"start": "15:45",
+"note": "9/12(土) Zepp DiverCity(TOKYO)（東京）公演",
+"start": null,
 "status": null,
-"title": "Hello! Project 研修生発表会 2026 9月 ～新風～"
+"title": "発売日｜ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "h69fc7bfe818b0c93": {
 "artists": [
@@ -23705,6 +23182,34 @@
 "start": "25:25",
 "status": null,
 "title": "長崎文化放送「みゅーじっくら部」"
+},
+"h6a3c870647dcfdc2": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-10-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "11/1(日) 長野市芸術館 メインホール（長野）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h6a42440f3c8bf749": {
 "artists": [
@@ -23836,42 +23341,6 @@
 "start": null,
 "status": null,
 "title": "つばきファクトリー 石井泉羽バースデーイベント2026"
-},
-"h6a72c6e5d52a6382": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-11-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "福岡BEAT STATION（福岡）",
-"start": "14:30",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h6a7503861fc18122": {
 "artists": [
@@ -24263,6 +23732,62 @@
 "status": null,
 "title": "OCHA NORMA 中山夏月姫バースデーイベント2026"
 },
+"h6befec61f715e62e": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-10-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ATC ITM棟4F特設会場（大阪）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念PCSCイベント"
+},
+"h6c5c16b99fd2bd77": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "仙台サンプラザホール（宮城）",
+"start": "18:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
 "h6c6d8761572b99bc": {
 "artists": [
 634
@@ -24281,6 +23806,50 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
+},
+"h6c75ab03786abb52": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-09-27",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "COMTEC PORTBASE（愛知）",
+"start": "15:45",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 9月 ～新風～"
 },
 "h6c76a61082d97c08": {
 "artists": [
@@ -24388,6 +23957,50 @@
 "start": null,
 "status": "中止",
 "title": "UP-T presents HERO SONIC 2026"
+},
+"h6d6013dad6205696": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-12-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp Namba(OSAKA)（大阪）",
+"start": "15:30",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 12月 ～光星～"
 },
 "h6d69446590777b26": {
 "artists": [
@@ -24529,51 +24142,33 @@
 "status": null,
 "title": "Juice=Juice LIVE TOUR 2026 UP TO 11"
 },
-"h6dd1090598f2a0fd": {
+"h6de1a42ecfa2e1dd": {
 "artists": [
-42,
-676
+29
 ],
-"category": "TICKET",
-"date": "2026-11-28",
+"category": "CONCERT",
+"date": "2026-10-17",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "https://eplus.jp/helloprokenshusei/",
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
 "members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
 666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
+677,
+678
 ],
-"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
-"start": null,
+"note": "仙台サンプラザホール（宮城）",
+"start": "15:00",
 "status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h6dea5f95adb1bddc": {
 "artists": [
@@ -24698,52 +24293,6 @@
 "status": null,
 "title": "とちぎテレビ「SOUND30」"
 },
-"h6f43cd93a10d8a80": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "9/27(日) COMTEC PORTBASE（愛知）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 ～BOOKMARK～"
-},
 "h6f828a7535a34a43": {
 "artists": [
 29
@@ -24763,32 +24312,6 @@
 "start": "16:00",
 "status": null,
 "title": "FM長崎「Colors」"
-},
-"h6f948ef529c5d017": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-08-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ベルサール汐留2F（東京）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念PCSCイベント"
 },
 "h700cfafd7ee72f3c": {
 "artists": [
@@ -24910,32 +24433,6 @@
 "start": null,
 "status": null,
 "title": "今日は村田結生（つばきファクトリー）の18歳の誕生日です！"
-},
-"h70c65e7cd7da024f": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
-"start": "14:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h7113ecfa0f084af5": {
 "artists": [
@@ -25240,16 +24737,16 @@
 "status": null,
 "title": "IDOL RUNWAY COLLECTION 2026 AUTUMN / WINTER Supported by TGC"
 },
-"h72c350b0a00d9107": {
+"h72c480cf12117764": {
 "artists": [
 29
 ],
-"category": "STREAM",
-"date": "2026-10-23",
+"category": "TICKET",
+"date": "2026-08-30",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "https://helloproject-stream.com/item_detail.php?@uid=DbIKmZ959S4Uk1aR",
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
 "members": [
 525,
 567,
@@ -25259,12 +24756,14 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
-"note": "※配信開始",
+"note": "9/20(日) NHK大阪ホール（大阪）公演",
 "start": null,
 "status": null,
-"title": "ANGERME DVD MAGAZINE Vol.48～上國料萌衣卒業メモリアル～ その1"
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h72cdadbb5cd703ef": {
 "artists": [
@@ -25303,42 +24802,6 @@
 "start": "21:50",
 "status": null,
 "title": "ニッポン放送 「大沢あかね LUCKY 7 supported by 犬塚製作所」"
-},
-"h72fee02e3fa2e696": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-08-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "名古屋ボトムライン（愛知）",
-"start": "18:15",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h7306fe892161048b": {
 "artists": [
@@ -25703,16 +25166,16 @@
 "status": null,
 "title": "＜ハロショ大阪二人会 第四十七席＞～OCHA NORMA広本瑠璃＆米村姫良々～トークイベント"
 },
-"h748df81b908ce0e9": {
+"h7474103cf679e0f1": {
 "artists": [
 29
 ],
-"category": "EVENT",
-"date": "2026-10-03",
+"category": "CONCERT",
+"date": "2026-09-20",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
 "members": [
 525,
 567,
@@ -25722,12 +25185,14 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
-"note": "ATC ITM棟4F特設会場（大阪）",
-"start": null,
+"note": "NHK大阪ホール（大阪）",
+"start": "18:00",
 "status": null,
-"title": "37thシングル発売記念PCSCイベント"
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h748e6f2a70341b6f": {
 "artists": [
@@ -25822,42 +25287,6 @@
 "start": null,
 "status": null,
 "title": "MAQUIAweb"
-},
-"h74db91e00a0f5598": {
-"artists": [
-29,
-676
-],
-"category": "CONCERT",
-"date": "2026-06-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/58e9bce0f7f700e14497494b72d44d9d56662c74415615534304f6a5e578ba93/",
-"members": [
-525,
-567,
-571,
-588,
-590,
-605,
-607,
-611,
-612,
-618,
-619,
-630,
-639,
-646,
-647,
-660,
-664,
-677
-],
-"note": "日本武道館（東京）",
-"start": "18:00",
-"status": null,
-"title": "ANGERME 2026 Spring final 陰と陽 DUALITY"
 },
 "h74dee982a59f4a1d": {
 "artists": [
@@ -26090,6 +25519,40 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
+},
+"h758c42e3c2ec4212": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-11-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "LIVE ROXY SHIZUOKA（静岡）",
+"start": "14:30",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h75ec16636bd53dc8": {
 "artists": [
@@ -26389,6 +25852,34 @@
 "status": null,
 "title": "3-Talk Room"
 },
+"h76bdc8eaae9eb8ae": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "福岡国際会議場 メインホール（福岡）",
+"start": "13:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "h770773949b6f4bc9": {
 "artists": [
 477
@@ -26526,6 +26017,34 @@
 "start": null,
 "status": null,
 "title": "DVD｜「モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～」"
+},
+"h77a3ffcf91c7df64": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-08-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c0f94e86de441acedfce668d9342245662fa58f125a7b5e841523c0d848a644e/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "SUMMER FES LIVEアリーナ (六本木ヒルズアリーナ) （東京）",
+"start": null,
+"status": null,
+"title": "テレビ朝日・六本木ヒルズ SUMMER FES"
 },
 "h77bc63ab6199c286": {
 "artists": [
@@ -26683,42 +26202,6 @@
 "start": null,
 "status": null,
 "title": "14thシングル発売記念forTUNE musicイベント"
-},
-"h7875fe3ca277e59d": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-11-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "LIVE ROXY SHIZUOKA（静岡）",
-"start": "14:30",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h788735119b91cb1d": {
 "artists": [
@@ -27038,6 +26521,65 @@
 "status": null,
 "title": "発売日｜OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
 },
+"h7a75cead87978024": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-11-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h7a869ce062a3bb68": {
 "artists": [
 477
@@ -27320,6 +26862,34 @@
 "start": null,
 "status": null,
 "title": "アップトゥボーイ vol.366"
+},
+"h7bf110fddc712676": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "NHK大阪ホール（大阪）",
+"start": "14:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h7c02bbbca3f50158": {
 "artists": [
@@ -27711,32 +27281,6 @@
 "status": null,
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
-"h7d86dfa892b209e9": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
-"start": "18:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "h7dda3a3b9a0fb26d": {
 "artists": [
 36
@@ -27814,6 +27358,50 @@
 "status": null,
 "title": "仙台放送「杜の都musicSPACE」"
 },
+"h7e33695093692d36": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "9/27(日) COMTEC PORTBASE（愛知）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 研修生発表会 2026 9月 ～新風～"
+},
 "h7e596715383a96a4": {
 "artists": [
 29
@@ -27832,48 +27420,18 @@
 "status": null,
 "title": "今日は後藤花（アンジュルム）の20歳の誕生日です！"
 },
-"h7e8a5287c0a01f6c": {
+"h7e658fe83be3a4c4": {
 "artists": [
 42
 ],
-"category": "BIRTHDAY",
-"date": "2028-02-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/helloprokenshusei/rua_hattori/",
-"members": [
-668
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は服部琉愛（ハロプロ研修生）の15歳の誕生日です！"
-},
-"h7eaad4fb01a62781": {
-"artists": [
-42,
-676
-],
 "category": "CONCERT",
-"date": "2026-12-19",
+"date": "2026-11-01",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
 "members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
 668,
-678,
 682,
 683,
 684,
@@ -27891,10 +27449,28 @@
 704,
 710
 ],
-"note": "COMTEC PORTBASE（愛知）",
-"start": "18:30",
+"note": "福岡BEAT STATION（福岡）",
+"start": "14:30",
 "status": null,
-"title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
+"h7e8a5287c0a01f6c": {
+"artists": [
+42
+],
+"category": "BIRTHDAY",
+"date": "2028-02-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/helloprokenshusei/rua_hattori/",
+"members": [
+668
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は服部琉愛（ハロプロ研修生）の15歳の誕生日です！"
 },
 "h7eaeefbc2511d959": {
 "artists": [
@@ -27923,6 +27499,34 @@
 "start": "13:30",
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
+},
+"h7ebb960bd7c5cad0": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-07-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/fcf0881c42881a61237817b1882bb8700f4c6eb3a15bd90a147b9aaaa9c14e30/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "神戸ハーバーランド スペースシアター（兵庫）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念 ミニライブ＆お見送り会"
 },
 "h7ec9381622c6fc2f": {
 "artists": [
@@ -28390,32 +27994,6 @@
 "status": null,
 "title": "今日は田村梛々（ハロプロ研修生）の14歳の誕生日です！"
 },
-"h8138619ed26bbe77": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ホクト文化ホール 中ホール（長野）",
-"start": "18:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "h8140e459b36415d2": {
 "artists": [
 585
@@ -28835,42 +28413,6 @@
 "status": null,
 "title": "FM長野「SATURDAY D」"
 },
-"h828fdc2a3ad14aab": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-12-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "KT Zepp Yokohama（神奈川）",
-"start": "18:00",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
-},
 "h82c5b539869c3e49": {
 "artists": [
 3
@@ -28907,32 +28449,6 @@
 "status": null,
 "title": "今日は後藤花（アンジュルム）の19歳の誕生日です！"
 },
-"h83b8f3cdecbe220a": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-07-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/fcf0881c42881a61237817b1882bb8700f4c6eb3a15bd90a147b9aaaa9c14e30/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "神戸ハーバーランド スペースシアター（兵庫）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念 ミニライブ＆お見送り会"
-},
 "h844fec87c2de94c5": {
 "artists": [
 3
@@ -28950,32 +28466,6 @@
 "start": null,
 "status": null,
 "title": "今日は小田さくら（モーニング娘。'26）の28歳の誕生日です！"
-},
-"h8481bd6c4423233c": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
-"start": "15:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h848b64b6bbbe37cf": {
 "artists": [
@@ -28996,6 +28486,34 @@
 "start": null,
 "status": null,
 "title": "37thシングル発売記念 WithLIVEオンライン個別お話し会"
+},
+"h84b8a0525d6379fb": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
+"start": "18:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h84bdaf37dc5147ce": {
 "artists": [
@@ -29032,42 +28550,6 @@
 "start": null,
 "status": null,
 "title": "今日は西田汐里（BEYOOOOONDS）の24歳の誕生日です！"
-},
-"h84e5e33e132a3348": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-06-14",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp Namba(OSAKA)（大阪）",
-"start": "18:15",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "h84fc796a4198ae3c": {
 "artists": [
@@ -29167,6 +28649,40 @@
 "start": "18:00",
 "status": null,
 "title": "FM90.9 Presents 河西結心・福田真琳・豫風瑠乃 つばきファクトリー加入5周年記念ライブ リトキャメ・ファイッ！vol.3"
+},
+"h858dfc34618f9586": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-07-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "小樽GOLD STONE（北海道）",
+"start": "15:30",
+"status": null,
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h85ed305ccc420d16": {
 "artists": [
@@ -29575,32 +29091,6 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 SPRING ～Overdrive CHAllenge～"
 },
-"h87173de4fc3f712a": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-07-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a956abd32031318ac68928207d8305eeb375ef07df1cfb4106534470ed1f8e71/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "アリオ橋本（神奈川）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念 ミニライブ＆お見送り会"
-},
 "h8729478dd0b68c48": {
 "artists": [
 477
@@ -29739,6 +29229,40 @@
 "start": "25:05",
 "status": null,
 "title": "大分朝日放送「SOLD OUT」"
+},
+"h8791fde3fa3f806a": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-10-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "柏PALOOZA（千葉）",
+"start": "13:30",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h87a17704c1b524ca": {
 "artists": [
@@ -30065,6 +29589,50 @@
 "status": null,
 "title": "MUSIC ON! TV「Juice=Juice 10th ANNIVERSARY ～We are Juice=Juice!～＜#3＞」"
 },
+"h88ac4b3f9c781b04": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp DiverCity(TOKYO)（東京）",
+"start": "15:45",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 9月 ～新風～"
+},
 "h88bed04b3e1f3a3e": {
 "artists": [
 29
@@ -30208,6 +29776,34 @@
 "start": "16:45",
 "status": null,
 "title": "ロージークロニクル ライブツアー2026秋 ～Blueprint～"
+},
+"h8942ac6e4f614744": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-09-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "シンフォニアテクノロジー響ホール伊勢（三重）",
+"start": "14:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h894950e7738860a6": {
 "artists": [
@@ -30368,52 +29964,16 @@
 "status": null,
 "title": "今日は村越彩菜（ロージークロニクル）の19歳の誕生日です！"
 },
-"h8a77b0852ca66a9e": {
-"artists": [
-42
-],
-"category": "TICKET",
-"date": "2026-07-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "8/2(日) 名古屋ボトムライン（愛知）公演",
-"start": null,
-"status": null,
-"title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
-},
-"h8ac9434e23be4d16": {
+"h8abb082bb5f00484": {
 "artists": [
 29
 ],
-"category": "CONCERT",
-"date": "2026-09-20",
+"category": "EVENT",
+"date": "2026-08-23",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
 "members": [
 525,
 567,
@@ -30423,12 +29983,14 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
-"note": "NHK大阪ホール（大阪）",
-"start": "18:00",
+"note": "ベルサール汐留2F（東京）",
+"start": null,
 "status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
+"title": "37thシングル発売記念PCSCイベント"
 },
 "h8ad91c7c483bec43": {
 "artists": [
@@ -30777,42 +30339,6 @@
 "status": null,
 "title": "FM熊本「FMK BIG MONSTER」"
 },
-"h8ce5eda5a712860b": {
-"artists": [
-29,
-676
-],
-"category": "CONCERT",
-"date": "2026-12-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
-"members": [
-525,
-567,
-571,
-588,
-590,
-605,
-607,
-611,
-612,
-618,
-619,
-630,
-639,
-646,
-647,
-660,
-664,
-677
-],
-"note": "ぴあアリーナMM（神奈川）",
-"start": "18:00",
-"status": null,
-"title": "アンジュルム 2026秋 FINAL 風林火山・極"
-},
 "h8d09f8d35e243021": {
 "artists": [
 477
@@ -31015,55 +30541,6 @@
 "start": null,
 "status": null,
 "title": "6thシングル発売記念 WithLIVE オンラインお話し会"
-},
-"h8e43bc51033bc74e": {
-"artists": [
-29,
-36,
-477
-],
-"category": "EVENT",
-"date": "2026-08-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/3b771607965d12134f1d3bc2f18a2cd348afc4c9/",
-"members": [
-67,
-450,
-481,
-515,
-518,
-519,
-525,
-543,
-567,
-590,
-607,
-609,
-610,
-618,
-619,
-620,
-621,
-625,
-626,
-628,
-631,
-639,
-644,
-647,
-654,
-663,
-669,
-670,
-671,
-677
-],
-"note": "国営ひたち海浜公園（茨城）",
-"start": null,
-"status": null,
-"title": "LuckyFes'26"
 },
 "h8e527bb5ea7d8122": {
 "artists": [
@@ -31609,16 +31086,16 @@
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
 },
-"h90d2aa3963657c16": {
+"h90b63e5d87768d6d": {
 "artists": [
 29
 ],
-"category": "RELEASE",
-"date": "2026-07-25",
+"category": "CONCERT",
+"date": "2026-05-10",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/release/7679/",
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
 "members": [
 525,
 567,
@@ -31628,12 +31105,14 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
-"note": "",
-"start": null,
+"note": "JMSアステールプラザ 大ホール（広島）",
+"start": "18:30",
 "status": null,
-"title": "写真集｜アンジュルム平山遊季写真集 「YUKI」"
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h915cb360735b44f7": {
 "artists": [
@@ -31949,41 +31428,33 @@
 "status": null,
 "title": "鹿児島テレビ「Kagoshima見っどナイト」"
 },
-"h9290feec132932be": {
+"h92a4b61d3cfbaa77": {
 "artists": [
-42
+29
 ],
-"category": "TICKET",
-"date": "2026-11-27",
+"category": "CONCERT",
+"date": "2026-05-17",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "https://eplus.jp/miyamotokarin/",
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
 "members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
 666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
+677,
+678
 ],
-"note": "12/1(火) KT Zepp Yokohama （神奈川）公演\n※追加席販売",
-"start": "12:00",
+"note": "NHK大阪ホール（大阪）",
+"start": "17:30",
 "status": null,
-"title": "発売日｜宮本佳林 5周年記念LIVE TOUR 2026 〜ぼくのかんがえたさいきょうの「宮本佳林MAX」〜"
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "h92a512d528bcebdd": {
 "artists": [
@@ -32004,6 +31475,65 @@
 "start": "08:30",
 "status": null,
 "title": "北日本放送「とれたてワイド朝生！」"
+},
+"h92a59b412f03267b": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-10-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h92bbdc33219213da": {
 "artists": [
@@ -32089,6 +31619,34 @@
 "start": null,
 "status": null,
 "title": "今日は伊勢鈴蘭（アンジュルム）の24歳の誕生日です！"
+},
+"h9315180aef33735f": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "10/11(日) NHK大阪ホール（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h931f22f738e44d43": {
 "artists": [
@@ -32193,42 +31751,6 @@
 "start": "17:15",
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
-},
-"h9374ddd8c5401ae8": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-10-17",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "HEAVEN'S ROCK KUMAGAYA VJ-1（埼玉）",
-"start": "18:15",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h939a00b4235575a8": {
 "artists": [
@@ -32387,6 +31909,34 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
 },
+"h949ec15ad0be5580": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "福岡国際会議場 メインホール（福岡）",
+"start": "18:30",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "h94b97445459403ca": {
 "artists": [
 3
@@ -32450,42 +32000,6 @@
 "start": "23:00",
 "status": null,
 "title": "BS日テレ「アイ、語らせてください！」"
-},
-"h9548b6235e3abafe": {
-"artists": [
-42
-],
-"category": "TICKET",
-"date": "2026-07-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/masaki_satou/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "8/11(火) 梅田クラブクアトロ（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h95857ad215b7db25": {
 "artists": [
@@ -32886,32 +32400,6 @@
 "status": null,
 "title": "6thシングル発売記念forTUNE musicイベント"
 },
-"h97691fc361770214": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-07-24",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/1e1f153d20b9121f4303155b96ed55d1ab8deee9ccc785374723d4bb378280cd/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ダイバーシティ東京（東京）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念 ミニライブ＆お見送り会"
-},
 "h9770325f48b25b98": {
 "artists": [
 3
@@ -33089,6 +32577,34 @@
 "status": null,
 "title": "TOKYO MX「音ボケPOPS」"
 },
+"h98351955ea8aa5bd": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-11-15",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "NHK大阪ホール（大阪）",
+"start": "14:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
 "h98626aef37f1f915": {
 "artists": [
 3
@@ -33142,6 +32658,40 @@
 "start": "14:45",
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
+},
+"h98960f4d0e1c8a4f": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-10-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "名古屋Electric Lady Land（愛知）",
+"start": "17:45",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "h98c369e098230196": {
 "artists": [
@@ -33415,6 +32965,65 @@
 "status": null,
 "title": "発売日｜OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
 },
+"h9a1aa5f16632559d": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "TICKET",
+"date": "2026-10-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/helloproject30th/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "10/20(火)・21(日)・11/18(水)・19(木) スタァライト劇場【旧：飛行船シアター】（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h9a43cb982739a50d": {
 "artists": [
 634
@@ -33450,6 +33059,34 @@
 "start": null,
 "status": null,
 "title": "今日は杉山結菜（BEYOOOOONDS）の14歳の誕生日です！"
+},
+"h9a5df152f0df7542": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "10/17(土) 仙台サンプラザホール（宮城）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "h9a86b20042f01227": {
 "artists": [
@@ -33523,6 +33160,34 @@
 "status": null,
 "title": "今日は河西結心（つばきファクトリー）の23歳の誕生日です！"
 },
+"h9aca0a8a96eccac8": {
+"artists": [
+29
+],
+"category": "RELEASE",
+"date": "2026-08-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7684/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "写真集｜アンジュルム川名凜 フォトブック 「ケロちゃん カエル大好きノート」"
+},
 "h9acfbece667799cb": {
 "artists": [
 634
@@ -33543,6 +33208,34 @@
 "status": null,
 "title": "STVラジオ「クラップリスト」"
 },
+"h9ad4b1966068f94c": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
+"start": "14:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
 "h9ad6408f154634c0": {
 "artists": [
 585
@@ -33562,6 +33255,34 @@
 "start": "16:00",
 "status": null,
 "title": "FM岡山「PASSAGE」"
+},
+"h9adf18f6a52d313d": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-07-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a956abd32031318ac68928207d8305eeb375ef07df1cfb4106534470ed1f8e71/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "アリオ橋本（神奈川）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念 ミニライブ＆お見送り会"
 },
 "h9b267d5e6b2c7a36": {
 "artists": [
@@ -33601,20 +33322,28 @@
 "status": null,
 "title": "東海ラジオ「Music Submarine」"
 },
-"h9b6cfef2d2644db5": {
+"h9b6ab4243513a44a": {
 "artists": [
-42
+42,
+676
 ],
 "category": "CONCERT",
-"date": "2026-08-11",
+"date": "2026-12-19",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
 "members": [
-666,
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
 668,
-678,
 682,
 683,
 684,
@@ -33632,10 +33361,10 @@
 704,
 710
 ],
-"note": "梅田クラブクアトロ（大阪）",
-"start": "15:30",
+"note": "COMTEC PORTBASE（愛知）",
+"start": "18:30",
 "status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
+"title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
 "h9b9ee95f08a778a4": {
 "artists": [
@@ -33991,6 +33720,50 @@
 "status": null,
 "title": "【延期】モーニング娘。’26 井上春華バースデーイベント"
 },
+"h9c6af80c2985f67d": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-09-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "9/27(日) COMTEC PORTBASE（愛知）公演",
+"start": null,
+"status": null,
+"title": "発売日｜ロージークロニクル ライブツアー2026 ～BOOKMARK～"
+},
 "h9c89f468549f2b12": {
 "artists": [
 36
@@ -34044,6 +33817,40 @@
 "start": "19:25",
 "status": null,
 "title": "NHK-FM「×(かける)クラシック」"
+},
+"h9d2aef0c0ad1e1bb": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-07-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "小樽GOLD STONE（北海道）",
+"start": "18:15",
+"status": null,
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "h9d65ef5e33a41a8a": {
 "artists": [
@@ -34129,6 +33936,34 @@
 "start": "18:00",
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
+},
+"h9db7bb2fedbdba91": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "福岡市民ホール 大ホール（福岡）",
+"start": "13:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "h9dbc4b5cfef3e77c": {
 "artists": [
@@ -34576,42 +34411,6 @@
 "status": null,
 "title": "ぎふチャン「つばきファクトリー 河西結心のYOU＆ME MUSIC」"
 },
-"h9f8633b49de5d732": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-10-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "名古屋Electric Lady Land（愛知）",
-"start": "17:45",
-"status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
-},
 "h9f8adfadf9aac12c": {
 "artists": [
 36
@@ -34649,52 +34448,6 @@
 "start": "23:55",
 "status": null,
 "title": "FM大阪「Girls Street」"
-},
-"h9fe93608315eca2a": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-08-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "9/6(日) Zepp Namba（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "ha030ac91499cb803": {
 "artists": [
@@ -34750,6 +34503,34 @@
 "start": "16:10",
 "status": null,
 "title": "つばきファクトリー 秋山眞緒バースデーイベント2026 ～永遠に咲く花～"
+},
+"ha07c09ff29209ee8": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "NHK大阪ホール（大阪）",
+"start": "17:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "ha14606606e6f7e26": {
 "artists": [
@@ -34967,41 +34748,33 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
 },
-"ha27e27b60af4bde5": {
+"ha2784a7b7b0d6a01": {
 "artists": [
-42
+29
 ],
 "category": "CONCERT",
-"date": "2026-11-01",
+"date": "2026-05-02",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
 "members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
 666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
+677,
+678
 ],
-"note": "福岡BEAT STATION（福岡）",
-"start": "17:45",
+"note": "福岡国際会議場 メインホール（福岡）",
+"start": "15:00",
 "status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "ha3081dbdbd0e136e": {
 "artists": [
@@ -35344,6 +35117,40 @@
 "status": null,
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
+"ha3f990efa5d3ce4b": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-11-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "OSAKA MUSE（大阪）",
+"start": "17:45",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
 "ha3fc726247f36a43": {
 "artists": [
 676
@@ -35588,6 +35395,34 @@
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
 },
+"ha4cbc90e7ba0de73": {
+"artists": [
+29
+],
+"category": "RADIO",
+"date": "2026-08-06",
+"end": "16:00",
+"isFc": false,
+"label": null,
+"link": "https://lucky-ibaraki.com/ims/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※コメント",
+"start": "13:00",
+"status": null,
+"title": "LuckyFM茨城放送「MUSIC STATE」"
+},
 "ha5142774754202ae": {
 "artists": [
 676
@@ -35655,6 +35490,34 @@
 "start": "15:00",
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
+},
+"ha548402819991214": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-11-15",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "NHK大阪ホール（大阪）",
+"start": "18:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "ha5576c852a05860e": {
 "artists": [
@@ -35795,31 +35658,49 @@
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
 },
-"ha5cf043c58e82a3b": {
+"ha67289c21527e153": {
 "artists": [
-29
+42,
+676
 ],
 "category": "CONCERT",
-"date": "2026-05-03",
+"date": "2026-09-06",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
 "members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
 ],
-"note": "福岡国際会議場 メインホール（福岡）",
-"start": "16:30",
+"note": "Zepp Namba(OSAKA)（大阪）",
+"start": "18:15",
 "status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+"title": "ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "ha696c018a6b38804": {
 "artists": [
@@ -35987,84 +35868,6 @@
 "start": null,
 "status": null,
 "title": "今日は川嶋美楓（Juice=Juice）の20歳の誕生日です！"
-},
-"ha757868329591789": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "JMSアステールプラザ 大ホール（広島）",
-"start": "15:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
-"ha7c32082d9302afc": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "10/4(日) 福岡市民ホール 大ホール（福岡）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
-"ha7c32082d9302afc#2": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "10/18(日) 水戸市民会館 グロービスホール（茨城）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "ha7c9678a334f53cd": {
 "artists": [
@@ -36476,6 +36279,62 @@
 "start": null,
 "status": null,
 "title": "Juice=Juice 工藤由愛バースデーイベント2026"
+},
+"haa5553f61ebe46a8": {
+"artists": [
+29
+],
+"category": "RELEASE",
+"date": "2026-07-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7679/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "写真集｜アンジュルム平山遊季写真集 「YUKI」"
+},
+"haa65678664245c38": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-02",
+"end": "27:15",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "27:05",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
 },
 "haa95f8d308cf0e48": {
 "artists": [
@@ -36981,32 +36840,6 @@
 "status": null,
 "title": "ニコニコ生放送「【ハロプロ】杉原明紗・長野桃羽・西村乙輝・相馬優芽の「ハロ通GAMES」【リズム天国 ミラクルスターズ】」"
 },
-"hac77f060972fab85": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-17",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "NHK大阪ホール（大阪）",
-"start": "17:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
 "hacaa487f9d8f99cb": {
 "artists": [
 676
@@ -37190,68 +37023,6 @@
 "status": null,
 "title": "今日は井上玲音（Juice=Juice）の27歳の誕生日です！"
 },
-"hadd94aa9cba2ffaa": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "10/11(日) NHK大阪ホール（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
-"hade2ef1e9eec200d": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-08-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "名古屋ボトムライン（愛知）",
-"start": "15:30",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
-},
 "haded72e63615f7b3": {
 "artists": [
 3
@@ -37320,6 +37091,40 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 SPRING ～Overdrive CHAllenge～"
 },
+"hae643d0d180cf63d": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-08-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "梅田クラブクアトロ（大阪）",
+"start": "15:30",
+"status": null,
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
+},
 "hae8dc118cbc0f8bf": {
 "artists": [
 477
@@ -37363,32 +37168,6 @@
 "start": "14:30",
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
-},
-"haed91771b51bf4f0": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-03",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "福岡国際会議場 メインホール（福岡）",
-"start": "13:00",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "haee4e038123081ff": {
 "artists": [
@@ -37503,6 +37282,34 @@
 "status": null,
 "title": "3-Talk Room"
 },
+"haef42bffef9d6c0f": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-08-15",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ベルサール飯田橋ファースト（東京）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念PCSCイベント"
+},
 "haef90becc3b2a514": {
 "artists": [
 29
@@ -37611,6 +37418,34 @@
 "start": "17:45",
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
+},
+"haf1a4c3137d19294": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "倉敷市民会館（岡山）",
+"start": "15:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "haf442d71c4c1a262": {
 "artists": [
@@ -37855,6 +37690,34 @@
 "status": null,
 "title": "大分朝日放送「SOLD OUT」"
 },
+"hb0479a9a38d99540": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-06-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "千歳市民文化センター 北ガス文化ホール 大ホール（北海道）",
+"start": "17:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "hb047c4b424dcd1ec": {
 "artists": [
 676
@@ -37872,6 +37735,34 @@
 "start": "17:30",
 "status": null,
 "title": "日テレNEWS24「MEIっぱいマリーンズ」"
+},
+"hb07c936699473694": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "福岡市民ホール 大ホール（福岡）",
+"start": "17:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "hb084777a0d0bcff4": {
 "artists": [
@@ -38067,32 +37958,6 @@
 "status": null,
 "title": "今日は大坪茉乃（BEYOOOOONDS）の17歳の誕生日です！"
 },
-"hb28c9424051bcca2": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-06-20",
-"end": "18:30",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-asahi.co.jp/ch/contents/variety/0876/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "",
-"start": "17:00",
-"status": null,
-"title": "CSテレ朝チャンネル1「ソロフェス！2026MVP ご褒美特番『アンジュルム学園』」"
-},
 "hb29fa8668b8deca5": {
 "artists": [
 477
@@ -38147,6 +38012,40 @@
 "status": null,
 "title": "ラジオNIKKEI第1「MUSIC BAR MIRAI亭」"
 },
+"hb316a820bcf01fcd": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-11-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "広島LIVE VANQUISH（広島）",
+"start": "13:00",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
 "hb31a36fa3ab529c1": {
 "artists": [
 29
@@ -38183,6 +38082,34 @@
 "start": "24:45",
 "status": null,
 "title": "UHB北海道文化放送「TANTO MUSIK」"
+},
+"hb3ac17a8089d7cb0": {
+"artists": [
+29
+],
+"category": "STREAM",
+"date": "2026-10-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/item_detail.php?@uid=DbIKmZ959S4Uk1aR",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※配信開始",
+"start": null,
+"status": null,
+"title": "ANGERME DVD MAGAZINE Vol.48～上國料萌衣卒業メモリアル～ その1"
 },
 "hb3eb99b940377886": {
 "artists": [
@@ -38239,32 +38166,6 @@
 "start": "18:00",
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
-},
-"hb40a8598218396ff": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-08-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ベルサール汐留2F（東京）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念PCSCイベント"
 },
 "hb4114376d4161aa5": {
 "artists": [
@@ -38388,7 +38289,7 @@
 "status": null,
 "title": "大分放送「フライトPark ～ 出発時刻は夕方4時30分！」"
 },
-"hb56bbe837352e574": {
+"hb4bbf0c103b1c5cb": {
 "artists": [
 42
 ],
@@ -38399,9 +38300,7 @@
 "label": null,
 "link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
 "members": [
-666,
 668,
-678,
 682,
 683,
 684,
@@ -38687,52 +38586,6 @@
 "status": null,
 "title": "朝日新聞デジタル版"
 },
-"hb710471c3337f653": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-08-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/helloprokenshusei/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "9/12(土) Zepp DiverCity(TOKYO)（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 9月 ～新風～"
-},
 "hb721c0b24c3ef461": {
 "artists": [
 36
@@ -38920,32 +38773,6 @@
 "status": null,
 "title": "つばきファクトリー秋山眞緒写真集「MAO」発売記念イベント"
 },
-"hb7bf27c18e46d2d7": {
-"artists": [
-29
-],
-"category": "RELEASE",
-"date": "2026-07-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7673/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "CDシングル｜「BaBaBa Burning Love！/愛が愛のままでいられますように」"
-},
 "hb7c60c8ab36a5ad1": {
 "artists": [
 676
@@ -39095,42 +38922,6 @@
 "start": "14:00",
 "status": null,
 "title": "FM長崎「Fly-Day Wonder3」"
-},
-"hb848a0d893015441": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-06-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp DiverCity(TOKYO)（東京）",
-"start": "18:15",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "hb870bd3ce45dea50": {
 "artists": [
@@ -39307,6 +39098,34 @@
 "status": null,
 "title": "こくみん共済 coop ホール/スペース・ゼロ 提携公演 演劇女子部「TIME REPEAT」"
 },
+"hb9e46866f2450e56": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-08-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/angerme/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "9/12(土)・13(日) 和光市民文化センター サンアゼリア 大ホール（埼玉）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
 "hba0496f68f67c3da": {
 "artists": [
 36
@@ -39334,6 +39153,34 @@
 "start": "18:30",
 "status": null,
 "title": "テレビ東京「テレ東音楽祭2026夏」"
+},
+"hba0703ab2ea9d045": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-06-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/184353038b6d72da08ad0089495569441413cf22aeb70653f2260db0fdd54cd0/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "東京ガーデンシアター(東京)",
+"start": null,
+"status": null,
+"title": "ASIA CULTURE FESTIVAL 2026"
 },
 "hba5199fd80a74f2b": {
 "artists": [
@@ -39405,6 +39252,40 @@
 "start": "19:00",
 "status": null,
 "title": "CSフジ「『しおこうじ玉井詩織×坂崎幸之助のお台場フォーク村』第184夜『GAROデビュー55周年』大野真澄ソロデビュー50周年」"
+},
+"hbaaccf8a901cbf79": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-06-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "COMTEC PORTBASE（愛知）",
+"start": "18:15",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "hbac108dfdbc799fd": {
 "artists": [
@@ -39590,6 +39471,62 @@
 "start": "17:30",
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
+},
+"hbbcd7b00104172aa": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-09-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
+"start": "15:00",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
+"hbbd76e39347b82af": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
+"start": "15:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "hbbe4cb8b9c73b563": {
 "artists": [
@@ -39784,32 +39721,6 @@
 "status": null,
 "title": "UHB北海道文化放送「TANTO MUSIK」"
 },
-"hbc280f263e004d9d": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-08-15",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ベルサール飯田橋ファースト（東京）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念PCSCイベント"
-},
 "hbc3aebfe34aa2599": {
 "artists": [
 3
@@ -39903,32 +39814,6 @@
 "start": "16:00",
 "status": null,
 "title": "CSテレ朝チャンネル1「行くぜ！つばきファクトリー〜秋山眞緒卒業スペシャル〜」"
-},
-"hbd17d4782ad4a97b": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-17",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "仙台サンプラザホール（宮城）",
-"start": "15:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "hbd241634d864acb4": {
 "artists": [
@@ -40975,30 +40860,18 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～"
 },
-"hbf84f4ccc69bb4cc": {
+"hbf745a24ba3b0aed": {
 "artists": [
-42,
-676
+42
 ],
-"category": "CONCERT",
-"date": "2026-09-06",
+"category": "TICKET",
+"date": "2026-11-27",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
+"link": "https://eplus.jp/miyamotokarin/",
 "members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
 668,
-678,
 682,
 683,
 684,
@@ -41016,10 +40889,10 @@
 704,
 710
 ],
-"note": "Zepp Namba(OSAKA)（大阪）",
-"start": "15:30",
+"note": "12/1(火) KT Zepp Yokohama （神奈川）公演\n※追加席販売",
+"start": "12:00",
 "status": null,
-"title": "Hello! Project 研修生発表会 2026 9月 ～新風～"
+"title": "発売日｜宮本佳林 5周年記念LIVE TOUR 2026 〜ぼくのかんがえたさいきょうの「宮本佳林MAX」〜"
 },
 "hbfd2adc066160686": {
 "artists": [
@@ -41153,31 +41026,49 @@
 "status": null,
 "title": "STREAM"
 },
-"hc02a04fb314bcfd4": {
+"hc0323c305459bb5a": {
 "artists": [
-29
+42,
+676
 ],
-"category": "TICKET",
-"date": "2026-10-03",
+"category": "CONCERT",
+"date": "2026-09-06",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
 "members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
 ],
-"note": "11/1(日) 長野市芸術館 メインホール（長野）公演",
-"start": null,
+"note": "Zepp Namba(OSAKA)（大阪）",
+"start": "15:30",
 "status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+"title": "Hello! Project 研修生発表会 2026 9月 ～新風～"
 },
 "hc0402dd4c5e0b552": {
 "artists": [
@@ -41495,42 +41386,6 @@
 "status": null,
 "title": "＜ハロショ大阪二人会 第四十五席＞～モーニング娘。'26野中美希＆杉原明紗～トークイベント"
 },
-"hc17e2789942b7f8c": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-07-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "新宿ReNY（東京）",
-"start": "18:30",
-"status": null,
-"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
-},
 "hc1a40e3588ddc2e1": {
 "artists": [
 477
@@ -41589,6 +41444,50 @@
 "start": "12:30",
 "status": null,
 "title": "ABEMA「GIFT ～Girls Idol Festival Tokyo～」"
+},
+"hc1b0e90c411a6d6d": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp DiverCity(TOKYO)（東京）",
+"start": "15:45",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 12月 ～光星～"
 },
 "hc1c64db4f0ed7ae6": {
 "artists": [
@@ -41829,6 +41728,34 @@
 "status": null,
 "title": "山口放送「KRY Morning Up」"
 },
+"hc392a8a9efbe9d12": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-10-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "水戸市民会館 グロービスホール（茨城）",
+"start": "18:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
 "hc3bdd438418d5003": {
 "artists": [
 36
@@ -41912,51 +41839,33 @@
 "status": null,
 "title": "関西テレビ「ピーチケパーチケ」"
 },
-"hc42dcb256424b90f": {
+"hc42b1fc68b8e19bf": {
 "artists": [
-42,
-676
+29
 ],
 "category": "CONCERT",
-"date": "2026-09-27",
+"date": "2026-06-06",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
 "members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
 666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
+677,
+678
 ],
-"note": "COMTEC PORTBASE（愛知）",
-"start": "18:30",
+"note": "千歳市民文化センター 北ガス文化ホール 大ホール（北海道）",
+"start": "13:30",
 "status": null,
-"title": "ロージークロニクル ライブツアー2026 ～BOOKMARK～"
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "hc444cfbc16947fce": {
 "artists": [
@@ -42096,32 +42005,6 @@
 "status": null,
 "title": "MBSラジオ「松井愛のすこ～し愛して♡MORE」"
 },
-"hc54654864b4e3012": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/angerme/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "9/29(火) 森のホール21 大ホール（千葉）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
 "hc575003811c8ba7b": {
 "artists": [
 634
@@ -42139,52 +42022,6 @@
 "start": "18:00",
 "status": null,
 "title": "ラジオ日本「60TRY部」"
-},
-"hc58ae08e1880eb77": {
-"artists": [
-42,
-676
-],
-"category": "CONCERT",
-"date": "2026-12-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp Namba(OSAKA)（大阪）",
-"start": "18:15",
-"status": null,
-"title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
 "hc5c1adffc54ba048": {
 "artists": [
@@ -42242,20 +42079,56 @@
 "status": null,
 "title": "FM沖縄「インフォミュージック」"
 },
-"hc6661bdbfda68775": {
+"hc6106df75432c4cc": {
 "artists": [
-42
+29
 ],
-"category": "CONCERT",
-"date": "2026-10-31",
+"category": "TV",
+"date": "2026-06-14",
+"end": "13:30",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-asahi.co.jp/ch/contents/variety/0811/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※再放送",
+"start": "12:00",
+"status": null,
+"title": "CSテレ朝チャンネル1「アンジュルム 上國料萌衣 卒業特番 ～かみこ BIG LOVE SHOW～」"
+},
+"hc61a58ce56ac8099": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-08-22",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
 "members": [
-666,
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
 668,
-678,
 682,
 683,
 684,
@@ -42273,10 +42146,10 @@
 704,
 710
 ],
-"note": "柏PALOOZA（千葉）",
-"start": "16:45",
+"note": "9/6(日) Zepp Namba（大阪）公演",
+"start": null,
 "status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"title": "発売日｜Hello! Project 研修生発表会 2026 9月 ～新風～"
 },
 "hc6807a561b327f3e": {
 "artists": [
@@ -42332,42 +42205,6 @@
 "start": "21:00",
 "status": null,
 "title": "RKB毎日放送「カリメン」"
-},
-"hc6a3a64b93b7a9fd": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-06-14",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp Namba(OSAKA)（大阪）",
-"start": "15:30",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "hc6f2a53a19e64fe7": {
 "artists": [
@@ -42694,32 +42531,6 @@
 "start": "21:00",
 "status": null,
 "title": "RKB毎日放送「カリメン」"
-},
-"hc826200f79334a81": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-08-16",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "ベルサール飯田橋ファースト（東京）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念PCSCイベント"
 },
 "hc8294fd10d0c76e3": {
 "artists": [
@@ -43281,6 +43092,44 @@
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
 },
+"hc9725d2ffd3ca489": {
+"artists": [
+29,
+676
+],
+"category": "CONCERT",
+"date": "2026-12-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
+"members": [
+525,
+567,
+571,
+588,
+590,
+605,
+607,
+611,
+612,
+618,
+619,
+630,
+639,
+646,
+647,
+660,
+664,
+666,
+677,
+678
+],
+"note": "ぴあアリーナMM（神奈川）",
+"start": "18:00",
+"status": null,
+"title": "アンジュルム 2026秋 FINAL 風林火山・極"
+},
 "hc9baf901906de165": {
 "artists": [
 676
@@ -43469,6 +43318,40 @@
 "start": "20:00",
 "status": null,
 "title": "とちぎテレビ「SOUND30」"
+},
+"hca55a0db9a58e54d": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-07-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "新宿ReNY（東京）",
+"start": "18:30",
+"status": null,
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "hca68217e5da63b3b": {
 "artists": [
@@ -43772,6 +43655,78 @@
 "status": null,
 "title": "ぎふチャン「ラジオ土曜便」"
 },
+"hcb74c720c2132cd2": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-11-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/rosychronicle/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
+},
+"hcb796ec68a029109": {
+"artists": [
+29
+],
+"category": "RELEASE",
+"date": "2026-07-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7673/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "CDシングル｜「BaBaBa Burning Love！/愛が愛のままでいられますように」"
+},
 "hcb7a575e8835d3f1": {
 "artists": [
 676
@@ -43838,6 +43793,40 @@
 "start": "23:30",
 "status": null,
 "title": "とちぎテレビ「SOUND30」"
+},
+"hcb9486097ebcee3f": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-10-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "HEAVEN'S ROCK KUMAGAYA VJ-1（埼玉）",
+"start": "18:15",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
 "hcb97731cbd560d9e": {
 "artists": [
@@ -43997,32 +43986,6 @@
 "status": null,
 "title": "富山テレビ放送「bms BBT MUSIC SELECTION」"
 },
-"hcc7890d4e06f6c74": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "倉敷市民会館（岡山）",
-"start": "15:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "hcc8a1ae7da30072f": {
 "artists": [
 3
@@ -44146,42 +44109,6 @@
 "status": null,
 "title": "Juice=Juice 林仁愛バースデーイベント2026 in 名古屋"
 },
-"hcd0d39a554d07381": {
-"artists": [
-42
-],
-"category": "RELEASE",
-"date": "2026-11-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7705/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "DVD｜「Hello! Project 研修生発表会 2026 6月 〜若葉〜」"
-},
 "hcd185f197c60ee79": {
 "artists": [
 36
@@ -44263,6 +44190,67 @@
 "start": "09:00",
 "status": null,
 "title": "YBSラジオ「URUSAGOZEN」"
+},
+"hcd977670da984d6a": {
+"artists": [
+3,
+29,
+477,
+676
+],
+"category": "RELEASE",
+"date": "2026-07-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7690/",
+"members": [
+13,
+300,
+481,
+516,
+518,
+519,
+525,
+567,
+571,
+588,
+590,
+601,
+605,
+607,
+610,
+611,
+612,
+618,
+619,
+626,
+628,
+630,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+663,
+664,
+666,
+667,
+669,
+670,
+671,
+677,
+678,
+679,
+681,
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "配信｜「ニンミンフレンズ」"
 },
 "hcd9cbad84dd48c7e": {
 "artists": [
@@ -44538,6 +44526,34 @@
 "status": null,
 "title": "FMヨコハマ「Tresen Friday」"
 },
+"hcf1d6641c05e0e06": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-08-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c089f33048d2b880bc4619030c0fab3dc9ba78ccf1147318e6b7255aa881c433/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ベルサール汐留2F（東京）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念PCSCイベント"
+},
 "hcf4271216cc465dc": {
 "artists": [
 3,
@@ -44585,32 +44601,6 @@
 "status": null,
 "title": "つばきファクトリー LIVE TOUR 2026 SPRING ～HEAT IT UP～"
 },
-"hcf49b66d5a488d4c": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-27",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "11/11(水) 札幌市教育文化会館 大ホール（北海道）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
 "hcf59483513d1fc25": {
 "artists": [
 676
@@ -44647,6 +44637,93 @@
 "start": null,
 "status": null,
 "title": "今日は江端妃咲（Juice=Juice）の21歳の誕生日です！"
+},
+"hcf5e5c8411cb90ff": {
+"artists": [
+3,
+29,
+634,
+676
+],
+"category": "CONCERT",
+"date": "2026-10-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+13,
+300,
+497,
+516,
+525,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+601,
+604,
+605,
+606,
+607,
+608,
+611,
+612,
+618,
+619,
+630,
+635,
+639,
+643,
+646,
+647,
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
+"hcfa6aaef51226177": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
+"start": "18:30",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "hcfa981a15764e07f": {
 "artists": [
@@ -45111,89 +45188,6 @@
 "status": null,
 "title": "仙台放送「杜の都musicSPACE」"
 },
-"hd1144af55c8ed135": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-10-24",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "11/15(日) NHK大阪ホール（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
-"hd12e29258e634241": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "hd15916a7be3cefb7": {
 "artists": [
 634
@@ -45214,12 +45208,12 @@
 "status": null,
 "title": "FM山形「レコメンド！」"
 },
-"hd15dbe915318b71d": {
+"hd188d450a5e36225": {
 "artists": [
 29
 ],
 "category": "CONCERT",
-"date": "2026-11-15",
+"date": "2026-09-22",
 "end": null,
 "isFc": false,
 "label": null,
@@ -45233,10 +45227,12 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
-"note": "NHK大阪ホール（大阪）",
-"start": "18:00",
+"note": "Niterra日本特殊陶業市民会館 フォレストホール（愛知）",
+"start": "18:30",
 "status": null,
 "title": "アンジュルム 2026秋 風林火山・弐"
 },
@@ -45398,32 +45394,6 @@
 "start": null,
 "status": null,
 "title": "3-Talk Room"
-},
-"hd1cf6fa70d6a628a": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "JMSアステールプラザ 大ホール（広島）",
-"start": "18:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "hd25647347836ec40": {
 "artists": [
@@ -46535,41 +46505,33 @@
 "status": null,
 "title": "ニコニコ生放送「【ハロプロ】アンジュルム橋迫鈴・川名凜の「ハロ通GAMES」。視聴者参加『めっちゃカメレオン』をプレイ」"
 },
-"hd83db91cfa3e6fa8": {
+"hd84abebaf3d77951": {
 "artists": [
-42
+29
 ],
 "category": "CONCERT",
-"date": "2026-11-08",
+"date": "2026-09-13",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
 "members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
 666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
+677,
+678
 ],
-"note": "OSAKA MUSE（大阪）",
-"start": "14:30",
+"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
+"start": "18:00",
 "status": null,
-"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "hd8556103616d0c23": {
 "artists": [
@@ -46860,32 +46822,6 @@
 "start": "16:55",
 "status": null,
 "title": "FM山形「レコメンド！」"
-},
-"hd9c6e3c4ddcef0fe": {
-"artists": [
-29
-],
-"category": "RELEASE",
-"date": "2026-08-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7696/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "配信｜「おいないさ、伊勢」"
 },
 "hd9c719820431ee6b": {
 "artists": [
@@ -47497,32 +47433,6 @@
 "status": null,
 "title": "栃木放送「DeliPOPS」"
 },
-"hdbf39d85603f678e": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-07-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/7eff1d5a69ffa7bda3a03a04fb7fb21fae7ffc72e19cfbe5aa59b07f6a997526/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "イオンモール幕張新都心（千葉）",
-"start": null,
-"status": null,
-"title": "37thシングル発売記念 ミニライブ＆お見送り会"
-},
 "hdc12b4edc3c6ad4a": {
 "artists": [
 585
@@ -47664,6 +47574,34 @@
 "status": null,
 "title": "今日は根本花凛（ハロプロ研修生）の14歳の誕生日です！"
 },
+"hdc5ea6727e61b43f": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-04-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "メガネのイタガキ文化ホール伊勢崎 大ホール（群馬）",
+"start": "18:30",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "hdc8fee70226c3efe": {
 "artists": [
 676
@@ -47732,6 +47670,34 @@
 "start": null,
 "status": null,
 "title": "今日は大坪茉乃（BEYOOOOONDS）の16歳の誕生日です！"
+},
+"hdce8f6a9cf59df36": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-09-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a9b3f5da705cc863fb187d1bffe4199d8e01b68fd391e53f3c30b73b2ef73bb0/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "千葉市蘇我スポーツ公園 （千葉）",
+"start": null,
+"status": null,
+"title": "【中止】ROCK IN JAPAN FESTIVAL 2026"
 },
 "hdcf515591788867f": {
 "artists": [
@@ -47896,52 +47862,6 @@
 "status": null,
 "title": "長崎国際テレビ「AIR」"
 },
-"hdde3b23779077f17": {
-"artists": [
-42,
-676
-],
-"category": "STREAM",
-"date": "2026-05-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/3d5f246b45fe5c81319aaddc7f7f10cf5b9fe339/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "",
-"start": "16:15",
-"status": null,
-"title": "【HELLO! PROJECT STREAM】「Hello! Project 研修生発表会 2026 ～春の公開実力診断テスト～」生中継配信"
-},
 "hde19fbc17e5af399": {
 "artists": [
 3
@@ -48066,6 +47986,40 @@
 "status": null,
 "title": "FM長野「SATURDAY D」"
 },
+"hdec2d8d9fff3ff9b": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-06-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp Namba(OSAKA)（大阪）",
+"start": "15:30",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
+},
 "hdf2b0ab79954c078": {
 "artists": [
 634
@@ -48180,6 +48134,78 @@
 "status": null,
 "title": "BEYOOOOONDS/雨ノ森 川海 前田こころバースデーイベント2026"
 },
+"hdf79627a932675cc": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-06-14",
+"end": "15:00",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-asahi.co.jp/ch/contents/variety/0806/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※再放送",
+"start": "13:30",
+"status": null,
+"title": "CSテレ朝チャンネル1「アンジュルム 10th Anniversary tour 2025春 「桜梅桃李」上國料萌衣 FINAL ～お先はまっキラ！～」"
+},
+"hdf81f99949a6ea32": {
+"artists": [
+42,
+676
+],
+"category": "STREAM",
+"date": "2026-05-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/3d5f246b45fe5c81319aaddc7f7f10cf5b9fe339/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "",
+"start": "16:15",
+"status": null,
+"title": "【HELLO! PROJECT STREAM】「Hello! Project 研修生発表会 2026 ～春の公開実力診断テスト～」生中継配信"
+},
 "hdf89eee0b985df32": {
 "artists": [
 634
@@ -48215,6 +48241,50 @@
 "start": null,
 "status": null,
 "title": "今日は江口紗耶（BEYOOOOONDS）の23歳の誕生日です！"
+},
+"he03b2f75028405f7": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-08-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "9/6(日) Zepp Namba（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜ロージークロニクル ライブツアー2026 ～BOOKMARK～"
 },
 "he03fd951c27f3267": {
 "artists": [
@@ -48627,6 +48697,40 @@
 "status": null,
 "title": "ブルーレイディスク｜「モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～」"
 },
+"he24ada67b6a0eefd": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-10-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "柏PALOOZA（千葉）",
+"start": "16:45",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
 "he261c318db1763c9": {
 "artists": [
 36
@@ -48767,6 +48871,34 @@
 "status": null,
 "title": "ぎふチャン「土曜日の推し事」"
 },
+"he30394a5ee952886": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "JMSアステールプラザ 大ホール（広島）",
+"start": "15:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "he315a4b672086f36": {
 "artists": [
 477
@@ -48852,31 +48984,64 @@
 "status": null,
 "title": "日本映画専門チャンネル「『がんばって、がんばらない』撮影日誌」"
 },
-"he40139ac5a3ae8cc": {
+"he3c0de523cf260d2": {
 "artists": [
-29
+3,
+29,
+634,
+676
 ],
 "category": "CONCERT",
-"date": "2026-05-02",
+"date": "2026-10-20",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
 "members": [
+13,
+300,
+497,
+516,
 525,
+544,
 567,
+568,
+571,
+586,
+588,
 590,
+601,
+604,
+605,
+606,
 607,
+608,
+611,
+612,
 618,
 619,
+630,
+635,
 639,
+643,
+646,
 647,
-677
+655,
+656,
+660,
+664,
+666,
+667,
+677,
+678,
+679,
+681,
+711
 ],
-"note": "福岡国際会議場 メインホール（福岡）",
-"start": "15:00",
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
 "status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "he43025824dfaeca4": {
 "artists": [
@@ -49248,6 +49413,40 @@
 "status": null,
 "title": "6thシングル発売記念 全国同時トーク&一言お話し会(ZDO)イベント"
 },
+"he6694ae8b45d977a": {
+"artists": [
+42
+],
+"category": "STREAM",
+"date": "2026-08-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/item_detail.php?@uid=DsxfQTQA8syr0y0Z",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
+},
 "he6797da26a4d0ebe": {
 "artists": [
 3
@@ -49560,42 +49759,6 @@
 "status": null,
 "title": "大分放送「音楽な時間」"
 },
-"he72fea553abb77f1": {
-"artists": [
-42
-],
-"category": "EVENT",
-"date": "2026-05-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/35d46ebe4c85bcbc5a0ac3f43891990e76acfbd1/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "渋谷シダックスカルチャーホール（東京）",
-"start": null,
-"status": null,
-"title": "鈴木啓太バースデーイベント2026 ～集え！けいたまごクラブ！～"
-},
 "he737a7f81f1d62fe": {
 "artists": [
 29
@@ -49673,34 +49836,16 @@
 "status": null,
 "title": "HTB「イチ盛り！」"
 },
-"he7f581455e992f53": {
-"artists": [
-42
-],
-"category": "BIRTHDAY",
-"date": "2027-04-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/helloprokenshusei/aoi_sakamoto/",
-"members": [
-678
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は坂本葵花（ハロプロ研修生）の14歳の誕生日です！"
-},
-"he8030bc563d9a617": {
+"he7de1d85302cf926": {
 "artists": [
 29
 ],
-"category": "TICKET",
-"date": "2026-11-08",
+"category": "CONCERT",
+"date": "2026-09-13",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/74b3f7024b660b2919bcaab4a6eefb3deb626e7b8f5003a3eab95291384befd6/",
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
 "members": [
 525,
 567,
@@ -49710,12 +49855,14 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
-"note": "12/2(水) ぴあアリーナMM（神奈川）公演",
-"start": null,
+"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
+"start": "14:00",
 "status": null,
-"title": "発売日｜アンジュルム 2026秋 FINAL 風林火山・極"
+"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "he82c24cc6de60c54": {
 "artists": [
@@ -49754,52 +49901,6 @@
 "start": "18:00",
 "status": null,
 "title": "BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]"
-},
-"he82cddf681baf9c2": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-09-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/73e0dab8375ddd9585b409c153cc8967de613e5b0322d3750b172853bf3adf8c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "9/27(日) COMTEC PORTBASE（愛知）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 9月 ～新風～"
 },
 "he830fd246ec36d0c": {
 "artists": [
@@ -49875,32 +49976,6 @@
 "start": "24:00",
 "status": null,
 "title": "とちぎテレビ「SOUND30」"
-},
-"he8890ab4227da1ce": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "NHK大阪ホール（大阪）",
-"start": "14:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "he89fdedf455313c9": {
 "artists": [
@@ -49989,6 +50064,50 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
 },
+"he8e07a6d66904ab5": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-08-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://eplus.jp/helloprokenshusei/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "9/12(土) Zepp DiverCity(TOKYO)（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 研修生発表会 2026 9月 ～新風～"
+},
 "he8e2aadaf3af7f82": {
 "artists": [
 36
@@ -50072,6 +50191,50 @@
 "start": "13:00",
 "status": null,
 "title": "和歌山放送「すみたにの全開！水曜日」"
+},
+"he9b8f3d1e7c5f3de": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-12-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "COMTEC PORTBASE（愛知）",
+"start": "15:45",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 12月 ～光星～"
 },
 "he9bc2d73fe836e9b": {
 "artists": [
@@ -50271,6 +50434,50 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
 },
+"hea6f197ebbe388b8": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-11-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/5(土) Zepp Namba(OSAKA)（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
+},
 "hea82f1378aed6a76": {
 "artists": [
 36
@@ -50380,32 +50587,6 @@
 "start": "17:20",
 "status": null,
 "title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
-},
-"heae82cfd2d47686d": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-08-30",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/angerme/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "9/12(土)・13(日) 和光市民文化センター サンアゼリア 大ホール（埼玉）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "heaea847e1d5efd2f": {
 "artists": [
@@ -50547,32 +50728,6 @@
 "status": null,
 "title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
 },
-"heb974279981c0336": {
-"artists": [
-29
-],
-"category": "TICKET",
-"date": "2026-09-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://t.pia.jp/pia/search_all.do?kw=336-876",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "9/26(土) シンフォニアテクノロジー響ホール伊勢（三重）公演",
-"start": null,
-"status": null,
-"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
-},
 "hebcbb1ad8c37d11c": {
 "artists": [
 3
@@ -50676,32 +50831,6 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
-},
-"hec51b2b695ce4fd8": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-11-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "札幌市教育文化会館 大ホール（北海道）",
-"start": "18:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "hec57955889d2c505": {
 "artists": [
@@ -50817,6 +50946,34 @@
 "status": null,
 "title": "OCHA NORMA西﨑美空写真集「MIKU」発売記念イベント"
 },
+"hecddef57c9bf4fb6": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-11-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "長野市芸術館 メインホール（長野）",
+"start": "18:30",
+"status": null,
+"title": "アンジュルム 2026秋 風林火山・弐"
+},
 "hed10380cf40bac33": {
 "artists": [
 477
@@ -50836,32 +50993,6 @@
 "status": null,
 "title": "tbc東北放送「ひるまでウォッチン！第2部」"
 },
-"hed1595ab22eac205": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-29",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "森のホール21 大ホール（千葉）",
-"start": "18:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "hed4c57032b77dc47": {
 "artists": [
 3
@@ -50880,6 +51011,44 @@
 "start": "23:00",
 "status": null,
 "title": "NACK5「ALL The Feels」"
+},
+"hed5d00692203fce0": {
+"artists": [
+29,
+676
+],
+"category": "CONCERT",
+"date": "2026-06-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/58e9bce0f7f700e14497494b72d44d9d56662c74415615534304f6a5e578ba93/",
+"members": [
+525,
+567,
+571,
+588,
+590,
+605,
+607,
+611,
+612,
+618,
+619,
+630,
+639,
+646,
+647,
+660,
+664,
+666,
+677,
+678
+],
+"note": "日本武道館（東京）",
+"start": "18:00",
+"status": null,
+"title": "ANGERME 2026 Spring final 陰と陽 DUALITY"
 },
 "hed6f685412d0970f": {
 "artists": [
@@ -51134,58 +51303,6 @@
 "status": null,
 "title": "OSAKA GIGANTIC MUSIC FESTIVAL 2026 -THANKS 10TH GIGA-"
 },
-"hef524e222b99e930": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-05-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "仙台サンプラザホール（宮城）",
-"start": "18:30",
-"status": null,
-"title": "ANGERME 2026 Spring Tour ～陰と陽～"
-},
-"hef6b8fad1ea7399c": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "NHK大阪ホール（大阪）",
-"start": "14:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "hef73a6f9f8f39961": {
 "artists": [
 36
@@ -51279,6 +51396,40 @@
 "start": null,
 "status": null,
 "title": "今日は遠藤彩加里（Juice=Juice）の20歳の誕生日です！"
+},
+"hefabb578b930268a": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-06-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "Zepp DiverCity(TOKYO)（東京）",
+"start": "15:30",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
 },
 "hefd4e8e5c58c2380": {
 "artists": [
@@ -51409,6 +51560,40 @@
 "status": null,
 "title": "Kiss FM KOBE「LiVEMAX presents YUSUKE YAMAMOTO moving on」"
 },
+"hf04e47091ae188ce": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-11-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "OSAKA MUSE（大阪）",
+"start": "14:30",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
 "hf05ede74fe3805ef": {
 "artists": [
 477
@@ -51454,31 +51639,39 @@
 "status": null,
 "title": "ラジオ日本「60TRY部」"
 },
-"hf0c758e05a86de1a": {
+"hf0d3d911e9a56f04": {
 "artists": [
-29
+42
 ],
-"category": "WEB",
-"date": "2026-06-20",
-"end": "18:30",
+"category": "CONCERT",
+"date": "2026-07-19",
+"end": null,
 "isFc": false,
 "label": null,
-"link": "https://www.skyperfectv.co.jp/program/detail/?uid=c31395299",
+"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
 "members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
 ],
-"note": "※同時配信\n※見逃し1週間配信",
-"start": "17:00",
+"note": "新宿ReNY（東京）",
+"start": "15:45",
 "status": null,
-"title": "スカパー！番組配信「ソロフェス！2026MVP ご褒美特番『アンジュルム学園』」"
+"title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "hf12e79d7a7296882": {
 "artists": [
@@ -51565,6 +51758,78 @@
 "start": "12:00",
 "status": null,
 "title": "テレビ愛媛「ふるさと絶賛バラエティ いーよ！」"
+},
+"hf218e4567dbdc19c": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-09-27",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/228899dd463a57e477d8df07d949265624fb08ca2499bae069ac0d44c592beab/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "COMTEC PORTBASE（愛知）",
+"start": "18:30",
+"status": null,
+"title": "ロージークロニクル ライブツアー2026 ～BOOKMARK～"
+},
+"hf22bba61f872aa51": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-10-24",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "11/15(日) NHK大阪ホール（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
 "hf2456dfd25b8d98e": {
 "artists": [
@@ -51676,63 +51941,6 @@
 "start": null,
 "status": null,
 "title": "今日は里吉うたの（BEYOOOOONDS）の27歳の誕生日です！"
-},
-"hf274a23f597a40d8": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-13,
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-667,
-677,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "hf277be7f4a42f667": {
 "artists": [
@@ -51903,44 +52111,6 @@
 "status": null,
 "title": "今日は坂田しおり（ハロプロ研修生）の14歳の誕生日です！"
 },
-"hf35e42c659962787": {
-"artists": [
-29,
-585
-],
-"category": "EVENT",
-"date": "2026-07-30",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/bff84ab1256176c4b4596906b862c555c4a95fc0dc1822a0bf98e94b41110632/",
-"members": [
-462,
-496,
-524,
-525,
-540,
-541,
-567,
-590,
-591,
-592,
-593,
-607,
-618,
-619,
-639,
-647,
-665,
-677,
-708,
-709
-],
-"note": "おおきにアリーナ舞洲 （大阪）",
-"start": null,
-"status": null,
-"title": "THANKS 10TH GIGA Special LIVE POPPIN BASE in GIGA"
-},
 "hf381f34996623ae0": {
 "artists": [
 3
@@ -51959,32 +52129,6 @@
 "status": null,
 "title": "テレビ朝日「深夜のダイアン」"
 },
-"hf3a38d60e0642b64": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-10-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "水戸市民会館 グロービスホール（茨城）",
-"start": "15:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "hf3ae1c4d067f0c56": {
 "artists": [
 29
@@ -52002,32 +52146,6 @@
 "start": null,
 "status": "中止",
 "title": "アンジュルム 平山遊季バースデーイベント2026 in 名古屋"
-},
-"hf403e4ef89ffe562": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-11-15",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "NHK大阪ホール（大阪）",
-"start": "14:30",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
 },
 "hf42e3aa4c88dd35f": {
 "artists": [
@@ -52230,32 +52348,6 @@
 "status": null,
 "title": "沖縄テレビ「ひーぷー☆ホップ」"
 },
-"hf4820ca9f503fefa": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-06-14",
-"end": "13:30",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-asahi.co.jp/ch/contents/variety/0811/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "※再放送",
-"start": "12:00",
-"status": null,
-"title": "CSテレ朝チャンネル1「アンジュルム 上國料萌衣 卒業特番 ～かみこ BIG LOVE SHOW～」"
-},
 "hf48a5c4790347b6e": {
 "artists": [
 36
@@ -52274,24 +52366,6 @@
 "start": "17:05",
 "status": null,
 "title": "NHK広島「ひろしま コイらじ」"
-},
-"hf497fdaad782f527": {
-"artists": [
-42
-],
-"category": "BIRTHDAY",
-"date": "2026-10-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/helloprokenshusei/hikari_yoshida/",
-"members": [
-666
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は吉田光里（ハロプロ研修生）の15歳の誕生日です！"
 },
 "hf4a9949764211160": {
 "artists": [
@@ -52329,42 +52403,6 @@
 "start": "22:00",
 "status": null,
 "title": "文化放送「レコメン！」内「サンシャインシティ presents Juice=JuiceのJuicy City」"
-},
-"hf4f9d07d6c1afefd": {
-"artists": [
-42
-],
-"category": "TICKET",
-"date": "2026-07-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/e37c42897882d08edc1638e1ebf0361f1ea19d89512612b61617594c0eb08e1c/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "7/25(土) 小樽GOLD STONE（北海道）公演",
-"start": null,
-"status": null,
-"title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
 "hf52790da666454cb": {
 "artists": [
@@ -52517,42 +52555,6 @@
 "status": null,
 "title": "HBCテレビ「もんすけインフォメーション」"
 },
-"hf677d47ac19ed0b2": {
-"artists": [
-42
-],
-"category": "CONCERT",
-"date": "2026-06-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b06de19a9687fb58a1175d0dcdcc8484e95f5079d05b9b7e5074fd29a9583376/",
-"members": [
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "Zepp DiverCity(TOKYO)（東京）",
-"start": "15:30",
-"status": null,
-"title": "Hello! Project 研修生発表会 2026 6月 ～若葉～"
-},
 "hf697e4fa8ddde105": {
 "artists": [
 634
@@ -52577,6 +52579,34 @@
 "start": "15:00",
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
+},
+"hf6af3f6fc42d548d": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-07-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/7eff1d5a69ffa7bda3a03a04fb7fb21fae7ffc72e19cfbe5aa59b07f6a997526/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "イオンモール幕張新都心（千葉）",
+"start": null,
+"status": null,
+"title": "37thシングル発売記念 ミニライブ＆お見送り会"
 },
 "hf6c10b3e6870ad76": {
 "artists": [
@@ -52933,6 +52963,34 @@
 "status": null,
 "title": "今日は山本はな（ハロプロ研修生）の16歳の誕生日です！"
 },
+"hf8118986de777137": {
+"artists": [
+29
+],
+"category": "TICKET",
+"date": "2026-09-27",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "11/11(水) 札幌市教育文化会館 大ホール（北海道）公演",
+"start": null,
+"status": null,
+"title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
 "hf81bfc95208fac4a": {
 "artists": [
 29
@@ -53043,6 +53101,50 @@
 "start": null,
 "status": null,
 "title": "ロージークロニクル4th Single Free Live Circuit ～だって未来は最強じゃん☆☆☆～"
+},
+"hf86b7f54fe18753d": {
+"artists": [
+42,
+676
+],
+"category": "CONCERT",
+"date": "2026-05-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/be145874ec1d58193ecfe1ed74fcfa4fa7bfed07/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "LINE CUBE SHIBUYA（東京）",
+"start": "16:15",
+"status": null,
+"title": "Hello! Project 研修生発表会 2026 ～春の公開実力診断テスト～"
 },
 "hf87b485d70e9036f": {
 "artists": [
@@ -53264,6 +53366,40 @@
 "status": null,
 "title": "ぎふチャン「ときめきステーション ダブジェネカウントダウン」"
 },
+"hf9913bc24aee0036": {
+"artists": [
+42
+],
+"category": "CONCERT",
+"date": "2026-10-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9e3ed53c350375b509bb411561b6acb86938fd4098b2705baf97120dff6b0ae/",
+"members": [
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "名古屋Electric Lady Land（愛知）",
+"start": "14:30",
+"status": null,
+"title": "宮本佳林 5周年記念LIVE TOUR 2026"
+},
 "hf9dc9b84b61de691": {
 "artists": [
 676
@@ -53311,52 +53447,6 @@
 "status": null,
 "title": "ニコニコ生放送「モーニング娘。'26小田さくら・岡村ほまれ・山﨑愛生・櫻井梨央の「ハロ通GAMES」【リズム天国 ミラクルスターズ】」"
 },
-"hfa0fa62b1cca1e87": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-11-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://eplus.jp/rosychronicle/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-666,
-668,
-678,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/12(土) Zepp DiverCity(TOKYO)（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
-},
 "hfa4ffc4a94727a76": {
 "artists": [
 676
@@ -53396,6 +53486,34 @@
 "start": "16:30",
 "status": null,
 "title": "テレビ熊本「若っ人ランド」"
+},
+"hfa67c85ca71b8179": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "ホクト文化ホール 中ホール（長野）",
+"start": "15:00",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
 "hfa919425afbe7fe8": {
 "artists": [
@@ -54039,6 +54157,34 @@
 "status": null,
 "title": "発売日｜モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
 },
+"hfce2e5bf96b7712b": {
+"artists": [
+29
+],
+"category": "CONCERT",
+"date": "2026-05-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/70c3cfb375c1e78425cf13a2f9c45c3aeec9f62c/",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "仙台サンプラザホール（宮城）",
+"start": "18:30",
+"status": null,
+"title": "ANGERME 2026 Spring Tour ～陰と陽～"
+},
 "hfd00017425c891c1": {
 "artists": [
 3
@@ -54076,24 +54222,6 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪二人会 第四十四席＞～ロージークロニクル吉田姫杷＆相馬優芽～トークイベント"
-},
-"hfd169ee7dc3584a9": {
-"artists": [
-42
-],
-"category": "BIRTHDAY",
-"date": "2027-10-01",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/helloprokenshusei/hikari_yoshida/",
-"members": [
-666
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は吉田光里（ハロプロ研修生）の16歳の誕生日です！"
 },
 "hfd6fd127ef0c628d": {
 "artists": [
@@ -54608,32 +54736,6 @@
 "status": null,
 "title": "MBS「ライバルたちがめっちゃ褒めてくる！」"
 },
-"hffd9efb458810f6f": {
-"artists": [
-29
-],
-"category": "CONCERT",
-"date": "2026-09-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/eea32ca83d6d9dfe389e097519cca28e46fdf1a07e83372663ef7376a2c2ec36/",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-677
-],
-"note": "和光市民文化センター サンアゼリア 大ホール（埼玉）",
-"start": "14:00",
-"status": null,
-"title": "アンジュルム 2026秋 風林火山・弐"
-},
 "hfff5334ceeec13fe": {
 "artists": [
 36
@@ -54993,7 +55095,9 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
 "note": "市川市文化会館 大ホール （千葉）",
 "start": null,
@@ -55223,9 +55327,7 @@
 646,
 660,
 664,
-666,
 668,
-678,
 682,
 683,
 684,
@@ -55269,9 +55371,7 @@
 646,
 660,
 664,
-666,
 668,
-678,
 682,
 683,
 684,
@@ -55888,7 +55988,9 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
 "note": "※配信終了日",
 "start": null,
@@ -55914,7 +56016,9 @@
 619,
 639,
 647,
-677
+666,
+677,
+678
 ],
 "note": "※配信終了日",
 "start": null,
@@ -57966,62 +58070,6 @@
 "status": null,
 "title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
 },
-"s2335": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-02",
-"end": "05:40",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "05:30",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
-"s2336": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-02",
-"end": "27:15",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "27:05",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
 "s2337": {
 "artists": [
 585
@@ -58744,5 +58792,5 @@
 "title": "bayfm「miracle!!」"
 }
 },
-"versionDir": "2612021800-583lyLSkYa9A8wVL"
+"versionDir": "2612031800-9USPn1bu68kQJzhs"
 }

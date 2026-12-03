@@ -73,15 +73,6 @@
 "start": "2027-02-13",
 "title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
 },
-"/kiki_asakura/event/5e21b459e039f9490fe17ec9847863d6eddb35bd8093d2eb4b38aaada179f08f/": {
-"artists": [
-483
-],
-"end": "2026-12-02",
-"link": "/kiki_asakura/event/5e21b459e039f9490fe17ec9847863d6eddb35bd8093d2eb4b38aaada179f08f/",
-"start": "2026-11-08",
-"title": "浅倉樹々 2027壁掛けカレンダー発売記念イベント開催決定！"
-},
 "/kiki_asakura/event/ac882df7e0f5ad93a579c838c4a5323bfcebee6d88757cf0aef095e821c2fc31/": {
 "artists": [
 5,
@@ -135,7 +126,7 @@
 "end": "2027-02-23",
 "link": "/manaka_inaba/event/49faea5d51f49308b8d227318ed3fa5c845e91b80ad95f6511824f764269afaa/",
 "start": "2027-02-07",
-"title": "稲場愛香 Live Tour 2027"
+"title": "稲場愛香 Live Tour 2027～LOVElectric～"
 },
 "/manaka_inaba/event/ac882df7e0f5ad93a579c838c4a5323bfcebee6d88757cf0aef095e821c2fc31/": {
 "artists": [
@@ -2055,6 +2046,22 @@
 "status": null,
 "title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
+"h2575bb8fcfe9a9ac": {
+"artists": [
+483
+],
+"category": "RELEASE",
+"date": "2027-01-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7715/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "CDシングル｜「まだ水曜日/ナナドイチブ」"
+},
 "h263e14906122da44": {
 "artists": [
 5
@@ -3524,22 +3531,6 @@
 "status": null,
 "title": "FM大阪「HIT STREET HANAKIN SPECIAL 宮本佳林EDITION」"
 },
-"h59271ba32bdf019b": {
-"artists": [
-483
-],
-"category": "RELEASE",
-"date": "2027-01-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/release/7715/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "CDシングル｜「ナナドイチブ/まだ水曜日(曲順未定)」"
-},
 "h5981c05604514ef6": {
 "artists": [
 40
@@ -4039,6 +4030,22 @@
 "start": "26:00",
 "status": null,
 "title": "東海ラジオ「Music Submarine」"
+},
+"h646c74a3b522ef40": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-12-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/5e21b459e039f9490fe17ec9847863d6eddb35bd8093d2eb4b38aaada179f08f/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "浅倉樹々2027壁掛けカレンダー発売記念オンラインイベント"
 },
 "h65418548453a4648": {
 "artists": [
@@ -8653,7 +8660,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8673,7 +8680,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8693,7 +8700,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8713,7 +8720,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8733,7 +8740,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8896,22 +8903,6 @@
 "start": "15:45",
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
-},
-"s1422": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-12-02",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/5e21b459e039f9490fe17ec9847863d6eddb35bd8093d2eb4b38aaada179f08f/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "浅倉樹々2027壁掛けカレンダー発売記念オンラインイベント"
 },
 "s1770": {
 "artists": [
@@ -9698,6 +9689,22 @@
 "status": null,
 "title": "テレビせとうち「ピリッとサタデー」"
 },
+"s2319": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-09",
+"end": "18:25",
+"isFc": false,
+"label": null,
+"link": "https://www.zf-web.com/tv/news/hidamino/post.html",
+"members": [],
+"note": "※コメント",
+"start": "18:00",
+"status": null,
+"title": "ぎふチャン「ヒダミノ」"
+},
 "s2325": {
 "artists": [
 483
@@ -10067,5 +10074,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612021800-583lyLSkYa9A8wVL"
+"versionDir": "2612031800-9USPn1bu68kQJzhs"
 }
