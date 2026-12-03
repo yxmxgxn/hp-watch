@@ -340,12 +340,14 @@ def title_match(official, radiko_title, strict=False):
     a, b = _fold(PART.sub("", radiko_title or "")), _fold(official)
     if not a or not b:
         return None
-    if a in b or b in a:
+    if (a in b or b in a) and (not strict or min(len(a), len(b)) >= 4):   # strict（他の局の候補）: 短い名前（「ラジ＋」→「ラジ」など）が、長い名前の一部に入っているだけでは、同じ番組にしない
         return True
     from difflib import SequenceMatcher
     n = SequenceMatcher(None, a, b).find_longest_match(0, len(a), 0, len(b)).size
     m = min(len(a), len(b))
-    if n >= max(4, m * (0.8 if strict else 0.5)) or (m <= 5 and n >= m * 0.6):   # strict: 他の局を探す候補用（短い共通部分だけの、違う番組を出さない）
+    if strict:   # 他の局を探す候補用: 短い共通部分だけ（「ラジオ」など）の、違う番組を出さない。ほぼ全体が合うときだけ
+        return True if n >= max(4, m * 0.8) else (None if (a.isascii() != b.isascii()) else False)
+    if n >= max(4, m * 0.5) or (m <= 5 and n >= m * 0.6):
         return True
     ascii_ = lambda x: re.fullmatch(r"[0-9a-z]*", x) is not None
     return None if ascii_(a) != ascii_(b) else False
