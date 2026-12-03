@@ -1,6 +1,188 @@
 {
-"etag": "\"ce1196859cf2cba0dcdfb7a0fed99490\"",
+"etag": "\"2327cf0bee92c394f9a46d22fce3e165\"",
 "items": [
+{
+"categories": [
+"グッズ情報",
+"店舗",
+"モーニング娘。'26"
+],
+"cats": [
+"goods",
+"shops"
+],
+"date": "2026-12-03T18:15:18+09:00",
+"general": false,
+"guid": "shop-211447",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261203_211447.html",
+"name": "『小田さくら 卒業記念 ポストカード5枚セット／フィギュアスタンドキーホルダー』",
+"sort": "2026-12-03T18:15:18+09:00",
+"title": "『小田さくら 卒業記念 ポストカード5枚セット／フィギュアスタンドキーホルダー』",
+"who": [
+"morningmusume"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:13:48+09:00",
+"general": false,
+"guid": "shop-211455",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211455.html",
+"name": "モーニング娘。'26／アンジュルム／Juice=Juice 生写真『“ Shopオリジナル ウィッシュコア ”パート2』",
+"sort": "2026-12-03T18:13:48+09:00",
+"title": "モーニング娘。'26／アンジュルム／Juice=Juice 生写真『“ Shopオリジナル ウィッシュコア ”パート2』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"BEYOOOOONDS",
+"OCHA NORMA"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:12:00+09:00",
+"general": false,
+"guid": "shop-211450",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211450.html",
+"name": "BEYOOOOONDS／OCHA NORMA 生写真『“ Shopオリジナル 令和ガーリー ”パート2』",
+"sort": "2026-12-03T18:12:00+09:00",
+"title": "BEYOOOOONDS／OCHA NORMA 生写真『“ Shopオリジナル 令和ガーリー ”パート2』",
+"who": [
+"beyooooonds",
+"ocha-norma"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"モーニング娘。'26"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:11:31+09:00",
+"general": false,
+"guid": "shop-211438",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211438.html",
+"name": "モーニング娘。'26 生写真『“Lonely...But not Alone／YesかNoか私か”発売記念パート1』",
+"sort": "2026-12-03T18:11:31+09:00",
+"title": "モーニング娘。'26 生写真『“Lonely...But not Alone／YesかNoか私か”発売記念パート1』",
+"who": [
+"morningmusume"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"モーニング娘。'26"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:10:01+09:00",
+"general": false,
+"guid": "shop-211431",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211431.html",
+"name": "小田さくら 生写真『“小田さくら 卒業記念”パート1・パート2』",
+"sort": "2026-12-03T18:10:01+09:00",
+"title": "小田さくら 生写真『“小田さくら 卒業記念”パート1・パート2』",
+"who": [
+"morningmusume"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"OCHA NORMA"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:03:34+09:00",
+"general": false,
+"guid": "shop-211425",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211425.html",
+"name": "大阪店限定 『OCHA NORMA 北原もも 大阪店来店写真』",
+"sort": "2026-12-03T18:03:34+09:00",
+"title": "大阪店限定 『OCHA NORMA 北原もも 大阪店来店写真』",
+"who": [
+"ocha-norma"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:01:36+09:00",
+"general": false,
+"guid": "shop-211421",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211421.html",
+"name": "大阪店限定 『宮本佳林 大阪店来店写真』",
+"sort": "2026-12-03T18:01:36+09:00",
+"title": "大阪店限定 『宮本佳林 大阪店来店写真』",
+"who": [
+"sotsugyo"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-03T18:00:03+09:00",
+"general": false,
+"guid": "shop-211417",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261203_211417.html",
+"name": "大阪店限定 『佐々木莉佳子 大阪店来店写真』",
+"sort": "2026-12-03T18:00:03+09:00",
+"title": "大阪店限定 『佐々木莉佳子 大阪店来店写真』",
+"who": [
+"sotsugyo"
+]
+},
 {
 "categories": [
 "お知らせ",
