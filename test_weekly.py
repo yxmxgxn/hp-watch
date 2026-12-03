@@ -227,6 +227,8 @@ with tempfile.TemporaryDirectory() as _d:
     check("KRY山口放送（KRY） 毎週金曜 21:00〜" in _out and '"from": "RKK", "to": ["KRY"]' in _out and "RKKラジオ 11/30 23:30" in _out, "番組表と合わない番組の通知: 公式の局・時刻・ほかの局の候補・読み替え表に足す1行")
 check(_rk.title_match("アンジュルムステーション1422", "ステーションらんでぶ～", strict=True) is False and _rk.title_match("アンジュルムステーション1422", "アンジュルムステーション１４２２", strict=True) is True, "ほかの局の候補: 短い共通部分だけの、違う番組は出さない")
 
+check(_rk.title_match("宮本佳林の雑談ラジオ", "ラジ＋", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "ラジオの扉", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "きく！ラジオ", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "宮本佳林の雑談ラジオ", strict=True) is True and _rk.title_match("アンジュルムステーション1422", "アンジュルムステーション１４２２", strict=True) is True, "ほかの局の候補: 『ラジオ』だけが同じ、違う番組は出さない（同じ番組は出す）")
+
 # 番組の記録が無ければ、空
 rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
