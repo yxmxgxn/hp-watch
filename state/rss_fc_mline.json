@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-03T16:00:00+09:00",
+"fcgroups": [
+"iikuboharuna"
+],
+"guid": "mline-skRejPFKspKpFggN",
+"html": "<p>FCイベント ・ 2026.12.03</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=skRejPFKspKpFggN\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=skRejPFKspKpFggN",
+"name": "★ファンクラブ会員限定イベント★『飯窪春菜ファンクラブイベント2027～運気爆上がり～』2次受付のお知らせ",
+"sort": "2026-12-0399",
+"title": "2026.12.03 [FCイベント] ★ファンクラブ会員限定イベント★『飯窪春菜ファンクラブイベント2027～運気爆上がり～』2次受付のお知らせ"
+},
+{
 "cat": "チケット",
 "categories": [
 "チケット"
@@ -4673,21 +4689,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=2L5ZREd4AJrpjHz7",
 "sort": "2025-10-2337",
 "title": "2025.10.23 [FCイベント] 『保田圭・矢口真里ファンクラブイベント2025～ケメコの部屋×スナック真里さん～』当日券販売のお知らせ"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2025-10-20T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-b5DxFaW9AKWWSEL1",
-"html": "<p>FCイベント ・ 2025.10.20</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=b5DxFaW9AKWWSEL1\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=b5DxFaW9AKWWSEL1",
-"sort": "2025-10-2036",
-"title": "2025.10.20 [FCイベント] 「保田圭・矢口真里ファンクラブイベント2025～ケメコの部屋×スナック真里さん～」 ご入場についての大切なご案内"
 }
 ],
 "people": [
