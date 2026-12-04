@@ -1,106 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h4f363fd428dc7b93",
-   "air": "2026-12-01",
-   "until": "2026-12-04",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjvi19z05",
-     "ep": {
-      "date": "2026-11-30",
-      "kind": "air",
-      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-hbb5d31a89d7e3875",
-   "air": "2026-12-01",
-   "until": "2026-12-04",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjvi19z05",
-     "ep": {
-      "date": "2026-11-30",
-      "kind": "air",
-      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h4f363fd428dc7b93",
-   "air": "2026-12-01",
-   "until": "2026-12-04",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjvi19z05",
-     "ep": {
-      "date": "2026-11-30",
-      "kind": "air",
-      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h723e63ed5f85e87d",
-   "air": "2026-12-01",
-   "until": "2026-12-04",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epnip7nu26",
-     "ep": {
-      "date": "2026-12-01",
-      "kind": "air",
-      "title": "ガールズバンド・サバシスターといぎなり東北産が初登場！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-02",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-hbb5d31a89d7e3875",
-   "air": "2026-12-01",
-   "until": "2026-12-04",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjvi19z05",
-     "ep": {
-      "date": "2026-11-30",
-      "kind": "air",
-      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-01",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h43aae8c9a4e92b87",
    "air": "2026-12-02",
    "until": "2026-12-05",
@@ -297,6 +197,46 @@
    ],
    "source": "auto",
    "found": "2026-12-02",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "upfront-media-h00254cf407ab012f",
+   "air": "2026-12-04",
+   "until": "2026-12-07",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epzulb8e81",
+     "ep": {
+      "date": "2026-12-04",
+      "kind": "air",
+      "title": "Episode_302 マリアとドラゴン"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-05",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "upfront-media-ha6427ce3ed967d63",
+   "air": "2026-12-04",
+   "until": "2026-12-07",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep2keimxu8",
+     "ep": {
+      "date": "2026-12-04",
+      "kind": "air",
+      "title": "くりぃむ有田主催のネタ番組▼芸歴5年以下の若手実力派芸人対決！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-05",
    "match": "exact",
    "rule": 5
   },
