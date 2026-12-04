@@ -32,6 +32,73 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-04T16:00:00+09:00",
+"fcgroups": [
+"asakurakiki",
+"yamagishiriko"
+],
+"guid": "mline-h8fbb21b018bb",
+"html": "<p>ニュース ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/m-line/fan/spgold_tourcoupon.php\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/fan/spgold_tourcoupon.php",
+"name": "スペシャル会員(ゴールド)ポイントプレゼント情報更新！（FCツアークーポン）",
+"sort": "2026-12-0499",
+"title": "2026.12.04 [ニュース] スペシャル会員(ゴールド)ポイントプレゼント情報更新！（FCツアークーポン）"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-04T16:00:00+09:00",
+"fcgroups": [
+"asakurakiki",
+"yamagishiriko"
+],
+"guid": "mline-b4dDt5kpJWi7VS7a",
+"html": "<p>ニュース ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=b4dDt5kpJWi7VS7a\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=b4dDt5kpJWi7VS7a",
+"name": "「山岸理子＆浅倉樹々バスツアー2027 ～ちばーずと行くゆるふわ旅～」開催のお知らせ",
+"sort": "2026-12-0498",
+"title": "2026.12.04 [ニュース] 「山岸理子＆浅倉樹々バスツアー2027 ～ちばーずと行くゆるふわ旅～」開催のお知らせ"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-04T16:00:00+09:00",
+"fcgroups": [
+"miyamotokarin"
+],
+"guid": "mline-HzUdBDFKLx6eQGQw",
+"html": "<p>FCイベント ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=HzUdBDFKLx6eQGQw\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=HzUdBDFKLx6eQGQw",
+"name": "『宮本佳林 バースデーイベント2026～みんながかんがえたさいきょうの宮本佳林～』当日券予約受付のお知らせ",
+"sort": "2026-12-0497",
+"title": "2026.12.04 [FCイベント] 『宮本佳林 バースデーイベント2026～みんながかんがえたさいきょうの宮本佳林～』当日券予約受付のお知らせ"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-04T16:00:00+09:00",
+"fcgroups": [
+"nakajimasaki",
+"yajimamaimi"
+],
+"guid": "mline-NJMA9Wpx3Kv6p3ba",
+"html": "<p>ニュース ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=NJMA9Wpx3Kv6p3ba\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=NJMA9Wpx3Kv6p3ba",
+"name": "「Hello! Projectデジタルコレクション」に新トレカが追加されました！",
+"sort": "2026-12-0496",
+"title": "2026.12.04 [ニュース] 「Hello! Projectデジタルコレクション」に新トレカが追加されました！"
+},
+{
 "cat": "チケット",
 "categories": [
 "チケット"
@@ -4632,66 +4699,6 @@
 "link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
 "sort": "2025-12-0136",
 "title": "2025.12.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2025-11-18T12:00:00+09:00",
-"fcgroups": [
-"iidakaori"
-],
-"guid": "mline-GfF8b6TwURBEjYEm",
-"html": "<p>FCイベント ・ 2025.11.18</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=GfF8b6TwURBEjYEm\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=GfF8b6TwURBEjYEm",
-"sort": "2025-11-1835",
-"title": "2025.11.18 [FCイベント] M-line club会員の皆様へ、「エムハロイベント vol.6 ～飯田圭織×モーニング娘。'26 山﨑愛生～」開催決定！"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2025-11-14T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-Tvz63v0LWywENFKr",
-"html": "<p>チケット ・ 2025.11.14</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=Tvz63v0LWywENFKr\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Tvz63v0LWywENFKr",
-"sort": "2025-11-1440",
-"title": "2025.11.14 [チケット] 『保田圭・矢口真里カジュアルディナーショー2026～Sweet Valentine’s Day with You～』FC先行受付のお知らせ"
-},
-{
-"cat": "グッズ",
-"categories": [
-"グッズ"
-],
-"date": "2025-11-13T12:00:00+09:00",
-"fcgroups": [
-"iikuboharuna"
-],
-"guid": "mline-StVzRVQgR2WZG0e3",
-"html": "<p>グッズ ・ 2025.11.13</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=StVzRVQgR2WZG0e3\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=StVzRVQgR2WZG0e3",
-"sort": "2025-11-1335",
-"title": "2025.11.13 [グッズ] 『飯窪春菜バースデーイベント2025～よくばりマッスル～』オリジナルグッズ公開！"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2025-10-27T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-hf2188aefd5f1",
-"html": "<p>コンテンツ ・ 2025.10.27</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=uyLBNdwiq7KEVQiN&amp;ccid=14&amp;gid=6&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=uyLBNdwiq7KEVQiN&ccid=14&gid=6&@rst=all",
-"sort": "2025-10-2739",
-"title": "2025.10.27 [コンテンツ] ⭐︎Yagutubeを更新しました。"
 }
 ],
 "people": [

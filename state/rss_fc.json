@@ -11,6 +11,38 @@
 },
 "items": [
 {
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-04T16:00:00+09:00",
+"fcgroups": [],
+"guid": "fc-YaWDubSJALHL0ikV",
+"html": "<p>イベント ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=YaWDubSJALHL0ikV\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=YaWDubSJALHL0ikV",
+"name": "Hello! Project会員の皆様へ、『宮本佳林 バースデーイベント2026～みんながかんがえたさいきょうの宮本佳林～』当日券予約受付のお知らせ",
+"sort": "2026-12-0499",
+"title": "2026.12.04 [イベント] Hello! Project会員の皆様へ、『宮本佳林 バースデーイベント2026～みんながかんがえたさいきょうの宮本佳林～』当日券予約受付のお知らせ"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-04T16:00:00+09:00",
+"fcgroups": [
+"morningmusume",
+"ochanorma",
+"tsubakifactory"
+],
+"guid": "fc-FEFbUBaeR645idu4",
+"html": "<p>ニュース ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=FEFbUBaeR645idu4\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=FEFbUBaeR645idu4",
+"name": "「Hello! Projectデジタルコレクション」に新トレカが追加されました！",
+"sort": "2026-12-0498",
+"title": "2026.12.04 [ニュース] 「Hello! Projectデジタルコレクション」に新トレカが追加されました！"
+},
+{
 "cat": "配信",
 "categories": [
 "配信"
