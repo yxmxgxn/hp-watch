@@ -34,7 +34,7 @@ if os.path.exists(MUTE_FILE):
         MUTE_TITLES = [s.strip() for s in f if s.strip() and not s.lstrip().startswith("#")]
 
 # schedule.label がこれに当たるものは定期番組扱い（日付ごとの追加を通知しない）
-RECURRING = r"毎週|隔週|毎月|毎日|月[〜～-]金"
+RECURRING = r"毎週|隔週|毎月|毎日|月[〜～-]金|第[1-5１-５]\s*[月火水木金土日]曜"   # 「第2木曜日他」のような、月ごとの曜日の指定も、定期
 
 
 # ---------- 取得 ----------

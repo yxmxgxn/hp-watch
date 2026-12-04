@@ -1,6 +1,7 @@
 """毎週の番組の取り出しと、最初から入れておくリンクの確かめ（ネットワークなし）。  python3 test_weekly.py"""
 import json
 import os
+import re
 import tempfile
 
 import rss
@@ -413,5 +414,28 @@ check('<link rel="canonical" href="https://hello-rss.karin-archive.com/today/">'
 check(rss.today_page_url("hp", "2026-11-25").endswith("/today/#d-2026-11-25") and rss.today_page_url("jproom").endswith("/today/jproom/"), "今日の予定のページの URL")
 rss.TODAY_PAGES.clear()
 check('href="today/"' in rss.index_html([], now_t) and 'href="/today/"' in rss.footer_html() if hasattr(rss, "footer_html") else 'href="/today/"' in sitemeta.footer_html(), "トップ・フッターから、今日の予定のページへ")
+
+# 連続する週の番組（公式が「毎週」の印を付けず、1回ごとの単発で登録しているもの）は、MEDIA の新着に入れない。局は区別する
+import hpwatch as _hw
+check(bool(re.search(_hw.RECURRING, "第2木曜日他")) and bool(re.search(_hw.RECURRING, "第2金曜日他")) and not re.search(_hw.RECURRING, "12月10日"), "ラベルの判定: 「第2木曜日他」のような、月ごとの曜日の指定も、定期")
+def _ep(title, date, cat="TV"):
+    return {"category": cat, "date": date, "title": {"content": title}, "schedule": {"start": "24:00", "label": None}, "link": {"link": ""}}
+weekly_a = [_ep("テレビ埼玉「V-Clips」", d) for d in ("2026-12-04", "2026-12-11", "2026-12-18")]
+check(len(rss.series_ids(weekly_a)) == 3, "連続する週: 同じ局の同じ番組が、3つの別の日に、1週間おきにあれば、毎週の番組")
+check(len(rss.series_ids(weekly_a[:2])) == 0, "連続する週: 2回だけなら、毎週の番組とは見なさない")
+check(len(rss.series_ids([_ep("テレビ埼玉「V-Clips」", d) for d in ("2026-12-04", "2026-12-04", "2026-12-04")])) == 0, "連続する週: 同じ日に3回（再放送）は、1日として数える")
+check(len(rss.series_ids([_ep("テレビ埼玉「V-Clips」", d) for d in ("2026-12-04", "2026-12-20", "2027-01-05")])) == 0, "連続する週: 間が8日より空くなら、続いていない（月に1回のゲスト出演）")
+mixed = [_ep("チューリップテレビ「うたなびMAX!!」", "2026-12-07"), _ep("山形テレビ「うたなびMAX!!」", "2026-12-14"), _ep("RAB青森放送「うたなびMAX!!」", "2026-12-21")]
+check(len(rss.series_ids(mixed)) == 0, "連続する週: **局は区別する**。局が違えば、同じ番組でも、連続とは数えない")
+check(len(rss.series_ids([_ep("CanCam.jp", d, "WEB") for d in ("2026-12-04", "2026-12-05", "2026-12-06")])) == 0 and len(rss.series_ids([_ep("誌「連載」", d, "MAGAZINE") for d in ("2026-12-04", "2026-12-11", "2026-12-18")])) == 0, "連続する週: WEB・雑誌は、対象にしない（1件ずつが別の記事）")
+# update_media: 連続する週の番組は、新着に出さず、「見た」ことにする（あとで判定が変わっても、急に新着に出ない）
+_st = os.path.join(tempfile.mkdtemp(), "rss_media_hp.json")
+_now = _dt.datetime(2026, 12, 3, 12, 0, tzinfo=_JST)
+_sched = weekly_a + [_ep("日本テレビ「ベストアーティスト2026」", "2026-12-05")]
+_items, _state, _n = rss.update_media("hp", "https://helloproject.com", _sched, {}, _st, _now, SeasonRk())
+check(len(_items) == 1 and "ベストアーティスト2026" in _items[0]["name"], "新着: 連続する週の番組は入らない。単発だけ入る（初回）")
+rss.save_state(_st, _state)
+_items2, _state2, _n2 = rss.update_media("hp", "https://helloproject.com", _sched + [_ep("日本テレビ「ZIP!」", "2026-12-06")], {}, _st, _now, SeasonRk())
+check(_n2 == 1 and len(_items2) == 2 and sum("V-Clips" in i["name"] for i in _items2) == 0, "新着: 2回目以降も、連続する週の番組は入らない（新しい単発だけ入る）")
 
 print(f"\nall {ok} ok")

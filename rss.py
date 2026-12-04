@@ -87,6 +87,8 @@ KINDS = {"news": "お知らせ", "media": "MEDIA", "today": "今日の予定"}
 
 MEDIA_CATS = ("TV", "RADIO", "MAGAZINE", "WEB")
 MEDIA_KEEP = 300  # 状態ファイルに残す配信済みの記事数
+SERIES_RUN = 3     # 同じ局の同じ番組が、連続する週に、この日数（別の日）以上あれば、毎週の番組とみなす（MEDIA の新着に入れない）
+SERIES_GAP = 8     # 前の放送との間が、この日数以内なら、続いているとみなす
 SEEN_DAYS = 60    # 「見た予定」は放送日からこの日数で忘れる
 LATE_DAYS = 30    # 放送日を過ぎて載った WEB・雑誌を「掲載済」で出す範囲
 SEED_DAYS = 7     # 初回に入れる先の日数
@@ -205,6 +207,35 @@ def media_candidates(schedules, profiles):
     """MEDIA の単発の予定（毎週の番組を除く）"""
     regulars = _regulars(profiles)
     return [x for x in schedules if x.get("category") in MEDIA_CATS and x.get("date") and not _is_weekly(x, regulars)]
+
+
+def series_ids(cands, run=SERIES_RUN, gap=SERIES_GAP):
+    """公式が「毎週」の印を付けず、1回ごとの単発として登録している、連続する週の番組（遅れ局が、毎週1回ずつ出るものなど）の予定の id の集合。
+    **局は区別する**（同じ局の同じ番組が、前の放送との間 gap 日以内で、run 日以上続く）。テレビ・ラジオだけ（WEB・雑誌は、1件ずつが別の記事）"""
+    groups = {}
+    for x in cands:
+        cat = x.get("category")
+        if cat not in ("TV", "RADIO"):
+            continue
+        station, prog = split_station(cat, hpwatch.text_of(x.get("title")).strip())
+        groups.setdefault((cat, norm_name(prog), norm_name(station or "")), []).append(x)
+    out = set()
+
+    def close(chain):
+        if len({x["date"] for x in chain}) >= run:
+            out.update(id(x) for x in chain)
+
+    for xs in groups.values():
+        xs.sort(key=lambda x: x["date"])
+        chain = [xs[0]]
+        for x in xs[1:]:
+            if (dt.date.fromisoformat(x["date"]) - dt.date.fromisoformat(chain[-1]["date"])).days <= gap:
+                chain.append(x)
+            else:
+                close(chain)
+                chain = [x]
+        close(chain)
+    return out
 
 
 def weekly_candidates(schedules, profiles):
@@ -362,12 +393,13 @@ def update_media(site, base, schedules, profiles, state_path, now, rk, programs=
 
     new = []
     cands = media_candidates(schedules, profiles)
+    series = series_ids(cands)   # 連続する週の番組。新着に入れない（「見た」ことにはする。あとで判定が変わっても、急に新着に出ない）
     for x in sorted(cands, key=lambda x: (x["date"], (x.get("schedule") or {}).get("start") or "")):
         keys = media_keys(x)
         known = any(k in seen for k in keys)
         for k in keys:  # 公式のIDとハッシュの組を覚え直す（片方が変わっても追える）
             seen[k] = x["date"]
-        if known:
+        if known or id(x) in series:
             continue
         late = x["date"] < today
         if first:
@@ -383,7 +415,7 @@ def update_media(site, base, schedules, profiles, state_path, now, rk, programs=
     items = [i for i in new if i["guid"] not in have] + items
     items.sort(key=lambda i: (i["date"], i["sort"]), reverse=True)
     items = items[:MEDIA_KEEP]
-    print(f"{site} media: 候補{len(cands)} 新規{len(new)}{'（初回）' if first else ''}")
+    print(f"{site} media: 候補{len(cands)} 連続する週の番組{len(series)} 新規{len(new)}{'（初回）' if first else ''}")
     return items, {"seen": seen, "items": items}, (0 if first else len(new))
 
 
