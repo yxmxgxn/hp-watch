@@ -3,6 +3,32 @@
 {
 "categories": [
 "TV",
+"BEYOOOOONDS：前田こころ・岡村美波・里吉うたの"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-04T12:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-h82848930b6f0147a",
+"html": "<p>出演: BEYOOOOONDS：前田こころ・岡村美波・里吉うたの</p><p>※コメント</p><ul><li><a href=\"https://www.nbc-radio.jp/radio/music-wolf/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E9%95%B7%E5%B4%8E%E6%94%BE%E9%80%81%E3%80%8CMUSIC+WOLF+TV%E3%80%8D&amp;dates=20261211T013000%2F20261211T014500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"name": "長崎放送「MUSIC WOLF TV」",
+"sort": "2026-12-10 25:30",
+"title": "[TV] 12/10(木) 25:30 長崎放送「MUSIC WOLF TV」",
+"who": [
+"beyooooonds",
+"kokoro_maeda",
+"minami_okamura",
+"utano_satoyoshi"
+]
+},
+{
+"categories": [
+"TV",
 "Juice=Juice：川嶋美楓"
 ],
 "cats": [
@@ -6336,6 +6362,7 @@
 "h7f9d630103647d81": "2026-12-12",
 "h801d5bf5a597be7f": "2026-11-13",
 "h80918d9f5b7304c9": "2026-11-20",
+"h82848930b6f0147a": "2026-12-10",
 "h82d6966fbfbae072": "2026-12-01",
 "h82f6ea32f9cb9b07": "2026-10-31",
 "h8311937232f28824": "2026-11-30",
@@ -6623,6 +6650,7 @@
 "s2398": "2026-12-01",
 "s2399": "2026-12-04",
 "s2400": "2026-12-06",
+"s2404": "2026-12-10",
 "s2406": "2026-12-06",
 "s2417": "2026-12-07",
 "s2418": "2026-12-08",
