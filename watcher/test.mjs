@@ -90,6 +90,25 @@ assert(JSON.stringify(gh()) === '["rss.yml","tver.yml"]', "05:00 JST は rss.yml
   assert(JSON.stringify(gh().sort()) === '["rss.yml","tver.yml"]', "12:00 に公式も変わっていれば、rss.yml も呼ぶ");
 }
 
+// 止まっていないかの見張り（data/health.json の built が、26時間以上前なら、毎日 07:00・19:00 JST の回に、Discord に知らせる）
+{
+  const jstAt = (hm) => new Date(`2026-11-19T${hm}:00+09:00`);
+  const withBuilt = (built) => ({ ...env, ASSETS: { fetch: async (req) => (String(req.url).endsWith("/data/health.json") ? Response.json({ built }) : Response.json(watched('"n1"', '"s1"'))) } });
+  const discord = () => calls.filter((x) => x.url.includes("discord.test")).length;
+  calls = []; await run("*/15 * * * *", withBuilt("2026-11-17T20:00:00+09:00"), jstAt("07:00"));
+  assert(discord() === 1, "見張り: 最後に作ったのが26時間以上前なら、07:00 JST に Discord に知らせる");
+  calls = []; await run("*/15 * * * *", withBuilt("2026-11-17T20:00:00+09:00"), jstAt("19:00"));
+  assert(discord() === 1, "見張り: 19:00 JST にも知らせる（1日2回まで）");
+  calls = []; await run("*/15 * * * *", withBuilt("2026-11-17T20:00:00+09:00"), jstAt("07:15"));
+  assert(discord() === 0, "見張り: それ以外の時刻は、鳴らさない（15分おきに鳴らない）");
+  calls = []; await run("*/15 * * * *", withBuilt("2026-11-19T05:03:00+09:00"), jstAt("07:00"));
+  assert(discord() === 0, "見張り: 26時間より新しければ（毎朝の作り直しが動いていれば）、鳴らさない");
+  calls = []; await run("*/15 * * * *", withBuilt("2026-11-18T05:03:00+09:00"), jstAt("07:00"));
+  assert(discord() === 0, "見張り: 26時間に満たなければ（約26時間前）、鳴らさない");
+  calls = []; await run("*/15 * * * *", kenvOf(null), jstAt("07:00"));
+  assert(discord() === 0, "見張り: data/health.json が無ければ（入れた直後）、鳴らさない");
+}
+
 calls = []; await run("0 3 * * *", env, at(5));
 assert(calls.length === 0, "知らない時刻の cron は何もしない");
 

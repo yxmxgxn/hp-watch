@@ -70,6 +70,7 @@ from xml.sax.saxutils import escape, quoteattr
 
 import hpwatch
 import radiko
+import health
 import selectable
 import sitemeta
 
@@ -526,6 +527,9 @@ def load_radio_fixes():
         return []
     with open(RADIO_FIXES_PATH, encoding="utf-8") as f:
         return [x for x in (json.load(f) or {}).get("fixes") or [] if x.get("program") and x.get("from") and x.get("to")]
+
+
+HEALTH = health.Health("")   # 取得の失敗の見張り（main が、state/source_health.json のものに差し替える）
 
 
 RADIO_NOTICE_DAYS = 7   # 番組表と合わない番組を、同じものについて、もう一度知らせるまでの日数
@@ -1106,9 +1110,11 @@ def build_fc(out, state_dir, feed_base, stamp, site):
             state = json.load(f)
     try:
         items, new_state, found = update_fc(state, stamp, site, cfg)
+        HEALTH.ok(f"ファンクラブニュース（{cfg['official']}）")
     except Exception as e:
         if state is None:
             raise
+        HEALTH.fail(f"ファンクラブニュース（{cfg['official']}）", e)
         print(f"warn: {site}: {e}（前回の状態で書く）", file=sys.stderr)
         items, new_state, found = state["items"], None, 0
     people = [tuple(p) for p in (new_state or state).get("people") or cfg["who"] or []]
@@ -1252,9 +1258,11 @@ def build_shop(out, state_dir, now):
             state = json.load(f)
     try:
         items, new_state, found = update_shop(state)
+        HEALTH.ok("ハロー！プロジェクト オフィシャルショップ")
     except Exception as e:
         if state is None:
             raise
+        HEALTH.fail("ハロー！プロジェクト オフィシャルショップ", e)
         print(f"warn: helloshop: {e}（前回の状態で書く）", file=sys.stderr)
         items, new_state, found = state["items"], None, 0
     source = selectable.make_source(
@@ -2052,6 +2060,8 @@ def main():
     feed_base = args.feed_base.rstrip("/")
     sitemeta.SITE_URL = feed_base
     now = dt.datetime.now(JST).replace(microsecond=0)
+    global HEALTH
+    HEALTH = health.Health(os.path.join(args.state_dir, "source_health.json"))
     rk = radiko.Radiko(os.path.join(args.state_dir, "radiko_seasons.json"), load_radio_fixes())
 
     feeds, failed, records, sources = [], [], [], []
@@ -2109,11 +2119,19 @@ def main():
     write(os.path.join(args.out, "data/watch.json"), json.dumps(hpwatch.ETAGS, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
     write(os.path.join(args.out, "_headers"), headers_file())
     rk.save_seasons()   # radiko の番組のページの記憶（新しく引いた番組があれば）
+    # 公開したデータの、作った時刻（Worker が、止まっていないかを見る）と、今回の取得の失敗
+    write(os.path.join(args.out, "data/health.json"), json.dumps(
+        {"built": now.isoformat(), "failed": sorted(HEALTH.failed)}, ensure_ascii=False, separators=(",", ":")))
     try:   # 番組表と合わない番組の通知（失敗しても、公開は止めない）
         radio_mismatch_notice(rk, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
     except Exception as e:
         print(f"warn: radiko の通知: {e}", file=sys.stderr)
     log_versions(os.path.join(args.state_dir, "observe.jsonl"), records, now)
+    try:   # 取得の失敗の通知（同じ日に3回続けたら。直ったら）。失敗しても、公開は止めない
+        hook = os.environ.get("DISCORD_WEBHOOK_URL")
+        health.finish(HEALTH, now.date(), hook, (lambda h, e: hpwatch.send_embeds(h, e, "監視", suffix="")))
+    except Exception as e:
+        print(f"warn: 失敗の通知: {e}", file=sys.stderr)
     print(f"feeds: {len(feeds)}" + (f" (失敗: {', '.join(failed)})" if failed else ""))
     if failed:
         sys.exit(1)

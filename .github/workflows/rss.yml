@@ -36,7 +36,8 @@ jobs:
         env:
           # radiko の番組表と合わない番組（公式の局が間違っているかも）を知らせる。無ければ、標準出力だけ
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python rss.py --out public --state-dir state
+        shell: bash   # パイプの途中の失敗も、失敗にする（-o pipefail）
+        run: python rss.py --out public --state-dir state 2>&1 | tee build.log
 
       - name: Cloudflare に公開
         # 片方のサイトでも失敗したら公開しない（そのサイトのフィードが消えるので）
@@ -64,3 +65,9 @@ jobs:
             sleep $((i * 3))
           done
           exit 1
+
+      - name: 失敗したら、Discord に知らせる
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python ci_notify.py --name rss --log build.log
