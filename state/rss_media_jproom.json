@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"譜久村聖"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-05T08:00:00+09:00",
+"general": false,
+"groups": [
+"5"
+],
+"guid": "jproom-media-h6c9d311bd4bc1aa2",
+"html": "<p>出演: 譜久村聖</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.zf-web.com/radio/regular/oshigoto/post.html\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=GBS&amp;t=20261212071500\">radiko タイムフリー（ぎふチャン・無料で聴けるのは東海）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%81%8E%E3%81%B5%E3%83%81%E3%83%A3%E3%83%B3%E3%80%8C%E5%9C%9F%E6%9B%9C%E6%97%A5%E3%81%AE%E6%8E%A8%E3%81%97%E4%BA%8B%E3%80%8D&amp;dates=20261212T071500%2F20261212T074500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.zf-web.com/radio/regular/oshigoto/post.html",
+"name": "ぎふチャン「土曜日の推し事」",
+"sort": "2026-12-12 07:15",
+"title": "[RADIO] 12/12(土) 07:15 ぎふチャン「土曜日の推し事」",
+"who": [
+"mizuki_fukumura"
+]
+},
+{
+"categories": [
 "TV",
 "島倉りか"
 ],
@@ -1289,6 +1312,7 @@
 "h64eefd7063f4a56a": "2026-11-21",
 "h6797b16dad2e66e0": "2027-01-26",
 "h67cf0f6fb7deca56": "2027-01-09",
+"h6c9d311bd4bc1aa2": "2026-12-12",
 "h6dd1b649cb1d41bc": "2026-12-10",
 "h72948152e15fc4d5": "2026-10-24",
 "h72d75ed25785e23b": "2027-01-15",
@@ -1432,6 +1456,7 @@
 "s2271": "2026-11-22",
 "s2316": "2026-12-05",
 "s2317": "2026-11-28",
+"s2318": "2026-12-12",
 "s2319": "2026-12-09",
 "s2358": "2026-12-09",
 "s2360": "2026-12-19",
