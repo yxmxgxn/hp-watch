@@ -2,6 +2,40 @@
 "items": [
 {
 "categories": [
+"WEB",
+"BEYOOOOONDS"
+],
+"cats": [
+"WEB"
+],
+"date": "2026-12-04T15:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-hef8c42d4e02646b4",
+"html": "<p>出演: BEYOOOOONDS</p><ul><li><a href=\"https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ABEMA%E3%80%8C%E7%AC%AC10%E5%9B%9E+%E3%82%82%E3%82%82%E3%81%84%E3%82%8D%E6%AD%8C%E5%90%88%E6%88%A6%E3%80%8D&amp;dates=20261231T130000%2F20261231T140000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
+"name": "ABEMA「第10回 ももいろ歌合戦」",
+"sort": "2026-12-31 13:00",
+"title": "[WEB] 12/31(木) 13:00 ABEMA「第10回 ももいろ歌合戦」",
+"who": [
+"beyooooonds",
+"kokoro_maeda",
+"momohime_kiyono",
+"shiori_nishida",
+"minami_okamura",
+"saya_eguchi",
+"miyo_hirai",
+"honoka_kobayashi",
+"utano_satoyoshi",
+"mano_otsubo",
+"hana_kojima",
+"yuna_sugiyama"
+]
+},
+{
+"categories": [
 "TV",
 "BEYOOOOONDS：前田こころ・岡村美波・里吉うたの"
 ],
@@ -6504,6 +6538,7 @@
 "hee437f38ca8fc903": "2026-10-11",
 "hee79da49bd6b1dba": "2026-11-10",
 "hee8cb669877592aa": "2026-12-10",
+"hef8c42d4e02646b4": "2026-12-31",
 "hefb1dc41afe8ed17": "2027-10-14",
 "hf0c1016aad5bc7d2": "2026-11-27",
 "hf2171c88dbd90fa1": "2026-10-22",
@@ -6656,6 +6691,7 @@
 "s2418": "2026-12-08",
 "s2419": "2026-12-09",
 "s2420": "2026-12-10",
-"s2421": "2026-12-15"
+"s2421": "2026-12-15",
+"s2429": "2026-12-31"
 }
 }
