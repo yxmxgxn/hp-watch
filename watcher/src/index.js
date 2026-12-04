@@ -111,6 +111,34 @@ async function notifyFailure(env, text) {
   }).catch(() => {});
 }
 
+// 止まっていないかの見張り: 公開したデータ（data/health.json の built＝最後に作った時刻）が、古すぎたら、Discord に知らせる。
+// rss.yml は、毎朝 5:00 に必ず動く（公式が変わらなくても）ので、26時間以上、作り直されていなければ、止まっている（作る・公開のどちらかが、失敗し続けている・時計が止まっている）。
+// Worker は何も覚えない（KV を持たない）ので、知らせる時刻を決めて（毎日 07:00 と 19:00 JST の、15分おきの実行の回だけ）、毎回は鳴らさない
+const STALE_HOURS = 26;
+const STALE_NOTICE_JST = ["07:00", "19:00"];
+
+export async function staleBuild(env, now) {
+  if (!env.ASSETS) return null;
+  const r = await env.ASSETS.fetch(new Request("https://assets.invalid/data/health.json"));
+  if (!r.ok) return null; // まだ無い（この仕組みを入れた直後）
+  const built = Date.parse(((await r.json().catch(() => ({}))) || {}).built || "");
+  if (!Number.isFinite(built)) return null;
+  const hours = (now.getTime() - built) / 3600e3;
+  return hours >= STALE_HOURS ? { hours: Math.floor(hours), built: new Date(built).toISOString() } : null;
+}
+
+async function notifyStale(env, st) {
+  if (!env.DISCORD_WEBHOOK_URL) return;
+  await fetch(env.DISCORD_WEBHOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "User-Agent": UA },
+    body: JSON.stringify({ username: "hello-rss 監視", embeds: [{
+      title: "フィードが、作り直されていません",
+      description: `最後に作った時刻: ${st.built}（${st.hours}時間前）。毎朝 5:00 の作り直しが、動いていないか、失敗しています。\nGitHub の Actions（rss）と、Cloudflare の時計（Cron Trigger）を確認してください。`,
+      color: 0xC62828 }] }),
+  }).catch(() => {});
+}
+
 export async function run(cron, env, now) {
   const jobs = new Map(); // 作業 → 理由
   for (const w of FIXED[cron] || []) jobs.set(w, cron);
@@ -119,6 +147,14 @@ export async function run(cron, env, now) {
     const jst = new Date(now.getTime() + 9 * 3600e3);
     const hm = `${String(jst.getUTCHours()).padStart(2, "0")}:${String(jst.getUTCMinutes()).padStart(2, "0")}`;
     if (EXTRA_JST.includes(hm)) for (const w of EXTRA_JOBS) jobs.set(w, `${hm} JST`);
+    if (STALE_NOTICE_JST.includes(hm)) {
+      try {
+        const st = await staleBuild(env, now);
+        if (st) { errors.push(`フィードが ${st.hours} 時間、作り直されていない`); await notifyStale(env, st); }
+      } catch (e) {
+        errors.push(`見張り: ${e && e.message || e}`);
+      }
+    }
     for (const [site, base] of Object.entries(OFFICIAL)) {
       try {
         const why = await officialChanged(env, base, now);

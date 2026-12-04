@@ -50,3 +50,9 @@ jobs:
             sleep $((i * 3))
           done
           exit 1
+
+      - name: 失敗したら、Discord に知らせる
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python ci_notify.py --name hpwatch

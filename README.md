@@ -164,6 +164,16 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
   - `GH_DATA_TOKEN` … 手で入れるページが `manual/programs.json` を読み書きするための fine-grained トークン（このリポジトリだけ・Contents の読み書きだけ）
   - `DASHBOARD_KEY` … 手で入れるページの鍵
 
+## 失敗の通知（Discord）
+
+大きく変なこと（ファンクラブの URL が変わった・JSON が無くなった、など。取得のエラー）を、Discord（`DISCORD_WEBHOOK_URL`）に知らせる。3つある。
+
+1. **作業の失敗**（`ci_notify.py`）: `rss.yml`・`tver.yml`・`hpwatch.yml`・`profiles.yml` が失敗したら、最後の手順で、作業名・実行のURL・ログの終わり数行を送る（`rss.yml`・`tver.yml` は、ログを `tee` で残す）。送れなくても、元の失敗は、そのまま失敗として残る
+2. **取得の失敗が続くとき**（`health.py`）: ファンクラブ・M-line・ハロショの取得に失敗しても、公開は止めず、前回の状態で書く（内容が古くなる）。そのまま気づかないのを防ぐため、**同じ日に、連続で3回**失敗したら「取得の失敗が続いています」を1回、まだ直らなければ翌日から1日1回「まだ失敗しています」、直ったら「直りました」を1回。成功が1回でもあれば、数え直す（一時的な失敗では鳴らさない）。記録は `state/source_health.json`
+3. **止まっていないかの見張り**（Worker `watcher/src/index.js` の `staleBuild`）: `rss.py` が、公開するデータに `data/health.json`（`built`＝作った時刻）を書く。Worker は、毎日 07:00 と 19:00（JST）の、15分おきの実行の回に、それを見て、**26時間以上**前なら「フィードが、作り直されていません」を知らせる（毎朝 5:00 の作り直しが必ず動くので、26時間は、止まっている）。Worker は何も覚えないので、時刻を決めて、毎回は鳴らさない。`data/health.json` が無い間は、鳴らさない
+- 前から、Discord に出るもの: スケジュールの差分・プロフィール（`hpwatch.yml`・`profiles.yml`）、Worker が GitHub の作業を呼べなかったとき、radiko の番組表と合わない番組
+- 確かめ: `python3 test_health.py`
+
 ## 運用メモ
 
 - `rss.yml`・`tver.yml` は、`state/` と `manual/` の自動の分に差分があったときだけコミットする
@@ -172,6 +182,7 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 - 手元の確認:
   - `python rss.py --out /tmp/rss-out --state-dir /tmp/rss-state`（全部作る。時間がかかる。`state/` を汚さないように、別の場所に）
   - `PUBLIC_DIR=<rss.py の出力先> NODE_USE_ENV_PROXY=1 node watcher/test.mjs`（Worker。公式サイトへの HEAD は本物、GitHub は偽物）
+  - `python3 test_health.py`（失敗の見張り・CI の失敗通知）
   - `python3 test_tver.py`（TVer。ブラウザなし）・`python3 test_weekly.py`（毎週の番組の取り出しと、最初から入れておくリンク）
 
 ## 番組のリンクを手で入れるページ（`/import`・鍵つき）
