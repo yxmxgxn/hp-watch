@@ -11,6 +11,108 @@
 },
 "items": [
 {
+"cat": "グッズ",
+"categories": [
+"グッズ"
+],
+"date": "2026-12-04T18:00:00+09:00",
+"fcgroups": [
+"angerme",
+"beyooooonds",
+"juicejuice",
+"morningmusume",
+"ochanorma",
+"rosychronicle",
+"tsubakifactory"
+],
+"guid": "fc-Quas3nB8adzR778Y",
+"html": "<p>グッズ ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=Quas3nB8adzR778Y\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=Quas3nB8adzR778Y",
+"name": "12/4(金）受付スタート 12月通販公開！",
+"sort": "2026-12-0499",
+"title": "2026.12.04 [グッズ] 12/4(金）受付スタート 12月通販公開！"
+},
+{
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-04T18:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-PVgNwJpLBH7LAQ1k",
+"html": "<p>配信 ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=PVgNwJpLBH7LAQ1k\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=PVgNwJpLBH7LAQ1k",
+"name": "ファンクラブ会員限定イベント「つばきファクトリーFCイベント ～ キャメリア ファイッ！vol.18 キャメリアXmas2026 ～」配信決定！",
+"sort": "2026-12-0498",
+"title": "2026.12.04 [配信] ファンクラブ会員限定イベント「つばきファクトリーFCイベント ～ キャメリア ファイッ！vol.18 キャメリアXmas2026 ～」配信決定！"
+},
+{
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-04T18:00:00+09:00",
+"fcgroups": [
+"beyooooonds"
+],
+"guid": "fc-mfjsEgDSPQJrPaAa",
+"html": "<p>配信 ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=mfjsEgDSPQJrPaAa\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=mfjsEgDSPQJrPaAa",
+"name": "ファンクラブ会員限定イベント「BEYOOOOONDS FCイベント2026 ～クリスマスの陣ZIN～」配信決定！",
+"sort": "2026-12-0497",
+"title": "2026.12.04 [配信] ファンクラブ会員限定イベント「BEYOOOOONDS FCイベント2026 ～クリスマスの陣ZIN～」配信決定！"
+},
+{
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-04T18:00:00+09:00",
+"fcgroups": [
+"rosychronicle"
+],
+"guid": "fc-ks79qUkS0R56Dmt9",
+"html": "<p>配信 ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=ks79qUkS0R56Dmt9\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=ks79qUkS0R56Dmt9",
+"name": "ファンクラブ会員限定イベント「ロージークロニクルFCイベント2026 〜Rosy Christmas!〜」配信決定！",
+"sort": "2026-12-0496",
+"title": "2026.12.04 [配信] ファンクラブ会員限定イベント「ロージークロニクルFCイベント2026 〜Rosy Christmas!〜」配信決定！"
+},
+{
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-04T18:00:00+09:00",
+"fcgroups": [
+"angerme"
+],
+"guid": "fc-JngG0uhYiLFLSwxK",
+"html": "<p>配信 ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=JngG0uhYiLFLSwxK\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=JngG0uhYiLFLSwxK",
+"name": "ファンクラブ会員限定イベント「アンジュルム 川名凜バースデーイベント2026」配信決定！",
+"sort": "2026-12-0495",
+"title": "2026.12.04 [配信] ファンクラブ会員限定イベント「アンジュルム 川名凜バースデーイベント2026」配信決定！"
+},
+{
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-04T18:00:00+09:00",
+"fcgroups": [
+"juicejuice"
+],
+"guid": "fc-VwITMi1GmvQdMZSU",
+"html": "<p>配信 ・ 2026.12.04</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=VwITMi1GmvQdMZSU\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=VwITMi1GmvQdMZSU",
+"name": "ファンクラブ会員限定イベント「Juice=Juice FCイベント2026 ～メリクリ×Juice×Box～」配信決定！",
+"sort": "2026-12-0494",
+"title": "2026.12.04 [配信] ファンクラブ会員限定イベント「Juice=Juice FCイベント2026 ～メリクリ×Juice×Box～」配信決定！"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
