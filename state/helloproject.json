@@ -115,6 +115,15 @@
 "start": "2026-12-22",
 "title": "​「西乃風ブラン堂」公開収録のお知らせ"
 },
+"/beyooooonds/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/": {
+"artists": [
+585
+],
+"end": "2026-12-31",
+"link": "/beyooooonds/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/",
+"start": "2026-12-31",
+"title": "​「第10回 ももいろ歌合戦」出演！"
+},
 "/beyooooonds/event/a18324f0a44bff40490b436d7d32a9aa97acd36199c4576fc9cbec69b2bbe9ac/": {
 "artists": [
 585
@@ -531,6 +540,15 @@
 "link": "/tsubakifactory/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/",
 "start": "2027-03-27",
 "title": "イベント「カーボンニュートラルを考える 2027 by SATOYAMA & SATOUMI movement」開催決定！！"
+},
+"/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/": {
+"artists": [
+477
+],
+"end": "2027-03-06",
+"link": "/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
+"start": "2027-01-27",
+"title": "つばきファクトリー 2027年2月17日発売4thアルバム『4th -daybreak-』発売記念イベント【一覧】"
 }
 },
 "names": {
@@ -12391,6 +12409,33 @@
 "status": null,
 "title": "今日は林仁愛（Juice=Juice）の15歳の誕生日です！"
 },
+"h3143a29b50d4bd1c": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2026-12-03",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=Abv8Erm3mdEsKabG",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "ニッショーホール （東京）",
+"start": null,
+"status": null,
+"title": "つばきファクトリーFCイベント ～ キャメリア ファイッ！vol.18 キャメリアXmas2026 ～"
+},
 "h316c70d5c8674620": {
 "artists": [
 634
@@ -13845,6 +13890,27 @@
 "start": null,
 "status": null,
 "title": "Locipo「カンペで５分」"
+},
+"h38b521d36cec1860": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-03",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "http://www.bbt.co.jp/bms/index.html",
+"members": [
+591,
+592,
+665,
+709
+],
+"note": "※コメント",
+"start": "25:20",
+"status": null,
+"title": "富山テレビ放送「bms BBT MUSIC SELECTION」"
 },
 "h38f9919e39979567": {
 "artists": [
@@ -20192,6 +20258,26 @@
 "status": null,
 "title": "NHK鹿児島「情報WAVEかごしま」"
 },
+"h5c0659a9e9f41cec": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-03",
+"end": "27:00",
+"isFc": false,
+"label": null,
+"link": "https://www.tokairadio.co.jp/program/submarine/",
+"members": [
+524,
+591,
+709
+],
+"note": "※コメント",
+"start": "26:00",
+"status": null,
+"title": "東海ラジオ「Music Submarine」"
+},
 "h5c17e45e64b216f2": {
 "artists": [
 3,
@@ -24603,6 +24689,26 @@
 "status": null,
 "title": "今日は小野瑞歩（つばきファクトリー）の26歳の誕生日です！"
 },
+"h71aa5be9ccb9a0ba": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-03",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.joeufm.co.jp/crn/",
+"members": [
+496,
+541,
+708
+],
+"note": "",
+"start": "20:00",
+"status": null,
+"title": "FM愛媛「カモ☆れでぃ★Night！」"
+},
 "h72014403718e4ae8": {
 "artists": [
 3
@@ -26599,6 +26705,24 @@
 "start": "22:00",
 "status": null,
 "title": "LuckyFM茨城放送「Music Pick up after Millennium(2000)」"
+},
+"h7a8d645f1d678985": {
+"artists": [
+36
+],
+"category": "MAGAZINE",
+"date": "2026-12-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+515
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "りぼん1月号"
 },
 "h7a8de7e0d06f66c9": {
 "artists": [
@@ -30037,6 +30161,25 @@
 "start": "12:10",
 "status": null,
 "title": "熊本放送「ラジてん」"
+},
+"h8b00c8de9342380e": {
+"artists": [
+676
+],
+"category": "RADIO",
+"date": "2026-12-03",
+"end": "20:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fmosaka.net/_ct/17377401",
+"members": [
+605,
+612
+],
+"note": "",
+"start": "20:00",
+"status": null,
+"title": "FM大阪「SND garden～STOP! NAGARA DRIVING PROJECT」"
 },
 "h8b18f92d4fafea85": {
 "artists": [
@@ -38063,6 +38206,34 @@
 "start": null,
 "status": null,
 "title": "今日は川名凜（アンジュルム）の24歳の誕生日です！"
+},
+"hb328198a092ba8dc": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-03",
+"end": "05:40",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "05:30",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
 },
 "hb36b79b10ba15f55": {
 "artists": [
@@ -49798,6 +49969,26 @@
 "status": null,
 "title": "ぎふチャン「Music Tune」"
 },
+"he76d586f2892aa2a": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-03",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://hicbc.com/radio/oshimashi/",
+"members": [
+524,
+591,
+709
+],
+"note": "※コメント",
+"start": "22:00",
+"status": null,
+"title": "CBCラジオ「推しマシ」"
+},
 "he7b139c3b9519170": {
 "artists": [
 634
@@ -50274,6 +50465,34 @@
 "start": "18:20",
 "status": null,
 "title": "FM徳島「T-Joint」"
+},
+"he9f6a87f4e0997d4": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-03",
+"end": "27:15",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "27:05",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
 },
 "hea005c085f7e293f": {
 "artists": [
@@ -52385,6 +52604,33 @@
 "status": null,
 "title": "広島FM「神原隆秀のGOOD JOG」"
 },
+"hf4aa047d2af62879": {
+"artists": [
+477
+],
+"category": "RELEASE",
+"date": "2027-02-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7722/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "CDアルバム｜「4th -daybreak-」"
+},
 "hf4dd159d60458a56": {
 "artists": [
 36
@@ -53346,6 +53592,26 @@
 "start": "23:55",
 "status": null,
 "title": "AIR-G'「It's me」"
+},
+"hf981ac889ef5eb82": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-03",
+"end": "14:48",
+"isFc": false,
+"label": null,
+"link": "https://www.htb.co.jp/ichimori/",
+"members": [
+496,
+541,
+708
+],
+"note": "※コメント",
+"start": "14:20",
+"status": null,
+"title": "HTB「イチ盛り！」"
 },
 "hf9865d4ca8321f2a": {
 "artists": [
@@ -54754,33 +55020,6 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"s1348": {
-"artists": [
-477
-],
-"category": "EVENT",
-"date": "2026-12-03",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=Abv8Erm3mdEsKabG",
-"members": [
-481,
-518,
-519,
-610,
-626,
-628,
-663,
-669,
-670,
-671
-],
-"note": "ニッショーホール （東京）",
-"start": null,
-"status": null,
-"title": "つばきファクトリーFCイベント ～ キャメリア ファイッ！vol.18 キャメリアXmas2026 ～"
-},
 "s1349": {
 "artists": [
 585
@@ -55500,25 +55739,6 @@
 "start": null,
 "status": null,
 "title": "COUNTDOWN JAPAN 26/27"
-},
-"s1885": {
-"artists": [
-676
-],
-"category": "RADIO",
-"date": "2026-12-03",
-"end": "20:30",
-"isFc": false,
-"label": null,
-"link": "https://www.fmosaka.net/_ct/17377401",
-"members": [
-605,
-612
-],
-"note": "",
-"start": "20:00",
-"status": null,
-"title": "FM大阪「SND garden～STOP! NAGARA DRIVING PROJECT」"
 },
 "s1909": {
 "artists": [
@@ -56390,24 +56610,6 @@
 "status": null,
 "title": "Juice=Juice Fan Meeting 2026 in Taipei \"Nice to meet Juice\""
 },
-"s2076": {
-"artists": [
-36
-],
-"category": "MAGAZINE",
-"date": "2026-12-03",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "",
-"members": [
-515
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "りぼん1月号"
-},
 "s2077": {
 "artists": [
 3
@@ -56425,6 +56627,24 @@
 "start": null,
 "status": null,
 "title": "CDジャーナル2027冬号"
+},
+"s2080": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "21:54",
+"isFc": false,
+"label": null,
+"link": "https://www.ytv.co.jp/kenmin_show/",
+"members": [
+631
+],
+"note": "",
+"start": "20:54",
+"status": null,
+"title": "読売テレビ「秘密のケンミンSHOW極」"
 },
 "s2099": {
 "artists": [
@@ -57768,26 +57988,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2292": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-03",
-"end": "22:00",
-"isFc": false,
-"label": null,
-"link": "https://www.joeufm.co.jp/crn/",
-"members": [
-496,
-541,
-708
-],
-"note": "",
-"start": "20:00",
-"status": null,
-"title": "FM愛媛「カモ☆れでぃ★Night！」"
-},
 "s2293": {
 "artists": [
 585
@@ -57845,67 +58045,6 @@
 "start": "17:20",
 "status": null,
 "title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
-},
-"s2299": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-03",
-"end": "26:00",
-"isFc": false,
-"label": null,
-"link": "http://www.bbt.co.jp/bms/index.html",
-"members": [
-591,
-592,
-665,
-709
-],
-"note": "※コメント",
-"start": "25:20",
-"status": null,
-"title": "富山テレビ放送「bms BBT MUSIC SELECTION」"
-},
-"s2304": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-03",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://hicbc.com/radio/oshimashi/",
-"members": [
-524,
-591,
-709
-],
-"note": "※コメント",
-"start": "22:00",
-"status": null,
-"title": "CBCラジオ「推しマシ」"
-},
-"s2305": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-03",
-"end": "27:00",
-"isFc": false,
-"label": null,
-"link": "https://www.tokairadio.co.jp/program/submarine/",
-"members": [
-524,
-591,
-709
-],
-"note": "※コメント",
-"start": "26:00",
-"status": null,
-"title": "東海ラジオ「Music Submarine」"
 },
 "s2310": {
 "artists": [
@@ -58069,62 +58208,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
-},
-"s2337": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-03",
-"end": "05:40",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "05:30",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
-"s2338": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-03",
-"end": "27:15",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "27:05",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
 },
 "s2339": {
 "artists": [
@@ -58484,26 +58567,6 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
-"s2385": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-03",
-"end": "14:48",
-"isFc": false,
-"label": null,
-"link": "https://www.htb.co.jp/ichimori/",
-"members": [
-496,
-541,
-708
-],
-"note": "※コメント",
-"start": "14:20",
-"status": null,
-"title": "HTB「イチ盛り！」"
-},
 "s2386": {
 "artists": [
 3
@@ -58652,6 +58715,26 @@
 "status": null,
 "title": "FM福岡「TREASURE TIMES」"
 },
+"s2404": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"members": [
+462,
+540,
+593
+],
+"note": "※コメント",
+"start": "25:30",
+"status": null,
+"title": "長崎放送「MUSIC WOLF TV」"
+},
 "s2406": {
 "artists": [
 36,
@@ -58790,7 +58873,238 @@
 "start": "09:00",
 "status": null,
 "title": "bayfm「miracle!!」"
+},
+"s2423": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-01-27",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "池袋・サンシャインシティ 噴水広場 （東京）",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 ミニライブ&お見送り会"
+},
+"s2424": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-02-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "神戸ハーバーランド （兵庫）",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 ミニライブ&お見送り会"
+},
+"s2425": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-02-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "※開催予定",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 ミニライブ&お見送り会"
+},
+"s2426": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-02-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "ベルサール飯田橋ファースト （東京）",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 forTUNEイベント"
+},
+"s2427": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-03-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "泉ガーデンギャラリー （東京）",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 forTUNEイベント"
+},
+"s2428": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "有明アリーナ （東京）",
+"start": null,
+"status": null,
+"title": "第10回 ももいろ歌合戦"
+},
+"s2429": {
+"artists": [
+585
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "",
+"start": "13:00",
+"status": null,
+"title": "ABEMA「第10回 ももいろ歌合戦」"
+},
+"s2477": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "17:50",
+"isFc": false,
+"label": null,
+"link": "https://www.atv.jp/program/wacchi/",
+"members": [
+591,
+592,
+665,
+709
+],
+"note": "※コメント\n※放送予定",
+"start": "16:25",
+"status": null,
+"title": "青森テレビ「わっち!!」"
+},
+"s2478": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-08",
+"end": "17:00",
+"isFc": false,
+"label": null,
+"link": "https://rfm.co.jp/program/recomend",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "16:55",
+"status": null,
+"title": "FM山形「レコメンド！」"
 }
 },
-"versionDir": "2612031800-9USPn1bu68kQJzhs"
+"versionDir": "2612041800-yWiaLK9F4KHH6prX"
 }

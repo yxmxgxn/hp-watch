@@ -8233,6 +8233,22 @@
 "status": null,
 "title": "LoveLive! Series 15th Anniversaryラブライブ！フェス 前夜祭 FILM LIVE ～未来へ届けるタイムカプセル～"
 },
+"heb77fce03344940b": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-03",
+"end": "10:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmsaga.co.jp/",
+"members": [],
+"note": "※コメント",
+"start": "07:30",
+"status": null,
+"title": "FM佐賀「Gat's Morning!」"
+},
 "hec7b6592c155b7d0": {
 "artists": [
 59
@@ -8685,6 +8701,22 @@
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
+"hf9dd2f20b9e9a899": {
+"artists": [
+11
+],
+"category": "EVENT",
+"date": "2026-12-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
+},
 "hfac64d3279b89ef5": {
 "artists": [
 5,
@@ -8967,22 +8999,6 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪独演会 第十九席＞～宮本佳林～』トークイベント"
-},
-"s1805": {
-"artists": [
-11
-],
-"category": "EVENT",
-"date": "2026-12-03",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
 },
 "s1806": {
 "artists": [
@@ -9801,6 +9817,22 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
+"s2392": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-10",
+"end": "21:30",
+"isFc": false,
+"label": null,
+"link": "https://www.kiss-fm.co.jp/moving_on/",
+"members": [],
+"note": "※コメント",
+"start": "21:00",
+"status": null,
+"title": "Kiss FM KOBE「LiVEMAX presents YUSUKE YAMAMOTO moving on」"
+},
 "s2401": {
 "artists": [
 40
@@ -9849,22 +9881,6 @@
 "status": null,
 "title": "長崎国際テレビ「AIR」"
 },
-"s2412": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-03",
-"end": "10:00",
-"isFc": false,
-"label": null,
-"link": "https://www.fmsaga.co.jp/",
-"members": [],
-"note": "※コメント",
-"start": "07:30",
-"status": null,
-"title": "FM佐賀「Gat's Morning!」"
-},
 "s2413": {
 "artists": [
 11
@@ -9912,6 +9928,710 @@
 "start": "24:30",
 "status": null,
 "title": "NACK5「斉藤朱夏 しゅかラジ！」"
+},
+"s2432": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-04",
+"end": "14:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "13:30",
+"status": null,
+"title": "奈良テレビ「うたなびMAX!!」"
+},
+"s2433": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-11",
+"end": "14:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "13:30",
+"status": null,
+"title": "奈良テレビ「うたなびMAX!!」"
+},
+"s2434": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-18",
+"end": "14:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "13:30",
+"status": null,
+"title": "奈良テレビ「うたなびMAX!!」"
+},
+"s2435": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-25",
+"end": "14:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "13:30",
+"status": null,
+"title": "奈良テレビ「うたなびMAX!!」"
+},
+"s2436": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-05",
+"end": "25:40",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:10",
+"status": null,
+"title": "南日本放送「うたなびMAX!!」"
+},
+"s2437": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-12",
+"end": "25:40",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:10",
+"status": null,
+"title": "南日本放送「うたなびMAX!!」"
+},
+"s2438": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-19",
+"end": "25:40",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:10",
+"status": null,
+"title": "南日本放送「うたなびMAX!!」"
+},
+"s2439": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-26",
+"end": "25:40",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:10",
+"status": null,
+"title": "南日本放送「うたなびMAX!!」"
+},
+"s2440": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-05",
+"end": "29:00",
+"isFc": false,
+"label": null,
+"link": "https://s.mxtv.jp/music/utanabi/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:30",
+"status": null,
+"title": "TOKYO MX「うたなびMAX!!」"
+},
+"s2441": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-12",
+"end": "29:00",
+"isFc": false,
+"label": null,
+"link": "https://s.mxtv.jp/music/utanabi/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:30",
+"status": null,
+"title": "TOKYO MX「うたなびMAX!!」"
+},
+"s2442": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-19",
+"end": "29:00",
+"isFc": false,
+"label": null,
+"link": "https://s.mxtv.jp/music/utanabi/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:30",
+"status": null,
+"title": "TOKYO MX「うたなびMAX!!」"
+},
+"s2443": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-26",
+"end": "29:00",
+"isFc": false,
+"label": null,
+"link": "https://s.mxtv.jp/music/utanabi/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:30",
+"status": null,
+"title": "TOKYO MX「うたなびMAX!!」"
+},
+"s2444": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-06",
+"end": "08:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "08:00",
+"status": null,
+"title": "とちぎテレビ/KBS京都「うたなびMAX!!」"
+},
+"s2445": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-13",
+"end": "08:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "08:00",
+"status": null,
+"title": "とちぎテレビ/KBS京都「うたなびMAX!!」"
+},
+"s2446": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-20",
+"end": "08:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "08:00",
+"status": null,
+"title": "とちぎテレビ/KBS京都「うたなびMAX!!」"
+},
+"s2447": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-27",
+"end": "08:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "08:00",
+"status": null,
+"title": "とちぎテレビ/KBS京都「うたなびMAX!!」"
+},
+"s2448": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-06",
+"end": "09:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "09:00",
+"status": null,
+"title": "テレビ和歌山「うたなびMAX!!」"
+},
+"s2449": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-13",
+"end": "09:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "09:00",
+"status": null,
+"title": "テレビ和歌山「うたなびMAX!!」"
+},
+"s2450": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-20",
+"end": "09:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "09:00",
+"status": null,
+"title": "テレビ和歌山「うたなびMAX!!」"
+},
+"s2451": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-27",
+"end": "09:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "09:00",
+"status": null,
+"title": "テレビ和歌山「うたなびMAX!!」"
+},
+"s2452": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-07",
+"end": "16:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "16:00",
+"status": null,
+"title": "群馬テレビ「うたなびMAX!!」"
+},
+"s2453": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-14",
+"end": "16:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "16:00",
+"status": null,
+"title": "群馬テレビ「うたなびMAX!!」"
+},
+"s2454": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-21",
+"end": "16:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "16:00",
+"status": null,
+"title": "群馬テレビ「うたなびMAX!!」"
+},
+"s2455": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-28",
+"end": "16:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "16:00",
+"status": null,
+"title": "群馬テレビ「うたなびMAX!!」"
+},
+"s2456": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-07",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:30",
+"status": null,
+"title": "北陸放送「うたなびMAX!!」"
+},
+"s2457": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-14",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:30",
+"status": null,
+"title": "北陸放送「うたなびMAX!!」"
+},
+"s2458": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-21",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:30",
+"status": null,
+"title": "北陸放送「うたなびMAX!!」"
+},
+"s2459": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-28",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:30",
+"status": null,
+"title": "北陸放送「うたなびMAX!!」"
+},
+"s2460": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-08",
+"end": "07:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "07:00",
+"status": null,
+"title": "岐阜放送「うたなびMAX!!」"
+},
+"s2461": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-15",
+"end": "07:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "07:00",
+"status": null,
+"title": "岐阜放送「うたなびMAX!!」"
+},
+"s2462": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-22",
+"end": "07:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "07:00",
+"status": null,
+"title": "岐阜放送「うたなびMAX!!」"
+},
+"s2463": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-29",
+"end": "07:30",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "07:00",
+"status": null,
+"title": "岐阜放送「うたなびMAX!!」"
+},
+"s2464": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-09",
+"end": "26:25",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:55",
+"status": null,
+"title": "北海道文化放送「うたなびMAX!!」"
+},
+"s2465": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-16",
+"end": "26:25",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:55",
+"status": null,
+"title": "北海道文化放送「うたなびMAX!!」"
+},
+"s2466": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-23",
+"end": "26:25",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:55",
+"status": null,
+"title": "北海道文化放送「うたなびMAX!!」"
+},
+"s2467": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-30",
+"end": "26:25",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:55",
+"status": null,
+"title": "北海道文化放送「うたなびMAX!!」"
+},
+"s2468": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-09",
+"end": "29:10",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:40",
+"status": null,
+"title": "CBCテレビ「うたなびMAX!!」"
+},
+"s2469": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-16",
+"end": "29:10",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:40",
+"status": null,
+"title": "CBCテレビ「うたなびMAX!!」"
+},
+"s2470": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-23",
+"end": "29:10",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:40",
+"status": null,
+"title": "CBCテレビ「うたなびMAX!!」"
+},
+"s2471": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-30",
+"end": "29:10",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "28:40",
+"status": null,
+"title": "CBCテレビ「うたなびMAX!!」"
+},
+"s2472": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-10",
+"end": "26:28",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:58",
+"status": null,
+"title": "チューリップテレビ「うたなびMAX!!」"
+},
+"s2473": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-17",
+"end": "26:28",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:58",
+"status": null,
+"title": "チューリップテレビ「うたなびMAX!!」"
+},
+"s2474": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-24",
+"end": "26:28",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:58",
+"status": null,
+"title": "チューリップテレビ「うたなびMAX!!」"
+},
+"s2475": {
+"artists": [
+539
+],
+"category": "TV",
+"date": "2027-01-31",
+"end": "26:28",
+"isFc": false,
+"label": null,
+"link": "https://www.utanavi-max.com/",
+"members": [],
+"note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
+"start": "25:58",
+"status": null,
+"title": "チューリップテレビ「うたなびMAX!!」"
 },
 "s787": {
 "artists": [
@@ -10074,5 +10794,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612031800-9USPn1bu68kQJzhs"
+"versionDir": "2612041800-yWiaLK9F4KHH6prX"
 }
