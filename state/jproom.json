@@ -3499,6 +3499,22 @@
 "status": null,
 "title": "onちゃん！6チャン!!アイドルまつり"
 },
+"h57b8c1249a0ae337": {
+"artists": [
+57
+],
+"category": "STREAM",
+"date": "2026-12-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪独演会 第十八席＞～佐々木莉佳子～トークイベント"
+},
 "h58b1e5360d960252": {
 "artists": [
 442
@@ -6754,6 +6770,22 @@
 "status": null,
 "title": "3rdシングル発売記念 ミニライブ＆一言お話し会"
 },
+"hb8c42b856bcaa947": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-04",
+"end": "23:00",
+"isFc": false,
+"label": null,
+"link": "https://hfm.jp/program/music-voice/",
+"members": [],
+"note": "",
+"start": "22:55",
+"status": null,
+"title": "広島FM「MUSIC VOICE」"
+},
 "hb8f8f8caba2d2407": {
 "artists": [
 40
@@ -8319,6 +8351,22 @@
 "status": null,
 "title": "仙台放送「杜の都musicSPACE」"
 },
+"hed8f7be576141011": {
+"artists": [
+11
+],
+"category": "EVENT",
+"date": "2026-12-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
+},
 "hedc04ba21efe0e92": {
 "artists": [
 40
@@ -8676,7 +8724,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8696,7 +8744,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8732,7 +8780,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8752,7 +8800,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8968,22 +9016,6 @@
 "status": null,
 "title": "2ndシングル発売記念forTUNE musicイベント"
 },
-"s1772": {
-"artists": [
-57
-],
-"category": "STREAM",
-"date": "2026-12-04",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://helloproject-stream.com/",
-"members": [],
-"note": "※配信終了日",
-"start": null,
-"status": null,
-"title": "＜ハロショ大阪独演会 第十八席＞～佐々木莉佳子～トークイベント"
-},
 "s1786": {
 "artists": [
 40
@@ -8999,22 +9031,6 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪独演会 第十九席＞～宮本佳林～』トークイベント"
-},
-"s1806": {
-"artists": [
-11
-],
-"category": "EVENT",
-"date": "2026-12-04",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
 },
 "s1807": {
 "artists": [
@@ -9593,22 +9609,6 @@
 "status": null,
 "title": "発売日｜佐藤優樹 Live Tour 2027 (仮タイトル)"
 },
-"s2201": {
-"artists": [
-5
-],
-"category": "RADIO",
-"date": "2026-12-04",
-"end": "23:00",
-"isFc": false,
-"label": null,
-"link": "https://hfm.jp/program/music-voice/",
-"members": [],
-"note": "",
-"start": "22:55",
-"status": null,
-"title": "広島FM「MUSIC VOICE」"
-},
 "s2208": {
 "artists": [
 5
@@ -9704,6 +9704,22 @@
 "start": "11:00",
 "status": null,
 "title": "テレビせとうち「ピリッとサタデー」"
+},
+"s2318": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-12",
+"end": "07:45",
+"isFc": false,
+"label": null,
+"link": "https://www.zf-web.com/radio/regular/oshigoto/post.html",
+"members": [],
+"note": "",
+"start": "07:15",
+"status": null,
+"title": "ぎふチャン「土曜日の推し事」"
 },
 "s2319": {
 "artists": [
@@ -9912,6 +9928,22 @@
 "start": "13:00",
 "status": null,
 "title": "RKBラジオ「#さえのわっふる」"
+},
+"s2415": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-11",
+"end": "18:20",
+"isFc": false,
+"label": null,
+"link": "https://obs-oita.co.jp/radio/program/flight_park",
+"members": [],
+"note": "",
+"start": "16:30",
+"status": null,
+"title": "大分放送「フライトPark ～ 出発時刻は夕方4時30分！」"
 },
 "s2422": {
 "artists": [
@@ -10794,5 +10826,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612041800-yWiaLK9F4KHH6prX"
+"versionDir": "2612051800-BLhz8ndtu9gLM8jf"
 }
