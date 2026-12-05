@@ -1,6 +1,106 @@
 {
-"etag": "\"f559b496fc983502872befbea1f8b8b0\"",
+"etag": "\"a1547852e552de9dd62ac2f90de6b47e\"",
 "items": [
+{
+"categories": [
+"グッズ情報",
+"店舗",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods",
+"shops"
+],
+"date": "2026-12-05T11:59:31+09:00",
+"general": false,
+"guid": "shop-211706",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261205_211706.html",
+"name": "『＜ Shopオリジナル ギークコア ＞フィギュアスタンドキーホルダー』",
+"sort": "2026-12-05T11:59:31+09:00",
+"title": "『＜ Shopオリジナル ギークコア ＞フィギュアスタンドキーホルダー』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ情報",
+"店舗",
+"モーニング娘。'26"
+],
+"cats": [
+"goods",
+"shops"
+],
+"date": "2026-12-05T11:58:10+09:00",
+"general": false,
+"guid": "shop-211696",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261205_211696.html",
+"name": "『モーニング娘。'26 ＜ Lonely...But not Alone ／ YesかNoか私か ＞ フィギュアスタンドキーホルダー』",
+"sort": "2026-12-05T11:58:10+09:00",
+"title": "『モーニング娘。'26 ＜ Lonely...But not Alone ／ YesかNoか私か ＞ フィギュアスタンドキーホルダー』",
+"who": [
+"morningmusume"
+]
+},
+{
+"categories": [
+"生写真情報",
+"店舗",
+"つばきファクトリー"
+],
+"cats": [
+"photo",
+"shops"
+],
+"date": "2026-12-05T11:57:52+09:00",
+"general": false,
+"guid": "shop-211666",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261205_211666.html",
+"name": "『つばきファクトリー ミニフォト』",
+"sort": "2026-12-05T11:57:52+09:00",
+"title": "『つばきファクトリー ミニフォト』",
+"who": [
+"tsubakifactory"
+]
+},
+{
+"categories": [
+"グッズ情報",
+"店舗",
+"つばきファクトリー"
+],
+"cats": [
+"goods",
+"shops"
+],
+"date": "2026-12-05T11:57:13+09:00",
+"general": false,
+"guid": "shop-211691",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261205_211691.html",
+"name": "『つばきファクトリー＜ Concert Costume ＞ フィギュアスタンドキーホルダー』",
+"sort": "2026-12-05T11:57:13+09:00",
+"title": "『つばきファクトリー＜ Concert Costume ＞ フィギュアスタンドキーホルダー』",
+"who": [
+"tsubakifactory"
+]
+},
 {
 "categories": [
 "お知らせ",
