@@ -2,6 +2,31 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"BEYOOOOONDS：小林萌花・大坪茉乃"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-05T22:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-h4fff6cf087e0495b",
+"html": "<p>出演: BEYOOOOONDS：小林萌花・大坪茉乃</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.bss.jp/radio/escape/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=BSS&amp;t=20261212220000\">radiko タイムフリー（BSSラジオ・無料で聴けるのは鳥取・島根）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=BSS%E5%B1%B1%E9%99%B0%E6%94%BE%E9%80%81%E3%80%8C%E3%82%A8%E3%82%A4%E3%82%B9%E3%82%B1%E3%81%A8Escape%EF%BC%81%E3%80%8D&amp;dates=20261212T220000%2F20261212T223000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.bss.jp/radio/escape/",
+"name": "BSS山陰放送「エイスケとEscape！」",
+"sort": "2026-12-12 22:00",
+"title": "[RADIO] 12/12(土) 22:00 BSS山陰放送「エイスケとEscape！」",
+"who": [
+"beyooooonds",
+"honoka_kobayashi",
+"mano_otsubo"
+]
+},
+{
+"categories": [
 "TV",
 "Juice=Juice"
 ],
@@ -2585,6 +2610,7 @@
 "h4ed54064406d0d49": "2026-11-26",
 "h4f16f42422ccc687": "2026-11-27",
 "h4f3d1cab7ba92f47": "2027-09-09",
+"h4fff6cf087e0495b": "2026-12-12",
 "h501d666d7accf39e": "2026-11-12",
 "h5094d0db16dd0ec4": "2026-11-27",
 "h50ca24c3f166c936": "2026-10-28",
@@ -2877,6 +2903,7 @@
 "s2293": "2026-12-05",
 "s2294": "2026-12-08",
 "s2295": "2026-12-10",
+"s2296": "2026-12-12",
 "s2299": "2026-12-03",
 "s2300": "2026-11-26",
 "s2301": "2026-11-26",
