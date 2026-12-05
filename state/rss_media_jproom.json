@@ -301,52 +301,6 @@
 },
 {
 "categories": [
-"TV",
-"浅倉樹々"
-],
-"cats": [
-"TV"
-],
-"date": "2026-11-29T01:00:00+09:00",
-"general": false,
-"groups": [
-"483"
-],
-"guid": "jproom-media-hca3d33c5fa62a2db",
-"html": "<p>出演: 浅倉樹々</p><ul><li><a href=\"https://www.hbc.co.jp/tv/kitakoi/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=HBC%E3%83%86%E3%83%AC%E3%83%93%E3%80%8C%E3%82%AD%E3%82%BF%E3%82%B3%E3%82%A4%E3%80%8D&amp;dates=20261206T002800%2F20261206T005800&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
-"link": "https://www.hbc.co.jp/tv/kitakoi/",
-"name": "HBCテレビ「キタコイ」",
-"sort": "2026-12-05 24:28",
-"title": "[TV] 12/5(土) 24:28 HBCテレビ「キタコイ」",
-"who": [
-"kiki_asakura"
-]
-},
-{
-"categories": [
-"TV",
-"浅倉樹々"
-],
-"cats": [
-"TV"
-],
-"date": "2026-11-29T01:00:00+09:00",
-"general": false,
-"groups": [
-"483"
-],
-"guid": "jproom-media-h978bb969e17e2d55",
-"html": "<p>出演: 浅倉樹々</p><p>※再放送</p><ul><li><a href=\"https://www.hbc.co.jp/tv/kitakoi/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=HBC%E3%83%86%E3%83%AC%E3%83%93%E3%80%8C%E3%82%AD%E3%82%BF%E3%82%B3%E3%82%A4%E3%80%8D&amp;dates=20261205T054500%2F20261205T061500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
-"link": "https://www.hbc.co.jp/tv/kitakoi/",
-"name": "HBCテレビ「キタコイ」",
-"sort": "2026-12-05 05:45",
-"title": "[TV] 12/5(土) 05:45 HBCテレビ「キタコイ」",
-"who": [
-"kiki_asakura"
-]
-},
-{
-"categories": [
 "RADIO",
 "譜久村聖"
 ],
@@ -1342,6 +1296,7 @@
 "h7349a4e337fb20f2": "2027-01-13",
 "h73d8154409f997f8": "2026-12-07",
 "h749db336b789c5eb": "2026-12-22",
+"h76e7ec76bed7428f": "2026-12-12",
 "h772a51d0234ffba3": "2027-01-08",
 "h79a16ea541a79fee": "2026-11-18",
 "h79ec021018f294dc": "2027-01-30",
@@ -1361,6 +1316,7 @@
 "h8b02e51859147014": "2026-10-11",
 "h8ebb62c0aeed0d9b": "2026-10-23",
 "h8f1002d05d059eee": "2027-01-19",
+"h8f355ad5d2b93560": "2026-12-12",
 "h8f4ad9cb7bb06fba": "2026-11-27",
 "h8f7b6a68adf73dac": "2026-11-22",
 "h8fd90c8a3426b131": "2026-11-25",
@@ -1440,7 +1396,9 @@
 "s2089": "2026-11-23",
 "s2133": "2026-11-28",
 "s2134": "2026-12-05",
+"s2135": "2026-12-12",
 "s2137": "2026-12-05",
+"s2138": "2026-12-12",
 "s2172": "2026-11-19",
 "s2173": "2026-11-21",
 "s2174": "2026-12-18",
