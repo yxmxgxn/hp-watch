@@ -5,7 +5,6 @@
    "match": [
     "年の差ラジオ"
    ],
-   "podcast": "https://anchor.fm/s/e6acf24c/podcast/rss",
    "spotify": "https://open.spotify.com/show/4JSCeuA3H8xkgTeBN89FTz"
   },
   {
@@ -13,7 +12,6 @@
    "match": [
     "MIRAI亭"
    ],
-   "podcast": "https://anchor.fm/s/dcd63e68/podcast/rss",
    "spotify": "https://open.spotify.com/show/1SLP7kz2Ge4b29Wu8S6Kig"
   },
   {
@@ -21,7 +19,6 @@
    "match": [
     "ほのクラ"
    ],
-   "podcast": "https://feeds.megaphone.fm/JPFMN1351907079",
    "spotify": "https://open.spotify.com/show/4KbjaivYR6HZiJ1cHMbUCW",
    "radiko_podcast": "https://radiko.jp/podcast/channels/9a436ee1-70dc-44be-b04d-7e722b9d23e9"
   },
@@ -37,7 +34,6 @@
    "match": [
     "ジューシー・トーク"
    ],
-   "podcast": "https://www.omnycontent.com/d/playlist/67122501-9b17-4d77-84bd-a93d00dc791e/d6c3cde1-ec08-4148-8045-b4d600285823/e990537e-2f54-43ea-b367-b4d600285c1f/podcast.rss",
    "spotify": "https://open.spotify.com/show/1w5Pw59k06Y0Nnz4MWNDsy"
   },
   {
@@ -45,33 +41,28 @@
    "match": [
     "ハロ！ステ"
    ],
-   "youtube": "https://www.youtube.com/helloprojectstation",
-   "youtube_channel": "UCnoYhOtV0IXZ6lv2R-ZnB_Q"
+   "youtube": "https://www.youtube.com/helloprojectstation"
   },
   {
    "name": "M-line Music",
    "match": [
     "M-line Music"
    ],
-   "youtube": "https://www.youtube.com/c/mlinemusic",
-   "youtube_channel": "UC3mqDg-KHFdByufd-Vg0ogg"
+   "youtube": "https://www.youtube.com/c/mlinemusic"
   },
   {
    "name": "ええじゃないか！！",
    "match": [
     "ええじゃないか"
    ],
-   "youtube": "https://www.youtube.com/channel/UCCqXYcICcrhlxoPYNg_GSxw",
-   "youtube_channel": "UCCqXYcICcrhlxoPYNg_GSxw"
+   "youtube": "https://www.youtube.com/channel/UCCqXYcICcrhlxoPYNg_GSxw"
   },
   {
    "name": "BOOKSTAND.TV",
    "match": [
     "BOOKSTAND"
    ],
-   "youtube": "https://www.youtube.com/@bs12_bookstand",
-   "youtube_channel": "UCdAyVdrhUiX9tEsAtiQnfkg",
-   "youtube_dedicated": true
+   "youtube": "https://www.youtube.com/@bs12_bookstand"
   }
  ]
 }
