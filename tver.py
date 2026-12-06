@@ -1,6 +1,6 @@
-"""TVer のエピソードのリンクを、放送のあとに自動で探して manual/auto.json に書く
+"""TVer のエピソードのリンクを、放送のあとに自動で探して state/tver_episodes.json に書く
 
-  python tver.py [--state-dir state] [--out manual/auto.json] [--max-search 25] [--list]
+  python tver.py [--state-dir state] [--out state/tver_episodes.json] [--max-search 25] [--list]
 
 放送日から3日のテレビの予定（新しく載った単発の予定と、毎週・毎月の番組の1回分）について、番組名で TVer を検索し、
 「番組名が合う」「放送日が合う」エピソードのリンクを入れる。見つからなければ何も入れない（次の実行でまた探す）。
@@ -447,11 +447,11 @@ def merge_auto(old, found, today, drop=()):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--state-dir", default="state")
-    ap.add_argument("--out", default="manual/auto.json")
+    ap.add_argument("--out", default="state/tver_episodes.json")
     ap.add_argument("--programs", default="manual/programs.json")
     ap.add_argument("--max-search", type=int, default=25)
     ap.add_argument("--max-prefetch", type=int, default=10, help="これから放送される番組の、番組のページを前もって探す数の上限（1回の実行）")
-    ap.add_argument("--tried", default="manual/tver_prefetch.json")
+    ap.add_argument("--tried", default="state/tver_prefetch.json")
     ap.add_argument("--list", action="store_true", help="探す項目を出すだけ（ブラウザは使わない）")
     args = ap.parse_args()
 
