@@ -29,9 +29,6 @@ MEDIA（media）
   公式の WordPress の RSS（/feed）から、記事の題名・リンク・公開時刻・カテゴリを state/rss_helloshop.json に溜める（本文・画像は持たない）。
   静的なフィードは作らず、選んで作る RSS（/custom/）の元データだけを書く。更新は時計（Cloudflare）が /feed の Last-Modified を見て知らせる。
 
-公式の更新の記録（state/observe.jsonl）
-  公式が更新される（版が変わる）たびに1行。版の時刻（日本時間）と、そのとき見つけた新着の件数。
-
 フィード（out 配下）:
   hp/news/{グループslug}.xml, hp/news/all.xml     … ハロプロのお知らせ（グループ別）
   hp/media/{グループslug}.xml, hp/media/all.xml   … ハロプロの MEDIA（グループ別）
@@ -1392,40 +1389,6 @@ def youtube_source(state_dir):
     }
 
 
-# ---------- 公式の更新の記録 ----------
-
-def version_time(version):
-    """版の名前 2611191300-xxxx は日本時間の年月日時分（サイトを作り直した時刻）"""
-    try:
-        return dt.datetime.strptime(version[:10], "%y%m%d%H%M").replace(tzinfo=JST).isoformat()
-    except ValueError:
-        return None
-
-
-def log_versions(path, records, now):
-    """公式が更新されるたびに1行。いつ更新されて、そのとき何件の新着があったか（取りに行く時間帯を決めるための記録）。
-    版が前回の記録と同じなら書かない（更新の無い回で行が増えないように）"""
-    last = {}
-    if os.path.exists(path):
-        with open(path, encoding="utf-8") as f:
-            for line in f:
-                try:
-                    r = json.loads(line)
-                    last[r["site"]] = r["version"]
-                except (ValueError, KeyError):
-                    pass
-    lines = []
-    for r in records:
-        if last.get(r["site"]) == r["version"]:
-            continue
-        lines.append(json.dumps({"site": r["site"], "version": r["version"], "versionTime": version_time(r["version"]),
-                                 "runAt": now.isoformat(), "news": r["news"], "media": r["media"]}, ensure_ascii=False))
-    if lines:
-        os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-        with open(path, "a", encoding="utf-8") as f:
-            f.write("\n".join(lines) + "\n")
-
-
 # ---------- 一覧ページ・OPML ----------
 
 def feed_title(f):
@@ -2063,12 +2026,11 @@ def main():
     HEALTH = health.Health(os.path.join(args.state_dir, "source_health.json"))
     rk = radiko.Radiko(os.path.join(args.state_dir, "radiko_seasons.json"), load_radio_fixes())
 
-    feeds, failed, records, sources = [], [], [], []
+    feeds, failed, sources = [], [], []
     for site, cfg in SITES.items():
         try:
-            f, rec, src = build_site(site, cfg, args.out, args.state_dir, feed_base, now, rk)
+            f, _rec, src = build_site(site, cfg, args.out, args.state_dir, feed_base, now, rk)
             feeds += f
-            records.append(rec)
             sources += src
         except Exception as e:  # 片方のサイトが落ちても、もう片方は出す
             print(f"error: {site}: {e}", file=sys.stderr)
@@ -2125,7 +2087,6 @@ def main():
         radio_mismatch_notice(rk, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
     except Exception as e:
         print(f"warn: radiko の通知: {e}", file=sys.stderr)
-    log_versions(os.path.join(args.state_dir, "observe.jsonl"), records, now)
     try:   # 取得の失敗の通知（同じ日に3回続けたら。直ったら）。失敗しても、公開は止めない
         hook = os.environ.get("DISCORD_WEBHOOK_URL")
         health.finish(HEALTH, now.date(), hook, (lambda h, e: hpwatch.send_embeds(h, e, "監視", suffix="")))

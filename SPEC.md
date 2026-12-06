@@ -24,7 +24,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 
 | ファイル | 役割 | 読む | 書く |
 |---|---|---|---|
-| `rss.py` | フィード・ページ・`data/` を作る。いちばん大きい | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json`、`state/youtube_channels.json`、`state/observe.jsonl` |
+| `rss.py` | フィード・ページ・`data/` を作る。いちばん大きい | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json`、`state/youtube_channels.json` |
 | `hpwatch.py` | 公式サイトの JSON の取得と正規化（`rss.py` が使う） | 公式の JSON | `state/helloproject.json` などの記録 |
 | `radiko.py` | radiko の局・番組表・番組ページ・リンク作り | radiko の API | `state/radiko_seasons.json`（`rss.py` 経由） |
 | `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json` | `manual/auto.json`、`manual/programs.json`（番組ページを足す） |
@@ -57,7 +57,6 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `state/radiko_seasons.json` | `rss.py` | 「局＋番組名」→ radiko の番組ページの番号（無かった番組は `""` と調べた日） |
 | `state/youtube_channels.json` | `rss.py` | YouTube のチャンネル ID（一覧に足したときの1回だけ引く） |
 | `state/helloproject.json`・`jproom.json` | `hpwatch.py` | 公式の予定の記録（単発・毎週・イベント） |
-| `state/observe.jsonl` | `rss.py` | 作り直しのたびの、公式の版と新着数の記録 |
 
 ## 3. 出力（公開されるもの）
 
