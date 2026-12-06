@@ -1,4 +1,8 @@
-"""tver.py の確かめ（ブラウザは使わない）。  python3 test_tver.py"""
+"""tver.py の確かめ（ブラウザは使わない）。  python3 tests/test_tver.py"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # リポジトリの直下（rss.py など）を読めるように
 import datetime as dt
 import json
 import os

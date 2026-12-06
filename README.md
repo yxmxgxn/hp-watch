@@ -47,7 +47,8 @@
 |---|---|
 | `rss.py`・`selectable.py`・`radiko.py` | フィードと、選んで作る RSS の元データを作る（radiko のリンクも） |
 | `hpwatch.py` | 公式のJSONの取得と整形（`rss.py` が使う） |
-| `tver.py`・`test_tver.py`・`test_weekly.py` | 放送後の TVer のリンクを探す（毎週の番組も）。確かめ |
+| `tver.py` | 放送後の TVer のリンクを探す（毎週の番組も） |
+| `tests/` | 確かめ（python）。`sh tests/run.sh` で全部（`PUBLIC_DIR` を付けると Worker の確かめも） |
 | `watcher/` | Worker（時計・選んで作る RSS・手で入れるページ・アメブロ・YouTube）とそのテスト |
 | `wrangler.toml` | Worker の設定（公開先・cron・`assets`） |
 | `.github/workflows/` | `rss.yml`（フィードの作成と公開）・`tver.yml`（TVer のリンク）ほか |
@@ -171,7 +172,7 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 2. **取得の失敗が続くとき**（`health.py`）: ファンクラブ・M-line・ハロショの取得に失敗しても、公開は止めず、前回の状態で書く（内容が古くなる）。そのまま気づかないのを防ぐため、**同じ日に、連続で3回**失敗したら「取得の失敗が続いています」を1回、まだ直らなければ翌日から1日1回「まだ失敗しています」、直ったら「直りました」を1回。成功が1回でもあれば、数え直す（一時的な失敗では鳴らさない）。記録は `state/source_health.json`
 3. **止まっていないかの見張り**（Worker `watcher/src/index.js` の `staleBuild`）: `rss.py` が、公開するデータに `data/health.json`（`built`＝作った時刻）を書く。Worker は、毎日 07:00 と 19:00（JST）の、15分おきの実行の回に、それを見て、**26時間以上**前なら「フィードが、作り直されていません」を知らせる（毎朝 5:00 の作り直しが必ず動くので、26時間は、止まっている）。Worker は何も覚えないので、時刻を決めて、毎回は鳴らさない。`data/health.json` が無い間は、鳴らさない
 - 前から、Discord に出るもの: スケジュールの差分・プロフィール（`hpwatch.yml`・`profiles.yml`）、Worker が GitHub の作業を呼べなかったとき、radiko の番組表と合わない番組
-- 確かめ: `python3 test_health.py`
+- 確かめ: `python3 tests/test_health.py`
 
 ## 運用メモ
 
@@ -180,8 +181,8 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 - 手元の確認:
   - `python rss.py --out /tmp/rss-out --state-dir /tmp/rss-state`（全部作る。時間がかかる。`state/` を汚さないように、別の場所に）
   - `PUBLIC_DIR=<rss.py の出力先> NODE_USE_ENV_PROXY=1 node watcher/test.mjs`（Worker。公式サイトへの HEAD は本物、GitHub は偽物）
-  - `python3 test_health.py`（失敗の見張り・CI の失敗通知）
-  - `python3 test_tver.py`（TVer。ブラウザなし）・`python3 test_weekly.py`（毎週の番組の取り出しと、最初から入れておくリンク）
+  - `python3 tests/test_health.py`（失敗の見張り・CI の失敗通知）
+  - `python3 tests/test_tver.py`（TVer。ブラウザなし）・`python3 tests/test_weekly.py`（毎週の番組の取り出しと、最初から入れておくリンク）
 
 ## 番組のリンクを手で入れるページ（`/import`・鍵つき）
 
@@ -214,4 +215,4 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 - 検索のページは JavaScript で描かれるので、GitHub Actions の中でブラウザ（Playwright の Chromium）で読む。取るのは、エピソードのURLと、結果の行の番組名・放送局・放送日だけ（説明・画像は取らない）。番組名ごとに1回、1回の実行で最大25回、間は2秒あける。TVer の `robots.txt` は、何も禁止していない（2026-11-24 に確認）
 - 動かす時刻: 1日4回（05:00・12:00・18:00・23:30 JST）。Cloudflare の既存の呼び出し（`0 20 * * *` と `0 9 * * *`、12:00 と 23:30 は15分おきの検知の回）に `tver.yml` を足してある（cron の数は増やさない）。変わったら、コミットして `rss.yml` を呼ぶ
 - 自動で見つからないもの: TVer に無い番組（NHK・CS・地方局の一部など）、まだ載っていない回。ラジオは radiko のリンクが自動で付くので、対象にしない
-- 確かめ: `python3 test_tver.py`（ブラウザなし）。本物の検索は `python3 tver.py --list`（探す項目だけ）か、`tver.py`（手元では `TVER_CHROMIUM` に Chromium のパスを入れる）
+- 確かめ: `python3 tests/test_tver.py`（ブラウザなし）。本物の検索は `python3 tver.py --list`（探す項目だけ）か、`tver.py`（手元では `TVER_CHROMIUM` に Chromium のパスを入れる）
