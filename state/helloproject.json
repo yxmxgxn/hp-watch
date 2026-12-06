@@ -69,16 +69,6 @@
 "start": "2026-11-26",
 "title": "BEYOOOOONDS CONCERT 2026 [IT'S SHOOOOOWTIME ENCOOOOORE！]"
 },
-"/beyooooonds/event/24c9eaf13547cf3c0c887ab4903e32bf9fc1782f4990f7db132af9cc430bb0b8/": {
-"artists": [
-585,
-634
-],
-"end": "2026-12-05",
-"link": "/beyooooonds/event/24c9eaf13547cf3c0c887ab4903e32bf9fc1782f4990f7db132af9cc430bb0b8/",
-"start": "2026-12-05",
-"title": "BEYOOOOONDS・OCHA NORMA「SHIGA IDOL COLLECTION “PREMIUM” 2026」出演！"
-},
 "/beyooooonds/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/": {
 "artists": [
 3,
@@ -256,15 +246,6 @@
 "start": "2027-01-02",
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
-"/juicejuice/event/139304fcae7baa78a1683d6246b0a7882935f314e093abb3e53631ced5b86dea/": {
-"artists": [
-36
-],
-"end": "2026-12-05",
-"link": "/juicejuice/event/139304fcae7baa78a1683d6246b0a7882935f314e093abb3e53631ced5b86dea/",
-"start": "2026-12-05",
-"title": "「Juice=Juice Fan Meeting 2026 in Taipei \"Nice to meet Juice\"」開催決定！"
-},
 "/juicejuice/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/": {
 "artists": [
 3,
@@ -397,16 +378,6 @@
 "link": "/ochanorma/event/1021fd971a30baf5ddc3a93e91c976a12f1005846d9ed020c41d44e8c5df9092/",
 "start": "2027-01-06",
 "title": "Hello! Project「NEW YEAR CELEBRATION 2027-OCHA NORMA-」"
-},
-"/ochanorma/event/24c9eaf13547cf3c0c887ab4903e32bf9fc1782f4990f7db132af9cc430bb0b8/": {
-"artists": [
-585,
-634
-],
-"end": "2026-12-05",
-"link": "/ochanorma/event/24c9eaf13547cf3c0c887ab4903e32bf9fc1782f4990f7db132af9cc430bb0b8/",
-"start": "2026-12-05",
-"title": "BEYOOOOONDS・OCHA NORMA「SHIGA IDOL COLLECTION “PREMIUM” 2026」出演！"
 },
 "/ochanorma/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/": {
 "artists": [
@@ -2576,6 +2547,24 @@
 "start": "24:55",
 "status": null,
 "title": "大分朝日放送「SOLD OUT」"
+},
+"h01694df736f1a0f0": {
+"artists": [
+3
+],
+"category": "RADIO",
+"date": "2026-12-05",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs1179.com/yando/",
+"members": [
+516
+],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "MBSラジオ「ヤングタウン土曜日」"
 },
 "h01827426b9f72b6c": {
 "artists": [
@@ -15548,6 +15537,50 @@
 "status": null,
 "title": "77thシングル発売記念 牧野真莉愛 チェキ・サイン・トーク会"
 },
+"h4428419a8e7e75ed": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-12-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/19(土) COMTEC PORTBASE（愛知）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
+},
 "h44290b51386bbe12": {
 "artists": [
 676
@@ -17935,6 +17968,26 @@
 "status": null,
 "title": "テレビ朝日「イベレコ EVENT RECOMMEND ＃155」"
 },
+"h50b7a4b5bc92d174": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-05",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://abcradio.asahi.co.jp/program/rikky/",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "25:00",
+"status": null,
+"title": "ABC朝日放送「小西陸斗 #よどオシ！」"
+},
 "h50bb12ed1a35d322": {
 "artists": [
 585,
@@ -18154,6 +18207,50 @@
 "start": "22:00",
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
+},
+"h51eac26d709caebd": {
+"artists": [
+42,
+676
+],
+"category": "TICKET",
+"date": "2026-12-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664,
+668,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+710
+],
+"note": "12/19(土) COMTEC PORTBASE（愛知）公演",
+"start": null,
+"status": null,
+"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
 "h520aa271d4513c5a": {
 "artists": [
@@ -23822,6 +23919,25 @@
 "start": null,
 "status": null,
 "title": "今日は村田結生（つばきファクトリー）の18歳の誕生日です！"
+},
+"h7094bd5ada55e55d": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-05",
+"end": "26:15",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/otonoasobiba/",
+"members": [
+541,
+708
+],
+"note": "",
+"start": "25:45",
+"status": null,
+"title": "関西テレビ「オトノアソビバ」"
 },
 "h7113ecfa0f084af5": {
 "artists": [
@@ -48643,6 +48759,43 @@
 "status": null,
 "title": "山陰放送「エイスケとEscape！」"
 },
+"hebe9460829007bf2": {
+"artists": [
+585,
+634
+],
+"category": "EVENT",
+"date": "2026-12-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/24c9eaf13547cf3c0c887ab4903e32bf9fc1782f4990f7db132af9cc430bb0b8/",
+"members": [
+462,
+496,
+497,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+635,
+665,
+708,
+709
+],
+"note": "近江八幡市文化会館 大ホール （滋賀）",
+"start": null,
+"status": null,
+"title": "SHIGA IDOL COLLECTION “PREMIUM” 2026"
+},
 "hebfdd7bae431347c": {
 "artists": [
 585,
@@ -51549,6 +51702,34 @@
 "status": null,
 "title": "BS朝日「高見沢俊彦の美味しい音楽 美しいメシ」"
 },
+"hfb4e1de027848d1d": {
+"artists": [
+36
+],
+"category": "EVENT",
+"date": "2026-12-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/139304fcae7baa78a1683d6246b0a7882935f314e093abb3e53631ced5b86dea/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "シャングリ・ラ ファーイースタン 台北 怡東園(Shang Palace)（台湾）",
+"start": null,
+"status": null,
+"title": "Juice=Juice Fan Meeting 2026 in Taipei \"Nice to meet Juice\""
+},
 "hfb6b3640e97c2a88": {
 "artists": [
 585
@@ -52250,6 +52431,24 @@
 "start": null,
 "status": null,
 "title": "37thシングル発売記念一言お話し会"
+},
+"hfea6da9c272f4c55": {
+"artists": [
+29
+],
+"category": "BIRTHDAY",
+"date": "2028-12-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/angerme/rin_kawana/",
+"members": [
+618
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は川名凜（アンジュルム）の25歳の誕生日です！"
 },
 "hfeb10b59ec543c18": {
 "artists": [
@@ -53060,94 +53259,6 @@
 "status": null,
 "title": "つばきファクトリー 小野田紗栞バースデーイベント2026"
 },
-"s1836": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-12-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ea17b123f8ec10b3eff76392cb11b5a1212d771fe8a7dd21b9d876abb8582a98/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-668,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/19(土) COMTEC PORTBASE（愛知）公演",
-"start": null,
-"status": null,
-"title": "発売日｜ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
-},
-"s1839": {
-"artists": [
-42,
-676
-],
-"category": "TICKET",
-"date": "2026-12-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664,
-668,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-710
-],
-"note": "12/19(土) COMTEC PORTBASE（愛知）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 研修生発表会 2026 12月 ～光星～"
-},
 "s1846": {
 "artists": [
 477
@@ -53189,43 +53300,6 @@
 "start": null,
 "status": null,
 "title": "西乃風ブラン堂 ～西日本の魅力、お茶の間にもっと届けるDOOOOO！～"
-},
-"s1868": {
-"artists": [
-585,
-634
-],
-"category": "EVENT",
-"date": "2026-12-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/24c9eaf13547cf3c0c887ab4903e32bf9fc1782f4990f7db132af9cc430bb0b8/",
-"members": [
-462,
-496,
-497,
-524,
-540,
-541,
-544,
-568,
-586,
-591,
-592,
-593,
-604,
-606,
-608,
-635,
-665,
-708,
-709
-],
-"note": "近江八幡市文化会館 大ホール （滋賀）",
-"start": null,
-"status": null,
-"title": "SHIGA IDOL COLLECTION “PREMIUM” 2026"
 },
 "s1872": {
 "artists": [
@@ -54077,34 +54151,6 @@
 "start": null,
 "status": null,
 "title": "カーボンニュートラルを考える 2027 by SATOYAMA & SATOUMI movement"
-},
-"s2067": {
-"artists": [
-36
-],
-"category": "EVENT",
-"date": "2026-12-05",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/139304fcae7baa78a1683d6246b0a7882935f314e093abb3e53631ced5b86dea/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "シャングリ・ラ ファーイースタン 台北 怡東園(Shang Palace)（台湾）",
-"start": null,
-"status": null,
-"title": "Juice=Juice Fan Meeting 2026 in Taipei \"Nice to meet Juice\""
 },
 "s2077": {
 "artists": [
@@ -55484,26 +55530,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2293": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-05",
-"end": "26:00",
-"isFc": false,
-"label": null,
-"link": "https://abcradio.asahi.co.jp/program/rikky/",
-"members": [
-524,
-591,
-709
-],
-"note": "",
-"start": "25:00",
-"status": null,
-"title": "ABC朝日放送「小西陸斗 #よどオシ！」"
-},
 "s2294": {
 "artists": [
 585
@@ -55541,6 +55567,25 @@
 "start": "17:20",
 "status": null,
 "title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
+},
+"s2296": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-12",
+"end": "22:30",
+"isFc": false,
+"label": null,
+"link": "https://www.bss.jp/radio/escape/",
+"members": [
+592,
+665
+],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "BSS山陰放送「エイスケとEscape！」"
 },
 "s2310": {
 "artists": [
@@ -55987,24 +56032,6 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
-"s2386": {
-"artists": [
-3
-],
-"category": "RADIO",
-"date": "2026-12-05",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs1179.com/yando/",
-"members": [
-516
-],
-"note": "",
-"start": "22:00",
-"status": null,
-"title": "MBSラジオ「ヤングタウン土曜日」"
-},
 "s2388": {
 "artists": [
 29
@@ -56058,25 +56085,6 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
-},
-"s2396": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-05",
-"end": "26:15",
-"isFc": false,
-"label": null,
-"link": "https://www.ktv.jp/otonoasobiba/",
-"members": [
-541,
-708
-],
-"note": "",
-"start": "25:45",
-"status": null,
-"title": "関西テレビ「オトノアソビバ」"
 },
 "s2397": {
 "artists": [
@@ -56535,5 +56543,5 @@
 "title": "FM山形「レコメンド！」"
 }
 },
-"versionDir": "2612051800-BLhz8ndtu9gLM8jf"
+"versionDir": "2612061800-CBH07xQv4Sx7EtOX"
 }
