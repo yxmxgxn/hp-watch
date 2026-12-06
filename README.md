@@ -47,7 +47,7 @@
 
 | ファイル | 役割 |
 |---|---|
-| `rss.py`・`selectable.py`・`radiko.py` | フィードと、選んで作る RSS の元データを作る（radiko のリンクも） |
+| `rss.py`・`fc_shop.py`・`common.py`・`selectable.py`・`radiko.py` | フィードと、選んで作る RSS の元データを作る（radiko のリンクも） |
 | `hpwatch.py` | 公式のJSONの取得と整形（`rss.py` が使う） |
 | `tver.py` | 放送後の TVer のリンクを探す（毎週の番組も） |
 | `tests/` | 確かめ（python）。`sh tests/run.sh` で全部（`PUBLIC_DIR` を付けると Worker の確かめも） |
