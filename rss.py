@@ -47,7 +47,7 @@ MEDIA（media）
   data/{site}-{kind}.json, data/options.json, custom/index.html … Worker（watcher/src/custom.js）が読む（selectable.py）
   data/watch.json                                  … 作り直しで使った公式のJSONの ETag。Worker が、変わったときだけ rss.yml を呼ぶのに使う
 
-自動で入った分（manual/auto.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual・apply_manual）。
+自動で入った分（manual/auto.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual）。
 毎週の番組の行き先（manual/programs.json・manual/sources.json）は、毎週の番組の行に、放送の前から付ける（standing_links）。
 """
 import argparse
@@ -571,7 +571,7 @@ def radio_mismatch_notice(rk, state_dir, today, hook=None):
 
 
 def load_programs():
-    """番組ごとの、決まった行き先。{番組のキー: {"name", "tver"（番組のページ）, "podcast"（RSS）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）}}。
+    """番組ごとの、決まった行き先。{番組のキー: {"name", "tver"（番組のページ）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）}}。
     tver は tver.py が、見つけたら足す。ほかは手で書く"""
     if not os.path.exists(PROGRAMS_PATH):
         return {}
@@ -583,8 +583,7 @@ SOURCES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual"
 
 
 def load_sources():
-    """番組ごとの、手で書いた行き先。[{"name", "match"（番組名に含まれる言葉）, "podcast"（RSS）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）, "youtube_channel"（チャンネルのID）}]。
-    Spotify は、ポッドキャスト（RSS から取ったエピソード）とは別に持つ（Spotify に公開のRSSが無い番組があるため）"""
+    """番組ごとの、手で書いた行き先。[{"name", "match"（番組名に含まれる言葉）, "spotify"（番組のページ）, "radiko_podcast", "youtube"（チャンネルのページ）}]"""
     if not os.path.exists(SOURCES_PATH):
         return []
     with open(SOURCES_PATH, encoding="utf-8") as f:

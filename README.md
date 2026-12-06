@@ -178,7 +178,6 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 
 - `rss.yml`・`tver.yml` は、`state/` と `manual/` の自動の分に差分があったときだけコミットする
 - 判定方法を変えたら、`state/` の該当のファイルを消して作り直す（消さないと、前の判定が残る）
-- `state/` には、取り除いた源（田中れいな・鈴木愛理・ジャストプロ・個人の公式サイト・YU-M）の古い状態ファイル（`rss_news_reina.json`・`rss_airi.json`・`rss_justpro.json`・`rss_ogata.json`・`rss_kobayashi.json`・`rss_miyabi.json`・`rss_yume.json`）が残っている。害は無い
 - 手元の確認:
   - `python rss.py --out /tmp/rss-out --state-dir /tmp/rss-state`（全部作る。時間がかかる。`state/` を汚さないように、別の場所に）
   - `PUBLIC_DIR=<rss.py の出力先> NODE_USE_ENV_PROXY=1 node watcher/test.mjs`（Worker。公式サイトへの HEAD は本物、GitHub は偽物）

@@ -117,7 +117,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 ## 6. 決まった方針（まだ作っていないもの）
 
 1. 【済】**TVer の「先週分」「前の回」「近い日の回」をやめた**（同じ日の回だけ付ける）。radiko には、もともと無い（タイムフリーは放送後1週間まで）。
-2. 【済】**ポッドキャスト・YouTube は、チャンネルのリンクだけ**にした（回ごとのリンクと「先週分」をやめた。`episodes.py`・`episodes.yml`・`manual/auto_episodes.json`・`manual/episodes.json` は削除）。`sources.json` の `podcast`・`youtube_channel` は、いまは使っていない
+2. 【済】**ポッドキャスト・YouTube は、チャンネルのリンクだけ**にした（回ごとのリンクと「先週分」をやめた。`episodes.py`・`episodes.yml`・`manual/auto_episodes.json`・`manual/episodes.json` は削除）。`sources.json` から `podcast`・`youtube_channel` などの使っていない項目も消した
 3. 【済】**ダッシュボードは、TVer と radiko の「番組のリンク」を入れる用途だけ**にした（回ごとのリンク・ゲスト・メモ・`manual/import.json` はやめた）。入れた分は、今日の予定に反映する。
 4. 【済】**「今、見られる・聴けるもの」のページ**（`/now/`）を、今日の予定とは別に作った。TVer 単発・TVer 毎週・radiko 単発・radiko 毎週。TVer は期限（放送から3日）まで（毎週は、次の回が出たら置き換え）。radiko は放送後1週間まで（毎週は、局ごとに最新の放送だけ）。番組ごとに1行にまとめて、局を並べる（遅れ局のリンクも付ける）。**3サイトは、分けた**（`/now/`・`/now/jproom/`・`/now/upfront/`。同じ番組が重なっても、それぞれに出す）。番組名は「番組（出演者・出演者）」
 5. 【済】**TVer の番組ページを、これから出る番組についても、前もって探す**（今日〜10日先に放送されるテレビ番組。1回に10本まで。新着に入る前に、番組のリンクを付けておく）。新しい番組（TVer に回がまだ無い）は付かなくてよい（3日あとに探し直す。記録は `manual/tver_prefetch.json`）
