@@ -9,6 +9,7 @@ import re
 import tempfile
 
 import links
+import pages
 import rss
 
 ok = 0
@@ -352,8 +353,8 @@ html_gate = rss.today_row_html(rg, "https://helloproject.com", GateRk(), gate=Tr
 html_feed = rss.today_row_html(rg, "https://helloproject.com", GateRk())
 check('<span class="rk">' in html_gate and 'data-from="2026-11-27T14:30:00+09:00"' in html_gate and html_gate.count("data-from") == 1, "今日の予定のページ: タイムフリーのリンクにだけ、聴ける時刻（data-from）を付ける（番組ページには付けない）")
 check("data-from" not in html_feed and 'class="rk"' not in html_feed, "フィード: 隠さない（時刻の印も付けない）")
-page_js = rss.TODAY_JS
-check("data-from" in page_js and "hidden" in page_js and "[hidden]{display:none!important}" in rss.TODAY_CSS, "今日の予定のページ: 時刻まで隠す JS と CSS")
+page_js = pages.TODAY_JS
+check("data-from" in page_js and "hidden" in page_js and "[hidden]{display:none!important}" in pages.TODAY_CSS, "今日の予定のページ: 時刻まで隠す JS と CSS")
 
 # フィードは、最初に出したあと、編集しない。番組のリンクは、すべての番組に付ける（回ごとのリンクは、ページだけ）
 import datetime as _dt
