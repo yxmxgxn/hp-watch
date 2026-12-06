@@ -57,12 +57,6 @@ import shutil
 import sys
 import time
 import unicodedata
-import urllib.error
-import urllib.request
-import xml.etree.ElementTree as ET
-from email.utils import format_datetime, parsedate_to_datetime
-from html import unescape
-from urllib.parse import urljoin
 from xml.sax.saxutils import escape, quoteattr
 
 import hpwatch
@@ -70,9 +64,10 @@ import radiko
 import health
 import selectable
 import sitemeta
+import common
+from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
+from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 
-JST = dt.timezone(dt.timedelta(hours=9))
-LIMIT = 50  # 1フィードに出す記事数
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
 SITES = {
@@ -90,24 +85,9 @@ SERIES_GAP = 8     # 前の放送との間が、この日数以内なら、続�
 SEEN_DAYS = 60    # 「見た予定」は放送日からこの日数で忘れる
 LATE_DAYS = 30    # 放送日を過ぎて載った WEB・雑誌を「掲載済」で出す範囲
 SEED_DAYS = 7     # 初回に入れる先の日数
-NEWS_LATE_DAYS = 7  # お知らせ: 公式の日付がこれより前の記事は、初めて見ても公式の日付のまま（取得に失敗した年が戻ってきたとき等）
 TODAY_DAYS = 7    # 「今日の予定」に残す日数
 TODAY_HOUR = 5    # 「今日の予定」の記事の時刻（radiko の1日の始まりに合わせる）
 WEEK = "月火水木金土日"
-
-
-def write(path, text):
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(text)
-
-
-def save_state(path, state):
-    """中身が同じなら書かない（コミットが増えないように）"""
-    text = json.dumps(state, ensure_ascii=False, indent=0, sort_keys=True)
-    old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
-    if text != old:
-        write(path, text)
 
 
 def abs_link(base, link):
@@ -526,7 +506,6 @@ def load_radio_fixes():
         return [x for x in (json.load(f) or {}).get("fixes") or [] if x.get("program") and x.get("from") and x.get("to")]
 
 
-HEALTH = health.Health("")   # 取得の失敗の見張り（main が、state/source_health.json のものに差し替える）
 
 
 RADIO_NOTICE_DAYS = 7   # 番組表と合わない番組を、同じものについて、もう一度知らせるまでの日数
@@ -776,42 +755,6 @@ def today_items(site, base, schedules, now, rk, ctx=None, state_path=None):
 
 # ---------- 書き出し ----------
 
-def as_dt(v):
-    return v if isinstance(v, dt.datetime) else dt.datetime.fromisoformat(v)
-
-
-def newest(items):
-    return sorted(items, key=lambda i: (as_dt(i["date"]), str(i["sort"])), reverse=True)[:LIMIT]
-
-
-def rss_xml(title, desc, site_link, self_url, items):
-    out = [
-        '<?xml version="1.0" encoding="UTF-8"?>',
-        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
-        "<channel>",
-        f"<title>{escape(title)}</title>",
-        f"<link>{escape(site_link)}</link>",
-        f"<description>{escape(desc)}</description>",
-        "<language>ja</language>",
-        f'<atom:link href={quoteattr(self_url)} rel="self" type="application/rss+xml"/>',
-    ]
-    if items:
-        out.append(f"<lastBuildDate>{format_datetime(as_dt(items[0]['date']))}</lastBuildDate>")
-    for i in items:
-        out += [
-            "<item>",
-            f"<title>{escape(i['title'])}</title>",
-            f"<link>{escape(i['link'])}</link>",
-            f'<guid isPermaLink="false">{escape(i["guid"])}</guid>',
-            f"<pubDate>{format_datetime(as_dt(i['date']))}</pubDate>",
-            *[f"<category>{escape(c)}</category>" for c in dict.fromkeys(i["categories"])],
-            f"<description>{escape(i['html'])}</description>",
-            "</item>",
-        ]
-    out += ["</channel>", "</rss>", ""]
-    return "\n".join(out)
-
-
 def emit_feeds(site, cfg, kind, items, profiles, out, feed_base, site_link):
     """全体1本と（ハロプロは）グループ別を書き出し、一覧用の情報を返す"""
     feeds = []
@@ -944,449 +887,6 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     return feeds, {"site": site, "version": version, "news": news_found, "media": media_found}, sources
 
 
-# ---------- ファンクラブニュース ----------
-
-FC_BASE = "https://www.upfc.jp"
-FC_KEEP = 300   # 状態ファイルに残す記事数
-FC_PAGES = 3    # 「すべて」を1回に見るページ数の上限（1ページ15件）
-FC_ITEM_RE = re.compile(
-    r'<li>\s*<a href="([^"]+)">\s*<p class="news__date[^"]*">\s*([\d.]+)\s*<span class="news__ctg">([^<]*)</span>\s*</p>'
-    r'\s*<p class="news__txt[^"]*">(.*?)</p>', re.S)
-
-# ファンクラブごとの設定。cats は公式のタブの順（ニュースはタブには無いが「すべて」の中にある分類）。
-# who はグループ別（フィード名・ファンクラブのページの uid・名前）。None なら、ファンクラブのトップのページにあるメンバーの一覧から読む
-FC_SITES = {
-    "fc": {
-        "label": "ハロプロFC", "title": "ファンクラブ ニュース", "path": "/helloproject",
-        "official": "Hello! Projectオフィシャルファンクラブ", "url": "https://www.upfc.jp/helloproject/news_list.php",
-        "note": "Hello! Project オフィシャルファンクラブのニュース。公式のタブどおりに分けています（ニュースだけは、タブには無い分類です）。",
-        "cats": [("news", "ニュース"), ("event", "イベント"), ("concert", "コンサート"), ("goods", "グッズ"), ("stream", "配信"), ("other", "その他")],
-        "who": [("morningmusume", "MORNING", "モーニング娘。'26"), ("angerme", "ANGERME", "アンジュルム"),
-                ("juicejuice", "JUICEJUICE", "Juice=Juice"), ("tsubakifactory", "TSUBAKIFACTORY", "つばきファクトリー"),
-                ("beyooooonds", "BEYOOOOONDS", "BEYOOOOONDS"), ("ochanorma", "OCHANORMA", "OCHA NORMA"),
-                ("rosychronicle", "ROSYCHRONICLE", "ロージークロニクル"), ("helloprokenshusei", "KENSYUSEI", "ハロプロ研修生")],
-        "who_type": "group", "static_who": True,  # グループ別のフィードも作る
-    },
-    "mline": {
-        "label": "M-line club FC", "title": "M-line club ファンクラブ ニュース", "path": "/m-line",
-        "official": "M-line clubオフィシャルファンクラブ", "url": "https://www.upfc.jp/m-line/news_list.php",
-        "note": "M-line club オフィシャルファンクラブのニュース。公式のタブどおりに分けています（ニュースだけは、タブには無い分類です）。人ごとに見たいときは「好きな人・グループ・カテゴリだけの RSS」で選べます。",
-        "cats": [("news", "ニュース"), ("fcevent", "FCイベント"), ("ticket", "チケット"), ("goods", "グッズ"), ("contents", "コンテンツ"), ("other", "その他")],
-        "who": None,
-        "who_type": "member", "static_who": False,  # 29人分の静的なフィードは作らない（選択式で選ぶ）
-    },
-}
-
-
-def fc_get(url):
-    time.sleep(0.3)  # 続けて取りに行かない
-    return hpwatch.get(url)
-
-
-def fc_parse(page, url, prefix):
-    """一覧（news_list.php。「すべて」の ctg00）の記事。上から新しい順。1件も読めなければ、作りが変わったとみなして失敗にする"""
-    m = re.search(r'<div class="filter-atc news_list_wrap[^"]*" data-category="ctg00">(.*?)(?=<div class="filter-atc news_list_wrap|\Z)', page, re.S)
-    rows = []
-    for href, d, cat, title in FC_ITEM_RE.findall(m.group(1) if m else ""):
-        title = unescape(re.sub(r"<[^>]+>", "", title)).strip()
-        link = urljoin(url, unescape(href).strip())
-        y, mo, da = (int(x) for x in d.split("."))
-        # 記事ごとのIDがあるのは news_detail だけ。ほかは同じページを指す記事が複数あるので、中身から作る
-        uid = re.search(r"news_detail\.php\?@uid=(\w+)", link)
-        key = uid.group(1) if uid else "h" + hashlib.sha1(f"{d}|{cat}|{title}|{link}".encode()).hexdigest()[:12]
-        rows.append({"guid": f"{prefix}-{key}", "d": d, "jd": dt.date(y, mo, da), "cat": cat.strip(), "title": title, "link": link})
-    if not rows:
-        raise RuntimeError(f"ファンクラブニュース: 記事が1件も読めない（サイトの作りが変わった？）{url}")
-    return rows
-
-
-def fc_item(r, idx, when, groups):
-    return {
-        "guid": r["guid"],
-        "sort": f"{r['jd'].isoformat()}{99 - idx:02d}",  # 同じ日・同じ時刻の中は、ページの上にあるほうが新しい
-        "title": f"{r['d']} [{r['cat']}] {r['title']}",
-        "link": r["link"],
-        "date": when.isoformat(),
-        "html": f"<p>{escape(r['cat'])} ・ {escape(r['d'])}</p><p><a href={quoteattr(r['link'])}>ファンクラブサイトで読む</a></p>",
-        "categories": [r["cat"]],
-        "cat": r["cat"],
-        "name": r["title"],
-        "fcgroups": sorted(groups),  # 載っているグループ／人の一覧のキー
-    }
-
-
-def fc_people(cfg, state):
-    """グループ／人の [(キー, ファンクラブのページの uid, 名前)]。設定に無ければ、トップのページから読む（読めなければ前回の分）"""
-    if cfg["who"] is not None:
-        return cfg["who"]
-    try:
-        top = fc_get(FC_BASE + cfg["path"] + "/")
-        out, seen = [], set()
-        for uid, x in re.findall(r'<a href="[^"]*artist/\?@uid=([A-Za-z0-9_-]+)[^"]*"[^>]*>(.*?)</a>', top, re.S):
-            name = unescape(re.sub(r"<[^>]+>|\s+", " ", x)).strip()
-            if name and uid not in seen:
-                seen.add(uid)
-                out.append((uid.lower(), uid, name))
-        if not out:
-            raise RuntimeError("メンバーの一覧が読めない")
-        return out
-    except Exception as e:
-        if state and state.get("people"):
-            print(f"warn: fc {cfg['path']}: {e}（前回のメンバーの一覧を使う）", file=sys.stderr)
-            return [tuple(p) for p in state["people"]]
-        raise
-
-
-def update_fc(state, stamp, site, cfg):
-    """一覧を見て、新しく載った記事を足す。戻り値: (記事, 新しい状態, 新しく見つけた件数)"""
-    first = state is None
-    items = list((state or {}).get("items") or [])
-    gids = dict((state or {}).get("gids") or {})
-    by_guid = {i["guid"]: i for i in items}
-    list_url = FC_BASE + cfg["path"] + "/news_list.php"
-    people = fc_people(cfg, state)
-
-    # 「すべて」。初回は2ページ分で始める。ふだんは、見たことのある記事に当たったら、それより先は新しくない
-    fetched = []
-    for pg in range(1, FC_PAGES + 1):
-        url = list_url + ("?@rst=all" if pg == 1 else f"?@pg={pg}&@tbl=news")
-        rows = fc_parse(fc_get(url), url, site)
-        fetched += [(r, len(fetched) + n) for n, r in enumerate(rows)]
-        if (first and pg >= 2) or (not first and any(r["guid"] in by_guid for r in rows)):
-            break
-    in_all = {r["guid"] for r, _ in fetched}
-
-    # グループ別・人別（1ページ目だけ）。記事そのものにはグループ・人の印が無いので、どの一覧に載っているかで決める。
-    # 2ページ目以降は、絞り込みがセッションに依るので見ない。1つが失敗しても、ほかは続ける
-    member = {}
-    for slug, uid, _ in people:
-        try:
-            if slug not in gids:  # 番号（gid）は、そのページの「view more」のリンクにある
-                m = re.search(r"news_list\.php\?gid=(\d+)", fc_get(f"{FC_BASE}{cfg['path']}/artist/?@uid={uid}&@rst=all"))
-                if not m:
-                    raise RuntimeError("番号が見つからない")
-                gids[slug] = int(m.group(1))
-            url = f"{list_url}?gid={gids[slug]}&@rst=all"
-            rows = fc_parse(fc_get(url), url, site)
-        except Exception as e:
-            print(f"warn: {site} {slug}: {e}", file=sys.stderr)
-            continue
-        for pos, r in enumerate(rows):
-            member.setdefault(r["guid"], set()).add(slug)
-            if r["guid"] not in in_all:  # 「すべて」の範囲より古いが、その一覧にはある記事
-                in_all.add(r["guid"])
-                fetched.append((r, 50 + pos))
-
-    for i in items:  # 既に持っている記事に、グループ／人を足す
-        g = member.get(i["guid"])
-        if g:
-            i["fcgroups"] = sorted(set(i.get("fcgroups") or []) | g)
-
-    recent = stamp.date() - dt.timedelta(days=NEWS_LATE_DAYS)
-    new = []
-    for r, idx in fetched:
-        if r["guid"] in by_guid:
-            continue
-        noon = dt.datetime.combine(r["jd"], dt.time(12), JST)
-        # 初回と、公式の日付が古い記事は、日付の正午のまま。新しい記事は、見つけた時刻（分・秒は0）
-        it = fc_item(r, idx, noon if first or r["jd"] < recent else stamp, member.get(r["guid"], set()))
-        by_guid[r["guid"]] = it
-        new.append(it)
-    items = sorted(new + items, key=lambda i: (as_dt(i["date"]), str(i["sort"])), reverse=True)[:FC_KEEP]
-    return items, {"items": items, "gids": gids, "people": [list(p) for p in people]}, 0 if first else len(new)
-
-
-def build_fc(out, state_dir, feed_base, stamp, site):
-    """ファンクラブニュースのフィードを書き出す。取得に失敗しても、前回の状態があればそれで書く（他のフィードの公開を止めない）"""
-    cfg = FC_SITES[site]
-    path = os.path.join(state_dir, "rss_fc.json" if site == "fc" else f"rss_fc_{site}.json")
-    state = None
-    if os.path.exists(path):
-        with open(path, encoding="utf-8") as f:
-            state = json.load(f)
-    try:
-        items, new_state, found = update_fc(state, stamp, site, cfg)
-        HEALTH.ok(f"ファンクラブニュース（{cfg['official']}）")
-    except Exception as e:
-        if state is None:
-            raise
-        HEALTH.fail(f"ファンクラブニュース（{cfg['official']}）", e)
-        print(f"warn: {site}: {e}（前回の状態で書く）", file=sys.stderr)
-        items, new_state, found = state["items"], None, 0
-    people = [tuple(p) for p in (new_state or state).get("people") or cfg["who"] or []]
-    list_url = FC_BASE + cfg["path"] + "/news_list.php"
-    slug_of = {label: slug for slug, label in cfg["cats"]}
-
-    feeds = []
-
-    def emit(rel, name, part, subset):
-        url = f"{feed_base}/{rel}"
-        write(os.path.join(out, rel), rss_xml(
-            f"{cfg['title']} ― {name}", f"{FC_BASE}{cfg['path']}/ のファンクラブニュース（{name}）・非公式",
-            list_url + "?@rst=all", url, newest(subset)))
-        feeds.append({"site": site, "kind": "news", "name": name, "url": url, "part": part})
-
-    emit(f"{site}/all.xml", "全体", "category", items)
-    for slug, name in cfg["cats"]:
-        emit(f"{site}/{slug}.xml", name, "category", [i for i in items if slug_of.get(i["cat"]) == slug])
-    if cfg["static_who"]:
-        for slug, _, name in people:
-            emit(f"{site}/group/{slug}.xml", name, "group", [i for i in items if slug in (i.get("fcgroups") or [])])
-    if new_state is not None:
-        save_state(path, new_state)
-    print(f"{site} news: 記事{len(items)} 新規{found}{'（初回）' if state is None else ''}")
-    rows = [dict(i, who=i.get("fcgroups") or [], cats=[slug_of[i["cat"]]] if i["cat"] in slug_of else [],
-                 general=not i.get("fcgroups")) for i in items]
-    source = selectable.make_source(out, site, cfg["official"], "news", "ファンクラブニュース", rows,
-                                    [(slug, name, cfg["who_type"]) for slug, _, name in people], cfg["cats"], who_all=True)
-    return feeds, [source]
-
-
-# ---------- ハロショ（helloshop.info） ----------
-# 公式が WordPress で RSS（/feed）を出している。記事（題名・リンク・公開時刻・カテゴリ）を、状態ファイルに溜めていく。
-# 本文・画像は持たない（公式のRSSに入っているが、読まない）。更新の確認は時計（Cloudflare）が /feed の Last-Modified を見る。
-# 取りに行くときは、前回の ETag を付ける（変わっていなければ 304 で、中身は送られない）
-
-SHOP_BASE = "https://www.helloshop.info"
-SHOP_KEEP = 300   # 状態ファイルに残す記事数
-SHOP_PAGES = 3    # 初回に見るページ数（1ページ10件。約30日分）。ふだんは1ページ目だけ（全部新しければ次のページも）
-# タグ（グループ。公式の /tag/{ID}/）とカテゴリ（公式の /category/{ID}/）。新しいものが増えたら、ここに足す
-SHOP_WHO = [("morningmusume", "モーニング娘。'26"), ("angerme", "アンジュルム"), ("juicejuice", "Juice=Juice"),
-            ("tsubakifactory", "つばきファクトリー"), ("beyooooonds", "BEYOOOOONDS"), ("ocha-norma", "OCHA NORMA"),
-            ("rosychronicle", "ロージークロニクル"), ("sotsugyo", "ハロプロ卒業メンバー"), ("kensyu", "ハロプロ研修生"), ("other", "その他")]
-SHOP_CATS = [("news", "お知らせ"), ("event", "イベント"), ("goods", "グッズ情報"), ("photo", "生写真情報"),
-             ("shop", "ショップ情報"), ("shops", "店舗"), ("extra", "臨時店")]
-
-
-def shop_get(url, etag=None):
-    """戻り値: (本文, ETag)。前回から変わっていなければ (None, 前回のETag)。
-    接続が途中で切れたとき（一時的なことが多い）は、少し待って3回まで試す。404・500 など、公式が返したエラーは、すぐ失敗にする"""
-    headers = {"User-Agent": hpwatch.UA}
-    if etag:
-        headers["If-None-Match"] = etag
-    for i in range(3):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
-                return r.read().decode("utf-8"), r.headers.get("ETag")
-        except urllib.error.HTTPError as e:
-            if e.code == 304:
-                return None, etag
-            raise
-        except (urllib.error.URLError, ConnectionError, TimeoutError):
-            if i == 2:
-                raise
-            time.sleep(3 * (i + 1))
-
-
-def shop_parse(xml_text):
-    who_of = {label: key for key, label in SHOP_WHO}
-    cat_of = {label: key for key, label in SHOP_CATS}
-    rows = []
-    for it in ET.fromstring(xml_text).find("channel").findall("item"):
-        title = (it.findtext("title") or "").strip()
-        link = (it.findtext("link") or "").strip()
-        guid = (it.findtext("guid") or link).strip()
-        pub = it.findtext("pubDate")
-        if not (title and pub):
-            continue
-        labels = [c.text.strip() for c in it.findall("category") if c.text]
-        who = [who_of[x] for x in labels if x in who_of]
-        pid = re.search(r"[?&]p=(\d+)", guid)
-        rows.append({
-            "guid": "shop-" + (pid.group(1) if pid else hashlib.sha1(guid.encode()).hexdigest()[:12]),
-            "sort": parsedate_to_datetime(pub).astimezone(JST).isoformat(),
-            "title": title, "name": title, "link": link, "html": "",
-            "date": parsedate_to_datetime(pub).astimezone(JST).isoformat(),
-            "categories": labels,  # 公式のカテゴリ・タグの名前をそのまま
-            "who": who, "cats": [cat_of[x] for x in labels if x in cat_of],
-            "general": not who or set(who) <= {"other"},  # グループのタグが無い（店舗・お知らせなど）
-        })
-    return rows
-
-
-def update_wp(state, feed, parse, pages, keep=SHOP_KEEP, reseed=False):
-    """WordPress の公式のRSS（ハロショ・ジャストプロ）を見て、新しい記事を足す。戻り値: (記事, 新しい状態, 新しく見つけた件数)
-    parse(本文) は、対象の記事の行（rows）と、見た記事の全部の guid（seen。対象外も含む）を返す。
-    reseed: 溜めた記事は残したまま、初回と同じように、最初のページから pages ページ分を取り直す（対象を増やしたとき、さかのぼって拾うため）。
-    対象外の記事が多いサイトでも、「前に見た記事に着いたら、次のページを見ない」が効くように、見た guid も状態に持つ"""
-    first = state is None or reseed
-    items = list((state or {}).get("items") or [])
-    seen = [] if reseed else list((state or {}).get("seen") or [])
-    etag = None if reseed else (state or {}).get("etag")
-    have = {i["guid"] for i in items} | set(seen)
-    fetched, new_etag, all_seen = [], etag, []
-    for pg in range(1, pages + 1):
-        body, e = shop_get(feed + (f"?paged={pg}" if pg > 1 else ""), None if first or pg > 1 else etag)
-        if pg == 1:
-            new_etag = e
-        if body is None:  # 前回から変わっていない
-            break
-        rows, guids = parse(body)
-        fetched += rows
-        all_seen += guids
-        if (first and pg >= pages) or (not first and any(g in have for g in guids)):
-            break
-        time.sleep(0.5)
-    new = []
-    stored = {i["guid"] for i in items}
-    for r in fetched:
-        if r["guid"] not in stored:
-            stored.add(r["guid"])
-            new.append(r)
-    items = sorted(new + items, key=lambda i: (i["date"], i["guid"]), reverse=True)[:keep]
-    seen = list(dict.fromkeys(all_seen + seen))[:100]
-    state_out = {"items": items, "etag": new_etag}
-    if seen and any(g not in stored for g in seen):  # 対象外の記事を見たサイトだけ、見た記事の記録を持つ
-        state_out["seen"] = seen
-    return items, state_out, 0 if first else len(new)
-
-
-def update_shop(state):
-    return update_wp(state, SHOP_BASE + "/feed", lambda t: (lambda r: (r, [x["guid"] for x in r]))(shop_parse(t)), SHOP_PAGES)
-
-
-def build_shop(out, state_dir, now):
-    """ハロショの選択式フィードの元データを書く。取得に失敗しても、前回の状態があればそれで書く"""
-    path = os.path.join(state_dir, "rss_helloshop.json")
-    state = None
-    if os.path.exists(path):
-        with open(path, encoding="utf-8") as f:
-            state = json.load(f)
-    try:
-        items, new_state, found = update_shop(state)
-        HEALTH.ok("ハロー！プロジェクト オフィシャルショップ")
-    except Exception as e:
-        if state is None:
-            raise
-        HEALTH.fail("ハロー！プロジェクト オフィシャルショップ", e)
-        print(f"warn: helloshop: {e}（前回の状態で書く）", file=sys.stderr)
-        items, new_state, found = state["items"], None, 0
-    source = selectable.make_source(
-        out, "helloshop", "ハロー！プロジェクト オフィシャルショップ", "news", "新着情報（タイトルだけ）", items,
-        [(k, n, "group") for k, n in SHOP_WHO], SHOP_CATS, who_all=True,
-        note="ハロショの公式のRSSから溜めた記事の、タイトルだけを返します（本文・画像は返しません）。最初は直近30日分から始まります。")
-    if new_state is not None:
-        save_state(path, new_state)
-    print(f"helloshop news: 記事{len(items)} 新規{found}{'（初回）' if state is None else ''}")
-    return [source]
-
-
-# ---------- アメブロ（ハロプロのグループ・メンバーのブログ） ----------
-# 保存しない。リーダーが取りに来たときに、Worker（watcher/src/ameblo.js）が選んだブログのRSSを取りに行って、題名だけにして返す。
-# ここでは、選ぶ画面と Worker に渡す選択肢（グループ・メンバーと、そのブログのID）だけを作る。
-# ブログのIDは、公式のプロフィールの blogSlug（グループ: そのグループのブログ全部／メンバー: その人のブログ）。手で持つ対応表は無い。
-# ブログ全体を見たいだけなら、公式のRSS（https://rssblog.ameba.jp/{ブログのID}/rss20.xml）をそのまま使うほうが確実なので、そのURLを一覧に載せる。
-# JPROOM・アップフロントは、1人に1つのブログなので、対象にしない（ブログ全体＝その人の公式のRSS）。
-# 人で絞れるのは、グループのブログに複数のメンバーの記事が混ざっていて、テーマ（カテゴリ）でも分かれていないハロプロだけ
-
-def ameblo_source(profiles, pm):
-    groups, persons = [], []
-    for pid in sorted(profiles, key=lambda k: int(k)):
-        p = profiles[pid]
-        key, name, typ = pm[str(pid)]
-        blogs = [b for b in (p.get("blogSlug") or []) if b]
-        if not blogs or not name.strip():
-            continue
-        row = {"key": key, "label": name, "blogs": blogs}
-        if typ == "group":
-            groups.append(dict(row, type="group"))
-        elif typ == "member":
-            persons.append(dict(row, type="person"))
-    return {
-        "site": "ameblo", "siteLabel": "アメブロ（ハロプロ）", "kind": "blog", "kindLabel": "ブログ（題名だけ）",
-        "live": {"type": "ameblo"}, "general": False, "who": groups + persons, "cat": [],
-        "note": "ハロプロのグループ・メンバーのブログから、題名だけを返します（本文は返しません）。グループは、そのグループのブログの記事全部。"
-                "メンバーは、そのメンバーのブログのうち、題名にその名前がある記事です（名前を書かない記事は拾えません）。"
-                "ブログ全体を見たいときは、トップの一覧にある公式のRSSを使ってください。",
-    }
-
-
-# ---------- YouTube（公式のチャンネル。保存しない・リーダーが取りに来たときに取りに行く） ----------
-# 公式の一覧（https://helloproject.com/link/）にあるチャンネルと、JPRTube・decarbo46。個人のチャンネルは、今の事務所に所属している人だけ。
-# RSS: https://www.youtube.com/feeds/videos.xml?channel_id=UC…（最新15件・公式のもの）。チャンネルのIDは、チャンネルのページの
-# RSSの印（<link rel="alternate" type="application/rss+xml">）から1回だけ引いて、state/youtube_channels.json に残す（毎回は引かない）。
-# 動画とShortsは、リンクの形（/shorts/）で見分ける。保存しないので、本文の説明は持たない。埋め込み（embed=1）は、公式の埋め込みプレーヤー
-
-YT_CHANNELS = [
-    # (key, チャンネルのURL[, 種別: 省略は group（チャンネル）／person（個人）])  名前は、ページから引く
-    ("morningmusume", "https://www.youtube.com/user/morningmusumechannel"),
-    ("angerme", "https://www.youtube.com/c/angerme"),
-    ("juicejuice", "https://www.youtube.com/user/juicejuicechannel"),
-    ("tsubakifactory", "https://www.youtube.com/c/tsubakifactory"),
-    ("hapisugo", "https://www.youtube.com/c/hapisugo"),
-    ("beyooooonds", "https://www.youtube.com/c/beyooooonds"),
-    ("beyonobi", "https://www.youtube.com/c/beyonobi"),
-    ("ochanorma", "https://www.youtube.com/c/ochanorma"),
-    ("rosychronicle", "https://www.youtube.com/@rosychronicle"),
-    ("kenshusei", "https://www.youtube.com/user/helloprokenshusei"),
-    ("helloprojectstation", "https://www.youtube.com/helloprojectstation"),
-    ("mlinemusic", "https://www.youtube.com/c/mlinemusic"),
-    ("upfrontchannel", "https://www.youtube.com/@upfrontchannel"),
-    ("satoyama", "https://www.youtube.com/user/satoyamachannel"),
-    ("omake", "https://www.youtube.com/@omake"),
-    ("kimitsuta", "https://www.youtube.com/@kimitsuta"),
-    ("uffanclub", "https://www.youtube.com/@UFfanclub"),
-    ("jprtube", "https://www.youtube.com/@JPR_Tube"),
-    ("decarbo46", "https://www.youtube.com/@decarbo46"),
-    # 個人（今の事務所に所属している人だけ。アップフロントクリエイト・JPROOM・ジャストプロ）。画面では「メンバー・個人」に入る
-    ("takahashi_ai", "https://www.youtube.com/@lab3546", "person"),
-    ("suzuki_airi", "https://www.youtube.com/@airisuzukich", "person"),
-    ("rina_katsuta", "https://www.youtube.com/@rinakatsuta_official", "person"),
-    ("miyamoto_karin", "https://www.youtube.com/@miyamotokarin", "person"),
-    ("mai_ozeki", "https://www.youtube.com/@ozeki_mai", "person"),
-    ("miki_fujimoto", "https://www.youtube.com/@hello_mikitty", "person"),
-    ("rika_shimakura", "https://www.youtube.com/@shimakurarika", "person"),   # JPROOM に移った（BEYOOOOONDS を卒業）
-]
-YT_ID_RE = re.compile(r'<link rel="alternate" type="application/rss\+xml"[^>]*channel_id=(UC[\w-]{22})')
-YT_ID_RE2 = re.compile(r'"externalId":"(UC[\w-]{22})"')
-YT_NAME_RE = re.compile(r"<title>([^<]*?)(?: - YouTube)?</title>")
-
-
-def youtube_resolve(url):
-    """チャンネルのページから (チャンネルのID, 名前) を引く。引けなければ None"""
-    req = urllib.request.Request(url, headers={"User-Agent": hpwatch.UA, "Accept-Language": "ja"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        html = r.read().decode("utf-8", "replace")
-    m = YT_ID_RE.search(html) or YT_ID_RE2.search(html)
-    n = YT_NAME_RE.search(html)
-    if not m:
-        return None
-    return m.group(1), unescape(n.group(1)).strip() if n else url
-
-
-def youtube_source(state_dir):
-    path = os.path.join(state_dir, "youtube_channels.json")
-    known = {}
-    if os.path.exists(path):
-        with open(path, encoding="utf-8") as f:
-            known = json.load(f)
-    changed, who = False, []
-    for key, url, *typ in YT_CHANNELS:
-        rec = known.get(key)
-        if not rec or rec.get("url") != url:
-            try:
-                got = youtube_resolve(url)
-            except (urllib.error.URLError, OSError) as e:
-                got = None
-                print(f"YouTube: {key} のチャンネルのIDを引けませんでした（{e}）", file=sys.stderr)
-            if not got:
-                continue
-            rec = known[key] = {"url": url, "id": got[0], "name": got[1]}
-            changed = True
-        who.append({"key": key, "label": rec["name"], "type": typ[0] if typ else "group", "channels": [rec["id"]], "url": rec["url"]})
-        time.sleep(0.5)
-    if changed:
-        save_state(path, known)
-    if not who:
-        return None
-    return {
-        "site": "youtube", "siteLabel": "YouTube（ハロプロ公式）", "kind": "video", "kindLabel": "動画",
-        "live": {"type": "youtube"}, "general": False, "embed": True, "who": who,
-        "cat": [{"key": "video", "label": "動画"}, {"key": "shorts", "label": "Shorts"}],
-        "note": "ハロプロ公式のYouTubeチャンネル（グループ・ハロ！ステ・M-line Music・JPRTubeなど）の新しい動画の題名を返します。"
-                "動画とShortsは分けて選べます。保存はしません。最新15件までなので、チャンネルによっては数日分です。"
-                "「動画を埋め込む」を選ぶと、公式の埋め込みプレーヤーを記事に入れます（リーダーによっては表示されません）。",
-    }
 
 
 # ---------- 一覧ページ・OPML ----------
@@ -2022,8 +1522,7 @@ def main():
     feed_base = args.feed_base.rstrip("/")
     sitemeta.SITE_URL = feed_base
     now = dt.datetime.now(JST).replace(microsecond=0)
-    global HEALTH
-    HEALTH = health.Health(os.path.join(args.state_dir, "source_health.json"))
+    common.HEALTH = health.Health(os.path.join(args.state_dir, "source_health.json"))
     rk = radiko.Radiko(os.path.join(args.state_dir, "radiko_seasons.json"), load_radio_fixes())
 
     feeds, failed, sources = [], [], []
@@ -2082,14 +1581,14 @@ def main():
     rk.save_seasons()   # radiko の番組のページの記憶（新しく引いた番組があれば）
     # 公開したデータの、作った時刻（Worker が、止まっていないかを見る）と、今回の取得の失敗
     write(os.path.join(args.out, "data/health.json"), json.dumps(
-        {"built": now.isoformat(), "failed": sorted(HEALTH.failed)}, ensure_ascii=False, separators=(",", ":")))
+        {"built": now.isoformat(), "failed": sorted(common.HEALTH.failed)}, ensure_ascii=False, separators=(",", ":")))
     try:   # 番組表と合わない番組の通知（失敗しても、公開は止めない）
         radio_mismatch_notice(rk, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
     except Exception as e:
         print(f"warn: radiko の通知: {e}", file=sys.stderr)
     try:   # 取得の失敗の通知（同じ日に3回続けたら。直ったら）。失敗しても、公開は止めない
         hook = os.environ.get("DISCORD_WEBHOOK_URL")
-        health.finish(HEALTH, now.date(), hook, (lambda h, e: hpwatch.send_embeds(h, e, "監視", suffix="")))
+        health.finish(common.HEALTH, now.date(), hook, (lambda h, e: hpwatch.send_embeds(h, e, "監視", suffix="")))
     except Exception as e:
         print(f"warn: 失敗の通知: {e}", file=sys.stderr)
     print(f"feeds: {len(feeds)}" + (f" (失敗: {', '.join(failed)})" if failed else ""))
