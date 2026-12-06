@@ -27,6 +27,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `rss.py` | フィード・ページ・`data/` を作る。いちばん大きい | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json` |
 | `fc_shop.py` | ファンクラブ・ハロショ・アメブロ・YouTube の取得と整形（`rss.py` から呼ぶ） | upfc.jp・helloshop.info・アメブロ・YouTube | `state/rss_fc*.json`、`state/rss_helloshop.json`、`state/youtube_channels.json` |
 | `common.py` | `rss.py` と `fc_shop.py` が共に使う小さな部品（`write`・`save_state`・`rss_xml`・取得失敗の見張り `HEALTH`） | なし | なし |
+| `links.py` | 番組のリンク（TVer・radiko・Spotify・YouTube）、公式の読み替え（`manual/radio_fixes.json`）、番組表と合わない番組の通知（`rss.py` から呼ぶ） | `manual/programs.json`・`sources.json`・`radio_fixes.json`、radiko | なし（通知だけ） |
 | `hpwatch.py` | 公式サイトの JSON の取得と正規化（`rss.py` が使う） | 公式の JSON | `state/helloproject.json` などの記録 |
 | `radiko.py` | radiko の局・番組表・番組ページ・リンク作り | radiko の API | `state/radiko_seasons.json`（`rss.py` 経由） |
 | `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json` | `state/tver_episodes.json`、`manual/programs.json`（番組ページを足す） |

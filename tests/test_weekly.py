@@ -8,6 +8,7 @@ import os
 import re
 import tempfile
 
+import links
 import rss
 
 ok = 0
@@ -235,7 +236,7 @@ check(_rk.title_match("アンジュルムステーション1422", "ステーシ�
 check(_rk.title_match("宮本佳林の雑談ラジオ", "ラジ＋", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "ラジオの扉", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "きく！ラジオ", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "宮本佳林の雑談ラジオ", strict=True) is True and _rk.title_match("アンジュルムステーション1422", "アンジュルムステーション１４２２", strict=True) is True, "ほかの局の候補: 『ラジオ』だけが同じ、違う番組は出さない（同じ番組は出す）")
 
 # 番組の記録が無ければ、空
-rss.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
+links.PROGRAMS_PATH = os.path.join(tempfile.mkdtemp(), "none.json")
 check(rss.load_programs() == {}, "manual/programs.json が無ければ、空")
 
 # このサイトについて（about/index.html）
