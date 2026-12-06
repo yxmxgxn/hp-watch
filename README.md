@@ -1,5 +1,7 @@
 # hp-watch（ハロプロ RSS アンオフィシャル）
 
+> **文書の分担**: この `README.md` は、**何をするものか・どう動くか**の詳しい説明（運用・設定を含む）。`SPEC.md` は、**今の仕様（ルール）と、ファイルの読み書きの関係・作業の約束**を短くまとめた、引き継ぎ用。まず `SPEC.md` を読む。`radio/` は、別の仕組み（NAS の録音）で、`radio/README.md` に書いてある。
+
 ハロー！プロジェクト（ハロプロ）・JPROOM・アップフロントの公式サイトの情報を、RSS にして配る。公開先は `https://hello-rss.karin-archive.com`（Cloudflare Workers `hello-rss`）。リポジトリは公開（2026-11-24。非公開のままだと、Actions の無料の時間を使い切ったため）。
 
 - **フィード**（`rss.py`）: 公式のお知らせ・スケジュール・ファンクラブ・ハロショを、RSS にする。題名だけ（本文・画像は持たない）
@@ -148,7 +150,7 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 | フィードの作成と公開 | `rss.yml` | ハロプロ・JPROOM の公式の中身が変わったとき（15分おきに、公式のJSONの `ETag` を、前回の作り直しのもの（`data/watch.json`）と比べて、違えば）、ハロショの `/feed` が更新されたとき、毎朝 05:00 JST（今日の予定）、手で入れたとき・TVer のリンクが入ったとき |
 | TVer のリンク | `tver.yml` | 1日4回: 05:00・12:00・18:00・23:30 JST |
 
-- cron は `*/15 * * * *`（公式の更新の検知。12:00 と 23:30 JST の回は、`tver.yml` も呼ぶ）・`0 20 * * *`（05:00 JST。`rss.yml`・`tver.yml`）・`0 9 * * *`（18:00 JST。`tver.yml`・`episodes.yml` など）の3つ
+- cron は `*/15 * * * *`（公式の更新の検知。12:00 と 23:30 JST の回は、`tver.yml` も呼ぶ）・`0 20 * * *`（05:00 JST。`rss.yml`・`tver.yml`）・`0 9 * * *`（18:00 JST。`tver.yml`・`hpwatch.yml`・`profiles.yml`）の3つ
 - フィードに無いURLは、トップページ（一覧）へ302で移す（`watcher/src/index.js` の `fetch`。あるファイルは Cloudflare が直接返すので、ここには来ない）。Worker が受けるのは、`/custom.xml`（選んで作る RSS）・`/import`（手で入れるページ）・`/report`（ご連絡のフォーム）と、それ以外の302
 - 時計のコードは `watcher/src/index.js`、cron の設定はルートの `wrangler.toml`。RSS の公開（`rss.yml` の `wrangler deploy`）のたびに、フィードと一緒に送り直す。時計の手順を変えたら、次の RSS の公開から効く
 - `rss.yml`・`tver.yml` は、`ref: main` で、いまの main から始める（続けて2回呼ばれたとき、後の実行が古い状態から始まって、状態のコミットが衝突するのを防ぐ）
@@ -172,17 +174,13 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 2. **取得の失敗が続くとき**（`health.py`）: ファンクラブ・M-line・ハロショの取得に失敗しても、公開は止めず、前回の状態で書く（内容が古くなる）。そのまま気づかないのを防ぐため、**同じ日に、連続で3回**失敗したら「取得の失敗が続いています」を1回、まだ直らなければ翌日から1日1回「まだ失敗しています」、直ったら「直りました」を1回。成功が1回でもあれば、数え直す（一時的な失敗では鳴らさない）。記録は `state/source_health.json`
 3. **止まっていないかの見張り**（Worker `watcher/src/index.js` の `staleBuild`）: `rss.py` が、公開するデータに `data/health.json`（`built`＝作った時刻）を書く。Worker は、毎日 07:00 と 19:00（JST）の、15分おきの実行の回に、それを見て、**26時間以上**前なら「フィードが、作り直されていません」を知らせる（毎朝 5:00 の作り直しが必ず動くので、26時間は、止まっている）。Worker は何も覚えないので、時刻を決めて、毎回は鳴らさない。`data/health.json` が無い間は、鳴らさない
 - 前から、Discord に出るもの: スケジュールの差分・プロフィール（`hpwatch.yml`・`profiles.yml`）、Worker が GitHub の作業を呼べなかったとき、radiko の番組表と合わない番組
-- 確かめ: `python3 tests/test_health.py`
+- 確かめ: `python3 tests/test_health.py`（全部は `sh tests/run.sh`）
 
 ## 運用メモ
 
 - `rss.yml`・`tver.yml` は、`state/` と `manual/programs.json` に差分があったときだけコミットする
 - 判定方法を変えたら、`state/` の該当のファイルを消して作り直す（消さないと、前の判定が残る）
-- 手元の確認:
-  - `python rss.py --out /tmp/rss-out --state-dir /tmp/rss-state`（全部作る。時間がかかる。`state/` を汚さないように、別の場所に）
-  - `PUBLIC_DIR=<rss.py の出力先> NODE_USE_ENV_PROXY=1 node watcher/test.mjs`（Worker。公式サイトへの HEAD は本物、GitHub は偽物）
-  - `python3 tests/test_health.py`（失敗の見張り・CI の失敗通知）
-  - `python3 tests/test_tver.py`（TVer。ブラウザなし）・`python3 tests/test_weekly.py`（毎週の番組の取り出しと、最初から入れておくリンク）
+- 手元の確認の手順は、`SPEC.md` の「8. テスト・確認の方法」（`sh tests/run.sh`）
 
 ## 番組のリンクを手で入れるページ（`/import`・鍵つき）
 
@@ -197,7 +195,7 @@ GitHub Actions の定期実行は時刻を当てにできないので使わな�
 - 毎週の番組には、放送の前から、行き先のリンクを入れておく。放送後に、そのうえで、タイムフリーやエピソードのリンクを足す。`today.xml`（今日の予定）の行と、手で入れるページの「毎週」に出る
 - **ラジオ**: 生放送のリンクは付けない（スマホの radiko は、局の生放送へ直接行く URL が無く、スマホ版のトップに飛ぶため）。放送後に付くのは、radiko の番組のページ（最新回・過去の放送回の一覧）と、その回のタイムフリー
 - **テレビ**: TVer の**番組のページ**（`https://tver.jp/series/…`。TVer にある番組だけ）。`tver.py` が、番組が TVer で見つかったとき、そのエピソードのページから番組のページを取って、`manual/programs.json` の `tver` に足す。**検索のページ（`https://tver.jp/search/…`）は使わない**（TVer に無い番組と、区別がつかないため）。番組のページが取れなければ、何も足さず、次の実行でまた探す。`tver` に番組のページを手で書いてもよい（`tver.py` は、すでにある番組のページを置き換えない。昔の検索のページだけ、番組のページに差し替える）
-- **Spotify・ポッドキャスト・YouTube**: `manual/sources.json`（手で書く。番組ごとに `spotify`＝Spotify の番組のページ、`podcast`＝公開のRSS、`youtube`・`youtube_channel`＝チャンネル）。番組のページのリンク（Spotify・YouTube・radiko のポッドキャスト〔`radiko_podcast`〕）は、放送の前から付く。**Spotify のリンクの名前は「Spotify（全エピソード）」**（番組のページで、回ごとのリンクではないため）。radiko のポッドキャストも「radikoポッドキャスト（全エピソード）」。`podcast`（公開のRSS）は、いまは使っていない（回ごとのリンクは付けない）
+- **Spotify・ポッドキャスト・YouTube**: `manual/sources.json`（手で書く。番組ごとに `spotify`＝Spotify の番組のページ、`radiko_podcast`＝radiko のポッドキャストのページ、`youtube`＝チャンネルのページ）。番組のページのリンク（Spotify・YouTube・radiko のポッドキャスト〔`radiko_podcast`〕）は、放送の前から付く。**Spotify のリンクの名前は「Spotify（全エピソード）」**（番組のページで、回ごとのリンクではないため）。radiko のポッドキャストも「radikoポッドキャスト（全エピソード）」（回ごとのリンクは付けない）
 - **線引き**: `sources.json` に入れるのは、公式の予定（スケジュール）に枠がある番組だけ。公式が載せていない番組（ポッドキャストだけの番組など）は、入れない（ポッドキャストにエピソードがあっても、追わない）
 - 番組のキーは、`{種類}|{番組名をそろえたもの}`（`rss.py` の `program_key`。全角・半角・記号をそろえる。局名は入れない）
 
