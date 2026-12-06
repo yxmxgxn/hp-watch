@@ -141,6 +141,46 @@
    "rule": 5
   },
   {
+   "guid": "upfront-media-h978bb969e17e2d55",
+   "air": "2026-12-05",
+   "until": "2026-12-08",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epc96hma97",
+     "ep": {
+      "date": "2026-12-05",
+      "kind": "air",
+      "title": "浅倉樹々、頭の中の夢が現実に！起業支援でシャッター街に賑わい"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-06",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "upfront-media-hca3d33c5fa62a2db",
+   "air": "2026-12-05",
+   "until": "2026-12-08",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epc96hma97",
+     "ep": {
+      "date": "2026-12-05",
+      "kind": "air",
+      "title": "浅倉樹々、頭の中の夢が現実に！起業支援でシャッター街に賑わい"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-06",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h8a18188e6e64325a",
    "air": "2026-12-06",
    "until": "2026-12-09",
