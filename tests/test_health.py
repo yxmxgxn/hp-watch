@@ -1,4 +1,8 @@
 """取得の失敗の見張り（health.py）と、CI の失敗通知（ci_notify.py）の確認。ネットワークなし"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # リポジトリの直下（rss.py など）を読めるように
 import datetime as dt
 import os
 import tempfile

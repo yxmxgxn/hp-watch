@@ -136,8 +136,9 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 ## 8. テスト・確認の方法
 
 ```
-python3 test_weekly.py      # ページ・リンク・今日の予定・radiko（ネットワーク不要）
-python3 test_tver.py        # TVer の読み取りと選び方
+sh tests/run.sh                  # python のテスト3本を順に（PUBLIC_DIR=<出力先> を付けると node watcher/test.mjs も）
+python3 tests/test_weekly.py      # ページ・リンク・今日の予定・radiko（ネットワーク不要）
+python3 tests/test_tver.py        # TVer の読み取りと選び方
 node watcher/test.mjs       # Worker（時計・選んで作る RSS・ダッシュボード・連絡フォーム）。公式の実データに依存する1件が、時刻によって揺れる
 python3 rss.py --out OUT --state-dir ST   # 通しで作る（ST は state/ のコピーを使う。公式・radiko を実際に取る。数分）
 TVER_CHROMIUM=/opt/pw-browsers/chromium python3 tver.py --list   # 探す項目だけを出す（ブラウザなし）

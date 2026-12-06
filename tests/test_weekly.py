@@ -1,4 +1,8 @@
-"""毎週の番組の取り出しと、最初から入れておくリンクの確かめ（ネットワークなし）。  python3 test_weekly.py"""
+"""毎週の番組の取り出しと、最初から入れておくリンクの確かめ（ネットワークなし）。  python3 tests/test_weekly.py"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # リポジトリの直下（rss.py など）を読めるように
 import json
 import os
 import re
