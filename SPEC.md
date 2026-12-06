@@ -9,7 +9,7 @@
 入力（読む）                 処理（GitHub Actions / Worker）            出力
 ─────────────────────       ─────────────────────────────────         ─────────────────────
 公式サイトの JSON  ─────►   rss.py ─► public/（フィード・ページ・data/） ─► Cloudflare Worker が配る
-radiko の番組表・ページ ──►   tver.py ─► manual/auto.json（回ごとの TVer）  （hello-rss.karin-archive.com）
+radiko の番組表・ページ ──►   tver.py ─► state/tver_episodes.json（回ごとの TVer）  （hello-rss.karin-archive.com）
 TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上の作業を決まった時刻に呼ぶ
 手で書く manual/*.json ───►
 ```
@@ -27,7 +27,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `rss.py` | フィード・ページ・`data/` を作る。いちばん大きい | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json`、`state/youtube_channels.json` |
 | `hpwatch.py` | 公式サイトの JSON の取得と正規化（`rss.py` が使う） | 公式の JSON | `state/helloproject.json` などの記録 |
 | `radiko.py` | radiko の局・番組表・番組ページ・リンク作り | radiko の API | `state/radiko_seasons.json`（`rss.py` 経由） |
-| `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json` | `manual/auto.json`、`manual/programs.json`（番組ページを足す） |
+| `tver.py` | 放送後の TVer のエピソードを探す（Playwright） | 公式の予定（`rss.py` と同じ）、`manual/programs.json` | `state/tver_episodes.json`、`manual/programs.json`（番組ページを足す） |
 | `selectable.py` | 「選んで作る RSS」の元データと画面 | `rss.py` から受け取る記事 | `public/data/*.json`、`public/custom/` |
 | `sitemeta.py` | `<head>`・OGP・フッター・共通の文言 | なし | なし |
 | `watcher/src/index.js` | Worker の入口と「時計」（cron） | GitHub の API | GitHub の Actions を呼ぶ |
@@ -50,7 +50,8 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 
 | ファイル | 書く人 | 中身 |
 |---|---|---|
-| `manual/auto.json` | `tver.py` | 放送ごとの TVer のエピソード（`guid`・`air`・`until`・`links`・`match`・`rule`） |
+| `state/tver_episodes.json` | `tver.py` | 放送ごとの TVer のエピソード（`guid`・`air`・`until`・`links`・`match`・`rule`） |
+| `state/tver_prefetch.json` | `tver.py` | 番組のページを前もって探して、見つからなかった番組と日付（数日おいて探し直す） |
 | `state/rss_media_{hp,jproom,upfront}.json` | `rss.py` | 新着（MEDIA）の記事。**最初に作ったときの本文を、そのまま持つ** |
 | `state/rss_today_{hp,jproom,upfront}.json` | `rss.py` | 今日の予定のフィードの記事（その日の分を、最初に作ったときのまま） |
 | `state/rss_news_*.json`・`rss_fc*.json`・`rss_helloshop.json` ほか | `rss.py` | お知らせ・ファンクラブ・ハロショなど、各フィードの記録 |
@@ -70,7 +71,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | 作業（`.github/workflows/`） | いつ | 何をする |
 |---|---|---|
 | `rss.yml` | 15分ごとの検知で、公式の JSON の ETag が変わったとき／ハロショが更新されたとき／毎朝 5:00 JST／ほかの作業が変更をコミットしたとき | `rss.py` を回して、`public/` を作り、Cloudflare に公開し、`state/` をコミット |
-| `tver.yml` | 5:00・12:00・18:00・23:30 JST（1日4回） | `tver.py`。変わったら、`manual/auto.json` をコミットして、`rss.yml` を呼ぶ |
+| `tver.yml` | 5:00・12:00・18:00・23:30 JST（1日4回） | `tver.py`。変わったら、`state/tver_episodes.json` をコミットして、`rss.yml` を呼ぶ |
 
 - 公式（ハロプロ・JPROOM・アップフロント）は、**同じ版（`versionDir`）で、10分刻みで作り直される**。こちらの検知は15分ごとで、JSON のヘッダー（ETag）だけを見る。
 - 12:00・23:30 の呼び出しは、15分ごとの検知の実行の中で、時刻を見て呼ぶ（cron の数は3つのまま）。
@@ -119,7 +120,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 2. 【済】**ポッドキャスト・YouTube は、チャンネルのリンクだけ**にした（回ごとのリンクと「先週分」をやめた。`episodes.py`・`episodes.yml`・`manual/auto_episodes.json`・`manual/episodes.json` は削除）。`sources.json` から `podcast`・`youtube_channel` などの使っていない項目も消した
 3. 【済】**ダッシュボードは、TVer と radiko の「番組のリンク」を入れる用途だけ**にした（回ごとのリンク・ゲスト・メモ・`manual/import.json` はやめた）。入れた分は、今日の予定に反映する。
 4. 【済】**「今、見られる・聴けるもの」のページ**（`/now/`）を、今日の予定とは別に作った。TVer 単発・TVer 毎週・radiko 単発・radiko 毎週。TVer は期限（放送から3日）まで（毎週は、次の回が出たら置き換え）。radiko は放送後1週間まで（毎週は、局ごとに最新の放送だけ）。番組ごとに1行にまとめて、局を並べる（遅れ局のリンクも付ける）。**3サイトは、分けた**（`/now/`・`/now/jproom/`・`/now/upfront/`。同じ番組が重なっても、それぞれに出す）。番組名は「番組（出演者・出演者）」
-5. 【済】**TVer の番組ページを、これから出る番組についても、前もって探す**（今日〜10日先に放送されるテレビ番組。1回に10本まで。新着に入る前に、番組のリンクを付けておく）。新しい番組（TVer に回がまだ無い）は付かなくてよい（3日あとに探し直す。記録は `manual/tver_prefetch.json`）
+5. 【済】**TVer の番組ページを、これから出る番組についても、前もって探す**（今日〜10日先に放送されるテレビ番組。1回に10本まで。新着に入る前に、番組のリンクを付けておく）。新しい番組（TVer に回がまだ無い）は付かなくてよい（3日あとに探し直す。記録は `state/tver_prefetch.json`）
 6. 【済】遅れ局と TVer の関係を、実データで数えた（2026-12-02）。TVer は、最速の局の放送のあと30分〜14時間で上がる（回のページの `datePublished`）。遅れ局の放送177件は、最速の局の放送の中央値4.4日あと（最大6.9日）。だから、**放送前に付くことを許した**（毎週の番組は、放送の6日前から。`LEAD_DAYS`）
 
 ## 7. 作業の約束

@@ -44,7 +44,7 @@ MEDIA（media）
   data/{site}-{kind}.json, data/options.json, custom/index.html … Worker（watcher/src/custom.js）が読む（selectable.py）
   data/watch.json                                  … 作り直しで使った公式のJSONの ETag。Worker が、変わったときだけ rss.yml を呼ぶのに使う
 
-自動で入った分（manual/auto.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual）。
+自動で入った分（state/tver_episodes.json）は、期限（放送日から3日）の内の記事の後ろに足す（load_manual）。
 毎週の番組の行き先（manual/programs.json・manual/sources.json）は、毎週の番組の行に、放送の前から付ける（standing_links）。
 """
 import argparse
@@ -832,8 +832,8 @@ def emit_feeds(site, cfg, kind, items, profiles, out, feed_base, site_link):
     return feeds
 
 
-# ---------- 自動で入った分（manual/auto.json。tver.py が入れる。放送日から3日を過ぎたら出さない） ----------
-AUTO_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "auto.json")  # tver.py が自動で入れた分
+# ---------- 自動で入った分（state/tver_episodes.json。tver.py が入れる。放送日から3日を過ぎたら出さない） ----------
+AUTO_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state", "tver_episodes.json")  # tver.py が自動で入れた分
 
 
 def _load_entries(path, today):

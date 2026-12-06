@@ -179,7 +179,7 @@ with tempfile.TemporaryDirectory() as d:
     check([e["guid"] for e in merged] == ["g-2", "g-3"], "自動の分: 期限の切れたものは外し、新しいものを足す（放送日順）")
 
     # 期限内だけ読む・リンクの有無
-    p = os.path.join(d, "auto.json")
+    p = os.path.join(d, "tver_episodes.json")
     json.dump({"items": list(old.values())}, open(p, "w", encoding="utf-8"))
     ent = tver.load_entries(p, today)
     check(list(ent) == ["g-2"] and tver.has_link(ent["g-2"]), "ファイルを読む: 期限内だけ・リンクあり")
