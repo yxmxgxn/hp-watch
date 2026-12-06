@@ -1,0 +1,196 @@
+"""番組のリンク（TVer・radiko・Spotify・YouTube）と、公式の読み替え（rss.py から分けたもの）"""
+import datetime as dt
+import json
+import os
+import re
+import unicodedata
+
+import hpwatch
+import radiko
+from common import save_state
+
+
+def _fixed(rk, sid, prog):
+    """公式の読み替え（manual/radio_fixes.json）。公式の局が間違っている番組は、その局の放送に、リンクを付けない。正しい局のリスト、または None"""
+    f = getattr(rk, "fixed", None)
+    return f(sid, prog) if f else None
+
+
+def radiko_links(x, title, start, rk, skip_page=False):
+    """ラジオの radiko のリンク [(文字, URL)] と、注意書き。番組のページ（最新回・過去の放送回の一覧。引けた番組だけ）と、その局のその回のタイムフリーの両方。
+    地方局の遅れ放送は、番組のページの「最新」と回が違うことがあるので、その局のその回に直接行けるタイムフリーも付ける"""
+    pages, frees, notes = [], [], []
+    ft = radiko.ft_of(x["date"], start)
+    prog = split_station("RADIO", title)[1]
+    for sid in rk.station_ids(title):
+        name, area = rk.name(sid), rk.free_area(sid)
+        if _fixed(rk, sid, prog) is not None:
+            continue   # 公式の局が間違っている番組（公式の読み替え）。正しい局は、いま見られる・聴けるもののページに出る
+        p = rk.lookup(sid, ft, prog)
+        if p is None or p.get("ts_ng"):
+            notes.append(f"{name}: radiko のタイムフリーの対象外です")
+            continue
+        season = rk.season_url(sid, p)
+        if season and not skip_page and season not in [u for _, u in pages]:
+            pages.append(("radiko 番組ページ", season))
+        text = f"radiko タイムフリー（{name}{'・無料で聴けるのは' + area if area else ''}）"
+        if p.get("corner"):
+            text += f" ※番組の途中、{start}ごろから"
+        url = radiko.timefree_url(sid, p["ft"])
+        if url not in [u for _, u in frees]:
+            frees.append((text, url))
+    links = pages + frees
+    if links:
+        notes.append("radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）")
+    return links, notes
+
+
+def split_station(cat, title):
+    """「ラジオ日本「番組名」」→ ("ラジオ日本", "番組名")。テレビ・ラジオ・WEB 以外や「」が無いものは局なし"""
+    if cat in ("TV", "RADIO", "WEB") and "「" in title and title.endswith("」"):
+        head, prog = title.split("「", 1)
+        return head.strip(), prog[:-1]
+    return "", title
+
+
+# ---------- 毎週の番組の、最初から入れておくリンク（manual/programs.json） ----------
+PROGRAMS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "programs.json")
+
+
+def norm_name(s):
+    """番組名をそろえる（全角・半角・大文字・小文字・空白・記号）"""
+    return re.sub(r"[\s\W_]+", "", unicodedata.normalize("NFKC", s or "").casefold())
+
+
+def program_key(cat, prog):
+    return f"{cat}|{norm_name(prog)}"
+
+
+def has_radiko_page(cat, prog, programs):
+    """手で入れた radiko の番組のページがある番組か（あれば、自動で引いた番組のページは出さない）"""
+    return cat == "RADIO" and str(((programs or {}).get(program_key(cat, prog)) or {}).get("radiko") or "").startswith("https://")
+
+
+RADIO_FIXES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "radio_fixes.json")
+
+
+def load_radio_fixes():
+    """公式の読み替え（手で書く。manual/radio_fixes.json）。公式の予定の局が間違っている番組を、正しい局に読み替える。
+    [{"program": 番組名, "from": 公式の局のID, "to": [正しい局のID], "note": 理由}]。無ければ空"""
+    if not os.path.exists(RADIO_FIXES_PATH):
+        return []
+    with open(RADIO_FIXES_PATH, encoding="utf-8") as f:
+        return [x for x in (json.load(f) or {}).get("fixes") or [] if x.get("program") and x.get("from") and x.get("to")]
+
+
+RADIO_NOTICE_DAYS = 7   # 番組表と合わない番組を、同じものについて、もう一度知らせるまでの日数
+
+
+def radio_mismatch_notice(rk, state_dir, today, hook=None):
+    """番組表と合わなかった番組（公式の局が間違っているかもしれない）を、新しいものだけ、Discord（hook）か標準出力に知らせる。
+    ほかの局に同じ番組が見つかれば、候補として出す（自動では使わない。manual/radio_fixes.json に、手で足す）。
+    同じ番組は、RADIO_NOTICE_DAYS 日あとに、もう一度。記録は state/radiko_notified.json。戻り値: 知らせた件数"""
+    path = os.path.join(state_dir, "radiko_notified.json")
+    done = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            done = json.load(f) or {}
+    fresh = {k: v for k, v in rk.mismatches.items()
+             if str(done.get(f"{k[1]}|{k[0]}") or "") < (today - dt.timedelta(days=RADIO_NOTICE_DAYS)).isoformat()}
+    if not fresh:
+        return 0
+    embeds = []
+    for (prog, sid), m in sorted(fresh.items()):
+        cand = rk.candidates(prog, {sid})
+        lines = [f"公式: {rk.name(sid)} {m['official'][4:6]}/{m['official'][6:8]} {m['official'][8:10]}:{m['official'][10:12]}「{prog}」",
+                 f"その時刻の番組表: {m['radiko']}"]
+        if cand:
+            lines.append("ほかの局で見つかった:")
+            lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in cand[:6]]
+            lines.append(f'直すなら、manual/radio_fixes.json の fixes に足す: {{"program": "{prog}", "from": "{sid}", "to": ["{cand[0][0]}"]}}')
+        else:
+            lines.append("ほかの局には、見つかりませんでした（放送が終わったのかもしれません）。リンクは付けていません。")
+        embeds.append({"title": "radiko: 公式の局と番組表が合いません", "description": "\n".join(lines)[:3500], "color": 0xE0A000})
+    if hook:
+        hpwatch.send_embeds(hook, embeds, "radiko", suffix="")
+    else:
+        print("\n\n".join(e["description"] for e in embeds))
+    for (prog, sid) in fresh:
+        done[f"{sid}|{prog}"] = today.isoformat()
+    save_state(path, done)
+    return len(fresh)
+
+
+def load_programs():
+    """番組ごとの、決まった行き先。{番組のキー: {"name", "tver"（番組のページ）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）}}。
+    tver は tver.py が、見つけたら足す。ほかは手で書く"""
+    if not os.path.exists(PROGRAMS_PATH):
+        return {}
+    with open(PROGRAMS_PATH, encoding="utf-8") as f:
+        return (json.load(f) or {}).get("programs") or {}
+
+
+SOURCES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "sources.json")
+
+
+def load_sources():
+    """番組ごとの、手で書いた行き先。[{"name", "match"（番組名に含まれる言葉）, "spotify"（番組のページ）, "radiko_podcast", "youtube"（チャンネルのページ）}]"""
+    if not os.path.exists(SOURCES_PATH):
+        return []
+    with open(SOURCES_PATH, encoding="utf-8") as f:
+        return (json.load(f) or {}).get("programs") or []
+
+
+def source_for(prog, sources):
+    """番組名に、match の言葉が含まれる行き先（最初の1つ）"""
+    n = norm_name(prog)
+    for src in sources:
+        if any(norm_name(m) and norm_name(m) in n for m in src.get("match") or []):
+            return src
+    return None
+
+
+def standing_links(cat, prog, items, rk, programs, sources=()):
+    """毎週の番組に、放送の前から入れておくリンク [(名前, URL)]。テレビは TVer の番組のページ（TVer にある番組だけ）、
+    決まった行き先があれば、Spotify の番組・YouTube のチャンネルも。生放送（テレビ・ラジオ）のリンクは付けない。
+    放送のあとの分（タイムフリー・エピソード）は、別に足す"""
+    out = []
+    cfg = programs.get(program_key(cat, prog)) or {}
+    src = source_for(prog, sources) or {}
+    for field, label in (("tver", "TVer（番組）"), ("radiko", "radiko（番組ページ）"), ("spotify", "Spotify（全エピソード）"), ("radiko_podcast", "radikoポッドキャスト（全エピソード）"),
+                         ("youtube", "YouTube（チャンネル）")):
+        u = str(cfg.get(field) or src.get(field) or "")
+        if field == "radiko" and cat != "RADIO":
+            continue
+        if u.startswith("https://"):
+            out.append((label, u))
+    return list(dict.fromkeys(out))
+
+
+def radiko_link_list(items, rk, timefree=True, ready=None, skip_page=False):
+    """ラジオの予定の radiko のリンク [(名前, URL)]。タイムフリーに出来るものだけ。
+    「radiko（番組ページ）」（最新回・過去の放送回の一覧。引けた番組だけ。同じ番組は1つにまとめる。ページが2つ以上あるときだけ局名を付ける）と、
+    「radiko（局名）」（その局のその回のタイムフリー。地方局の遅れ放送でも、その局の放送そのものに行ける）。
+    timefree=False（まだ放送していない日）は、番組のページだけ。
+    ready（dict）を渡すと、タイムフリーの URL → 確実に聴けるようになる時刻（ISO・日本時間）を入れる"""
+    x = items[0]
+    ft = radiko.ft_of(x["date"], (x.get("schedule") or {}).get("start") or "")
+    pages, frees = {}, {}
+    for it in items:
+        it_title = hpwatch.text_of(it.get("title")).strip()
+        it_prog = split_station("RADIO", it_title)[1]
+        for sid in rk.station_ids(it_title):
+            if _fixed(rk, sid, it_prog) is not None:
+                continue
+            p = rk.lookup(sid, ft, it_prog)
+            if p and not p.get("ts_ng"):
+                season = rk.season_url(sid, p)
+                if season and not skip_page:
+                    pages.setdefault(season, sid)
+                frees.setdefault(radiko.timefree_url(sid, p["ft"]), sid)
+                if ready is not None:
+                    ready[radiko.timefree_url(sid, p["ft"])] = radiko.ready_at(p, p["ft"])
+    out = [("radiko（番組ページ）" if len(pages) == 1 else f"radiko（番組ページ・{rk.name(sid)}）", url) for url, sid in pages.items()]
+    if timefree:
+        out += [(f"radiko（{rk.name(sid)}）", url) for url, sid in frees.items()]
+    return out
