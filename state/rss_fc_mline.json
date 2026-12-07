@@ -32,6 +32,38 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-07T18:00:00+09:00",
+"fcgroups": [
+"uemuraakari"
+],
+"guid": "mline-AguupnJut8J0m4px",
+"html": "<p>FCイベント ・ 2026.12.07</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=AguupnJut8J0m4px\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=AguupnJut8J0m4px",
+"name": "『植村あかりバースデーイベント2026＜大阪公演＞』当日券予約受付のお知らせ",
+"sort": "2026-12-0799",
+"title": "2026.12.07 [FCイベント] 『植村あかりバースデーイベント2026＜大阪公演＞』当日券予約受付のお知らせ"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-07T18:00:00+09:00",
+"fcgroups": [
+"inabamanaka"
+],
+"guid": "mline-e0aANBvTMvrBA2TS",
+"html": "<p>FCイベント ・ 2026.12.07</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=e0aANBvTMvrBA2TS\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=e0aANBvTMvrBA2TS",
+"name": "『稲場愛香バースデーイベントLv29 ～20代ラストもよろしくね～＜東京公演＞』当日券予約受付のお知らせ",
+"sort": "2026-12-0798",
+"title": "2026.12.07 [FCイベント] 『稲場愛香バースデーイベントLv29 ～20代ラストもよろしくね～＜東京公演＞』当日券予約受付のお知らせ"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4679,36 +4711,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=MaQHfmM7BbIaD14b",
 "sort": "2025-12-1741",
 "title": "2025.12.17 [FCイベント] M-line club会員の皆様へ、「エムハロイベント vol.6 ～飯田圭織×モーニング娘。'26 山﨑愛生～」当日券予約販売のお知らせ"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2025-12-03T12:00:00+09:00",
-"fcgroups": [
-"iidakaori"
-],
-"guid": "mline-zJmGSrfQ0KVqIPyN",
-"html": "<p>FCイベント ・ 2025.12.03</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=zJmGSrfQ0KVqIPyN\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=zJmGSrfQ0KVqIPyN",
-"sort": "2025-12-0340",
-"title": "2025.12.03 [FCイベント] M-line club会員の皆様へ、「エムハロイベント vol.6 ～飯田圭織×モーニング娘。'26 山﨑愛生～」FC2次受付のお知らせ"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2025-12-02T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-gj0adP1WXQnNJsn0",
-"html": "<p>チケット ・ 2025.12.02</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=gj0adP1WXQnNJsn0\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=gj0adP1WXQnNJsn0",
-"sort": "2025-12-0241",
-"title": "2025.12.02 [チケット] 『保田圭・矢口真里カジュアルディナーショー2026～Sweet Valentine’s Day with You～』FC2次受付のお知らせ"
 }
 ],
 "people": [
