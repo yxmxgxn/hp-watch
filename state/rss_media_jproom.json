@@ -2,6 +2,52 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"小関舞"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-07T13:00:00+09:00",
+"general": false,
+"groups": [
+"442"
+],
+"guid": "jproom-media-h406dcb884c76a9d2",
+"html": "<p>出演: 小関舞</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.mbs1179.com/yando/\">番組ページ</a></li><li><a href=\"https://radiko.jp/r_seasons/1329\">radiko 番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=MBS&amp;t=20261212220000\">radiko タイムフリー（MBSラジオ・無料で聴けるのは関西）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MBS%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%8C%E3%83%A4%E3%83%B3%E3%82%B0%E3%82%BF%E3%82%A6%E3%83%B3%E5%9C%9F%E6%9B%9C%E6%97%A5%E3%80%8D&amp;dates=20261212T220000%2F20261212T233000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.mbs1179.com/yando/",
+"name": "MBSラジオ「ヤングタウン土曜日」",
+"sort": "2026-12-12 22:00",
+"title": "[RADIO] 12/12(土) 22:00 MBSラジオ「ヤングタウン土曜日」",
+"who": [
+"mai_ozeki"
+]
+},
+{
+"categories": [
+"TV",
+"譜久村聖"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-07T13:00:00+09:00",
+"general": false,
+"groups": [
+"5"
+],
+"guid": "jproom-media-h1156dccbc508b186",
+"html": "<p>出演: 譜久村聖</p><ul><li><a href=\"https://hicbc.com/tv/michi/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=CBC%E3%83%86%E3%83%AC%E3%83%93%E3%80%8C%E9%81%93%E3%81%A8%E3%81%AE%E9%81%AD%E9%81%87%E3%80%8D&amp;dates=20261208T235600%2F20261209T004400&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://hicbc.com/tv/michi/",
+"name": "CBCテレビ「道との遭遇」",
+"sort": "2026-12-08 23:56",
+"title": "[TV] 12/8(火) 23:56 CBCテレビ「道との遭遇」",
+"who": [
+"mizuki_fukumura"
+]
+},
+{
+"categories": [
 "TV",
 "佐藤優樹"
 ],
@@ -1268,6 +1314,7 @@
 "h09873fa370abccde": "2026-10-15",
 "h09cdc626edae7ff9": "2026-10-14",
 "h0e1ed044789fb578": "2026-11-18",
+"h1156dccbc508b186": "2026-12-08",
 "h16700e80a7d18883": "2026-11-18",
 "h16bad4287503f266": "2026-10-31",
 "h16cf0191d1f1cf36": "2027-01-29",
@@ -1292,6 +1339,7 @@
 "h360fc95584d157bf": "2026-10-09",
 "h36cde00b02df41d1": "2027-01-06",
 "h40586fa8ec635f7f": "2026-11-20",
+"h406dcb884c76a9d2": "2026-12-12",
 "h40b5247166e68dab": "2026-10-31",
 "h43b442589dfdb68b": "2027-01-16",
 "h47a94b3907d5edc6": "2026-12-04",
@@ -1520,7 +1568,9 @@
 "s2472": "2027-01-10",
 "s2473": "2027-01-17",
 "s2474": "2027-01-24",
-"s2475": "2027-01-31"
+"s2475": "2027-01-31",
+"s2480": "2026-12-12",
+"s2481": "2026-12-08"
 },
 "series": {
 "MAGAZINE|小学館cancam専属モデル": "2026-12-04",
