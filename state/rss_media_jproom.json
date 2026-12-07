@@ -3,6 +3,52 @@
 {
 "categories": [
 "TV",
+"譜久村聖"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-08T00:00:00+09:00",
+"general": false,
+"groups": [
+"5"
+],
+"guid": "jproom-media-hbf9dfa0f01242b52",
+"html": "<p>出演: 譜久村聖</p><p>※放送時間が変更になる可能性があります。</p><ul><li><a href=\"https://www.uhb.jp/program/tantomusik/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=UHB%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%87%E5%8C%96%E6%94%BE%E9%80%81%E3%80%8CTANTO+MUSIK%E3%80%8D&amp;dates=20261215T004500%2F20261215T005500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.uhb.jp/program/tantomusik/",
+"name": "UHB北海道文化放送「TANTO MUSIK」",
+"sort": "2026-12-14 24:45",
+"title": "[TV] 12/14(月) 24:45 UHB北海道文化放送「TANTO MUSIK」",
+"who": [
+"mizuki_fukumura"
+]
+},
+{
+"categories": [
+"RADIO",
+"譜久村聖"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-08T00:00:00+09:00",
+"general": false,
+"groups": [
+"5"
+],
+"guid": "jproom-media-h0f8b26430721d3c0",
+"html": "<p>出演: 譜久村聖</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.stv.jp/radio/clap/index.html\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=STV&amp;t=20261214213000\">radiko タイムフリー（STVラジオ・無料で聴けるのは北海道）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=STV%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%8C%E3%82%AF%E3%83%A9%E3%83%83%E3%83%97%E3%83%AA%E3%82%B9%E3%83%88%E3%80%8D&amp;dates=20261214T213000%2F20261214T220000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.stv.jp/radio/clap/index.html",
+"name": "STVラジオ「クラップリスト」",
+"sort": "2026-12-14 21:30",
+"title": "[RADIO] 12/14(月) 21:30 STVラジオ「クラップリスト」",
+"who": [
+"mizuki_fukumura"
+]
+},
+{
+"categories": [
+"TV",
 "佐藤優樹"
 ],
 "cats": [
@@ -1361,6 +1407,7 @@
 "h09873fa370abccde": "2026-10-15",
 "h09cdc626edae7ff9": "2026-10-14",
 "h0e1ed044789fb578": "2026-11-18",
+"h0f8b26430721d3c0": "2026-12-14",
 "h1156dccbc508b186": "2026-12-08",
 "h16700e80a7d18883": "2026-11-18",
 "h16bad4287503f266": "2026-10-31",
@@ -1474,6 +1521,7 @@
 "hbbcda72ad8da8b6e": "2026-12-10",
 "hbcc4db82c88f708a": "2027-01-10",
 "hbf59e6e3b81020ec": "2026-12-07",
+"hbf9dfa0f01242b52": "2026-12-14",
 "hc057b6a3a730501a": "2026-12-18",
 "hc09dcff428b96b13": "2026-12-09",
 "hc2552d6021aa8635": "2027-01-21",
@@ -1542,7 +1590,9 @@
 "s2203": "2026-11-20",
 "s2204": "2026-11-20",
 "s2205": "2026-11-25",
+"s2206": "2026-12-14",
 "s2208": "2026-12-08",
+"s2209": "2026-12-14",
 "s2215": "2026-11-23",
 "s2216": "2026-11-26",
 "s2220": "2026-11-19",
