@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"TV",
+"佐藤優樹"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-07T16:00:00+09:00",
+"general": false,
+"groups": [
+"11"
+],
+"guid": "jproom-media-hbbcda72ad8da8b6e",
+"html": "<p>出演: 佐藤優樹</p><ul><li><a href=\"https://www.htb.co.jp/ichimori/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=HTB%E3%80%8C%E3%82%A4%E3%83%81%E7%9B%9B%E3%82%8A%EF%BC%81%E3%80%8D&amp;dates=20261210T142000%2F20261210T144800&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.htb.co.jp/ichimori/",
+"name": "HTB「イチ盛り！」",
+"sort": "2026-12-10 14:20",
+"title": "[TV] 12/10(木) 14:20 HTB「イチ盛り！」",
+"who": [
+"masaki_satou"
+]
+},
+{
+"categories": [
 "RADIO",
 "毎週の番組",
 "佐藤優樹"
@@ -1448,6 +1471,7 @@
 "hb922829fc8c24746": "2026-11-24",
 "hba0492a95c70d605": "2026-11-04",
 "hbae8f48dfab01c84": "2026-10-17",
+"hbbcda72ad8da8b6e": "2026-12-10",
 "hbcc4db82c88f708a": "2027-01-10",
 "hbf59e6e3b81020ec": "2026-12-07",
 "hc057b6a3a730501a": "2026-12-18",
@@ -1608,7 +1632,8 @@
 "s2485": "2027-01-11",
 "s2486": "2027-01-12",
 "s2487": "2027-01-13",
-"s2488": "2027-01-14"
+"s2488": "2027-01-14",
+"s2490": "2026-12-10"
 },
 "series": {
 "MAGAZINE|小学館cancam専属モデル": "2026-12-04",
