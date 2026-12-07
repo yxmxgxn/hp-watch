@@ -272,15 +272,6 @@
 "start": "2027-02-06",
 "title": "Juice=Juice『第59回 NHK福祉大相撲』出演決定！"
 },
-"/juicejuice/event/49b8859206a5ab6e953c6dbe064d6a8e8e32faca5f50dbbbe6a814d1cb929b12/": {
-"artists": [
-36
-],
-"end": "2026-12-06",
-"link": "/juicejuice/event/49b8859206a5ab6e953c6dbe064d6a8e8e32faca5f50dbbbe6a814d1cb929b12/",
-"start": "2026-12-06",
-"title": "Juice=Juice台北公演 Juice=Juice Room Tour 2026「5ROOMS-TAIPEI ANNEX-」詳細決定！"
-},
 "/juicejuice/event/5c60b63582760eaf6ad72c8ff16f39467c0982324fff535b76118085d4287f06/": {
 "artists": [
 3,
@@ -1035,7 +1026,7 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"MBSラジオ「ヤングタウン土曜日」|http://www.mbs1179.com/yando/|毎週土曜日|22:00": {
+"MBSラジオ「ヤングタウン土曜日」※12/12はお休みとなります。|http://www.mbs1179.com/yando/|毎週土曜日|22:00": {
 "artists": [
 3
 ],
@@ -1049,7 +1040,7 @@
 "note": "",
 "start": "22:00",
 "status": null,
-"title": "MBSラジオ「ヤングタウン土曜日」"
+"title": "MBSラジオ「ヤングタウン土曜日」※12/12はお休みとなります。"
 },
 "MBSラジオ「西乃風ブラン堂ラジオ」|https://www.mbs1179.com/burandou/|毎週日曜日|16:30": {
 "artists": [
@@ -8812,6 +8803,32 @@
 "start": "12:00",
 "status": null,
 "title": "ぎふチャン「ときめきステーション ダブジェネカウントダウン」"
+},
+"h1f04839e532ed1e9": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2026-12-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "ベルサール渋谷ファーストB1（東京）",
+"start": null,
+"status": null,
+"title": "4thシングル発売記念 forTUNE musicイベント"
 },
 "h1f226eb235eb16b2": {
 "artists": [
@@ -19498,6 +19515,34 @@
 "status": null,
 "title": "NBCラジオ「MUSIC WOLF」"
 },
+"h59da09c61b7b499c": {
+"artists": [
+3
+],
+"category": "STREAM",
+"date": "2026-12-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/item_detail.php?@uid=gWWHPBraB414Emps",
+"members": [
+13,
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "小田さくら 卒業記念スペシャル配信"
+},
 "h59dd4e9d1351afcc": {
 "artists": [
 585
@@ -21009,6 +21054,25 @@
 "start": "05:45",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
+},
+"h607ebdedc76989e3": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-06",
+"end": "22:55",
+"isFc": false,
+"label": null,
+"link": "https://fmfukuoka.co.jp/program/tt/",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "22:30",
+"status": null,
+"title": "FM福岡「TREASURE TIMES」"
 },
 "h6080bf77f9493d62": {
 "artists": [
@@ -33316,6 +33380,46 @@
 "status": null,
 "title": "ロージークロニクル ライブツアー2026春 ～Turn the Leaf!～"
 },
+"h9e843c745c7ea341": {
+"artists": [
+36,
+585
+],
+"category": "TV",
+"date": "2026-12-06",
+"end": "26:24",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/",
+"members": [
+67,
+450,
+462,
+496,
+515,
+524,
+540,
+541,
+543,
+591,
+592,
+593,
+609,
+620,
+621,
+625,
+631,
+644,
+654,
+665,
+708,
+709
+],
+"note": "※関西ローカル",
+"start": "24:55",
+"status": null,
+"title": "関西テレビ「Livejack 2026 SMASH BEAT SP」"
+},
 "h9ea27f2000d1ae42": {
 "artists": [
 634
@@ -37850,6 +37954,34 @@
 "start": null,
 "status": null,
 "title": "今日は工藤由愛（Juice=Juice）の23歳の誕生日です！"
+},
+"hb94a9c75878bf978": {
+"artists": [
+36
+],
+"category": "CONCERT",
+"date": "2026-12-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/49b8859206a5ab6e953c6dbe064d6a8e8e32faca5f50dbbbe6a814d1cb929b12/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "SUB Live （台北）",
+"start": null,
+"status": null,
+"title": "Juice=Juice Room Tour 2026「5ROOMS-TAIPEI ANNEX-」"
 },
 "hb98407629c998f28": {
 "artists": [
@@ -47147,6 +47279,34 @@
 "status": null,
 "title": "FM石川「HELLO FIVE BOX」"
 },
+"he52b9ec2d0ef39b5": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-12-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "インテックス大阪 4号館 （大阪）",
+"start": null,
+"status": null,
+"title": "7thシングル発売記念 forTUNE musicイベント"
+},
 "he54a4fc0593df897": {
 "artists": [
 3
@@ -52867,32 +53027,6 @@
 "status": null,
 "title": "OCHA NORMA FCイベント2026 メリクリティーパーティー 〜 聖なる鐘がCHA CHA CHA CHA〜N！〜"
 },
-"s1439": {
-"artists": [
-676
-],
-"category": "EVENT",
-"date": "2026-12-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "ベルサール渋谷ファーストB1（東京）",
-"start": null,
-"status": null,
-"title": "4thシングル発売記念 forTUNE musicイベント"
-},
 "s1440": {
 "artists": [
 676
@@ -52972,34 +53106,6 @@
 "start": null,
 "status": null,
 "title": "BEYOOOOONDS CONCERT 2026 [IT'S SHOOOOOWTIME ENCOOOOORE！]"
-},
-"s1474": {
-"artists": [
-36
-],
-"category": "CONCERT",
-"date": "2026-12-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/49b8859206a5ab6e953c6dbe064d6a8e8e32faca5f50dbbbe6a814d1cb929b12/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "SUB Live （台北）",
-"start": null,
-"status": null,
-"title": "Juice=Juice Room Tour 2026「5ROOMS-TAIPEI ANNEX-」"
 },
 "s1490": {
 "artists": [
@@ -53084,34 +53190,6 @@
 "start": null,
 "status": null,
 "title": "IWA ROCK presented by e-Broad"
-},
-"s1692": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-12-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "インテックス大阪 4号館 （大阪）",
-"start": null,
-"status": null,
-"title": "7thシングル発売記念 forTUNE musicイベント"
 },
 "s1693": {
 "artists": [
@@ -54500,34 +54578,6 @@
 "status": null,
 "title": "つばきファクトリー FCイベント2026「CAMELLyear end Party」～大忘年会スッペシャル～"
 },
-"s2226": {
-"artists": [
-3
-],
-"category": "STREAM",
-"date": "2026-12-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://helloproject-stream.com/item_detail.php?@uid=gWWHPBraB414Emps",
-"members": [
-13,
-300,
-516,
-601,
-643,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "※配信終了日",
-"start": null,
-"status": null,
-"title": "小田さくら 卒業記念スペシャル配信"
-},
 "s2239": {
 "artists": [
 585
@@ -55587,6 +55637,26 @@
 "status": null,
 "title": "BSS山陰放送「エイスケとEscape！」"
 },
+"s2306": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-13",
+"end": "24:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmosaka.net/",
+"members": [
+462,
+540,
+593
+],
+"note": "※コメント",
+"start": "23:55",
+"status": null,
+"title": "FM大阪「Girls Street」"
+},
 "s2310": {
 "artists": [
 477
@@ -56105,25 +56175,6 @@
 "status": null,
 "title": "関西テレビ「オトノアソビバ」"
 },
-"s2400": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-06",
-"end": "22:55",
-"isFc": false,
-"label": null,
-"link": "https://fmfukuoka.co.jp/program/tt/",
-"members": [
-592,
-665
-],
-"note": "※コメント",
-"start": "22:30",
-"status": null,
-"title": "FM福岡「TREASURE TIMES」"
-},
 "s2404": {
 "artists": [
 585
@@ -56143,46 +56194,6 @@
 "start": "25:30",
 "status": null,
 "title": "長崎放送「MUSIC WOLF TV」"
-},
-"s2406": {
-"artists": [
-36,
-585
-],
-"category": "TV",
-"date": "2026-12-06",
-"end": "26:24",
-"isFc": false,
-"label": null,
-"link": "https://www.ktv.jp/",
-"members": [
-67,
-450,
-462,
-496,
-515,
-524,
-540,
-541,
-543,
-591,
-592,
-593,
-609,
-620,
-621,
-625,
-631,
-644,
-654,
-665,
-708,
-709
-],
-"note": "※関西ローカル",
-"start": "24:55",
-"status": null,
-"title": "関西テレビ「Livejack 2026 SMASH BEAT SP」"
 },
 "s2417": {
 "artists": [
@@ -56541,7 +56552,28 @@
 "start": "16:55",
 "status": null,
 "title": "FM山形「レコメンド！」"
+},
+"s2492": {
+"artists": [
+676
+],
+"category": "MAGAZINE",
+"date": "2026-12-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+588,
+605,
+646,
+660
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "グラビアプレス Vol.24"
 }
 },
-"versionDir": "2612061800-CBH07xQv4Sx7EtOX"
+"versionDir": "2612071800-Idq7Dmi0wFTGzxP4"
 }
