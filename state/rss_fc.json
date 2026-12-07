@@ -11,6 +11,22 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-07T14:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-h5e0994f1aa02",
+"html": "<p>ニュース ・ 2026.12.07</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=SeZGYjIgU6eWEWeB&amp;ccid=9&amp;gid=8&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=SeZGYjIgU6eWEWeB&ccid=9&gid=8&@rst=all",
+"name": "つばきムービーを更新しました。",
+"sort": "2026-12-0799",
+"title": "2026.12.07 [ニュース] つばきムービーを更新しました。"
+},
+{
 "cat": "グッズ",
 "categories": [
 "グッズ"
