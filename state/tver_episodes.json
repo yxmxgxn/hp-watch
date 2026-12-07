@@ -161,6 +161,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h8f6610cce0c2fbc8",
+   "air": "2026-12-06",
+   "until": "2026-12-09",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epou4gu8np",
+     "ep": {
+      "date": "2026-12-06",
+      "kind": "air",
+      "title": "カンテレSPライブ！クラセブ・ジュース・NEXZ・BUDDiiS・ビヨ・ワンエン集結!!"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-07",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-h8a18188e6e64325a",
    "air": "2026-12-06",
    "until": "2026-12-09",
