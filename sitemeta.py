@@ -1,4 +1,4 @@
-"""サイトの <head> に入れる、ファビコン・共有したときの画像（OGP）・色。どのページも同じ画像・同じ色。
+"""サイトの <head> に入れる、ファビコン・共有したときの画像（OGP）。どのページも同じ画像。
 
 画像は static/ に置く（rss.py が、公開のたびに、サイトの一番上へコピーする）:
   favicon.ico（16・32・48）・icon-192.png・icon-512.png・apple-touch-icon.png（180）・og.png（1200x630）
@@ -10,16 +10,14 @@ SITE_URL = "https://hello-rss.karin-archive.com"   # rss.py が、--feed-base �
 SITE_NAME = "ハロプロ RSS アンオフィシャル"
 TAGLINE = "ハロー！プロジェクト関連のお知らせをRSSで読む"
 DESCRIPTION = "ハロー！プロジェクト関連のお知らせをRSSで読む。公式サイトの情報を RSS にしたものです。リーダーにURLを登録して使います。"
-THEME_COLOR = "#0080cb"   # ハロプロ公式の青
 
 
 def icon_tags():
-    """ファビコン・ホーム画面のアイコン・ブラウザの色。画像は、サイトの一番上（/）にある"""
+    """ファビコン・ホーム画面のアイコン。画像は、サイトの一番上（/）にある"""
     return (
         '<link rel="icon" href="/favicon.ico" sizes="any">'
         '<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">'
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">'
-        f'<meta name="theme-color" content="{THEME_COLOR}">'
     )
 
 

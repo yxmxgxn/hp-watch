@@ -394,7 +394,7 @@ d_out = tempfile.mkdtemp()
 selectable.write_options(d_out, [])
 pages = {"index": rss.index_html([], tp), "about": rss.about_page(tp), "custom": open(os.path.join(d_out, "custom/index.html"), encoding="utf-8").read()}
 check(all('<meta property="og:image" content="https://hello-rss.karin-archive.com/og.png">' in h and '<meta name="twitter:card" content="summary_large_image">' in h for h in pages.values()), "OGP: どのページも、同じ画像（og.png）と large のカード")
-check(all('href="/favicon.ico"' in h and 'href="/apple-touch-icon.png"' in h and '<meta name="theme-color" content="#0080cb">' in h for h in pages.values()), "ファビコン・ホーム画面のアイコン・ブラウザの色: どのページも同じ")
+check(all('href="/favicon.ico"' in h and 'href="/apple-touch-icon.png"' in h and 'theme-color' not in h for h in pages.values()), "ファビコン・ホーム画面のアイコン: どのページも同じ。ブラウザの色（theme-color）は指定しない")
 check(pages["index"].split("<title>")[1].split("</title>")[0] == "ハロプロ RSS アンオフィシャル" and "<h1>ハロプロ RSS アンオフィシャル</h1>" in pages["index"], "トップ: タイトルは『ハロプロ RSS アンオフィシャル』")
 check("<p>ハロー！プロジェクト関連のお知らせをRSSで読む</p>" in pages["index"] and "<p>公式サイトの情報を RSS にしたものです。リーダーにURLを登録して使います。</p>" in pages["index"], "トップ: 説明の文")
 check("リーダーにURLを登録して使います" in pages["about"] and "ハロー！プロジェクト関連のお知らせをRSSで読む" in pages["about"], "このサイトについて: 同じ説明が入っている")
