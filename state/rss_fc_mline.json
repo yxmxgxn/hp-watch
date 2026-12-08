@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-08T20:00:00+09:00",
+"fcgroups": [
+"uemuraakari"
+],
+"guid": "mline-yW7rfPZG2FnyVmgk",
+"html": "<p>FCイベント ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=yW7rfPZG2FnyVmgk\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=yW7rfPZG2FnyVmgk",
+"name": "【お悩み募集：大阪公演】植村あかりバースデーイベント2026",
+"sort": "2026-12-0899",
+"title": "2026.12.08 [FCイベント] 【お悩み募集：大阪公演】植村あかりバースデーイベント2026"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4703,21 +4719,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=WHT4GQRV3JdGzSMp",
 "sort": "2026-02-1238",
 "title": "2026.02.12 [チケット] 矢島舞美・飯窪春菜出演 imgAct9「明日の卒業生たち」FC先行受付のお知らせ"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-02-09T12:00:00+09:00",
-"fcgroups": [
-"iikuboharuna"
-],
-"guid": "mline-h1e7aae7bba64",
-"html": "<p>コンテンツ ・ 2026.02.09</p><p><a href=\"https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&@rst=all",
-"sort": "2026-02-0937",
-"title": "2026.02.09 [コンテンツ] スタッフレポートを更新しました。"
 }
 ],
 "people": [
