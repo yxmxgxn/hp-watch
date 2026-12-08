@@ -11,6 +11,22 @@
 },
 "items": [
 {
+"cat": "グッズ",
+"categories": [
+"グッズ"
+],
+"date": "2026-12-08T13:00:00+09:00",
+"fcgroups": [
+"beyooooonds"
+],
+"guid": "fc-AHrVVzUT6mT7TkDU",
+"html": "<p>グッズ ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=AHrVVzUT6mT7TkDU\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=AHrVVzUT6mT7TkDU",
+"name": "BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027 オリジナルグッズ公開！",
+"sort": "2026-12-0899",
+"title": "2026.12.08 [グッズ] BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027 オリジナルグッズ公開！"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
