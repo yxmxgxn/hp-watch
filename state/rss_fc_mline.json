@@ -32,6 +32,70 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-08T16:00:00+09:00",
+"fcgroups": [
+"yaguchimari"
+],
+"guid": "mline-h48a4a1a1ea1f",
+"html": "<p>FCイベント ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp9000\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp9000",
+"name": "スペシャル会員ポイントプレゼント【チケット9000】情報更新！",
+"sort": "2026-12-0899",
+"title": "2026.12.08 [FCイベント] スペシャル会員ポイントプレゼント【チケット9000】情報更新！"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-08T16:00:00+09:00",
+"fcgroups": [
+"yaguchimari"
+],
+"guid": "mline-N7TIW01j8eBe05kQ",
+"html": "<p>FCイベント ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=N7TIW01j8eBe05kQ\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=N7TIW01j8eBe05kQ",
+"name": "★ファンクラブ会員限定イベント★『矢口真里バースデーイベントLevel44～ギャル矢口平成スペシャル～』開催決定！",
+"sort": "2026-12-0898",
+"title": "2026.12.08 [FCイベント] ★ファンクラブ会員限定イベント★『矢口真里バースデーイベントLevel44～ギャル矢口平成スペシャル～』開催決定！"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-08T16:00:00+09:00",
+"fcgroups": [
+"ishidaayumi"
+],
+"guid": "mline-vg6WJZQASNQL0Rdv",
+"html": "<p>FCイベント ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=vg6WJZQASNQL0Rdv\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=vg6WJZQASNQL0Rdv",
+"name": "★ファンクラブ会員限定イベント★『石田亜佑美バースデーイベント2027～AYUFES'30～』2受付のお知らせ",
+"sort": "2026-12-0897",
+"title": "2026.12.08 [FCイベント] ★ファンクラブ会員限定イベント★『石田亜佑美バースデーイベント2027～AYUFES'30～』2受付のお知らせ"
+},
+{
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-08T16:00:00+09:00",
+"fcgroups": [
+"kumaiyurina"
+],
+"guid": "mline-h586b6d541640",
+"html": "<p>コンテンツ ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=S1TFAHKq85mgq0q5&amp;ccid=17&amp;gid=21&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=S1TFAHKq85mgq0q5&ccid=17&gid=21&@rst=all",
+"name": "ENJOY LIFE〜熊井ちゃんのとある日〜を更新しました。",
+"sort": "2026-12-0896",
+"title": "2026.12.08 [コンテンツ] ENJOY LIFE〜熊井ちゃんのとある日〜を更新しました。"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4653,66 +4717,6 @@
 "link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=zqq28YHyMI3amk4M&ccid=13&gid=2&@rst=all",
 "sort": "2026-02-0445",
 "title": "2026.02.04 [コンテンツ] かおりんの〜ほのぼの日記〜を更新しました。"
-},
-{
-"cat": "グッズ",
-"categories": [
-"グッズ"
-],
-"date": "2026-01-13T12:00:00+09:00",
-"fcgroups": [
-"iidakaori"
-],
-"guid": "mline-PeExgnVSikbms1sk",
-"html": "<p>グッズ ・ 2026.01.13</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=PeExgnVSikbms1sk\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=PeExgnVSikbms1sk",
-"sort": "2026-01-1344",
-"title": "2026.01.13 [グッズ] 『エムハロイベント vol.6 ～飯田圭織×モーニング娘。'26 山﨑愛生～』オリジナルグッズ公開！"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-01-08T12:00:00+09:00",
-"fcgroups": [
-"iidakaori"
-],
-"guid": "mline-NttmbthDk8sKPQV4",
-"html": "<p>FCイベント ・ 2026.01.08</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=NttmbthDk8sKPQV4\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=NttmbthDk8sKPQV4",
-"sort": "2026-01-0843",
-"title": "2026.01.08 [FCイベント] M-line club会員の皆様へ、「エムハロイベント vol.6 ～飯田圭織×モーニング娘。'26 山﨑愛生～」当日券販売のお知らせ"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-01-07T12:00:00+09:00",
-"fcgroups": [
-"nakazawayuko"
-],
-"guid": "mline-h5736070c0d16",
-"html": "<p>コンテンツ ・ 2026.01.07</p><p><a href=\"https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&@rst=all",
-"sort": "2026-01-0735",
-"title": "2026.01.07 [コンテンツ] スタッフレポートを更新しました。"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-01-01T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-hdefe5ab80b2a",
-"html": "<p>コンテンツ ・ 2026.01.01</p><p><a href=\"https://www.upfc.jp/m-line/fan/spgold_wallpaper.php\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
-"sort": "2026-01-0144",
-"title": "2026.01.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
 }
 ],
 "people": [
