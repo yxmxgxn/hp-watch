@@ -178,9 +178,9 @@ class Radiko:
         return None
 
     def skipped(self, sid, prog, date):
-        """その日（公式の日付）の、その局の放送が、お休みだと、手で訂正されているか（kind が skip で、局・番組・日付が合う）。あれば、その訂正（dict）、無ければ None"""
+        """その日（公式の日付）の、その局の放送が、お休み（date が無ければ、毎週。放送していない局）だと、手で訂正されているか（kind が skip で、局・番組・日付が合う）。あれば、その訂正（dict）、無ければ None"""
         for f in self._fixes:
-            if f.get("kind") == "skip" and f.get("from") == sid and f.get("date") == date and title_match(f.get("program"), prog) is True:
+            if f.get("kind") == "skip" and f.get("from") == sid and (not f.get("date") or f.get("date") == date) and title_match(f.get("program"), prog) is True:
                 return f
         return None
 
