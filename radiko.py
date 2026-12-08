@@ -173,9 +173,31 @@ class Radiko:
         """公式の読み替え。公式が、この番組をこの局（sid）の放送としているが、間違っているとき、正しい局のリスト（[to, ...]）。読み替えが無ければ None。
         公式の局の放送には、リンクを付けない。正しい局の放送は、その局の番組表から探す（airings）"""
         for f in self._fixes:
-            if f.get("from") == sid and title_match(f.get("program"), prog) is True:
+            if f.get("kind", "replace") == "replace" and f.get("from") == sid and title_match(f.get("program"), prog) is True:
                 return list(f.get("to") or [])
         return None
+
+    def skipped(self, sid, prog, date):
+        """その日（公式の日付）の、その局の放送が、お休みだと、手で訂正されているか（kind が skip で、局・番組・日付が合う）。あれば、その訂正（dict）、無ければ None"""
+        for f in self._fixes:
+            if f.get("kind") == "skip" and f.get("from") == sid and f.get("date") == date and title_match(f.get("program"), prog) is True:
+                return f
+        return None
+
+    def extras(self, prog):
+        """公式の予定に無いが、同じ番組を放送している局が、手で足されているか（kind が add）。局のIDのリスト"""
+        out = []
+        for f in self._fixes:
+            if f.get("kind") == "add" and title_match(f.get("program"), prog) is True:
+                out += [s for s in f.get("to") or [] if s not in out]
+        return out
+
+    def near_airing(self, sid, prog, ft, days=3.5):
+        """その局の番組表で、公式の放送（ft）にいちばん近い放送（前後 days 日以内。タイムフリー可のもの）。追加された局（遅れ局）の、その週の回を探すのに使う"""
+        t0 = dt.datetime.strptime(ft, "%Y%m%d%H%M%S")
+        fmt = lambda t: t.strftime("%Y%m%d%H%M%S")
+        c = self.airings(sid, prog, fmt(t0 - dt.timedelta(days=days)), fmt(t0 + dt.timedelta(days=days)))
+        return min(c, key=lambda q: abs((dt.datetime.strptime(q["ft"], "%Y%m%d%H%M%S") - t0).total_seconds())) if c else None
 
     def airings(self, sid, prog, lo_ft, hi_ft):
         """その局の番組表で、番組名が合う放送（開始が lo_ft 以上 hi_ft 以下。タイムフリー可のもの）。公式の読み替えで、正しい局の放送を探すのに使う"""

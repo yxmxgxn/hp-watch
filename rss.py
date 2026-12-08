@@ -68,7 +68,7 @@ from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
 from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
 from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
-from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, load_programs, load_sources, standing_links, radiko_link_list
+from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
 
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
@@ -438,6 +438,8 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
     lines = [head]
     if r["who"]:
         lines.append(f"出演: {escape(r['who'])}")
+    for m in skip_marks(r["items"], rk) if r["cat"] == "RADIO" else []:   # 手で訂正した、お休み
+        lines.append(f'<span class="fix">{escape(m)}</span>')
     if r["cat"] == "RADIO" and r["start"] and not r["status"]:   # まだ放送していない日（timefree=False）は、番組のページだけ
         ready = {}
         rl = [f"<a href={quoteattr(u)}" + (f" data-from={quoteattr(ready[u])}" if gate and u in ready else "") + f">{escape(n)}</a>"
@@ -727,16 +729,24 @@ def collect_now(site, schedules, profiles, now, rk, manual, programs):
         lo_ft = (today - dt.timedelta(days=NOW_DAYS)).strftime("%Y%m%d") + "000000"
         hi_ft = now.strftime("%Y%m%d%H%M%S")
 
-        def add(sid, p, start_text):
+        def add(sid, p, start_text, fix=""):
             air_d = f"{p['ft'][0:4]}-{p['ft'][4:6]}-{p['ft'][6:8]}" if p["ft"] != ft else d   # 番組表の放送日（公式の読み替え・時刻のずれのとき、公式の日付とは違う）
             until = dt.datetime.strptime(p["ft"], "%Y%m%d%H%M%S") + dt.timedelta(days=NOW_DAYS)
             if until < now.replace(tzinfo=None):
                 return   # タイムフリーの期限が切れた
             NOW_RADIO.append({**base, "air": air_d, "sid": sid, "station": rk.name(sid), "area": rk.free_area(sid), "start": start_text,
                               "url": radiko.timefree_url(sid, p["ft"]), "from": radiko.ready_at(p, p["ft"]),
-                              "until": until.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "page": override or rk.season_url(sid, p) or ""})
+                              "until": until.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "page": override or rk.season_url(sid, p) or "", "fix": fix})
 
+        for tsid in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）の、今日までの放送
+            if tsid in rk.station_ids(title):
+                continue
+            for q in rk.airings(tsid, prog, lo_ft, hi_ft):
+                if not any(r["site"] == site and r["sid"] == tsid and r["url"] == radiko.timefree_url(tsid, q["ft"]) for r in NOW_RADIO):
+                    add(tsid, q, f"{q['ft'][8:10]}:{q['ft'][10:12]}", fix="追加")
         for sid in rk.station_ids(title):
+            if _skipped(rk, sid, prog, d) is not None:   # 手で訂正した、お休み
+                continue
             to = _fixed(rk, sid, prog)
             if to is not None:   # 公式の読み替え: 公式の局の放送は出さない。正しい局の放送を、その局の番組表から探す
                 for tsid in to:
