@@ -104,6 +104,7 @@
 - 公開: `.github/workflows/rss.yml` が `rss.py` を動かし、`wrangler.toml` で Cloudflare Workers（`hello-rss`）に送る。呼ばれるのは、公式が変わったとき・毎朝5時・手で入れたとき（下の「動かす仕組み」）
   - GitHub の Secrets に `CLOUDFLARE_API_TOKEN`（テンプレート「Edit Cloudflare Workers」、アカウントと `karin-archive.com` に絞る）と `CLOUDFLARE_ACCOUNT_ID` が要る。無い間は公開を飛ばす
   - どちらかのサイトの取得に失敗した回は公開しない（そのサイトのフィードが消えるので）
+  - **ほかの局（遅れ局など）の探し直し**（`radio_extra_scan`）: 公式の予定が合っていても、公式が載せていない局（遅れ放送）があるかもしれない。今日の前後のラジオ番組を、radiko の全局の番組表で探し、**公式の局のほかに、同じ番組がある局**が見つかったときだけ、Discord に知らせる（自動では載せない）。照合は、`same_program`（番組名が、ほぼそのまま同じ・飾りは2文字まで。短い名前が別の番組の一部に入っているだけのものは、同じにしない）。探すのは、**新しく載った番組**（記録に無い番組）と、28日たった番組。1回40番組まで（初回は残りを次の回に回す）。「番組内コーナー」は探さない。記録は `state/radiko_extra.json`
 - 自動で入った分（`state/tver_episodes.json`）は、今日の予定のページに足す（下の「TVer のリンクを自動で入れる」）。手で入れた番組のリンクは、下の「番組のリンクを手で入れるページ」
 
 ## 選んで作る RSS（`/custom/`）
