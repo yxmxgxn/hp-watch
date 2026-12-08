@@ -1,41 +1,51 @@
 {
 "#さえのわっふる": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "60TRY部": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "AFTERNOON COLORS": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ALL The Feels": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "BEYOOOOONDSのDOYOOOOOB!": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "BEYOOOOONDSのラジオクエスト": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Cheerful Cheers!": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "FAV FOUR": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "FMK poppin' breakfast": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "FRIDAY GOES ON〜あっ、それいただきっ！〜": {
+"cands": [],
 "found": [
 "AFB",
 "FM-OKAYAMA",
@@ -51,126 +61,172 @@
 "scanned": "2026-12-09"
 },
 "Flyin'Pop": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "GIRLS♡GIRLS♡GIRLS =FULL BOOST= 『井上玲音のMusic Letters』": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Gat's Morning!": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Girls Street": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Groovy Radio Caravan": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "HELLO FIVE BOX": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Hello! Project Night ロージークロニクルのバラ色劇場で会いましょう！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Hello! SATOYAMA&SATOUMI Club～Next～": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "J-HITS FLOOR": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Juice=Juice ジューシー・トーク": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "KRY Morning Up": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "LiVEMAX presents YUSUKE YAMAMOTO moving on": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "MBSラジオ「ヤングタウン土曜日」※12/12はお休みとなります。": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "MUSIC BAR MIRAI亭": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "MUSIC GARDEN": {
+"cands": [
+{
+"count": 16,
+"sid": "FMS",
+"time": "12:00",
+"title": "Music Garden",
+"wd": "水"
+}
+],
 "found": [
 "FMS"
 ],
 "scanned": "2026-12-09"
 },
 "MUSIC VOICE": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Music Palette♪": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Music Palette♪」内コーナー「Juice=Juice松永里愛のMIX=Juice": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Music Submarine": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "Music Tune": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "OCHA NORMA 窪田七海の キュルルンッ♡ラジオ": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "OCHA NORMAのオチャ飲みばなし": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "OCHA NORMAの推し事ノルマ更新中！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "PAO～N": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "PASSAGE": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "RADIO GROOVE": {
+"cands": [
+{
+"count": 18,
+"sid": "FMF",
+"time": "16:00",
+"title": "RADIO GROOVE",
+"wd": "水"
+}
+],
 "found": [
 "FMF"
 ],
 "scanned": "2026-12-09"
 },
 "SATURDAY D": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "SATURDAY SONIC STYLE": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "SND garden～STOP! NAGARA DRIVING PROJECT": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "T-Joint": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
