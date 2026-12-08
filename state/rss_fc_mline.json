@@ -36,6 +36,38 @@
 "categories": [
 "コンテンツ"
 ],
+"date": "2026-12-08T12:00:00+09:00",
+"fcgroups": [
+"ishikawarika"
+],
+"guid": "mline-hf1ccda084313",
+"html": "<p>コンテンツ ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=gUan4TIH4ZHBsztk&amp;ccid=15&amp;gid=7&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=gUan4TIH4ZHBsztk&ccid=15&gid=7&@rst=all",
+"name": "梨華Movieを更新しました。",
+"sort": "2026-12-0899",
+"title": "2026.12.08 [コンテンツ] 梨華Movieを更新しました。"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-08T12:00:00+09:00",
+"fcgroups": [
+"fukumuramizuki"
+],
+"guid": "mline-zMAaS9M4MqiRqiXt",
+"html": "<p>ニュース ・ 2026.12.08</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=zMAaS9M4MqiRqiXt\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=zMAaS9M4MqiRqiXt",
+"name": "【CM公開！】　【DVD】「譜久村聖バースデーイベント2026～Dear30♢～」",
+"sort": "2026-12-0849",
+"title": "2026.12.08 [ニュース] 【CM公開！】　【DVD】「譜久村聖バースデーイベント2026～Dear30♢～」"
+},
+{
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
 "date": "2026-12-08T00:00:00+09:00",
 "fcgroups": [
 "tanakareina"
@@ -4681,38 +4713,6 @@
 "link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
 "sort": "2026-01-0144",
 "title": "2026.01.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2025-12-27T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-ha1ba080be989",
-"html": "<p>コンテンツ ・ 2025.12.27</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=vevzx69QF0NZ90ZW&amp;ccid=14&amp;gid=6&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=vevzx69QF0NZ90ZW&ccid=14&gid=6&@rst=all",
-"sort": "2025-12-2743",
-"title": "2025.12.27 [コンテンツ] ⭐︎Yagutubeを更新しました。"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2025-12-26T12:00:00+09:00",
-"fcgroups": [
-"iidakaori",
-"tsujinozomi",
-"yaguchimari"
-],
-"guid": "mline-h45561d66f3c5",
-"html": "<p>ニュース ・ 2025.12.26</p><p><a href=\"https://www.upfc.jp/campaign/smcc2025/\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/campaign/smcc2025/",
-"sort": "2025-12-2642",
-"title": "2025.12.26 [ニュース] スペシャル会員専用クレジットカード「Hello! Projectカード」新規入会&カード会員キャンペーン申込みは2025年12月31日(水)まで！"
 }
 ],
 "people": [
