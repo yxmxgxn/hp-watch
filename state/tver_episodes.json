@@ -1,106 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h0a8123a01f6e72af",
-   "air": "2026-12-05",
-   "until": "2026-12-08",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epos78pks7",
-     "ep": {
-      "date": "2026-12-05",
-      "kind": "air",
-      "title": "【10】BEYOOOOONDS登場！アーティストとアイドルの違いって何？"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-06",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-hc6925e6c2cad3753",
-   "air": "2026-12-05",
-   "until": "2026-12-08",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjvi19z05",
-     "ep": {
-      "date": "2026-11-30",
-      "kind": "air",
-      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-02",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-hc6925e6c2cad3753",
-   "air": "2026-12-05",
-   "until": "2026-12-08",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjvi19z05",
-     "ep": {
-      "date": "2026-11-30",
-      "kind": "air",
-      "title": "＃216「世界が認めた絶品のアレを次世代につなぐ挑戦がここに！京丹後を代表する味覚に新たなアレンジも！」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-02",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "upfront-media-h978bb969e17e2d55",
-   "air": "2026-12-05",
-   "until": "2026-12-08",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epc96hma97",
-     "ep": {
-      "date": "2026-12-05",
-      "kind": "air",
-      "title": "浅倉樹々、頭の中の夢が現実に！起業支援でシャッター街に賑わい"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-06",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "upfront-media-hca3d33c5fa62a2db",
-   "air": "2026-12-05",
-   "until": "2026-12-08",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epc96hma97",
-     "ep": {
-      "date": "2026-12-05",
-      "kind": "air",
-      "title": "浅倉樹々、頭の中の夢が現実に！起業支援でシャッター街に賑わい"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-06",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h8a18188e6e64325a",
    "air": "2026-12-06",
    "until": "2026-12-09",
@@ -381,6 +281,26 @@
    "rule": 5
   },
   {
+   "guid": "jproom-media-h2ee17cdee2d86c9d",
+   "air": "2026-12-08",
+   "until": "2026-12-11",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epewoyvyfr",
+     "ep": {
+      "date": "2026-12-08",
+      "kind": "air",
+      "title": "Da-iCE「うららか」にドラマとLOVEマシーンの記憶"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h512fdc7fa32e453d",
    "air": "2026-12-09",
    "until": "2026-12-12",
@@ -437,6 +357,26 @@
    ],
    "source": "auto",
    "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-hdde353e2c2dba3e6",
+   "air": "2026-12-09",
+   "until": "2026-12-12",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epewoyvyfr",
+     "ep": {
+      "date": "2026-12-08",
+      "kind": "air",
+      "title": "Da-iCE「うららか」にドラマとLOVEマシーンの記憶"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
    "match": "exact",
    "rule": 5
   },
