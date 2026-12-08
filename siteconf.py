@@ -33,6 +33,7 @@ NOW_TV = []        # 今、見られる TVer の回（/now/ のページ。build
 NOW_RADIO = []     # 今、聴ける radiko のタイムフリー（同上）
 
 
+RADIO_SCAN = {}   # 番組名 → 公式が、その番組の局としている局のID（ほかの局も放送していないかを探すもの。build_site が足し、main が読む）
 NOW_DAYS = 7       # radiko のタイムフリーは、放送から1週間
 
 

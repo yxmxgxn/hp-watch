@@ -67,8 +67,8 @@ import common
 from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
 from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
-from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
-from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, load_programs, load_sources, standing_links, radiko_link_list
+from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
+from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, load_programs, load_sources, standing_links, radiko_link_list
 
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
@@ -597,6 +597,23 @@ def collect_programs(schedules, now):
             PROGRAM_LIST.setdefault(program_key(cat, prog), {"key": program_key(cat, prog), "cat": cat, "name": prog})
 
 
+def collect_radio_scan(schedules, now, rk):
+    """ほかの局も放送していないかを探す番組（今日の前後のラジオ）と、公式が、その番組の局としている局を、RADIO_SCAN に足す"""
+    today = now.date()
+    lo, hi = today - dt.timedelta(days=PROGRAM_BACK), today + dt.timedelta(days=PROGRAM_AHEAD)
+    for x in schedules:
+        if x.get("category") != "RADIO" or not x.get("date") or not (lo <= dt.date.fromisoformat(x["date"]) <= hi):
+            continue
+        title = hpwatch.text_of(x.get("title")).strip()
+        _st, prog = split_station("RADIO", title)
+        if not prog:
+            continue
+        sids = RADIO_SCAN.setdefault(prog, set())
+        for sid in rk.station_ids(title):
+            sids.add(sid)
+            sids.update(_fixed(rk, sid, prog) or [])
+
+
 def hello_related(x, pm, roster):
     """ハロプロ関係の人（名簿 roster）が出る予定か。出演の人（グループ・メンバー）のうち、1人でも名簿にいれば True。誰も付いていない予定は、False"""
     ids = list(x.get("artistsSearch") or []) + list(x.get("membersSearch") or [])
@@ -628,6 +645,7 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
     media, state, media_found = update_media(site, base, schedules, profiles, state_path, stamp, rk, programs, sources)
     manual = load_manual(now)   # 回ごとのリンク（TVer・手で入れた分）は、今日の予定のページだけに出す。フィードは、最初に出したあとは、編集しない
     collect_programs(schedules, now)
+    collect_radio_scan(view, now, rk)
     ctx = {"manual": manual, "programs": programs, "sources": sources, "regulars": _regulars(profiles)}
 
     feeds = emit_feeds(site, cfg, "news", news, profiles, out, feed_base, f"{base}/news/")
@@ -804,6 +822,10 @@ def main():
         radio_mismatch_notice(rk, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
     except Exception as e:
         print(f"warn: radiko の通知: {e}", file=sys.stderr)
+    try:   # 公式に載っていない局（遅れ局など）の探し直し（失敗しても、公開は止めない）
+        radio_extra_scan(rk, RADIO_SCAN, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
+    except Exception as e:
+        print(f"warn: radiko の遅れ局の探し直し: {e}", file=sys.stderr)
     try:   # 取得の失敗の通知（同じ日に3回続けたら。直ったら）。失敗しても、公開は止めない
         hook = os.environ.get("DISCORD_WEBHOOK_URL")
         health.finish(common.HEALTH, now.date(), hook, (lambda h, e: hpwatch.send_embeds(h, e, "監視", suffix="")))

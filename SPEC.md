@@ -62,6 +62,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `state/rss_media_{hp,jproom,upfront}.json` | `rss.py` | 新着（MEDIA）の記事。**最初に作ったときの本文を、そのまま持つ** |
 | `state/rss_today_{hp,jproom,upfront}.json` | `rss.py` | 今日の予定のフィードの記事（その日の分を、最初に作ったときのまま） |
 | `state/rss_news_*.json`・`rss_fc*.json`・`rss_helloshop.json` ほか | `rss.py` | お知らせ・ファンクラブ・ハロショなど、各フィードの記録 |
+| `state/radiko_extra.json` | `rss.py` | 遅れ局の探し直しの記録（番組ごとの、探した日と、見つかった局） |
 | `state/radiko_seasons.json` | `rss.py` | 「局＋番組名」→ radiko の番組ページの番号（無かった番組は `""` と調べた日） |
 | `state/youtube_channels.json` | `rss.py` | YouTube のチャンネル ID（一覧に足したときの1回だけ引く） |
 | `state/helloproject.json`・`jproom.json` | `hpwatch.py` | 公式の予定の記録（単発・毎週・イベント） |
@@ -114,6 +115,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 - **番組表**: 局ごとの週間番組表（`api.radiko.jp/program/v3/weekly/{局}.xml`）で、その時刻の番組を探す。**番組名が、公式の番組名と合うかを確かめる**（`title_match`）。合わなければ、前後2時間で、合う番組を探して使う。見つからず、違う番組だと分かれば、リンクなし。公式の局が間違っている番組は、`manual/radio_fixes.json`（手で書く読み替え表）に足す。番組表と合わない番組は、`rss.yml` が Discord に通知する（ほかの局の候補つき。自動では使わない）。英字だけの名前の違いは、確かめられないのでそのまま。番組表の外は、公式の時刻のまま。`ts_in_ng`（タイムフリー不可）の番組は、リンクなし。
 - **番組ページ**: 番組表の放送ごとの ID から、スマホ向けのエピソードのページ（`/mobile/events/ID`。スマホの UA で取る）を開き、中の `/r_seasons/番号` を読む。「局＋番組名（`(1)`・`(2)` の番号を除く）」ごとに、`state/radiko_seasons.json` に記憶する。無かった番組は、7日あとに探し直す。長時間の番組（`(1)(2)(3)` に分かれるもの）は、引けないことがある。
 - 番組ページの一覧は、キー局（最初に放送する局）の回が並ぶ（確認は1例）。
+- **ほかの局の探し直し**（`links.py` の `radio_extra_scan`）: 公式の局が合っていても、遅れ局が載っていないことがある。今日の前後のラジオ番組を、全局の番組表で探し（`same_program`。厳しい照合）、公式に無い局が見つかったら Discord に知らせる（自動では載せない）。新しく載った番組はすぐ、ほかは28日ごと（1回40番組まで）。記録は `state/radiko_extra.json`
 - **地域**: 無料で聴けるのは、自分の地域の局だけ。ほかの地域は、エリアフリー（有料）。
 
 ### 5-5. 今日の予定

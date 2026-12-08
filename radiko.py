@@ -182,15 +182,16 @@ class Radiko:
         return [p for p in self._progs(sid)
                 if lo_ft <= p["ft"] <= hi_ft and not p["ts_ng"] and title_match(prog, p["title"]) is True]
 
-    def candidates(self, prog, exclude=()):
+    def candidates(self, prog, exclude=(), exact=False):
         """公式の局では合わなかった番組を、ほかの全局の番組表から探す（通知に出す候補。自動では使わない）。
+        exact=True: 番組名が、ほぼそのまま同じ番組だけ（same_program）。公式の局が合っているときの、遅れ局の探し直しに使う（誤りを減らす）。
         戻り値: [(局ID, 曜日（月〜日）, 開始 HH:MM, 件数, 番組表の番組名)]"""
         self._load_stations()
         out = []
         for sid in sorted(self._stations or {}):
             if sid in exclude or sid in self.official.get(prog, ()):   # 公式が、すでにその番組の局としているところは、出さない
                 continue
-            hits = [q for q in self._progs(sid) if not q["ts_ng"] and title_match(prog, q["title"], strict=True) is True]
+            hits = [q for q in self._progs(sid) if not q["ts_ng"] and (same_program(prog, q["title"]) if exact else title_match(prog, q["title"], strict=True) is True)]
             if hits:
                 t = dt.datetime.strptime(hits[0]["ft"], "%Y%m%d%H%M%S")
                 out.append((sid, "月火水木金土日"[t.weekday()], t.strftime("%H:%M"), len(hits), hits[0]["title"]))
@@ -351,6 +352,15 @@ def title_match(official, radiko_title, strict=False):
         return True
     ascii_ = lambda x: re.fullmatch(r"[0-9a-z]*", x) is not None
     return None if ascii_(a) != ascii_(b) else False
+
+
+def same_program(official, radiko_title):
+    """公式の番組名と、radiko の番組名が、ほぼそのまま同じ番組か（そろえたあとで、同じ・または、公式の名前の前後に、2文字までの飾りが付くだけ）。
+    title_match より、ずっと厳しい（短い名前が、別の番組の名前の一部に入っているだけのものを、同じにしない）。4文字より短い名前は、同じ名前だけ"""
+    a, b = _fold(PART.sub("", radiko_title or "")), _fold(official)
+    if not a or not b:
+        return False
+    return a == b or (len(b) >= 4 and b in a and len(a) - len(b) <= 2)
 
 
 def ready_at(p, ft):

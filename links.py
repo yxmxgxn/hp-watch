@@ -121,6 +121,53 @@ def radio_mismatch_notice(rk, state_dir, today, hook=None):
     return len(fresh)
 
 
+RADIO_SCAN_DAYS = 28    # 同じ番組を、ほかの局で探し直すまでの日数（新しく載った番組は、すぐ探す）
+RADIO_SCAN_MAX = 40     # 1回の作り直しで探す番組の数（初回は多いので、残りは次の回に回す）
+
+
+def radio_extra_scan(rk, scan, state_dir, today, hook=None):
+    """公式が載せていない局（遅れ局など）の見つけ方。公式の予定が合っていても、ほかの局に同じ番組があるかもしれない。
+    scan: {番組名: 公式が、その番組の局としている局のID（公式の読み替えの正しい局も含む）の集まり}。
+    新しく載った番組（記録に無い番組）と、RADIO_SCAN_DAYS 日たった番組を、radiko の全局の番組表で探して、
+    記録（state/radiko_extra.json）に無い局が見つかったときだけ、Discord（hook）か標準出力に知らせる（自動では使わない）。
+    初回は、いまある番組を全部探す（1回 RADIO_SCAN_MAX 番組まで）。戻り値: 知らせた番組の数"""
+    path = os.path.join(state_dir, "radiko_extra.json")
+    rec = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            rec = json.load(f) or {}
+    limit = (today - dt.timedelta(days=RADIO_SCAN_DAYS)).isoformat()
+    due = sorted(p for p in scan if str((rec.get(p) or {}).get("scanned") or "") <= limit or p not in rec)[:RADIO_SCAN_MAX]
+    if not due:
+        return 0
+    embeds, hits = [], 0
+    for prog in due:
+        if "内コーナー" in prog:   # 番組の中のコーナーは、ほかの局の番組表には、番組全体としてしか載らない
+            rec[prog] = {"scanned": today.isoformat(), "found": []}
+            continue
+        known = set(scan[prog])
+        cand = [c for c in rk.candidates(prog, known, exact=True) if c[0] not in known]
+        old = set((rec.get(prog) or {}).get("found") or [])
+        new = [c for c in cand if c[0] not in old]
+        if new:
+            hits += 1
+            lines = [f"公式の予定の局: {'・'.join(rk.name(s) for s in sorted(known)) or '（局なし）'}",
+                     "公式の予定に載っていないが、radiko の番組表に同じ番組がある局:"]
+            lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in new[:8]]
+            lines.append("遅れ放送の局かもしれません。載せるかは、手で決めます（自動では載せていません）。")
+            embeds.append({"title": f"radiko: ほかの局でも放送されているかも「{prog}」", "description": "\n".join(lines)[:3500], "color": 0x2E8B57})
+        rec[prog] = {"scanned": today.isoformat(), "found": sorted(old | {c[0] for c in cand})}
+    if len(due) >= 5:   # 初回など、まとめて探したとき
+        embeds.append({"title": "radiko: ほかの局の探し直し", "description": f"{len(due)}番組を、radiko の全局の番組表で探しました。見つかったのは {hits} 番組です。", "color": 0x2E8B57})
+    if embeds:
+        if hook:
+            hpwatch.send_embeds(hook, embeds, "radiko", suffix="")
+        else:
+            print("\n\n".join(e["title"] + "\n" + e["description"] for e in embeds))
+    save_state(path, rec)
+    return hits
+
+
 def load_programs():
     """番組ごとの、決まった行き先。{番組のキー: {"name", "tver"（番組のページ）, "spotify"（番組のページ）, "youtube"（チャンネルのページ）}}。
     tver は tver.py が、見つけたら足す。ほかは手で書く"""

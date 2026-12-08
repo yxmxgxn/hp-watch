@@ -232,6 +232,25 @@ with tempfile.TemporaryDirectory() as _d:
     _out = _buf.getvalue()
     check(_n1 == 1 and _n2 == 0 and _n3 == 1, "番組表と合わない番組の通知: 新しいものだけ。同じ番組は、7日あとに、もう一度")
     check("KRY山口放送（KRY） 毎週金曜 21:00〜" in _out and '"from": "RKK", "to": ["KRY"]' in _out and "RKKラジオ 11/30 23:30" in _out, "番組表と合わない番組の通知: 公式の局・時刻・ほかの局の候補・読み替え表に足す1行")
+check(_rk.same_program("AFTERNOON COLORS", "Colors") is False and _rk.same_program("HELLO FIVE BOX", "Five S") is False and _rk.same_program("T-Joint", "JOINT TIME") is False
+      and _rk.same_program("MUSIC GARDEN", "喫茶アキノワール 〜Music Garden〜") is False and _rk.same_program("Music Palette♪", "Ｍｕｓｉｃ　Ｐａｌｅｔｔｅ♪") is True
+      and _rk.same_program("アンジュルムステーション1422", "アンジュルムステーション１４２２ (1)") is True, "遅れ局の探し直し: 名前がほぼそのまま同じ番組だけ（短い名前が、別の番組の一部に入っているだけのものは、同じにしない）")
+# 公式に載っていない局（遅れ局など）の探し直し: 新しい番組と、日がたった番組だけ。新しく見つかった局だけ知らせる
+class ExRk:
+    def name(self, sid): return {"TBS": "TBSラジオ", "KRY": "KRY山口放送"}[sid]
+    def candidates(self, prog, exclude=(), exact=False): return [("KRY", "金", "21:00", 2, "ステーション")] if "ステーション" in prog else []
+with tempfile.TemporaryDirectory() as _d:
+    _buf = io.StringIO()
+    _scan = {"ステーション": {"TBS"}, "別の番組": {"TBS"}}
+    with contextlib.redirect_stdout(_buf):
+        _e1 = rss.radio_extra_scan(ExRk(), _scan, _d, _dt.date(2026, 12, 8))
+        _e2 = rss.radio_extra_scan(ExRk(), _scan, _d, _dt.date(2026, 12, 9))
+        _e3 = rss.radio_extra_scan(ExRk(), {**_scan, "新番組ステーション": {"TBS"}}, _d, _dt.date(2026, 12, 10))
+        _e4 = rss.radio_extra_scan(ExRk(), _scan, _d, _dt.date(2027, 1, 20))
+    _o = _buf.getvalue()
+    check(_e1 == 1 and _e2 == 0 and _e3 == 1 and _e4 == 0, "遅れ局の探し直し: 新しく載った番組はすぐ探し、同じ局は2度知らせない（日がたって探し直しても、新しい局が無ければ知らせない）")
+    check("KRY山口放送（KRY） 毎週金曜 21:00〜" in _o and "公式の予定の局: TBSラジオ" in _o and "別の番組" not in _o, "遅れ局の探し直し: 公式の局・見つかった局・曜日と時刻（見つからない番組は出さない）")
+
 check(_rk.title_match("アンジュルムステーション1422", "ステーションらんでぶ～", strict=True) is False and _rk.title_match("アンジュルムステーション1422", "アンジュルムステーション１４２２", strict=True) is True, "ほかの局の候補: 短い共通部分だけの、違う番組は出さない")
 
 check(_rk.title_match("宮本佳林の雑談ラジオ", "ラジ＋", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "ラジオの扉", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "きく！ラジオ", strict=True) is not True and _rk.title_match("宮本佳林の雑談ラジオ", "宮本佳林の雑談ラジオ", strict=True) is True and _rk.title_match("アンジュルムステーション1422", "アンジュルムステーション１４２２", strict=True) is True, "ほかの局の候補: 『ラジオ』だけが同じ、違う番組は出さない（同じ番組は出す）")
