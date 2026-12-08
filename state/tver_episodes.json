@@ -141,6 +141,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-hc65ccc55fe70916c",
+   "air": "2026-12-06",
+   "until": "2026-12-09",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epgvp4s20h",
+     "ep": {
+      "date": "2026-12-07",
+      "kind": "air",
+      "title": "アンジュルムが登場「おいないさ、伊勢」を深掘り！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-h8a18188e6e64325a",
    "air": "2026-12-06",
    "until": "2026-12-09",
@@ -172,6 +192,26 @@
       "date": "2026-12-07",
       "kind": "air",
       "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h539101867afaa55b",
+   "air": "2026-12-07",
+   "until": "2026-12-10",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epgvp4s20h",
+     "ep": {
+      "date": "2026-12-07",
+      "kind": "air",
+      "title": "アンジュルムが登場「おいないさ、伊勢」を深掘り！"
      }
     }
    ],
@@ -361,6 +401,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h792bd84d77cde166",
+   "air": "2026-12-09",
+   "until": "2026-12-12",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epgvp4s20h",
+     "ep": {
+      "date": "2026-12-07",
+      "kind": "air",
+      "title": "アンジュルムが登場「おいないさ、伊勢」を深掘り！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-h512fdc7fa32e453d",
    "air": "2026-12-09",
    "until": "2026-12-12",
@@ -372,6 +432,26 @@
       "date": "2026-12-07",
       "kind": "air",
       "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-ha9f2983e587ee279",
+   "air": "2026-12-10",
+   "until": "2026-12-13",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epgvp4s20h",
+     "ep": {
+      "date": "2026-12-07",
+      "kind": "air",
+      "title": "アンジュルムが登場「おいないさ、伊勢」を深掘り！"
      }
     }
    ],
