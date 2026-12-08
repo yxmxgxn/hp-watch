@@ -2165,6 +2165,22 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
+"h2ff810d5f9a2a849": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "25:59",
+"isFc": false,
+"label": null,
+"link": "https://www.nib.jp/air/",
+"members": [],
+"note": "※コメント",
+"start": "25:29",
+"status": null,
+"title": "長崎国際テレビ「AIR」"
+},
 "h303d49be5b2f94fd": {
 "artists": [
 10
@@ -2636,6 +2652,22 @@
 "status": null,
 "title": "九州朝日放送「ポジモン！」"
 },
+"h3cb94d448e9bca03": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "14:50",
+"isFc": false,
+"label": null,
+"link": "https://kbc.co.jp/wish_plus/",
+"members": [],
+"note": "※生出演",
+"start": "13:50",
+"status": null,
+"title": "九州朝日放送「地元応援live Wish＋」"
+},
 "h3d0700508e3f2254": {
 "artists": [
 40
@@ -2815,6 +2847,22 @@
 "start": "09:00",
 "status": null,
 "title": "テレビ和歌山「うたなびMAX!!」"
+},
+"h436782a31769d695": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-12-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/cce172b2f16dd8bed3f6e3a019d8d46b461d729d34289564922a106f76a9cba5/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "ソロデビューシングル発売記念 WithLIVEオンラインお話し会"
 },
 "h43f573ec624b0eda": {
 "artists": [
@@ -3533,6 +3581,22 @@
 "start": null,
 "status": null,
 "title": "植村あかりフォトブック発売記念イベント"
+},
+"h5a319eccdd757a4b": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-07",
+"end": "16:00",
+"isFc": false,
+"label": null,
+"link": "https://kbc.co.jp/pao-n/",
+"members": [],
+"note": "※14時台～生出演予定。",
+"start": "13:00",
+"status": null,
+"title": "KBCラジオ「PAO～N」"
 },
 "h5aaf8327783a8580": {
 "artists": [
@@ -6429,6 +6493,22 @@
 "status": null,
 "title": "ぎふチャン「土曜日の推し事」"
 },
+"had9a40fe02d7d738": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-07",
+"end": "17:00",
+"isFc": false,
+"label": null,
+"link": "https://rkb.jp/radio/waffle/",
+"members": [],
+"note": "※16時頃～生出演予定。\n※RKB毎日放送1階サテライトスタジオにて観覧可能。",
+"start": "13:00",
+"status": null,
+"title": "RKBラジオ「#さえのわっふる」"
+},
 "haf0ffd68f6476065": {
 "artists": [
 40
@@ -8743,7 +8823,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8763,7 +8843,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8799,7 +8879,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8819,7 +8899,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8839,7 +8919,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9483,22 +9563,6 @@
 "status": null,
 "title": "ソロデビューシングル発売記念 forTUNE musicイベント"
 },
-"s2155": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-12-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/cce172b2f16dd8bed3f6e3a019d8d46b461d729d34289564922a106f76a9cba5/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "ソロデビューシングル発売記念 WithLIVEオンラインお話し会"
-},
 "s2156": {
 "artists": [
 59
@@ -9596,6 +9660,22 @@
 "status": null,
 "title": "発売日｜佐藤優樹 Live Tour 2027 (仮タイトル)"
 },
+"s2206": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-14",
+"end": "24:55",
+"isFc": false,
+"label": null,
+"link": "https://www.uhb.jp/program/tantomusik/",
+"members": [],
+"note": "※放送時間が変更になる可能性があります。",
+"start": "24:45",
+"status": null,
+"title": "UHB北海道文化放送「TANTO MUSIK」"
+},
 "s2208": {
 "artists": [
 5
@@ -9611,6 +9691,22 @@
 "start": "12:00",
 "status": null,
 "title": "HBCラジオ「カーナビラジオ午後一番！」"
+},
+"s2209": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-14",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.stv.jp/radio/clap/index.html",
+"members": [],
+"note": "",
+"start": "21:30",
+"status": null,
+"title": "STVラジオ「クラップリスト」"
 },
 "s2232": {
 "artists": [
@@ -9820,38 +9916,6 @@
 "status": null,
 "title": "発売日｜宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」「Parfait Party」"
 },
-"s2408": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-07",
-"end": "14:50",
-"isFc": false,
-"label": null,
-"link": "https://kbc.co.jp/wish_plus/",
-"members": [],
-"note": "※生出演",
-"start": "13:50",
-"status": null,
-"title": "九州朝日放送「地元応援live Wish＋」"
-},
-"s2409": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-07",
-"end": "25:59",
-"isFc": false,
-"label": null,
-"link": "https://www.nib.jp/air/",
-"members": [],
-"note": "※コメント",
-"start": "25:29",
-"status": null,
-"title": "長崎国際テレビ「AIR」"
-},
 "s2410": {
 "artists": [
 11
@@ -9867,38 +9931,6 @@
 "start": "25:05",
 "status": null,
 "title": "大分朝日放送「SOLD OUT」"
-},
-"s2413": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-07",
-"end": "16:00",
-"isFc": false,
-"label": null,
-"link": "https://kbc.co.jp/pao-n/",
-"members": [],
-"note": "※14時台～生出演予定。",
-"start": "13:00",
-"status": null,
-"title": "KBCラジオ「PAO～N」"
-},
-"s2414": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-07",
-"end": "17:00",
-"isFc": false,
-"label": null,
-"link": "https://rkb.jp/radio/waffle/",
-"members": [],
-"note": "※16時頃～生出演予定。\n※RKB毎日放送1階サテライトスタジオにて観覧可能。",
-"start": "13:00",
-"status": null,
-"title": "RKBラジオ「#さえのわっふる」"
 },
 "s2415": {
 "artists": [
@@ -10941,5 +10973,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612071800-Idq7Dmi0wFTGzxP4"
+"versionDir": "2612081800-HF0rbHO3vZOR3ZZI"
 }

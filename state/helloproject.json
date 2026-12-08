@@ -60,15 +60,6 @@
 "start": "2027-01-02",
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
-"/beyooooonds/event/22fb08b4cbabbb7af59fd5e5cd85d07debb8c3f91f362faaa44a5f2a357fc162/": {
-"artists": [
-585
-],
-"end": "2026-12-07",
-"link": "/beyooooonds/event/22fb08b4cbabbb7af59fd5e5cd85d07debb8c3f91f362faaa44a5f2a357fc162/",
-"start": "2026-11-26",
-"title": "BEYOOOOONDS CONCERT 2026 [IT'S SHOOOOOWTIME ENCOOOOORE！]"
-},
 "/beyooooonds/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/": {
 "artists": [
 3,
@@ -11049,6 +11040,27 @@
 "status": null,
 "title": "発売日｜OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
 },
+"h2baded889581d1ae": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "17:50",
+"isFc": false,
+"label": null,
+"link": "https://www.atv.jp/program/wacchi/",
+"members": [
+591,
+592,
+665,
+709
+],
+"note": "※コメント\n※放送予定",
+"start": "16:25",
+"status": null,
+"title": "青森テレビ「わっち!!」"
+},
 "h2bcd649786d45e21": {
 "artists": [
 3
@@ -12116,6 +12128,34 @@
 "start": "25:00",
 "status": null,
 "title": "ABC朝日放送「小西陸斗 #よどオシ！」"
+},
+"h31dd0b8f326a2207": {
+"artists": [
+585
+],
+"category": "CONCERT",
+"date": "2026-12-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/6466c46f8d951657d36204f08ecf05dad910ffa642607b4de3dff6e13fc1837d/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "NHK大阪ホール（大阪）",
+"start": null,
+"status": null,
+"title": "BEYOOOOONDS CONCERT 2026 [IT'S SHOOOOOWTIME ENCOOOOORE！]"
 },
 "h31feb4a2ea2b05a4": {
 "artists": [
@@ -17155,6 +17195,34 @@
 "start": "13:30",
 "status": null,
 "title": "ハロ！コン 2026"
+},
+"h4c8cb4648da15797": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "27:15",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "27:05",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
 },
 "h4c9159aa792eb360": {
 "artists": [
@@ -23027,6 +23095,32 @@
 "start": null,
 "status": null,
 "title": "ロージークロニクル4th Single Free Live Circuit ～だって未来は最強じゃん☆☆☆～"
+},
+"h6acb695d949d4d20": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2026-12-07",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=rAxX6EDPDq0bAhrj",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "せたがやイーグレットホール （東京）",
+"start": null,
+"status": null,
+"title": "ロージークロニクルFCイベント2026 〜Rosy Christmas!〜"
 },
 "h6b198cb95c1ac3d6": {
 "artists": [
@@ -33195,6 +33289,34 @@
 "start": "14:20",
 "status": null,
 "title": "ラジオ沖縄「気ままにウィークリー」"
+},
+"h9dd9e5c3e6fd658c": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "05:40",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "05:30",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
 },
 "h9dfade5a26304077": {
 "artists": [
@@ -45830,6 +45952,24 @@
 "status": null,
 "title": "ラブエフエム「POPTAPE」"
 },
+"hddba030010046d85": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-12-07",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
 "hddc407e6fe0090f5": {
 "artists": [
 634
@@ -50843,6 +50983,26 @@
 "status": null,
 "title": "STVラジオ「クラップリスト」"
 },
+"hf6c24fbbadd8614d": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-07",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nack5.co.jp/program/allthefeels/",
+"members": [
+665,
+708,
+709
+],
+"note": "",
+"start": "23:00",
+"status": null,
+"title": "NACK5「ALL The Feels」"
+},
 "hf6ca68e1aed57dff": {
 "artists": [
 36
@@ -52922,32 +53082,6 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"s1366": {
-"artists": [
-676
-],
-"category": "EVENT",
-"date": "2026-12-07",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=rAxX6EDPDq0bAhrj",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "せたがやイーグレットホール （東京）",
-"start": null,
-"status": null,
-"title": "ロージークロニクルFCイベント2026 〜Rosy Christmas!〜"
-},
 "s1382": {
 "artists": [
 36
@@ -53078,34 +53212,6 @@
 "start": null,
 "status": null,
 "title": "4thシングル発売記念 forTUNE musicイベント"
-},
-"s1465": {
-"artists": [
-585
-],
-"category": "CONCERT",
-"date": "2026-12-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/6466c46f8d951657d36204f08ecf05dad910ffa642607b4de3dff6e13fc1837d/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "NHK大阪ホール（大阪）",
-"start": null,
-"status": null,
-"title": "BEYOOOOONDS CONCERT 2026 [IT'S SHOOOOOWTIME ENCOOOOORE！]"
 },
 "s1490": {
 "artists": [
@@ -55693,62 +55799,6 @@
 "status": null,
 "title": "ロージークロニクル 植村葉純バースデーイベント2027"
 },
-"s2327": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-07",
-"end": "05:40",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "05:30",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
-"s2328": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-07",
-"end": "27:15",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "27:05",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
 "s2329": {
 "artists": [
 634
@@ -56102,24 +56152,6 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
-"s2388": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-12-07",
-"end": "25:29",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs.jp/nishinokazebrand/",
-"members": [
-647
-],
-"note": "",
-"start": "24:59",
-"status": null,
-"title": "MBS「西乃風ブラン堂」"
-},
 "s2389": {
 "artists": [
 29
@@ -56194,26 +56226,6 @@
 "start": "25:30",
 "status": null,
 "title": "長崎放送「MUSIC WOLF TV」"
-},
-"s2417": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-07",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://www.nack5.co.jp/program/allthefeels/",
-"members": [
-665,
-708,
-709
-],
-"note": "",
-"start": "23:00",
-"status": null,
-"title": "NACK5「ALL The Feels」"
 },
 "s2418": {
 "artists": [
@@ -56513,27 +56525,6 @@
 "status": null,
 "title": "CS TBSチャンネル1「CDTVライブ！ライブ！秋の大感謝祭2026」"
 },
-"s2477": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-07",
-"end": "17:50",
-"isFc": false,
-"label": null,
-"link": "https://www.atv.jp/program/wacchi/",
-"members": [
-591,
-592,
-665,
-709
-],
-"note": "※コメント\n※放送予定",
-"start": "16:25",
-"status": null,
-"title": "青森テレビ「わっち!!」"
-},
 "s2478": {
 "artists": [
 585
@@ -56573,7 +56564,71 @@
 "start": null,
 "status": null,
 "title": "グラビアプレス Vol.24"
+},
+"s2493": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.tbs.co.jp/cdtv_livelive/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "18:00",
+"status": null,
+"title": "TBS「CDTVライブ！ライブ！」"
+},
+"s2494": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2027-03-02",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=pWK0npNI4NuwX3ja",
+"members": [
+571
+],
+"note": "TOKYO FM HALL （東京）",
+"start": null,
+"status": null,
+"title": "ロージークロニクル 松原ユリヤバースデーイベント2027"
+},
+"s2497": {
+"artists": [
+585
+],
+"category": "MAGAZINE",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+496
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "CDジャーナル2027冬号"
 }
 },
-"versionDir": "2612071800-Idq7Dmi0wFTGzxP4"
+"versionDir": "2612081800-HF0rbHO3vZOR3ZZI"
 }
