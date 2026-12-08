@@ -182,6 +182,8 @@ def changelog_html():
 
 
 TODAY_CSS = """
+.fix{color:#b45f06;font-weight:700}
+@media (prefers-color-scheme:dark){.fix{color:#f0a04b}}
 main.today h1{margin-bottom:6px}
 main.today .tabs{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 16px}
 main.today .tabs a{text-decoration:none;padding:2px 0;border-bottom:2px solid transparent}
@@ -381,7 +383,8 @@ def now_page(site, now, group=None):
         for r in occ:
             area = f"（無料で聴けるのは{escape(r['area'])}）" if r["area"] else ""
             lines.append(f'<div class="occ"><a href={quoteattr(r["url"])} data-from={quoteattr(r["from"])} data-until={quoteattr(r["until"])}>'
-                         f'{escape(r["station"])} {escape(md(r["air"]))} {escape(r["start"])}〜</a>{area}</div>')
+                         f'{escape(r["station"])} {escape(md(r["air"]))} {escape(r["start"])}〜</a>{area}'
+                         + ('<span class="fix"> 【訂正】公式に無い局</span>' if r.get("fix") else "") + "</div>")
         rk_groups[weekly].append((_with_who(g["name"], g["who"]), key, lines, occ[0]["air"]))
     def section(groups, kind):
         parts = []

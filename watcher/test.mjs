@@ -405,9 +405,26 @@ if (dataDir) {
   const f3 = im.mergeProgram(f0, { key: "TV|b", tver: "", radiko: "" }, { cat: "TV", name: "B" });
   assert(!("tver" in f3.programs["TV|b"]), "空にすると、リンクを消す");
 
+  // ラジオの訂正（検査・合成）
+  assert(im.validateFix({ action: "skip", program: "P", from: "KBS", date: "2026-12-11" }).fix.kind === "skip", "訂正: その日だけお休み");
+  assert(!("date" in im.validateFix({ action: "skip_weekly", program: "P", from: "KBS" }).fix), "訂正: 毎週外す（日付なし）");
+  assert(im.validateFix({ action: "skip", program: "P", from: "KBS", date: "12/11" }).error && im.validateFix({ action: "skip", program: "P", from: "K B", date: "2026-12-11" }).error, "訂正: 日付・局の形が違えばエラー");
+  assert(im.validateFix({ action: "add", program: "P", to: ["RNC"], delay_days: 6 }).fix.delay_days === 6 && im.validateFix({ action: "add", program: "P", to: [], delay_days: 0 }).error && im.validateFix({ action: "add", program: "P", to: ["RNC"], delay_days: 99 }).error && im.validateFix({ action: "add", program: "P", to: ["RNC"], delay_days: 1.5 }).error, "訂正: 局を足す（遅れは-30〜30の整数。局は1つ以上）");
+  assert(im.validateFix({ action: "replace", program: "P", from: "RKK", to: ["KRY"] }).fix.kind === "replace" && im.validateFix({ action: "replace", program: "P", from: "RKK" }).error && im.validateFix({ action: "zzz", program: "P" }).error && im.validateFix({ action: "skip", program: "", from: "A", date: "2026-12-11" }).error, "訂正: 読み替え・知らない操作・番組なしの扱い");
+  const fx0 = { fixes: [{ program: "P", from: "RKK", to: ["KRY"], note: "n" }, { kind: "skip", program: "P", from: "KBS", date: "2026-11-01" }] };
+  const fx1 = im.mergeFix(fx0, im.validateFix({ action: "skip", program: "P", from: "KBS", date: "2026-12-11" }), "2026-12-08");
+  assert(fx1.fixes.length === 2 && !fx1.fixes.some((f) => f.date === "2026-11-01") && fx1.fixes.some((f) => f.date === "2026-12-11" && f.note.startsWith("ダッシュボード")), "訂正: 足す。日付が過ぎたお休みは整理する。ほかは残す");
+  const fx2 = im.mergeFix(fx1, im.validateFix({ action: "skip", program: "P", from: "KBS", date: "2026-12-11", note: "あとで" }), "2026-12-08");
+  assert(fx2.fixes.length === 2 && fx2.fixes.find((f) => f.date).note === "あとで", "訂正: 同じ訂正は、置き換える（増えない）");
+  const fx3 = im.mergeFix(fx2, im.validateFix({ action: "remove", kind: "replace", program: "P", from: "RKK", to: ["KRY"] }), "2026-12-08");
+  assert(fx3.fixes.length === 1 && fx3.fixes[0].kind === "skip", "訂正: 取り下げ（読み替え）");
+  const fx4 = im.mergeFix(im.mergeFix({ fixes: [] }, im.validateFix({ action: "add", program: "P", to: ["B", "A"], delay_days: 0 }), "2026-12-08"), im.validateFix({ action: "remove", kind: "add", program: "P", to: ["A", "B"] }), "2026-12-08");
+  assert(fx4.fixes.length === 0, "訂正: 取り下げ（足した局。局の順は問わない）");
+
   const prev = globalThis.fetch;
   const realFetch = prev;
   const log = [];
+  let fixFile = { fixes: [{ program: "ラジオ番組", from: "RKK", to: ["KRY"] }] };
   let file = { programs: { "RADIO|ラジオ番組": { cat: "RADIO", name: "ラジオ番組" } } };
   let putStatus = 200;
   globalThis.fetch = async (url, opts = {}) => {
@@ -422,6 +439,14 @@ if (dataDir) {
         }
         return Response.json({ sha: "s1", content: Buffer.from(JSON.stringify(file)).toString("base64") });
       }
+      if (u.includes("/contents/manual/radio_fixes.json")) {
+        if (opts.method === "PUT") {
+          if (putStatus !== 200) return new Response("conflict", { status: putStatus });
+          fixFile = JSON.parse(Buffer.from(JSON.parse(opts.body).content, "base64").toString("utf8"));
+          return Response.json({ content: { sha: "new" } });
+        }
+        return Response.json({ sha: "f1", content: Buffer.from(JSON.stringify(fixFile)).toString("base64") });
+      }
       if (u.includes("/actions/workflows/")) return new Response(null, { status: 204 });
     }
     return realFetch(url, opts);
@@ -433,6 +458,7 @@ if (dataDir) {
         { key: "TV|hellomusiclab", cat: "TV", name: "Hello! Music Lab。", tver: "", radiko: "", no_tver: false },
         { key: "RADIO|ラジオ番組", cat: "RADIO", name: "ラジオ番組", tver: "", radiko: "", no_tver: false },
       ] });
+      if (p === "/data/radio_check.json") return Response.json({ updated: "2026-12-08T12:00:00+09:00", programs: [{ program: "ラジオ番組", key: "RADIO|ラジオ番組", stations: [], cands: [], scanned: "" }] });
       return new Response("no", { status: 404 });
     } };
     const kenv = { GH_REPO: "o/r", GH_TOKEN: "tok", GH_DATA_TOKEN: "dtok", DASHBOARD_KEY: "secret-key-1", ASSETS: assets };
@@ -440,7 +466,7 @@ if (dataDir) {
 
     let r = await watcher.fetch(new Request("https://hello-rss.example/import"), kenv);
     const html = await r.text();
-    assert(r.status === 200 && html.includes("番組のリンクを入れる") && !html.includes("secret-key-1") && !html.includes("Hello! Music Lab"), "ページ: 開けるが、鍵もデータも入っていない");
+    assert(r.status === 200 && html.includes("番組のリンク") && html.includes("ラジオの訂正") && !html.includes("secret-key-1") && !html.includes("Hello! Music Lab"), "ページ: 開けるが、鍵もデータも入っていない");
     assert(!html.includes("ゲスト") && !html.includes("メモ"), "ページ: 回ごとのリンク・ゲスト・メモの入力は無い");
     r = await ask("/import/state", { key: "wrong" });
     assert(r.status === 403 && log.length === 0, "一覧: 鍵が違えば403（GitHub にも触らない）");
@@ -466,6 +492,27 @@ if (dataDir) {
     putStatus = 502;
     r = await ask("/import/save", { key: "secret-key-1", program: "TV|hellomusiclab", tver: "https://tver.jp/series/srx" });
     assert(r.status === 502, "保存: GitHub の書き込みが失敗したら502");
+    putStatus = 200;
+
+    // ラジオの訂正（ダッシュボード）
+    r = await ask("/import/radio", { key: "wrong" });
+    assert(r.status === 403, "ラジオの訂正: 鍵が違えば403");
+    r = await ask("/import/radio", { key: "secret-key-1" });
+    let rj = await r.json();
+    assert(r.status === 200 && rj.programs[0].program === "ラジオ番組" && rj.fixes.length === 1, "ラジオの訂正: 確認用データと、いまの訂正を返す");
+    r = await ask("/import/fix", { key: "wrong", action: "skip", program: "ラジオ番組", from: "KBS", date: "2026-12-11" });
+    assert(r.status === 403, "ラジオの訂正: 保存は、鍵が違えば403");
+    r = await ask("/import/fix", { key: "secret-key-1", action: "skip", program: "ラジオ番組", from: "KBS", date: "bad" });
+    assert(r.status === 400, "ラジオの訂正: 形が違えば400");
+    log.length = 0;
+    r = await ask("/import/fix", { key: "secret-key-1", action: "skip", program: "ラジオ番組", from: "KBS", date: "2026-12-11" });
+    assert(r.status === 200 && fixFile.fixes.length === 2 && fixFile.fixes.some((f) => f.kind === "skip" && f.from === "KBS"), "ラジオの訂正: お休みを書く（ほかの訂正は残す）");
+    assert(log.some((x) => x.url.includes("/workflows/rss.yml/dispatches")), "ラジオの訂正: rss.yml を呼ぶ");
+    r = await ask("/import/fix", { key: "secret-key-1", action: "remove", kind: "skip", program: "ラジオ番組", from: "KBS", date: "2026-12-11" });
+    assert(r.status === 200 && fixFile.fixes.length === 1 && fixFile.fixes[0].from === "RKK", "ラジオの訂正: 取り下げ");
+    putStatus = 502;
+    r = await ask("/import/fix", { key: "secret-key-1", action: "skip_weekly", program: "ラジオ番組", from: "KBS" });
+    assert(r.status === 502, "ラジオの訂正: GitHub の書き込みが失敗したら502");
     putStatus = 200;
 
     // ログイン（鍵は1回。Cookie で30日・HttpOnly）

@@ -217,6 +217,59 @@ check(_rkf.fixed("RKK", "アンジュルムステーション1422") == ["KRY"] a
 rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
 
 
+# 手で訂正（お休み・局の追加）: 公式は KBS 12/11 22:30。今週だけ KBS はお休み、RNC（木曜 23:30）は、毎週の遅れ局として足す
+class CorRk(_rk.Radiko):
+    def __init__(self, fixes):
+        super().__init__(None, fixes)
+        self._stations = {"KBS": {"name": "KBS京都ラジオ"}, "RNC": {"name": "RNC西日本放送"}}
+    def station_ids(self, title): return ["KBS"] if "KBS" in title else []
+    def free_area(self, sid): return ""
+    def _progs(self, sid):
+        if sid == "KBS":
+            return [{"ft": "20261211223000", "to": "20261211230000", "title": "モーニング娘。'26のモーニング女学院", "id": "1", "ts_ng": False},
+                    {"ft": "20261218223000", "to": "20261218230000", "title": "モーニング娘。'26のモーニング女学院", "id": "2", "ts_ng": False}]
+        return [{"ft": "20261210233000", "to": "20261211000000", "title": "モーニング娘。’２６のモーニング女学院", "id": "3", "ts_ng": False},
+                {"ft": "20261217233000", "to": "20261218000000", "title": "モーニング娘。’２６のモーニング女学院", "id": "4", "ts_ng": False}]
+    def season_url(self, sid, p, today=None): return None
+_prog = "モーニング娘。'26のモーニング女学院"
+_cf = [{"kind": "skip", "program": _prog, "from": "KBS", "date": "2026-12-11", "note": "今週だけお休み"},
+       {"kind": "add", "program": _prog, "to": ["RNC"], "delay_days": 6, "note": "遅れ局（公式の放送の6日あと）"}]
+_crk = CorRk(_cf)
+_c1 = item(f"KBS京都ラジオ「{_prog}」", "RADIO", "2026-12-11", "毎週金曜日", "22:30")
+_c2 = item(f"KBS京都ラジオ「{_prog}」", "RADIO", "2026-12-18", "毎週金曜日", "22:30")
+_l1, _l2 = rss.radiko_link_list([_c1], _crk), rss.radiko_link_list([_c2], _crk)
+check(all("KBS" not in n for n, _ in _l1) and any("RNC" in n and "【訂正】" in n and "t=20261217233000" in u for n, u in _l1), "訂正: お休みの回は KBS のリンクを付けず、足した局（RNC）は、公式の放送の6日あとの回（次の木曜。前の木曜は別の回）のリンクを、目印つきで付ける")
+check(any("KBS" in n and "【訂正】" not in n for n, _ in _l2) and all("RNC" not in n for n, _ in _l2), "訂正: お休みでない週は KBS のリンクが付く。足した局は、遅れの日数のあとの回が番組表に出るまで、付かない")
+_h1 = rss.today_row_html(rss.today_rows([_c1])[0], "https://helloproject.com", _crk, "hp", None, timefree=True, gate=True)
+_h2 = rss.today_row_html(rss.today_rows([_c2])[0], "https://helloproject.com", _crk, "hp", None, timefree=True, gate=True)
+check("【訂正】KBS京都ラジオ: この回はお休み" in _h1 and "【訂正】KBS京都ラジオ" not in _h2, "訂正: 今日の予定の行に、お休みの目印（その回だけ）")
+_fl, _fn = rss.radiko_links(_c1, f"KBS京都ラジオ「{_prog}」", "22:30", _crk)
+check(all("KBS" not in n for n, _ in _fl) and any("お休み" in n for n in _fn), "訂正: フィードの記事も、お休みの回には KBS のリンクを付けない")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+rss.collect_now("hp", [_c1], {}, _dt.datetime(2026, 12, 18, 12, 0), _crk, {}, {})
+check({(r["sid"], r["fix"]) for r in rss.NOW_RADIO} == {("RNC", "追加")}, "訂正: いま見られる・聴けるものに、お休みの局は出ず、足した局が目印つきで出る")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+check(_rk.Radiko(None, _cf).fixed("KBS", _prog) is None and _crk.extras(_prog) == [("RNC", 6)] and _crk.skipped("KBS", _prog, "2026-12-12") is None, "訂正: お休み・足す局は、局の読み替え（fixed）には入らない。別の日は、お休みでない")
+
+# ダッシュボード用の確認用データ（data/radio_check.json）
+rss.RADIO_CHECK.clear(); rss.RADIO_SCAN.clear()
+_jf = item("JFN「ネット番組」", "RADIO", "2026-12-12", "毎週金曜日", "13:30")
+_kb = item(f"KBS京都ラジオ「{_prog}」", "RADIO", "2026-12-11", "毎週金曜日", "22:30")
+_crk2 = CorRk([])
+_nowd = _dt.datetime(2026, 12, 9, 12, 0, tzinfo=rss.JST)
+rss.collect_radio_scan([_jf, _kb], _nowd, _crk2)
+with tempfile.TemporaryDirectory() as _d:
+    open(os.path.join(_d, "radiko_extra.json"), "w").write(json.dumps({_prog: {"scanned": "2026-12-08", "found": ["RNC"], "cands": [{"sid": "RNC", "wd": "木", "time": "23:30", "count": 2, "title": "モーニング娘。’２６のモーニング女学院"}]}}))
+    _cd = rss.radio_check_data(_crk2, _d, _nowd)
+_by = {p["program"]: p for p in _cd["programs"]}
+_ka = _by[_prog]["stations"][0]["airings"][0]
+check(_by["ネット番組"]["stations"][0]["sid"] == "" and _by["ネット番組"]["stations"][0]["airings"][0]["status"] == "no_station", "確認用データ: 局が引けない（JFN など）番組は、局なしで出る")
+check(_ka["status"] == "ok" and _ka["radiko"].startswith("モーニング娘。'26") and "t=20261211223000" in _ka["url"], "確認用データ: 公式の局の放送と、いまの番組表の状態・radiko のリンク")
+check(_by[_prog]["cands"][0]["sid"] == "RNC" and _by[_prog]["cands"][0]["delay"] == 6 and _by[_prog]["cands"][0]["name"] == "RNC西日本放送", "確認用データ: ほかの局の候補に、遅れの日数の案（金曜の放送に、木曜の局は6日あと）")
+rss.RADIO_CHECK.clear(); rss.RADIO_SCAN.clear()
+_sk = CorRk([{"kind": "skip", "program": _prog, "from": "KBS"}])
+check(_sk.skipped("KBS", _prog, "2026-12-11") is not None and _sk.skipped("KBS", _prog, "2027-01-01") is not None and rss.skip_marks([_kb], _sk) == ["【訂正】KBS京都ラジオ: 放送していません"], "訂正: 日付の無いお休みは、毎週（放送していない局を外す）")
+
 # 番組表と合わない番組の通知（自動では使わず、手で読み替え表に足す）
 import io, contextlib
 class MmRk:

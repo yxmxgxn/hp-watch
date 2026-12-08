@@ -67,8 +67,8 @@ import common
 from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
 from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
-from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
-from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, load_programs, load_sources, standing_links, radiko_link_list
+from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, RADIO_CHECK, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
+from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
 
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
@@ -438,6 +438,8 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
     lines = [head]
     if r["who"]:
         lines.append(f"出演: {escape(r['who'])}")
+    for m in skip_marks(r["items"], rk) if r["cat"] == "RADIO" else []:   # 手で訂正した、お休み
+        lines.append(f'<span class="fix">{escape(m)}</span>')
     if r["cat"] == "RADIO" and r["start"] and not r["status"]:   # まだ放送していない日（timefree=False）は、番組のページだけ
         ready = {}
         rl = [f"<a href={quoteattr(u)}" + (f" data-from={quoteattr(ready[u])}" if gate and u in ready else "") + f">{escape(n)}</a>"
@@ -605,13 +607,78 @@ def collect_radio_scan(schedules, now, rk):
         if x.get("category") != "RADIO" or not x.get("date") or not (lo <= dt.date.fromisoformat(x["date"]) <= hi):
             continue
         title = hpwatch.text_of(x.get("title")).strip()
-        _st, prog = split_station("RADIO", title)
-        if not prog:
+        station, prog = split_station("RADIO", title)
+        if not prog or x.get("status"):
             continue
+        chk = RADIO_CHECK.setdefault(prog, {})
+        ids = rk.station_ids(title)
+        if not ids:   # 局が引けない（JFN などのネットワーク名・コミュニティ FM）
+            e = chk.setdefault("", {"name": station or "（局なし）", "airings": {}})
+            e["airings"][x["date"]] = (x.get("schedule") or {}).get("start") or ""
+        for sid in ids:
+            chk.setdefault(sid, {"name": rk.name(sid), "airings": {}})["airings"][x["date"]] = (x.get("schedule") or {}).get("start") or ""
         sids = RADIO_SCAN.setdefault(prog, set())
         for sid in rk.station_ids(title):
             sids.add(sid)
             sids.update(_fixed(rk, sid, prog) or [])
+        sids.update(e[0] for e in _extras(rk, prog))   # 手で足した局も、公式と同じに、知っている局とする（また知らせない）
+
+
+CHECK_BACK = 3   # 確認用データに入れる、今日から何日前の放送から
+
+
+def radio_check_data(rk, state_dir, now):
+    """ダッシュボードの「ラジオの訂正」が読む、確認用データ（data/radio_check.json）。番組ごとに、
+    公式の局・放送日・開始と、いまの radiko の番組表での状態（ok＝合う／mismatch＝合わない／unchecked＝番組表の外／replaced・skipped＝訂正済み）、
+    ほかの局の候補（遅れ局の探し直しの記録。遅れの日数の案つき）。放送の確認用に、radiko のリンクも付ける"""
+    today = now.date()
+    lo = (today - dt.timedelta(days=CHECK_BACK)).isoformat()
+    rec = {}
+    path = os.path.join(state_dir, "radiko_extra.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            rec = json.load(f) or {}
+    items = []
+    for prog, stations in sorted(RADIO_CHECK.items()):
+        sts, first = [], None
+        for sid, e in sorted(stations.items(), key=lambda kv: kv[1]["name"]):
+            airs = []
+            for d, start in sorted(e["airings"].items()):
+                if d < lo or not start:
+                    continue
+                first = first or d
+                a = {"date": d, "start": start}
+                if not sid:
+                    a["status"] = "no_station"
+                elif _skipped(rk, sid, prog, d) is not None:
+                    a["status"] = "skipped"
+                elif _fixed(rk, sid, prog) is not None:
+                    a["status"] = "replaced"
+                else:
+                    ft = radiko.ft_of(d, start)
+                    p = rk.lookup(sid, ft, prog)
+                    if p is None:
+                        a["status"], a["radiko"] = "mismatch", ((rk.mismatches.get((prog, sid)) or {}).get("radiko") or (rk._lookup(sid, ft) or {}).get("title") or "")
+                    elif p.get("unchecked"):
+                        a["status"] = "unchecked"
+                    else:
+                        a["status"], a["radiko"] = "ok", p.get("title") or ""
+                        if p["ft"] != ft:
+                            a["actual"] = f"{p['ft'][4:6]}/{p['ft'][6:8]} {p['ft'][8:10]}:{p['ft'][10:12]}"
+                    if sid:
+                        a["url"] = radiko.timefree_url(sid, ft)
+                airs.append(a)
+            if airs:
+                sts.append({"sid": sid, "name": e["name"], "airings": airs[:5]})
+        if not sts:
+            continue
+        ref = dt.date.fromisoformat(first) if first else today
+        cands = []
+        for c in (rec.get(prog) or {}).get("cands") or []:
+            wd = "月火水木金土日".find(c["wd"])
+            cands.append({**c, "name": rk.name(c["sid"]), "delay": (wd - ref.weekday()) % 7 if wd >= 0 else 0})
+        items.append({"program": prog, "key": program_key("RADIO", prog), "stations": sts, "cands": cands, "scanned": (rec.get(prog) or {}).get("scanned") or ""})
+    return {"updated": now.isoformat(), "programs": items}
 
 
 def hello_related(x, pm, roster):
@@ -727,16 +794,24 @@ def collect_now(site, schedules, profiles, now, rk, manual, programs):
         lo_ft = (today - dt.timedelta(days=NOW_DAYS)).strftime("%Y%m%d") + "000000"
         hi_ft = now.strftime("%Y%m%d%H%M%S")
 
-        def add(sid, p, start_text):
+        def add(sid, p, start_text, fix=""):
             air_d = f"{p['ft'][0:4]}-{p['ft'][4:6]}-{p['ft'][6:8]}" if p["ft"] != ft else d   # 番組表の放送日（公式の読み替え・時刻のずれのとき、公式の日付とは違う）
             until = dt.datetime.strptime(p["ft"], "%Y%m%d%H%M%S") + dt.timedelta(days=NOW_DAYS)
             if until < now.replace(tzinfo=None):
                 return   # タイムフリーの期限が切れた
             NOW_RADIO.append({**base, "air": air_d, "sid": sid, "station": rk.name(sid), "area": rk.free_area(sid), "start": start_text,
                               "url": radiko.timefree_url(sid, p["ft"]), "from": radiko.ready_at(p, p["ft"]),
-                              "until": until.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "page": override or rk.season_url(sid, p) or ""})
+                              "until": until.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "page": override or rk.season_url(sid, p) or "", "fix": fix})
 
+        for tsid, delay in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）。公式の放送から delay 日あとの回で、今日までに放送されたもの
+            if tsid in rk.station_ids(title):
+                continue
+            q = rk.near_airing(tsid, prog, ft, delay)
+            if q and lo_ft <= q["ft"] <= hi_ft and not any(r["site"] == site and r["sid"] == tsid and r["url"] == radiko.timefree_url(tsid, q["ft"]) for r in NOW_RADIO):
+                add(tsid, q, f"{q['ft'][8:10]}:{q['ft'][10:12]}", fix="追加")
         for sid in rk.station_ids(title):
+            if _skipped(rk, sid, prog, d) is not None:   # 手で訂正した、お休み
+                continue
             to = _fixed(rk, sid, prog)
             if to is not None:   # 公式の読み替え: 公式の局の放送は出さない。正しい局の放送を、その局の番組表から探す
                 for tsid in to:
@@ -826,6 +901,10 @@ def main():
         radio_extra_scan(rk, RADIO_SCAN, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
     except Exception as e:
         print(f"warn: radiko の遅れ局の探し直し: {e}", file=sys.stderr)
+    try:   # ダッシュボードの「ラジオの訂正」が読む、確認用データ。探し直しの記録を使うので、そのあとに書く
+        write(os.path.join(args.out, "data/radio_check.json"), json.dumps(radio_check_data(rk, args.state_dir, now), ensure_ascii=False, separators=(",", ":")))
+    except Exception as e:
+        print(f"warn: radiko の確認用データ: {e}", file=sys.stderr)
     try:   # 取得の失敗の通知（同じ日に3回続けたら。直ったら）。失敗しても、公開は止めない
         hook = os.environ.get("DISCORD_WEBHOOK_URL")
         health.finish(common.HEALTH, now.date(), hook, (lambda h, e: hpwatch.send_embeds(h, e, "監視", suffix="")))

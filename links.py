@@ -10,6 +10,19 @@ import radiko
 from common import save_state
 
 
+FIX_MARK = "【訂正】"   # 公式とは違う情報（手で訂正したもの）の目印。今日の予定・いま見られる・聴けるものに付ける
+
+
+def _skipped(rk, sid, prog, date):
+    f = getattr(rk, "skipped", None)
+    return f(sid, prog, date) if f else None
+
+
+def _extras(rk, prog):
+    f = getattr(rk, "extras", None)
+    return f(prog) if f else []
+
+
 def _fixed(rk, sid, prog):
     """公式の読み替え（manual/radio_fixes.json）。公式の局が間違っている番組は、その局の放送に、リンクを付けない。正しい局のリスト、または None"""
     f = getattr(rk, "fixed", None)
@@ -26,6 +39,9 @@ def radiko_links(x, title, start, rk, skip_page=False):
         name, area = rk.name(sid), rk.free_area(sid)
         if _fixed(rk, sid, prog) is not None:
             continue   # 公式の局が間違っている番組（公式の読み替え）。正しい局は、いま見られる・聴けるもののページに出る
+        if _skipped(rk, sid, prog, x["date"]) is not None:
+            notes.append(f"{FIX_MARK}{name}: この回はお休みです")
+            continue   # 手で訂正した、お休み（公式の予定にはあるが、放送しない）
         p = rk.lookup(sid, ft, prog)
         if p is None or p.get("ts_ng"):
             notes.append(f"{name}: radiko のタイムフリーの対象外です")
@@ -39,6 +55,15 @@ def radiko_links(x, title, start, rk, skip_page=False):
         url = radiko.timefree_url(sid, p["ft"])
         if url not in [u for _, u in frees]:
             frees.append((text, url))
+    for sid, delay in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）。公式の放送から delay 日あとの回
+        if sid in rk.station_ids(title):
+            continue
+        p = rk.near_airing(sid, prog, ft, delay)
+        if p:
+            season = rk.season_url(sid, p)
+            if season and not skip_page and season not in [u for _, u in pages]:
+                pages.append(("radiko 番組ページ", season))
+            frees.append((f"radiko タイムフリー（{rk.name(sid)}）{FIX_MARK}公式に無い局", radiko.timefree_url(sid, p["ft"])))
     links = pages + frees
     if links:
         notes.append("radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）")
@@ -76,11 +101,15 @@ RADIO_FIXES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "man
 
 def load_radio_fixes():
     """公式の読み替え（手で書く。manual/radio_fixes.json）。公式の予定の局が間違っている番組を、正しい局に読み替える。
-    [{"program": 番組名, "from": 公式の局のID, "to": [正しい局のID], "note": 理由}]。無ければ空"""
+    [{"kind": "replace"（既定）, "program": 番組名, "from": 公式の局のID, "to": [正しい局のID], "note": 理由}]（局の読み替え。毎週）
+    ・{"kind": "skip", "program", "from": 公式の局のID, "date": 公式の日付（無ければ、毎週。放送していない局を外す）, "note"}（その日だけ、お休み。リンクを付けず、目印を出す）
+    ・{"kind": "add", "program", "to": [局のID], "delay_days": 公式の放送から何日遅れか（既定0）, "note"}（公式の予定に無い局を、毎週、足す。遅れ局など。公式の放送の回は、delay_days 日あとに、その局の番組表で、番組名が合う放送）。無ければ空"""
     if not os.path.exists(RADIO_FIXES_PATH):
         return []
     with open(RADIO_FIXES_PATH, encoding="utf-8") as f:
-        return [x for x in (json.load(f) or {}).get("fixes") or [] if x.get("program") and x.get("from") and x.get("to")]
+        need = {"replace": ("from", "to"), "skip": ("from",), "add": ("to",)}   # 訂正の種類ごとに、要る項目。kind が無ければ replace
+        return [x for x in (json.load(f) or {}).get("fixes") or []
+                if x.get("program") and x.get("kind", "replace") in need and all(x.get(k) for k in need[x.get("kind", "replace")])]
 
 
 RADIO_NOTICE_DAYS = 7   # 番組表と合わない番組を、同じものについて、もう一度知らせるまでの日数
@@ -137,13 +166,13 @@ def radio_extra_scan(rk, scan, state_dir, today, hook=None):
         with open(path, encoding="utf-8") as f:
             rec = json.load(f) or {}
     limit = (today - dt.timedelta(days=RADIO_SCAN_DAYS)).isoformat()
-    due = sorted(p for p in scan if str((rec.get(p) or {}).get("scanned") or "") <= limit or p not in rec)[:RADIO_SCAN_MAX]
+    due = sorted(p for p in scan if str((rec.get(p) or {}).get("scanned") or "") <= limit or p not in rec or "cands" not in rec[p])[:RADIO_SCAN_MAX]
     if not due:
         return 0
     embeds, hits = [], 0
     for prog in due:
         if "内コーナー" in prog:   # 番組の中のコーナーは、ほかの局の番組表には、番組全体としてしか載らない
-            rec[prog] = {"scanned": today.isoformat(), "found": []}
+            rec[prog] = {"scanned": today.isoformat(), "found": [], "cands": []}
             continue
         known = set(scan[prog])
         cand = [c for c in rk.candidates(prog, known, exact=True) if c[0] not in known]
@@ -153,10 +182,11 @@ def radio_extra_scan(rk, scan, state_dir, today, hook=None):
             hits += 1
             lines = [f"公式の予定の局: {'・'.join(rk.name(s) for s in sorted(known)) or '（局なし）'}",
                      "公式の予定に載っていないが、radiko の番組表に同じ番組がある局:"]
-            lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in new[:8]]
+            lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in new[:30]]
             lines.append("遅れ放送の局かもしれません。載せるかは、手で決めます（自動では載せていません）。")
             embeds.append({"title": f"radiko: ほかの局でも放送されているかも「{prog}」", "description": "\n".join(lines)[:3500], "color": 0x2E8B57})
-        rec[prog] = {"scanned": today.isoformat(), "found": sorted(old | {c[0] for c in cand})}
+        rec[prog] = {"scanned": today.isoformat(), "found": sorted(old | {c[0] for c in cand}),
+                     "cands": [{"sid": c[0], "wd": c[1], "time": c[2], "count": c[3], "title": c[4]} for c in cand]}   # ダッシュボードが出す、見つかった局
     if len(due) >= 5:   # 初回など、まとめて探したとき
         embeds.append({"title": "radiko: ほかの局の探し直し", "description": f"{len(due)}番組を、radiko の全局の番組表で探しました。見つかったのは {hits} 番組です。", "color": 0x2E8B57})
     if embeds:
@@ -227,7 +257,7 @@ def radiko_link_list(items, rk, timefree=True, ready=None, skip_page=False):
         it_title = hpwatch.text_of(it.get("title")).strip()
         it_prog = split_station("RADIO", it_title)[1]
         for sid in rk.station_ids(it_title):
-            if _fixed(rk, sid, it_prog) is not None:
+            if _fixed(rk, sid, it_prog) is not None or _skipped(rk, sid, it_prog, it["date"]) is not None:
                 continue
             p = rk.lookup(sid, ft, it_prog)
             if p and not p.get("ts_ng"):
@@ -237,7 +267,33 @@ def radiko_link_list(items, rk, timefree=True, ready=None, skip_page=False):
                 frees.setdefault(radiko.timefree_url(sid, p["ft"]), sid)
                 if ready is not None:
                     ready[radiko.timefree_url(sid, p["ft"])] = radiko.ready_at(p, p["ft"])
+    extra = {}
+    for sid, delay in _extras(rk, x_prog := split_station("RADIO", hpwatch.text_of(x.get("title")).strip())[1]):   # 手で足した局（公式の予定に無い、遅れ局など）。公式の放送から delay 日あとの回
+        if any(sid in rk.station_ids(hpwatch.text_of(it.get("title")).strip()) for it in items):
+            continue
+        p = rk.near_airing(sid, x_prog, ft, delay)
+        if p and not p.get("ts_ng"):
+            season = rk.season_url(sid, p)
+            if season and not skip_page:
+                pages.setdefault(season, sid)
+            extra[radiko.timefree_url(sid, p["ft"])] = sid
+            if ready is not None:
+                ready[radiko.timefree_url(sid, p["ft"])] = radiko.ready_at(p, p["ft"])
     out = [("radiko（番組ページ）" if len(pages) == 1 else f"radiko（番組ページ・{rk.name(sid)}）", url) for url, sid in pages.items()]
     if timefree:
         out += [(f"radiko（{rk.name(sid)}）", url) for url, sid in frees.items()]
+        out += [(f"radiko（{rk.name(sid)}）{FIX_MARK}公式に無い局", url) for url, sid in extra.items()]
     return out
+
+
+def skip_marks(items, rk):
+    """今日の予定の行に出す、お休みの訂正の目印 [文字]。手で訂正した、公式の予定にはあるが放送しない局"""
+    out = []
+    for it in items:
+        title = hpwatch.text_of(it.get("title")).strip()
+        prog = split_station("RADIO", title)[1]
+        for sid in (rk.station_ids(title) if it.get("category") == "RADIO" and getattr(rk, "skipped", None) else []):
+            f = rk.skipped(sid, prog, it.get("date"))
+            if f is not None:
+                out.append(f"{FIX_MARK}{rk.name(sid)}: " + ("この回はお休み" if f.get("date") else "放送していません"))
+    return list(dict.fromkeys(out))
