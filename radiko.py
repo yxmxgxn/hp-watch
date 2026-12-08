@@ -185,18 +185,20 @@ class Radiko:
         return None
 
     def extras(self, prog):
-        """公式の予定に無いが、同じ番組を放送している局が、手で足されているか（kind が add）。局のIDのリスト"""
+        """公式の予定に無いが、同じ番組を放送している局が、手で足されているか（kind が add）。[(局のID, 公式の放送から何日遅れか)]"""
         out = []
         for f in self._fixes:
             if f.get("kind") == "add" and title_match(f.get("program"), prog) is True:
-                out += [s for s in f.get("to") or [] if s not in out]
+                out += [(s, int(f.get("delay_days") or 0)) for s in f.get("to") or [] if s not in [o[0] for o in out]]
         return out
 
-    def near_airing(self, sid, prog, ft, days=3.5):
-        """その局の番組表で、公式の放送（ft）にいちばん近い放送（前後 days 日以内。タイムフリー可のもの）。追加された局（遅れ局）の、その週の回を探すのに使う"""
-        t0 = dt.datetime.strptime(ft, "%Y%m%d%H%M%S")
+    def near_airing(self, sid, prog, ft, delay_days=0):
+        """追加された局（遅れ局）の、公式の放送（ft）の回の放送。公式の放送から delay_days 日あと（前後 DELAY_SLACK_HOURS 時間。局によって時刻が違う）に、
+        その局の番組表で、番組名が合う放送（タイムフリー可）のうち、いちばん近いもの。無ければ None"""
+        t0 = dt.datetime.strptime(ft, "%Y%m%d%H%M%S") + dt.timedelta(days=delay_days)
         fmt = lambda t: t.strftime("%Y%m%d%H%M%S")
-        c = self.airings(sid, prog, fmt(t0 - dt.timedelta(days=days)), fmt(t0 + dt.timedelta(days=days)))
+        w = dt.timedelta(hours=DELAY_SLACK_HOURS)
+        c = self.airings(sid, prog, fmt(t0 - w), fmt(t0 + w))
         return min(c, key=lambda q: abs((dt.datetime.strptime(q["ft"], "%Y%m%d%H%M%S") - t0).total_seconds())) if c else None
 
     def airings(self, sid, prog, lo_ft, hi_ft):
@@ -347,6 +349,7 @@ class Radiko:
         return None
 
 
+DELAY_SLACK_HOURS = 12   # 追加した局（遅れ局）の放送が、公式の時刻から、遅れの日数のあと、何時間までずれていてよいか
 SHIFT_HOURS = 2   # 公式の時刻が、番組表とずれているとき（1時間間違っている、など）に、番組を探す前後の時間
 
 

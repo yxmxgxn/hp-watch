@@ -614,6 +614,7 @@ def collect_radio_scan(schedules, now, rk):
         for sid in rk.station_ids(title):
             sids.add(sid)
             sids.update(_fixed(rk, sid, prog) or [])
+        sids.update(e[0] for e in _extras(rk, prog))   # 手で足した局も、公式と同じに、知っている局とする（また知らせない）
 
 
 def hello_related(x, pm, roster):
@@ -738,12 +739,12 @@ def collect_now(site, schedules, profiles, now, rk, manual, programs):
                               "url": radiko.timefree_url(sid, p["ft"]), "from": radiko.ready_at(p, p["ft"]),
                               "until": until.strftime("%Y-%m-%dT%H:%M:%S+09:00"), "page": override or rk.season_url(sid, p) or "", "fix": fix})
 
-        for tsid in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）の、今日までの放送
+        for tsid, delay in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）。公式の放送から delay 日あとの回で、今日までに放送されたもの
             if tsid in rk.station_ids(title):
                 continue
-            for q in rk.airings(tsid, prog, lo_ft, hi_ft):
-                if not any(r["site"] == site and r["sid"] == tsid and r["url"] == radiko.timefree_url(tsid, q["ft"]) for r in NOW_RADIO):
-                    add(tsid, q, f"{q['ft'][8:10]}:{q['ft'][10:12]}", fix="追加")
+            q = rk.near_airing(tsid, prog, ft, delay)
+            if q and lo_ft <= q["ft"] <= hi_ft and not any(r["site"] == site and r["sid"] == tsid and r["url"] == radiko.timefree_url(tsid, q["ft"]) for r in NOW_RADIO):
+                add(tsid, q, f"{q['ft'][8:10]}:{q['ft'][10:12]}", fix="追加")
         for sid in rk.station_ids(title):
             if _skipped(rk, sid, prog, d) is not None:   # 手で訂正した、お休み
                 continue

@@ -55,10 +55,10 @@ def radiko_links(x, title, start, rk, skip_page=False):
         url = radiko.timefree_url(sid, p["ft"])
         if url not in [u for _, u in frees]:
             frees.append((text, url))
-    for sid in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）。その週の回
+    for sid, delay in _extras(rk, prog):   # 手で足した局（公式の予定に無い、遅れ局など）。公式の放送から delay 日あとの回
         if sid in rk.station_ids(title):
             continue
-        p = rk.near_airing(sid, prog, ft)
+        p = rk.near_airing(sid, prog, ft, delay)
         if p:
             season = rk.season_url(sid, p)
             if season and not skip_page and season not in [u for _, u in pages]:
@@ -103,7 +103,7 @@ def load_radio_fixes():
     """公式の読み替え（手で書く。manual/radio_fixes.json）。公式の予定の局が間違っている番組を、正しい局に読み替える。
     [{"kind": "replace"（既定）, "program": 番組名, "from": 公式の局のID, "to": [正しい局のID], "note": 理由}]（局の読み替え。毎週）
     ・{"kind": "skip", "program", "from": 公式の局のID, "date": 公式の日付, "note"}（その日だけ、お休み。リンクを付けず、目印を出す）
-    ・{"kind": "add", "program", "to": [局のID], "note"}（公式の予定に無い局を、毎週、足す。遅れ局など）。無ければ空"""
+    ・{"kind": "add", "program", "to": [局のID], "delay_days": 公式の放送から何日遅れか（既定0）, "note"}（公式の予定に無い局を、毎週、足す。遅れ局など。公式の放送の回は、delay_days 日あとに、その局の番組表で、番組名が合う放送）。無ければ空"""
     if not os.path.exists(RADIO_FIXES_PATH):
         return []
     with open(RADIO_FIXES_PATH, encoding="utf-8") as f:
@@ -182,7 +182,7 @@ def radio_extra_scan(rk, scan, state_dir, today, hook=None):
             hits += 1
             lines = [f"公式の予定の局: {'・'.join(rk.name(s) for s in sorted(known)) or '（局なし）'}",
                      "公式の予定に載っていないが、radiko の番組表に同じ番組がある局:"]
-            lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in new[:8]]
+            lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in new[:30]]
             lines.append("遅れ放送の局かもしれません。載せるかは、手で決めます（自動では載せていません）。")
             embeds.append({"title": f"radiko: ほかの局でも放送されているかも「{prog}」", "description": "\n".join(lines)[:3500], "color": 0x2E8B57})
         rec[prog] = {"scanned": today.isoformat(), "found": sorted(old | {c[0] for c in cand})}
@@ -267,10 +267,10 @@ def radiko_link_list(items, rk, timefree=True, ready=None, skip_page=False):
                 if ready is not None:
                     ready[radiko.timefree_url(sid, p["ft"])] = radiko.ready_at(p, p["ft"])
     extra = {}
-    for sid in _extras(rk, x_prog := split_station("RADIO", hpwatch.text_of(x.get("title")).strip())[1]):   # 手で足した局（公式の予定に無い、遅れ局など）。その週の回
+    for sid, delay in _extras(rk, x_prog := split_station("RADIO", hpwatch.text_of(x.get("title")).strip())[1]):   # 手で足した局（公式の予定に無い、遅れ局など）。公式の放送から delay 日あとの回
         if any(sid in rk.station_ids(hpwatch.text_of(it.get("title")).strip()) for it in items):
             continue
-        p = rk.near_airing(sid, x_prog, ft)
+        p = rk.near_airing(sid, x_prog, ft, delay)
         if p and not p.get("ts_ng"):
             season = rk.season_url(sid, p)
             if season and not skip_page:
