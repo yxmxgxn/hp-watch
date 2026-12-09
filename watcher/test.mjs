@@ -458,7 +458,7 @@ if (dataDir) {
         { key: "TV|hellomusiclab", cat: "TV", name: "Hello! Music Lab。", tver: "", radiko: "", no_tver: false },
         { key: "RADIO|ラジオ番組", cat: "RADIO", name: "ラジオ番組", tver: "", radiko: "", no_tver: false },
       ] });
-      if (p === "/data/radio_check.json") return Response.json({ updated: "2026-12-08T12:00:00+09:00", programs: [{ program: "ラジオ番組", key: "RADIO|ラジオ番組", stations: [], cands: [], scanned: "" }] });
+      if (p === "/data/radio_check.json") return Response.json({ updated: "2026-12-08T12:00:00+09:00", programs: [{ program: "ラジオ番組", key: "RADIO|ラジオ番組", stations: [], cands: [], scanned: "" }], withdraw: [{ fix: { program: "ラジオ番組", from: "RKK", to: ["KRY"] }, reason: "公式の予定から、RKK が無くなりました" }] });
       return new Response("no", { status: 404 });
     } };
     const kenv = { GH_REPO: "o/r", GH_TOKEN: "tok", GH_DATA_TOKEN: "dtok", DASHBOARD_KEY: "secret-key-1", ASSETS: assets };
@@ -499,7 +499,7 @@ if (dataDir) {
     assert(r.status === 403, "ラジオの訂正: 鍵が違えば403");
     r = await ask("/import/radio", { key: "secret-key-1" });
     let rj = await r.json();
-    assert(r.status === 200 && rj.programs[0].program === "ラジオ番組" && rj.fixes.length === 1, "ラジオの訂正: 確認用データと、いまの訂正を返す");
+    assert(r.status === 200 && rj.programs[0].program === "ラジオ番組" && rj.fixes.length === 1 && rj.withdraw.length === 1, "ラジオの訂正: 確認用データと、いまの訂正と、取り下げてよさそうな訂正を返す");
     r = await ask("/import/fix", { key: "wrong", action: "skip", program: "ラジオ番組", from: "KBS", date: "2026-12-11" });
     assert(r.status === 403, "ラジオの訂正: 保存は、鍵が違えば403");
     r = await ask("/import/fix", { key: "secret-key-1", action: "skip", program: "ラジオ番組", from: "KBS", date: "bad" });

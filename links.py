@@ -136,9 +136,10 @@ def radio_mismatch_notice(rk, state_dir, today, hook=None):
         if cand:
             lines.append("ほかの局で見つかった:")
             lines += [f"・{rk.name(c[0])}（{c[0]}） 毎週{c[1]}曜 {c[2]}〜（{c[3]}件）「{c[4]}」" for c in cand[:6]]
-            lines.append(f'直すなら、manual/radio_fixes.json の fixes に足す: {{"program": "{prog}", "from": "{sid}", "to": ["{cand[0][0]}"]}}')
+            lines.append(f'毎週ずっと違うなら、ダッシュボード（/import）の「ラジオの訂正」で読み替える（直接書くなら、radio_fixes.json の fixes に: {{"program": "{prog}", "from": "{sid}", "to": ["{cand[0][0]}"]}}）')
         else:
             lines.append("ほかの局には、見つかりませんでした（放送が終わったのかもしれません）。リンクは付けていません。")
+        lines.append("今回だけ（お休み・特番など）なら、ダッシュボードの「今回だけお休み」を押す。")
         embeds.append({"title": "radiko: 公式の局と番組表が合いません", "description": "\n".join(lines)[:3500], "color": 0xE0A000})
     if hook:
         hpwatch.send_embeds(hook, embeds, "radiko", suffix="")
@@ -196,6 +197,85 @@ def radio_extra_scan(rk, scan, state_dir, today, hook=None):
             print("\n\n".join(e["title"] + "\n" + e["description"] for e in embeds))
     save_state(path, rec)
     return hits
+
+
+WITHDRAW_AHEAD = 2   # 日付つきのお休みは、その日が、今日からこの日数先までのとき、公式が外したかを見る（公式は、だいたい1週間前に載せるので、それより先は、まだ載っていないだけかもしれない）
+WITHDRAW_BACK = 14   # 日付つきのお休みを見る、過去の日数（確認用の窓と同じ）
+
+
+def fix_key(f):
+    """同じ訂正かを見分ける印（ダッシュボードの fixKey と同じ）"""
+    kind = f.get("kind", "replace")
+    if kind == "skip":
+        return "|".join(["skip", f["program"], f["from"], f.get("date") or ""])
+    if kind == "add":
+        return "|".join(["add", f["program"], ",".join(sorted(f.get("to") or []))])
+    return "|".join(["replace", f["program"], f["from"]])
+
+
+def withdraw_candidates(fixes, official, today):
+    """手で訂正したことが、公式の予定の側で、もう直っているか（取り下げてよい訂正）。official: {番組名: {局のID: 公式の日付の集まり}}（今日の前後の予定）。
+    ・skip（日付つき）: 公式が、その日のその局の放送を外した ／ skip（毎週）: 公式の予定に、その局が無くなった
+    ・add: 公式の予定にも、足した局が載った ／ replace: 公式の予定から、間違っていた局が無くなった（または、正しい局が載った）
+    戻り値: [{"fix": 訂正, "reason": 理由}]"""
+    out = []
+    for f in fixes:
+        kind, prog = f.get("kind", "replace"), f.get("program") or ""
+        st = {}
+        for name, by_sid in official.items():
+            if radiko.title_match(prog, name) is True:
+                for sid, dates in by_sid.items():
+                    st.setdefault(sid, set()).update(dates)
+        reason = ""
+        if kind == "skip":
+            d = f.get("date")
+            if d:
+                lo, hi = today - dt.timedelta(days=WITHDRAW_BACK), today + dt.timedelta(days=WITHDRAW_AHEAD)
+                if lo.isoformat() <= d <= hi.isoformat() and d not in st.get(f["from"], ()):
+                    reason = f"公式の予定から、{d[5:7]}/{d[8:10]} の {f['from']} の放送が無くなりました"
+            elif f["from"] not in st:
+                reason = f"公式の予定から、{f['from']} が無くなりました"
+        elif kind == "add":
+            if f.get("to") and all(s in st for s in f["to"]):
+                reason = f"公式の予定にも、{'・'.join(f['to'])} が載りました"
+        else:
+            if st and f["from"] not in st:
+                reason = f"公式の予定から、{f['from']} が無くなりました"
+            elif f.get("to") and all(s in st for s in f["to"]):
+                reason = f"公式の予定に、正しい局（{'・'.join(f['to'])}）が載りました"
+        if reason:
+            out.append({"fix": f, "reason": reason})
+    return out
+
+
+def radio_withdraw_notice(cands, state_dir, today, hook=None):
+    """取り下げてよい訂正を、新しいものだけ、Discord（hook）か標準出力に知らせる。同じものは、RADIO_NOTICE_DAYS 日あとに、もう一度。
+    記録は state/radiko_withdraw_notified.json（もう候補でなくなったものは、消す）。戻り値: 知らせた件数"""
+    path = os.path.join(state_dir, "radiko_withdraw_notified.json")
+    done = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fp:
+            done = json.load(fp) or {}
+    keys = {fix_key(c["fix"]): c for c in cands}
+    limit = (today - dt.timedelta(days=RADIO_NOTICE_DAYS)).isoformat()
+    fresh = [c for k, c in keys.items() if str(done.get(k) or "") < limit]
+    new_done = {k: v for k, v in done.items() if k in keys}
+    if fresh:
+        embeds = []
+        for c in fresh:
+            f = c["fix"]
+            lines = [f"訂正: {f.get('kind', 'replace')} {f.get('from', '')} {f.get('date') or ''} {'・'.join(f.get('to') or [])}".replace("  ", " ").strip(), c["reason"],
+                     "公式が直したようです。ダッシュボード（/import）の「ラジオの訂正」で、取り下げてください。"]
+            embeds.append({"title": f"radiko: 訂正を取り下げられるかも「{f['program']}」", "description": "\n".join(lines)[:3500], "color": 0x4A90D9})
+        if hook:
+            hpwatch.send_embeds(hook, embeds, "radiko", suffix="")
+        else:
+            print("\n\n".join(e["title"] + "\n" + e["description"] for e in embeds))
+        for c in fresh:
+            new_done[fix_key(c["fix"])] = today.isoformat()
+    if new_done != done:
+        save_state(path, new_done)
+    return len(fresh)
 
 
 def load_programs():
