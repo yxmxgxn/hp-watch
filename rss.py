@@ -68,7 +68,7 @@ from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
 from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
 from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, RADIO_CHECK, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
-from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
+from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, withdraw_candidates, radio_withdraw_notice, fix_key, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
 
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
@@ -627,7 +627,7 @@ def collect_radio_scan(schedules, now, rk):
 CHECK_BACK = 3   # 確認用データに入れる、今日から何日前の放送から
 
 
-def radio_check_data(rk, state_dir, now):
+def radio_check_data(rk, state_dir, now, withdraw=()):
     """ダッシュボードの「ラジオの訂正」が読む、確認用データ（data/radio_check.json）。番組ごとに、
     公式の局・放送日・開始と、いまの radiko の番組表での状態（ok＝合う／mismatch＝合わない／unchecked＝番組表の外／replaced・skipped＝訂正済み）、
     ほかの局の候補（遅れ局の探し直しの記録。遅れの日数の案つき）。放送の確認用に、radiko のリンクも付ける"""
@@ -668,8 +668,22 @@ def radio_check_data(rk, state_dir, now):
                     if sid:
                         a["url"] = radiko.timefree_url(sid, ft)
                 airs.append(a)
-            if airs:
-                sts.append({"sid": sid, "name": e["name"], "airings": airs[:5]})
+            extra = []   # radiko の番組表にはあるが、公式の予定に無い放送（公式の載せ忘れ・まだ載っていない）。今日の2日先まで
+            off = [dt.datetime.strptime(radiko.ft_of(d, st_), "%Y%m%d%H%M%S") for d, st_ in e["airings"].items() if st_]
+            hi_d = (today + dt.timedelta(days=2)).strftime("%Y%m%d")
+            cnt = {}
+            for o in off:
+                cnt[(o.weekday(), o.hour * 60 + o.minute)] = cnt.get((o.weekday(), o.hour * 60 + o.minute), 0) + 1
+            weekly = [k for k, n in cnt.items() if n >= 2]
+            for q in (getattr(rk, "_weekly", {}).get(sid) or []) if sid else []:
+                if q["ts_ng"] or not radiko.same_program(prog, q["title"]) or not (lo.replace("-", "") <= q["ft"][:8] <= hi_d):
+                    continue
+                t = dt.datetime.strptime(q["ft"], "%Y%m%d%H%M%S")
+                # 毎週の番組だけ（公式が、同じ曜日・同じ時刻で、2回以上載せているもの。出演する回だけを載せている番組・帯番組は、見ない）。公式の放送の2時間以内は、載っているものとする
+                if any(t.weekday() == w and abs(t.hour * 60 + t.minute - m) <= 120 for (w, m) in weekly) and all(abs((t - o).total_seconds()) > 7200 for o in off):
+                    extra.append({"date": f"{q['ft'][:4]}-{q['ft'][4:6]}-{q['ft'][6:8]}", "start": f"{q['ft'][8:10]}:{q['ft'][10:12]}", "url": radiko.timefree_url(sid, q["ft"])})
+            if airs or extra:
+                sts.append({"sid": sid, "name": e["name"], "airings": airs[:5], "extra": extra[:5]})
         if not sts:
             continue
         ref = dt.date.fromisoformat(first) if first else today
@@ -678,7 +692,7 @@ def radio_check_data(rk, state_dir, now):
             wd = "月火水木金土日".find(c["wd"])
             cands.append({**c, "name": rk.name(c["sid"]), "delay": (wd - ref.weekday()) % 7 if wd >= 0 else 0})
         items.append({"program": prog, "key": program_key("RADIO", prog), "stations": sts, "cands": cands, "scanned": (rec.get(prog) or {}).get("scanned") or ""})
-    return {"updated": now.isoformat(), "programs": items}
+    return {"updated": now.isoformat(), "programs": items, "withdraw": [{"fix": c["fix"], "reason": c["reason"]} for c in withdraw]}
 
 
 def hello_related(x, pm, roster):
@@ -901,8 +915,16 @@ def main():
         radio_extra_scan(rk, RADIO_SCAN, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
     except Exception as e:
         print(f"warn: radiko の遅れ局の探し直し: {e}", file=sys.stderr)
+    withdraw = []
+    try:   # 公式が直して、取り下げてよくなった訂正（取得に失敗したサイトがあるときは、公式の予定が欠けているので、見ない）
+        if not failed:
+            official = {prog: {sid: set(e["airings"]) for sid, e in by.items() if sid} for prog, by in RADIO_CHECK.items()}
+            withdraw = withdraw_candidates(load_radio_fixes(), official, now.date())
+            radio_withdraw_notice(withdraw, args.state_dir, now.date(), os.environ.get("DISCORD_WEBHOOK_URL"))
+    except Exception as e:
+        print(f"warn: 訂正の取り下げの確認: {e}", file=sys.stderr)
     try:   # ダッシュボードの「ラジオの訂正」が読む、確認用データ。探し直しの記録を使うので、そのあとに書く
-        write(os.path.join(args.out, "data/radio_check.json"), json.dumps(radio_check_data(rk, args.state_dir, now), ensure_ascii=False, separators=(",", ":")))
+        write(os.path.join(args.out, "data/radio_check.json"), json.dumps(radio_check_data(rk, args.state_dir, now, withdraw), ensure_ascii=False, separators=(",", ":")))
     except Exception as e:
         print(f"warn: radiko の確認用データ: {e}", file=sys.stderr)
     try:   # 取得の失敗の通知（同じ日に3回続けたら。直ったら）。失敗しても、公開は止めない

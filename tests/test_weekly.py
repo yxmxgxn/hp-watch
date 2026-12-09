@@ -270,6 +270,43 @@ rss.RADIO_CHECK.clear(); rss.RADIO_SCAN.clear()
 _sk = CorRk([{"kind": "skip", "program": _prog, "from": "KBS"}])
 check(_sk.skipped("KBS", _prog, "2026-12-11") is not None and _sk.skipped("KBS", _prog, "2027-01-01") is not None and rss.skip_marks([_kb], _sk) == ["【訂正】KBS京都ラジオ: 放送していません"], "訂正: 日付の無いお休みは、毎週（放送していない局を外す）")
 
+# 訂正の取り下げ: 公式が直したら、通知する（取り下げは、ダッシュボードで）
+import io, contextlib
+_today = _dt.date(2026, 12, 9)
+_fixes = [{"kind": "skip", "program": _prog, "from": "KBS", "date": "2026-12-11"},
+          {"kind": "skip", "program": _prog, "from": "KBS", "date": "2026-12-18"},
+          {"kind": "skip", "program": _prog, "from": "RKK"},
+          {"kind": "add", "program": _prog, "to": ["RNC"], "delay_days": 6},
+          {"kind": "add", "program": _prog, "to": ["XYZ"], "delay_days": 0},
+          {"kind": "replace", "program": _prog, "from": "OLD", "to": ["NEW"]}]
+_off0 = {_prog: {"KBS": {"2026-12-11", "2026-12-18"}, "RKK": {"2026-12-10"}}}
+check(rss.withdraw_candidates(_fixes[:3], _off0, _today) == [], "取り下げ: 公式が、まだ同じ予定なら、候補にしない（先すぎる日付のお休みも、まだ見ない）")
+_off1 = {_prog: {"KBS": {"2026-12-18"}, "RNC": {"2026-12-10"}}}
+_w = rss.withdraw_candidates(_fixes, _off1, _today)
+_wk = {rss.fix_key(c["fix"]) for c in _w}
+check(f"skip|{_prog}|KBS|2026-12-11" in _wk and f"skip|{_prog}|RKK|" in _wk and f"add|{_prog}|RNC" in _wk, "取り下げ: 公式が、その回を外した・毎週外した局が無くなった・足した局が公式にも載った、を見つける")
+check(f"skip|{_prog}|KBS|2026-12-18" not in _wk and f"add|{_prog}|XYZ" not in _wk and f"replace|{_prog}|OLD" in _wk, "取り下げ: まだ公式にあるお休み（2日先より先）・まだ載らない局は、候補にしない。間違っていた局が無くなった読み替えは、候補")
+with tempfile.TemporaryDirectory() as _d:
+    _buf = io.StringIO()
+    with contextlib.redirect_stdout(_buf):
+        _n1 = rss.radio_withdraw_notice(_w, _d, _today)
+        _n2 = rss.radio_withdraw_notice(_w, _d, _today + _dt.timedelta(days=1))
+        _n3 = rss.radio_withdraw_notice(_w, _d, _today + _dt.timedelta(days=8))
+        _n4 = rss.radio_withdraw_notice([], _d, _today + _dt.timedelta(days=9))
+        _n5 = rss.radio_withdraw_notice(_w, _d, _today + _dt.timedelta(days=10))
+    check((_n1, _n2, _n3, _n4, _n5) == (len(_w), 0, len(_w), 0, len(_w)), "取り下げの通知: 新しいものだけ。同じものは7日あとに、もう一度。直ったあとに、また出たら、すぐ知らせる")
+    check("訂正を取り下げられるかも" in _buf.getvalue() and "ダッシュボード" in _buf.getvalue(), "取り下げの通知: 文面")
+# 確認用データ: 公式に無い放送（番組表にはある）
+rss.RADIO_CHECK.clear()
+_kb2 = item(f"KBS京都ラジオ「{_prog}」", "RADIO", "2026-12-18", "毎週金曜日", "22:30")
+rss.collect_radio_scan([_kb2, item(f"KBS京都ラジオ「{_prog}」", "RADIO", "2026-12-04", "毎週金曜日", "22:30")], _nowd, _crk2)
+_crk2._weekly = {"KBS": _crk2._progs("KBS")}
+with tempfile.TemporaryDirectory() as _d:
+    _cd2 = rss.radio_check_data(_crk2, _d, _nowd)
+_ex = [(x["date"], x["start"]) for st in _cd2["programs"][0]["stations"] for x in st["extra"]]
+check(_ex == [("2026-12-11", "22:30")], "確認用データ: 公式に無い放送（公式は毎週金曜 22:30 で、12/4 と 12/18。番組表には 12/11 もある。12/18 は2日先より先なので見ない）")
+rss.RADIO_CHECK.clear(); rss.RADIO_SCAN.clear()
+
 # 番組表と合わない番組の通知（自動では使わず、手で読み替え表に足す）
 import io, contextlib
 class MmRk:

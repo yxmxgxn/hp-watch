@@ -266,7 +266,7 @@ async function radioState(req, env, now) {
   let check = { programs: [] };
   try { check = await readAsset(env, "/data/radio_check.json"); } catch { /* まだ作られていない */ }
   const fixes = (await readFile(env, FIXES_FILE)).file.fixes || [];
-  return json(200, { today: jstDay(now), updated: check.updated || "", programs: check.programs || [], fixes });
+  return json(200, { today: jstDay(now), updated: check.updated || "", programs: check.programs || [], fixes, withdraw: check.withdraw || [] });
 }
 
 async function saveFix(req, env, now, dispatch) {
@@ -443,7 +443,10 @@ $("logout").addEventListener("click", async () => {
 drawFilters();
 loadList(true);
 // ---------- ラジオの訂正 ----------
-let radio = { programs: [], fixes: [], today: "" };
+let radio = { programs: [], fixes: [], today: "", withdraw: [] };
+// 同じ訂正かを見分ける印（サーバーの fixKey と同じ）
+const fkey = (f) => { const k = f.kind || "replace"; return k === "skip" ? ["skip", f.program, f.from, f.date || ""].join("|") : k === "add" ? ["add", f.program, (f.to || []).slice().sort().join(",")].join("|") : ["replace", f.program, f.from].join("|"); };
+const withdrawReason = (f) => { const w = radio.withdraw.find((x) => fkey(x.fix) === fkey(f)); return w ? w.reason : ""; };
 let rdFilter = "check";
 const WD = ["日", "月", "火", "水", "木", "金", "土"];
 const wdOf = (d) => WD[new Date(d + "T00:00:00Z").getUTCDay()];
@@ -452,7 +455,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const STATUS = { ok: ["番組表と合う", "done"], mismatch: ["番組表と合わない", "warn"], unchecked: ["番組表の外", ""], skipped: ["お休みに訂正済み", "fix"], replaced: ["読み替え済み", "fix"], no_station: ["局が引けない", "warn"] };
 const norm = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[^0-9a-zぁ-んァ-ヺー一-龥]/g, "");
 const sameProg = (a, b) => norm(a) === norm(b);
-const needsCheck = (p) => p.stations.some((s) => s.airings.some((a) => a.status === "mismatch" || a.status === "no_station")) || (p.cands || []).length > 0;
+const needsCheck = (p) => p.stations.some((s) => (s.extra || []).length > 0 || s.airings.some((a) => a.status === "mismatch" || a.status === "no_station")) || (p.cands || []).length > 0;
 const hasFix = (p) => radio.fixes.some((f) => sameProg(f.program, p.program));
 
 const RD_FILTERS = [["check", "要確認"], ["fixed", "訂正あり"], ["all", "すべて"]];
@@ -486,8 +489,10 @@ function renderRadio() {
   const fx = $("rdfixes"); fx.textContent = "";
   if (radio.fixes.length) {
     fx.appendChild(el("h2", "", "いまの訂正（" + radio.fixes.length + "件）"));
-    for (const f of radio.fixes) {
+    for (const f of radio.fixes.slice().sort((a, b) => (withdrawReason(b) ? 1 : 0) - (withdrawReason(a) ? 1 : 0))) {
       const d = el("div", "card"); const t = el("div", "t", f.program); t.appendChild(el("span", "badge fix", fixLabel(f))); d.appendChild(t);
+      const wr = withdrawReason(f);
+      if (wr) { const w = el("p", "", "公式が直したようです: " + wr + "。取り下げて大丈夫か、確かめてください。"); w.style.color = "#1a7f37"; w.style.fontWeight = "700"; d.appendChild(w); }
       if (f.note) d.appendChild(el("p", "mute", f.note));
       d.appendChild(btn("取り下げ", (b) => fix({ action: "remove", kind: f.kind || "replace", program: f.program, from: f.from, date: f.date, to: f.to }, b)));
       fx.appendChild(d);
@@ -513,6 +518,13 @@ function renderRadio() {
         if (a.radiko) row.appendChild(el("span", "mute", "番組表: " + a.radiko + (a.actual ? "（" + a.actual + "）" : "")));
         if (a.url) { const l = el("a", "v", "radiko で確認"); l.href = a.url; l.target = "_blank"; l.rel = "noopener"; row.appendChild(l); }
         if (st.sid && a.status !== "skipped" && a.status !== "replaced") row.appendChild(btn("今回だけお休み", (b) => fix({ action: "skip", program: p.program, from: st.sid, date: a.date }, b)));
+        card.appendChild(row);
+      }
+      for (const x of st.extra || []) {
+        const row = el("div", "air");
+        row.appendChild(el("span", "", mdw(x.date) + " " + x.start));
+        row.appendChild(el("span", "badge warn", "公式に無い放送（番組表にはある）"));
+        const l = el("a", "v", "radiko で確認"); l.href = x.url; l.target = "_blank"; l.rel = "noopener"; row.appendChild(l);
         card.appendChild(row);
       }
       if (st.sid) {
@@ -554,7 +566,7 @@ async function loadRadio(quiet) {
   try {
     const r = await post("/import/radio", {});
     if (!r.ok) { if (!quiet) msg(r.status === 403 ? "ログインが切れています。鍵を入れて「ログイン」を押してください" : (r.j.error || "読めませんでした（" + r.status + "）"), "ng"); return false; }
-    radio = { programs: r.j.programs || [], fixes: r.j.fixes || [], today: r.j.today };
+    radio = { programs: r.j.programs || [], fixes: r.j.fixes || [], today: r.j.today, withdraw: r.j.withdraw || [] };
     renderRadio();
     if (!quiet) msg("");
     return true;
