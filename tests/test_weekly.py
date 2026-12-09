@@ -307,6 +307,21 @@ _ex = [(x["date"], x["start"]) for st in _cd2["programs"][0]["stations"] for x i
 check(_ex == [("2026-12-11", "22:30")], "確認用データ: 公式に無い放送（公式は毎週金曜 22:30 で、12/4 と 12/18。番組表には 12/11 もある。12/18 は2日先より先なので見ない）")
 rss.RADIO_CHECK.clear(); rss.RADIO_SCAN.clear()
 
+# 番組のページの、自動で付いたものと、『付けない』（ダッシュボード）
+check(rss.radiko_page_off("RADIO", "番組", {rss.program_key("RADIO", "番組"): {"no_radiko": True}}) is True and rss.radiko_page_off("RADIO", "番組", {rss.program_key("RADIO", "番組"): {"radiko": "https://radiko.jp/r_seasons/1"}}) is True and rss.radiko_page_off("RADIO", "番組", {}) is False, "番組のページ: 手で入れた・『付けない』にした番組は、自動では付けない")
+class AutoRk(CorRk):
+    def season_url(self, sid, p, today=None): return "https://radiko.jp/r_seasons/777"
+_au = rss.auto_radiko_page(AutoRk([]), [(f"KBS京都ラジオ「{_prog}」", "2026-12-11", "22:30")])
+check(_au == "https://radiko.jp/r_seasons/777" and rss.auto_radiko_page(AutoRk([]), [("KBS京都ラジオ「全然違う番組」", "2026-12-11", "22:30")]) == "", "番組のページ: 自動で付いたページは、番組表で番組名が合う放送から引く（違う番組には付けない）")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+_nr = item("KBS京都ラジオ「ステーション」", "RADIO", "2026-12-11", "毎週金曜日", "22:30")
+rss.collect_now("hp", [_nr], {}, _dt.datetime(2026, 12, 12, 12, 0), AutoRk([]), {}, {})
+_pg1 = {r["page"] for r in rss.NOW_RADIO}
+rss.NOW_RADIO.clear()
+rss.collect_now("hp", [_nr], {}, _dt.datetime(2026, 12, 12, 12, 0), AutoRk([]), {}, {rss.program_key("RADIO", "ステーション"): {"no_radiko": True}})
+check(_pg1 <= {"", "https://radiko.jp/r_seasons/777"} and all(r["page"] == "" for r in rss.NOW_RADIO), "番組のページ: 『付けない』にした番組は、いま見られる・聴けるものにも、番組のページが出ない")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear(); rss.NOW_GROUPS.clear()
+
 # 番組表と合わない番組の通知（自動では使わず、手で読み替え表に足す）
 import io, contextlib
 class MmRk:

@@ -68,7 +68,7 @@ from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
 from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
 from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, RADIO_CHECK, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
-from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, withdraw_candidates, radio_withdraw_notice, fix_key, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
+from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, radiko_page_off, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, withdraw_candidates, radio_withdraw_notice, fix_key, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
 
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
@@ -271,7 +271,7 @@ def media_item(site, base, x, rk, now, late, pm, programs=None, sources=(), seri
         paras.append(note)
     links = [("番組ページ", link)] if link else []
     if cat == "RADIO" and start and not x.get("status"):
-        rl, notes = radiko_links(x, title, start, rk, skip_page=has_radiko_page(cat, split_station(cat, title)[1], programs))
+        rl, notes = radiko_links(x, title, start, rk, skip_page=radiko_page_off(cat, split_station(cat, title)[1], programs))
         links += rl
         paras += notes
     if programs is not None:   # 番組のリンク（TVer の番組ページ・Spotify・YouTube のチャンネルなど）。分かっている番組だけ、最初に出すときに付ける
@@ -443,7 +443,7 @@ def today_row_html(r, base, rk, site="", ctx=None, timefree=True, gate=False):
     if r["cat"] == "RADIO" and r["start"] and not r["status"]:   # まだ放送していない日（timefree=False）は、番組のページだけ
         ready = {}
         rl = [f"<a href={quoteattr(u)}" + (f" data-from={quoteattr(ready[u])}" if gate and u in ready else "") + f">{escape(n)}</a>"
-              for n, u in radiko_link_list(r["items"], rk, timefree=timefree, ready=ready, skip_page=has_radiko_page(r["cat"], r["prog"], (ctx or {}).get("programs")))]
+              for n, u in radiko_link_list(r["items"], rk, timefree=timefree, ready=ready, skip_page=radiko_page_off(r["cat"], r["prog"], (ctx or {}).get("programs")))]
         if rl:
             # gate（今日の予定のページ）: タイムフリーは、確実に聴ける時刻（data-from）まで、ブラウザが隠す（JS が無ければ、そのまま出る）
             lines.append(('<span class="rk">' + " ".join(rl) + "</span>") if gate else " ".join(rl))
@@ -596,7 +596,10 @@ def collect_programs(schedules, now):
             continue
         _station, prog = split_station(cat, hpwatch.text_of(x.get("title")).strip())
         if prog:
-            PROGRAM_LIST.setdefault(program_key(cat, prog), {"key": program_key(cat, prog), "cat": cat, "name": prog})
+            e = PROGRAM_LIST.setdefault(program_key(cat, prog), {"key": program_key(cat, prog), "cat": cat, "name": prog})
+            start = (x.get("schedule") or {}).get("start") or ""
+            if cat == "RADIO" and start and not x.get("status") and len(e.setdefault("airs", [])) < 4:
+                e["airs"].append((hpwatch.text_of(x.get("title")).strip(), x["date"], start))   # 自動で引いた番組のページを、ダッシュボードに出すため（JSON には出さない）
 
 
 def collect_radio_scan(schedules, now, rk):
@@ -693,6 +696,21 @@ def radio_check_data(rk, state_dir, now, withdraw=()):
             cands.append({**c, "name": rk.name(c["sid"]), "delay": (wd - ref.weekday()) % 7 if wd >= 0 else 0})
         items.append({"program": prog, "key": program_key("RADIO", prog), "stations": sts, "cands": cands, "scanned": (rec.get(prog) or {}).get("scanned") or ""})
     return {"updated": now.isoformat(), "programs": items, "withdraw": [{"fix": c["fix"], "reason": c["reason"]} for c in withdraw]}
+
+
+def auto_radiko_page(rk, airs):
+    """自動で引いた radiko の番組のページ（番組表で番組名が合う放送から引いたもの）。無ければ空。ダッシュボードの『ついているもの』に出す"""
+    for title, d, start in airs:
+        prog = split_station("RADIO", title)[1]
+        for sid in rk.station_ids(title):
+            if _fixed(rk, sid, prog) is not None:
+                continue
+            p = rk.lookup(sid, radiko.ft_of(d, start), prog)
+            if p and not p.get("unchecked"):
+                u = rk.season_url(sid, p)
+                if u:
+                    return u
+    return ""
 
 
 def hello_related(x, pm, roster):
@@ -894,11 +912,15 @@ def main():
     selectable.write_options(args.out, sources)
     # 番組のリンクを入れる番組の一覧（テレビ・ラジオ）。手で入れるページが読む（今入っている TVer・radiko の番組のページも載せる）
     progs_now = load_programs()
+    def _prog_row(p):
+        cur = progs_now.get(p["key"]) or {}
+        row = {k: v for k, v in p.items() if k != "airs"}
+        row.update({"tver": str(cur.get("tver") or ""), "radiko": str(cur.get("radiko") or ""), "no_tver": bool(cur.get("no_tver")), "no_radiko": bool(cur.get("no_radiko")), "auto_radiko": ""})
+        if p["cat"] == "RADIO" and not row["radiko"] and not row["no_radiko"]:
+            row["auto_radiko"] = auto_radiko_page(rk, p.get("airs") or [])   # 手で入れていない番組の、自動で付いたページ
+        return row
     write(os.path.join(args.out, "data/programs.json"), json.dumps(
-        {"updated": now.isoformat(), "programs": sorted(
-            [{**p, "tver": str((progs_now.get(p["key"]) or {}).get("tver") or ""), "radiko": str((progs_now.get(p["key"]) or {}).get("radiko") or ""),
-              "no_tver": bool((progs_now.get(p["key"]) or {}).get("no_tver"))} for p in PROGRAM_LIST.values()],
-            key=lambda p: (p["cat"], p["name"]))},
+        {"updated": now.isoformat(), "programs": sorted([_prog_row(p) for p in PROGRAM_LIST.values()], key=lambda p: (p["cat"], p["name"]))},
         ensure_ascii=False, separators=(",", ":")))
     # 公式のJSONの ETag（今回の作り直しで使ったもの）。Worker が、公式の今の ETag と比べて、変わったときだけ rss.yml を呼ぶ
     write(os.path.join(args.out, "data/watch.json"), json.dumps(hpwatch.ETAGS, ensure_ascii=False, separators=(",", ":"), sort_keys=True))

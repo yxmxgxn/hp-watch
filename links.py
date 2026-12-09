@@ -96,6 +96,12 @@ def has_radiko_page(cat, prog, programs):
     return cat == "RADIO" and str(((programs or {}).get(program_key(cat, prog)) or {}).get("radiko") or "").startswith("https://")
 
 
+def radiko_page_off(cat, prog, programs):
+    """radiko の番組のページを、自動では付けない番組か（手で入れたページがある＝それを使う、または、手で『付けない』にした）"""
+    e = (programs or {}).get(program_key(cat, prog)) or {}
+    return has_radiko_page(cat, prog, programs) or (cat == "RADIO" and bool(e.get("no_radiko")))
+
+
 RADIO_FIXES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "radio_fixes.json")
 
 

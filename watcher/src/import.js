@@ -80,7 +80,9 @@ export function validate(body) {
   if (radiko && !RADIKO_RE.test(radiko)) return { error: "radiko は、番組のページ（https://radiko.jp/r_seasons/番号）を入れてください" };
   if (radiko && !key.startsWith("RADIO|")) return { error: "radiko は、ラジオの番組だけです" };
   if (tver && !key.startsWith("TV|")) return { error: "TVer は、テレビの番組だけです" };
-  return { key, tver, radiko };
+  const block = b.block === true;   // 空にして保存するとき、『付けない』印（TVer に無い・radiko の番組のページを付けない）にする。自動で付いた、違うものを外す
+  if (block && (tver || radiko)) return { error: "『付けない』のときは、リンクは空にしてください" };
+  return { key, tver, radiko, block };
 }
 
 // programs.json に、番組のリンクを入れる（空なら消す。TVer を入れたら、「TVer に無い」の印は外す）。名前・種類は、一覧から
@@ -91,6 +93,8 @@ export function mergeProgram(file, v, listed) {
     if (val) cur[f] = val; else delete cur[f];
   }
   if (v.tver) delete cur.no_tver;
+  if (v.radiko) delete cur.no_radiko;
+  if (v.block) { if (v.key.startsWith("TV|")) cur.no_tver = true; else cur.no_radiko = true; }   // 自動で付いたものを外す（また自動で付けない）
   programs[v.key] = cur;
   return { ...(file || {}), programs: Object.fromEntries(Object.entries(programs).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) };
 }
@@ -222,7 +226,7 @@ async function state(req, env, now) {
   const cur = (await readFile(env)).file.programs || {};
   const programs = listed.map((p) => {
     const c = cur[p.key] || {};
-    return { ...p, tver: c.tver || "", radiko: c.radiko || "", no_tver: !!c.no_tver };
+    return { ...p, tver: c.tver || "", radiko: c.radiko || "", no_tver: !!c.no_tver, no_radiko: !!c.no_radiko, auto_radiko: p.auto_radiko || "" };
   });
   return json(200, { today: jstDay(now), programs });
 }
@@ -323,6 +327,7 @@ button.sub{background:none;color:var(--link)}button:disabled{opacity:.5}
 .cand input[type=number]{width:4.5em;padding:3px 6px}.cand select{padding:3px;font:inherit;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px}
 .sec h2{font-size:1rem;margin:16px 0 4px}
 a.v{font-size:.85rem}
+#lksel{box-sizing:border-box;width:100%;padding:8px;font:inherit;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px}
 #msg{font-weight:700;margin-top:10px}.ok{color:#1a7f37}.ng{color:#c62828}
 </style></head><body><main>
 <h1>ダッシュボード</h1>
@@ -336,9 +341,15 @@ a.v{font-size:.85rem}
 
 <div class="tabs"><button type="button" id="tab-link" class="on">番組のリンク</button><button type="button" id="tab-radio">ラジオの訂正</button></div>
 <div id="pane-link">
+<div class="sec"><h2>ついているもの</h2>
+<p class="mute">TVer・radiko の番組のページが、もう付いている番組です（radiko は、自動で付いたものも）。選ぶと、いま付いているものが見えます。違うときは、上書きするか、外します。</p>
+<select id="lksel"></select>
+<div id="lkcard"></div></div>
+<div class="sec"><h2>ついていないもの</h2>
+<p class="mute">番組表・検索で見つからなかった番組です。番組のページが分かれば、入れてください。</p>
 <div class="chips" id="filters"></div>
 <p class="mute" id="count"></p>
-<div id="list"></div>
+<div id="list"></div></div>
 </div>
 <div id="pane-radio" hidden>
 <p class="mute" id="rdinfo"></p>
@@ -358,7 +369,7 @@ const post = async (path, body) => {
   const j = await r.json().catch(() => ({}));
   return { ok: r.ok, status: r.status, j };
 };
-const FILTERS = [["", "すべて"], ["TV", "テレビ"], ["RADIO", "ラジオ"], ["NONE", "リンクが無い"]];
+const FILTERS = [["", "すべて"], ["TV", "テレビ"], ["RADIO", "ラジオ"]];
 function drawFilters() {
   const box = $("filters"); box.textContent = "";
   for (const [v, label] of FILTERS) {
@@ -367,7 +378,10 @@ function drawFilters() {
     box.appendChild(b);
   }
 }
-const has = (p) => (p.cat === "TV" ? !!p.tver : !!p.radiko);
+// いま付いているページ（radiko は、手で入れたもの、無ければ自動で付いたもの。『付けない』にしたものは、付いていない）
+const eff = (p) => (p.cat === "TV" ? p.tver : (p.radiko || (p.no_radiko ? "" : p.auto_radiko || "")));
+const has = (p) => !!eff(p);
+const decided = (p) => (p.cat === "TV" ? p.no_tver : p.no_radiko);   // 『TVer に無い』『radiko の番組のページを付けない』にした番組
 function field(label, value, placeholder) {
   const l = document.createElement("label"); l.textContent = label;
   const i = document.createElement("input"); i.type = "url"; i.value = value; i.placeholder = placeholder;
@@ -375,8 +389,11 @@ function field(label, value, placeholder) {
 }
 function render() {
   const box = $("list"); box.textContent = "";
-  const shown = programs.filter((p) => !filter || (filter === "NONE" ? !has(p) : p.cat === filter));
-  $("count").textContent = programs.length ? shown.length + "番組（全" + programs.length + "番組。今日の前後のもの）" : "";
+  renderLinked();
+  const open = programs.filter((p) => !has(p) && !decided(p));
+  const shown = open.filter((p) => !filter || p.cat === filter);
+  const nd = programs.filter((p) => !has(p) && decided(p)).length;
+  $("count").textContent = programs.length ? shown.length + "番組（付いていない" + open.length + "番組／全" + programs.length + "番組。今日の前後のもの）" + (nd ? "。『付けない』にした" + nd + "番組は、ここに出しません" : "") : "";
   for (const p of shown) {
     const card = document.createElement("div"); card.className = "card";
     const t = document.createElement("div"); t.className = "t"; t.textContent = p.name;
@@ -391,6 +408,41 @@ function render() {
     box.appendChild(card);
   }
 }
+// ついているもの: プルダウンで選ぶと、いま付いているページが見える。上書き・外す
+let lkKey = "";
+function renderLinked() {
+  const sel = $("lksel"); sel.textContent = "";
+  const linked = programs.filter(has).sort((a, b) => (a.cat + a.name < b.cat + b.name ? -1 : 1));
+  const first = document.createElement("option"); first.value = ""; first.textContent = "（番組を選ぶ・" + linked.length + "番組）"; sel.appendChild(first);
+  for (const p of linked) {
+    const o = document.createElement("option"); o.value = p.key;
+    o.textContent = (p.cat === "TV" ? "テレビ" : "ラジオ") + "　" + p.name + (p.cat === "RADIO" && !p.radiko ? "（自動）" : "");
+    if (p.key === lkKey) o.selected = true;
+    sel.appendChild(o);
+  }
+  drawLinked();
+}
+function drawLinked() {
+  const box = $("lkcard"); box.textContent = "";
+  const p = programs.find((x) => x.key === lkKey && has(x));
+  if (!p) return;
+  const card = document.createElement("div"); card.className = "card";
+  const t = document.createElement("div"); t.className = "t"; t.textContent = p.name; card.appendChild(t);
+  const url = eff(p);
+  const cur = document.createElement("p"); cur.className = "mute"; cur.textContent = "いま付いているもの: ";
+  const a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = url; cur.appendChild(a);
+  if (p.cat === "RADIO") cur.appendChild(document.createTextNode(p.radiko ? "（手で入れたもの）" : "（自動で付いたもの）"));
+  card.appendChild(cur);
+  const f = field("違うときは、上書き", url, p.cat === "TV" ? "https://tver.jp/series/…" : "https://radiko.jp/r_seasons/…");
+  card.append(f.l, f.i);
+  const s = document.createElement("button"); s.type = "button"; s.textContent = "上書き保存";
+  s.addEventListener("click", () => save(p, f.i.value.trim(), s));
+  const d = document.createElement("button"); d.type = "button"; d.className = "sub"; d.textContent = "付けない（外す）";
+  d.addEventListener("click", () => { if (confirm("「" + p.name + "」の番組のページを外します。自動でも、付けなくなります。")) save(p, "", d, true); });
+  card.append(s, d);
+  box.appendChild(card);
+}
+$("lksel").addEventListener("change", () => { lkKey = $("lksel").value; drawLinked(); });
 async function loadList(quiet) {
   try {
     const r = await post("/import/state", {});
@@ -407,10 +459,10 @@ async function loadList(quiet) {
     return false;
   }
 }
-async function save(p, url, btn) {
+async function save(p, url, btn, block) {
   btn.disabled = true; msg("保存しています…");
   try {
-    const r = await post("/import/save", { program: p.key, tver: p.cat === "TV" ? url : "", radiko: p.cat === "RADIO" ? url : "" });
+    const r = await post("/import/save", { program: p.key, tver: p.cat === "TV" ? url : "", radiko: p.cat === "RADIO" ? url : "", block: block === true });
     if (!r.ok) { msg(r.j.error || "失敗しました（" + r.status + "）", "ng"); return; }
     msg("保存しました。" + (r.j.note || "今日の予定に反映されるまで、少し待ってください"), "ok");
     await loadList(true);
