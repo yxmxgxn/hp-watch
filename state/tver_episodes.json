@@ -381,6 +381,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-hcc8ccbdbda7e8155",
+   "air": "2026-12-09",
+   "until": "2026-12-12",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epz453vnvl",
+     "ep": {
+      "date": "2026-12-09",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　決勝"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-h512fdc7fa32e453d",
    "air": "2026-12-09",
    "until": "2026-12-12",
@@ -412,6 +432,26 @@
       "date": "2026-12-08",
       "kind": "air",
       "title": "Da-iCE「うららか」にドラマとLOVEマシーンの記憶"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h3577444440cb8a6b",
+   "air": "2026-12-10",
+   "until": "2026-12-13",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epz453vnvl",
+     "ep": {
+      "date": "2026-12-09",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　決勝"
      }
     }
    ],
@@ -517,6 +557,26 @@
    ],
    "source": "auto",
    "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h19c3988a4e15a64c",
+   "air": "2026-12-14",
+   "until": "2026-12-17",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epz453vnvl",
+     "ep": {
+      "date": "2026-12-09",
+      "kind": "air",
+      "title": "シリーズ２０２６　第３戦　決勝"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
    "match": "exact",
    "rule": 5
   },
