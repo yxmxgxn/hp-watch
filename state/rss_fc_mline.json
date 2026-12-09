@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-09T23:00:00+09:00",
+"fcgroups": [
+"inabamanaka"
+],
+"guid": "mline-SEHLU5RsRpkrBtR3",
+"html": "<p>FCイベント ・ 2026.12.09</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=SEHLU5RsRpkrBtR3\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=SEHLU5RsRpkrBtR3",
+"name": "【アンケート募集：東京公演】稲場愛香バースデーイベントLv29 〜20代ラストもよろしくね〜",
+"sort": "2026-12-0999",
+"title": "2026.12.09 [FCイベント] 【アンケート募集：東京公演】稲場愛香バースデーイベントLv29 〜20代ラストもよろしくね〜"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4707,21 +4723,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=VWYHYhPjyfV4Kijq",
 "sort": "2026-04-0936",
 "title": "2026.04.09 [チケット] 「中澤裕子 Birthday☆Live 2026 ～５ ＋ ３～」FC先行受付のお知らせ"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2026-03-27T12:00:00+09:00",
-"fcgroups": [
-"iidakaori"
-],
-"guid": "mline-hkZjbm0wRubw9YRg",
-"html": "<p>ニュース ・ 2026.03.27</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=hkZjbm0wRubw9YRg\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=hkZjbm0wRubw9YRg",
-"sort": "2026-03-2746",
-"title": "2026.03.27 [ニュース] 「Hello! Projectデジタルコレクション」に新トレカが追加されました！"
 }
 ],
 "people": [

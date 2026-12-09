@@ -1,6 +1,28 @@
 {
-"etag": "\"bb288e378dd9434dcf14c4209fa639aa\"",
+"etag": "\"9577baeebdc7d2592ac76a4df46d324d\"",
 "items": [
+{
+"categories": [
+"お知らせ",
+"臨時店",
+"モーニング娘。'26"
+],
+"cats": [
+"news",
+"extra"
+],
+"date": "2026-12-09T18:50:49+09:00",
+"general": false,
+"guid": "shop-212048",
+"html": "",
+"link": "https://www.helloshop.info/news/info/20261209_212048.html",
+"name": "12/11（金）『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』臨時出店情報",
+"sort": "2026-12-09T18:50:49+09:00",
+"title": "12/11（金）『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』臨時出店情報",
+"who": [
+"morningmusume"
+]
+},
 {
 "categories": [
 "グッズ",
