@@ -81,6 +81,26 @@
    "rule": 5
   },
   {
+   "guid": "upfront-media-h7bccf81a79b23693",
+   "air": "2026-12-06",
+   "until": "2026-12-09",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep3zuy3gp6",
+     "ep": {
+      "date": "2026-12-06",
+      "kind": "air",
+      "title": "東海エリア絶景＆グルメ！安城デンパークの冬ツリー＆豊田紅葉カフェ"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h1ea229c05c47402b",
    "air": "2026-12-07",
    "until": "2026-12-10",
@@ -257,6 +277,26 @@
    ],
    "source": "auto",
    "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h1156dccbc508b186",
+   "air": "2026-12-08",
+   "until": "2026-12-11",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep1leorjx7",
+     "ep": {
+      "date": "2026-12-08",
+      "kind": "air",
+      "title": "【東京・鎌倉街道】都心に残る「中道」の歴史に迫る"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-09",
    "match": "exact",
    "rule": 5
   },
