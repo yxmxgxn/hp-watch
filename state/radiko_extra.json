@@ -231,168 +231,224 @@
 "scanned": "2026-12-09"
 },
 "TREASURE TIMES": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "go!go!vanillasジェットセイヤのGO!GO! JETT RADIO": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "miracle!!": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "あさcafé": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "お昼はZETTAIラジTIME": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "つばきファクトリー 河西結心のYOU＆ME MUSIC": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "つばきファクトリーと梨子のradiko推進委員会": {
+"cands": [
+{
+"count": 2,
+"sid": "ABS",
+"time": "12:30",
+"title": "つばきファクトリーと梨子のradiko推進委員会",
+"wd": "土"
+}
+],
 "found": [
 "ABS"
 ],
 "scanned": "2026-12-09"
 },
 "つばきファクトリーの『今夜だけ浮かレディオ 』": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "とれたてワイド朝生！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "アイドルしか勝たん！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "アンジュルムステーション1422": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "アーティストフラッシュ": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "エイスケとEscape！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "カモ☆れでぃ★Night！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "カーナビラジオ午後一番！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "キャッチ！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "キューン！MUSIC": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "クラップリスト": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ザ・ギース尾関高文とOCHA NORMA広本瑠璃の年の差ラジオ": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "フライトPark ～ 出発時刻は夕方4時30分！": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ボンソワ モンシュエル 〜谷本安美のあんみぃボンソワ〜": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ボンソワ モンシュエル〜Juice=Juice入江里咲のスマイルボンソワ〜": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ボンソワ モンシュエル〜山﨑愛生のメイボンソワ〜": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ボンソワ モンシュエル〜稲場愛香のまなかん♡ボンソワ〜": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ミュージックライン": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ミュージック・パーティー": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ミリアド・ジェネティクス presents七海うららのパラレルーム": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "モーニング娘。'26のモーニング女学院～放課後ミーティング～": {
+"cands": [],
 "found": [
 "RNC"
 ],
 "scanned": "2026-12-09"
 },
 "モーニング娘。'26井上春華のはるさんち": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ヤングタウン土曜日": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ラジてん": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ラジオ日本「60TRY部」※森戸知沙希と交代で出演": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "ラジオ日本「60TRY部」※竹内朱莉と交代で出演": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "レコメンド！": {
+"cands": [
+{
+"count": 8,
+"sid": "E-RADIO",
+"time": "10:53",
+"title": "レコメンド滋賀",
+"wd": "水"
+}
+],
 "found": [
 "E-RADIO"
 ],
 "scanned": "2026-12-09"
 },
 "佐藤優樹のDominant Life!": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "土曜日の推し事": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "夕刊ラジオ": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "宮崎由加とOCHA NORMA中山夏月姫の Pinky Friday GOLD": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "宮本佳林の雑談ラジオ": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
 "小林萌花の ほのクラ。": {
+"cands": [],
 "found": [],
 "scanned": "2026-12-09"
 },
