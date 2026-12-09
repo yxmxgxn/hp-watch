@@ -421,6 +421,15 @@ if (dataDir) {
   const fx4 = im.mergeFix(im.mergeFix({ fixes: [] }, im.validateFix({ action: "add", program: "P", to: ["B", "A"], delay_days: 0 }), "2026-12-08"), im.validateFix({ action: "remove", kind: "add", program: "P", to: ["A", "B"] }), "2026-12-08");
   assert(fx4.fixes.length === 0, "訂正: 取り下げ（足した局。局の順は問わない）");
 
+  // 付けない（自動で付いた、違うものを外す）
+  assert(im.validate({ program: "RADIO|x", block: true }).block === true && im.validate({ program: "RADIO|x", radiko: "https://radiko.jp/r_seasons/1", block: true }).error, "付けない: リンクは空のときだけ");
+  const nb = im.mergeProgram({ programs: {} }, { key: "RADIO|x", tver: "", radiko: "", block: true }, { cat: "RADIO", name: "X" });
+  assert(nb.programs["RADIO|x"].no_radiko === true && !("radiko" in nb.programs["RADIO|x"]), "付けない: ラジオは no_radiko の印");
+  const nb2 = im.mergeProgram(nb, { key: "RADIO|x", tver: "", radiko: "https://radiko.jp/r_seasons/9", block: false }, { cat: "RADIO", name: "X" });
+  assert(nb2.programs["RADIO|x"].radiko.endsWith("9") && !("no_radiko" in nb2.programs["RADIO|x"]), "付けない: ページを入れたら、印は外れる");
+  const nb3 = im.mergeProgram({ programs: { "TV|y": { cat: "TV", name: "Y", tver: "https://tver.jp/series/sry" } } }, { key: "TV|y", tver: "", radiko: "", block: true }, { cat: "TV", name: "Y" });
+  assert(nb3.programs["TV|y"].no_tver === true && !("tver" in nb3.programs["TV|y"]), "付けない: テレビは、TVer を外して no_tver（探さない）");
+
   const prev = globalThis.fetch;
   const realFetch = prev;
   const log = [];
