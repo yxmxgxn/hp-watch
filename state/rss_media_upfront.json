@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"TV",
+"牧野真莉愛"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-10T12:00:00+09:00",
+"general": false,
+"groups": [
+"55"
+],
+"guid": "upfront-media-h57c5fa4b59a30a54",
+"html": "<p>出演: 牧野真莉愛</p><ul><li><a href=\"https://www.ytv.co.jp/chopro_ultra/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E8%AA%AD%E5%A3%B2%E3%83%86%E3%83%AC%E3%83%93%E3%80%8C%E8%B6%85%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83ULTRA%E3%80%8D&amp;dates=20270110T140000%2F20270110T155500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.ytv.co.jp/chopro_ultra/",
+"name": "読売テレビ「超プロ野球ULTRA」",
+"sort": "2027-01-10 14:00",
+"title": "[TV] 1/10(日) 14:00 読売テレビ「超プロ野球ULTRA」",
+"who": [
+"maria_makino"
+]
+},
+{
+"categories": [
 "MAGAZINE",
 "牧野真莉愛"
 ],
@@ -527,6 +550,7 @@
 "h529317e2d0c5aab4": "2026-11-14",
 "h53b839042bf75b43": "2027-07-08",
 "h5429d048d17f277e": "2026-12-11",
+"h57c5fa4b59a30a54": "2027-01-10",
 "h5af0dceb0ec6c523": "2026-11-28",
 "h5af14c65ee11e212": "2026-10-11",
 "h5c4262cfdc4abc46": "2026-10-23",
@@ -621,7 +645,8 @@
 "s2431": "2026-12-04",
 "s2479": "2026-12-11",
 "s2480": "2026-12-12",
-"s2498": "2026-12-14"
+"s2498": "2026-12-14",
+"s2506": "2027-01-10"
 },
 "series": {
 "MAGAZINE|光文社jj": "2026-12-04",
