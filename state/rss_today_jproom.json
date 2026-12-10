@@ -1,19 +1,5 @@
 {
 "items": {
-"jproom-today-2026-12-04": {
-"categories": [
-"EVENT",
-"RADIO",
-"STREAM"
-],
-"date": "2026-12-04T05:00:00+09:00",
-"groups": [],
-"guid": "jproom-today-2026-12-04",
-"html": "<p><a href=\"https://hello-rss.karin-archive.com/today/jproom/#d-2026-12-04\">最新の内容を見る</a>（リーダーの記事は、あとから付くリンクが、反映されないことがあります）</p><ul><li><b>—</b> [EVENT] <a href=\"https://www.jp-r.co.jp/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/\">3rdシングル発売記念 リミスタ インターネットサイン会</a><br>出演: 佐藤優樹</li><li><b>—</b> [STREAM] <a href=\"https://helloproject-stream.com/\">＜ハロショ大阪独演会 第十八席＞～佐々木莉佳子～トークイベント</a><br>出演: 佐々木莉佳子</li><li><b>18:00</b> [RADIO] <a href=\"https://hellofive.jp/program/pinky-friday-gold/\">宮崎由加とOCHA NORMA中山夏月姫の Pinky Friday GOLD</a>（エフエム石川）<br>出演: 宮崎由加<br><a href=\"https://radiko.jp/r_seasons/10023696\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=HELLOFIVE&amp;t=20261204180000\">radiko（エフエム石川）</a></li><li><b>21:45</b> [RADIO] <a href=\"https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/\">ミュージックライン</a>（NHK-FM）<br>出演: 譜久村聖<br><a href=\"https://radiko.jp/r_seasons/47785\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=JOAK-FM&amp;t=20261204214500\">radiko（NHK FM(東京)）</a></li><li><b>22:55</b> [RADIO] <a href=\"https://hfm.jp/program/music-voice/\">MUSIC VOICE</a>（広島FM）<br>出演: 譜久村聖<br><a href=\"https://radiko.jp/r_seasons/10002208\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=HFM&amp;t=20261204225500\">radiko（広島FM）</a></li><li><b>23:00</b> [RADIO] <a href=\"http://www.crt-radio.co.jp/\">MUSIC GARDEN</a>（CRT栃木放送）<br>出演: 小関舞<br><a href=\"https://radiko.jp/r_seasons/10024042\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=CRT&amp;t=20261204230000\">radiko（CRT栃木放送）</a></li></ul><p>ラジオの radiko のリンクは、番組のページ（最新回・過去の放送回の一覧）と、その局のその回のタイムフリー（放送後1週間。放送が終わって、しばらくたつまでは、まだ聴けないことがあります）です。放送回があるかは、番組のページで、ご確認ください。</p>",
-"link": "https://www.jp-r.co.jp/schedule/",
-"sort": "2026-12-04",
-"title": "12/4(金)の予定（6件）"
-},
 "jproom-today-2026-12-05": {
 "categories": [
 "CONCERT",

@@ -1,21 +1,5 @@
 {
 "items": {
-"hp-today-2026-12-04": {
-"categories": [
-"EVENT",
-"RADIO",
-"STREAM",
-"TV",
-"WEB"
-],
-"date": "2026-12-04T05:00:00+09:00",
-"groups": [],
-"guid": "hp-today-2026-12-04",
-"html": "<p><a href=\"https://hello-rss.karin-archive.com/today/#d-2026-12-04\">最新の内容を見る</a>（リーダーの記事は、あとから付くリンクが、反映されないことがあります）</p><ul><li><b>—</b> [EVENT] <a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=4vHQaGIeRsVF53eG\">BEYOOOOONDS FCイベント2026 ～クリスマスの陣ZIN～</a> [FC限定]<br>出演: BEYOOOOONDS</li><li><b>05:30</b> [TV] <a href=\"https://www.teletama.jp/v-clips/\">V-Clips</a>（テレビ埼玉）<br>出演: BEYOOOOONDS</li><li><b>07:00</b> [TV] <a href=\"https://www.utanavi-max.com/\">うたなびMAX！！</a>（岐阜放送）<br>出演: BEYOOOOONDS</li><li><b>10:24</b> [TV] <a href=\"http://www.tbc-sendai.co.jp/03tv/watchin/hirumade.html\">ひるまでウォッチン！</a>（tbc東北放送）<br>出演: BEYOOOOONDS：江口紗耶・清野桃々姫・小島はな</li><li><b>12:10</b> [RADIO] <a href=\"https://rkk.jp/raditen/\">ラジてん</a>（熊本放送）<br>出演: BEYOOOOONDS：小林萌花・大坪茉乃<br><a href=\"https://radiko.jp/r_seasons/10003531\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=RKK&amp;t=20261204121000\">radiko（RKKラジオ）</a></li><li><b>18:00</b> [RADIO] <a href=\"https://hellofive.jp/program/pinky-friday-gold/\">宮崎由加とOCHA NORMA中山夏月姫の Pinky Friday GOLD</a>（エフエム石川）<br>出演: OCHA NORMA：中山夏月姫<br><a href=\"https://radiko.jp/r_seasons/10023696\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=HELLOFIVE&amp;t=20261204180000\">radiko（エフエム石川）</a></li><li><b>18:00</b> [STREAM] <a href=\"https://helloproject-stream.com/\">＜ハロショ大阪二人会 第四十九席＞～つばきファクトリー土居楓奏＆西村乙輝～トークイベント</a><br>出演: つばきファクトリー：土居楓奏・西村乙輝</li><li><b>19:00</b> [TV] <a href=\"https://www.ybs.jp/tetetetv/\">やまなし調ベラーズ ててて！TV</a>（YBS山梨放送）<br>出演: つばきファクトリー：河西結心<br><a href=\"https://tver.jp/series/srqpej94kw\">TVer（番組）</a></li><li><b>19:00</b> [WEB] <a href=\"http://www.youtube.com/helloprojectstation\">ハロ！ステ</a>（YouTube）<br>出演: HELLO! PROJECT<br><a href=\"https://www.youtube.com/helloprojectstation\">YouTube（チャンネル）</a></li><li><b>22:30</b> [RADIO] <a href=\"https://www.kbs-kyoto.co.jp/\">モーニング娘。'26のモーニング女学院～放課後ミーティング～</a>（KBS京都）<br>出演: モーニング娘。'26<br><a href=\"https://radiko.jp/r_seasons/10021935\">radiko（番組ページ）</a> <a href=\"https://radiko.jp/share/?sid=KBS&amp;t=20261204223000\">radiko（KBS京都ラジオ）</a></li><li><b>27:05</b> [TV] <a href=\"https://www.teletama.jp/v-clips/\">V-Clips</a>（テレビ埼玉）<br>出演: BEYOOOOONDS</li></ul><p>ラジオの radiko のリンクは、番組のページ（最新回・過去の放送回の一覧）と、その局のその回のタイムフリー（放送後1週間。放送が終わって、しばらくたつまでは、まだ聴けないことがあります）です。放送回があるかは、番組のページで、ご確認ください。</p>",
-"link": "https://helloproject.com/schedule/",
-"sort": "2026-12-04",
-"title": "12/4(金)の予定（11件）"
-},
 "hp-today-2026-12-05": {
 "categories": [
 "CONCERT",
