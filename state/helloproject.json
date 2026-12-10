@@ -4976,6 +4976,34 @@
 "status": null,
 "title": "アンジュルム 2026秋 風林火山・弐"
 },
+"h0da18044a95734c8": {
+"artists": [
+36
+],
+"category": "EVENT",
+"date": "2026-12-09",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=j6NV9t4QIwtGu3Yw",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "市川市文化会館 大ホール （千葉）",
+"start": null,
+"status": null,
+"title": "Juice=Juice FCイベント2026 ～メリクリ×Juice×Box～"
+},
 "h0dabb9436e47b22e": {
 "artists": [
 36
@@ -6727,6 +6755,26 @@
 "start": "16:00",
 "status": null,
 "title": "広島FM「江本一真のゴッジ」"
+},
+"h1496c9a6340b86bc": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-09",
+"end": "24:44",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/",
+"members": [
+591,
+592,
+665
+],
+"note": "※放送時間が変更になる可能性があります。",
+"start": "24:29",
+"status": null,
+"title": "HBCテレビ「もんすけインフォメーション」"
 },
 "h149a328b9d8b9b0a": {
 "artists": [
@@ -17711,6 +17759,26 @@
 "start": null,
 "status": null,
 "title": "今日は上村麗菜（ロージークロニクル）の19歳の誕生日です！"
+},
+"h4e99652af204f8e6": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-09",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nack5.co.jp/program/allthefeels/",
+"members": [
+665,
+708,
+709
+],
+"note": "",
+"start": "23:00",
+"status": null,
+"title": "NACK5「ALL The Feels」"
 },
 "h4ec7d49764473a8b": {
 "artists": [
@@ -41944,6 +42012,34 @@
 "status": null,
 "title": "TJカゴシマweb"
 },
+"hcb1d1d40537a9d82": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-09",
+"end": "05:40",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "05:30",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
+},
 "hcb21e96cffbc78c4": {
 "artists": [
 634
@@ -46566,6 +46662,34 @@
 ],
 "category": "TV",
 "date": "2026-12-04",
+"end": "27:15",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "27:05",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
+},
+"he0392a52a05b800e": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-09",
 "end": "27:15",
 "isFc": false,
 "label": null,
@@ -53233,34 +53357,6 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"s1382": {
-"artists": [
-36
-],
-"category": "EVENT",
-"date": "2026-12-09",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=j6NV9t4QIwtGu3Yw",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "市川市文化会館 大ホール （千葉）",
-"start": null,
-"status": null,
-"title": "Juice=Juice FCイベント2026 ～メリクリ×Juice×Box～"
-},
 "s1412": {
 "artists": [
 676
@@ -54948,7 +55044,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/",
+"link": "https://w.pia.jp/t/helloproject2027-winter/",
 "members": [
 13,
 67,
@@ -55963,62 +56059,6 @@
 "status": null,
 "title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
 },
-"s2343": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-09",
-"end": "05:40",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "05:30",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
-"s2344": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-09",
-"end": "27:15",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "27:05",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
 "s2345": {
 "artists": [
 585
@@ -56149,26 +56189,6 @@
 "status": null,
 "title": "BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027"
 },
-"s2381": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-09",
-"end": "24:44",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/",
-"members": [
-591,
-592,
-665
-],
-"note": "※放送時間が変更になる可能性があります。",
-"start": "24:29",
-"status": null,
-"title": "HBCテレビ「もんすけインフォメーション」"
-},
 "s2382": {
 "artists": [
 585
@@ -56284,25 +56304,25 @@
 "status": null,
 "title": "長崎放送「MUSIC WOLF TV」"
 },
-"s2419": {
+"s2405": {
 "artists": [
 585
 ],
 "category": "RADIO",
-"date": "2026-12-09",
-"end": "23:30",
+"date": "2026-12-15",
+"end": "21:30",
 "isFc": false,
 "label": null,
-"link": "https://www.nack5.co.jp/program/allthefeels/",
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
 "members": [
-665,
-708,
-709
+462,
+540,
+593
 ],
-"note": "",
-"start": "23:00",
+"note": "※コメント",
+"start": "21:00",
 "status": null,
-"title": "NACK5「ALL The Feels」"
+"title": "NBCラジオ「MUSIC WOLF」"
 },
 "s2420": {
 "artists": [
@@ -56648,5 +56668,5 @@
 "title": "CDジャーナル2027冬号"
 }
 },
-"versionDir": "2612091800-sS8oGvPQXr9uCSDt"
+"versionDir": "2612101800-o55wcnD3dZe8YJnS"
 }

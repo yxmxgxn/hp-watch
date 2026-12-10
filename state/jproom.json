@@ -227,7 +227,7 @@
 ],
 "category": "RADIO",
 "date": null,
-"end": "17:45",
+"end": "18:00",
 "isFc": false,
 "label": "毎週月曜日",
 "link": "https://www.mbs1179.com/",
@@ -1581,6 +1581,22 @@
 "status": null,
 "title": "CBCラジオ「チュウモリ木曜日 推しマシ」"
 },
+"h194ba51d0d35bf54": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-09",
+"end": "25:00",
+"isFc": false,
+"label": null,
+"link": "https://www.nack5.co.jp/program/shuka_radio/",
+"members": [],
+"note": "※コメント",
+"start": "24:30",
+"status": null,
+"title": "NACK5「斉藤朱夏 しゅかラジ！」"
+},
 "h195c0c19c477c94d": {
 "artists": [
 40
@@ -2410,6 +2426,22 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
+"h3555612e2d6488ea": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-09",
+"end": "18:25",
+"isFc": false,
+"label": null,
+"link": "https://www.zf-web.com/tv/news/hidamino/post.html",
+"members": [],
+"note": "※コメント",
+"start": "18:00",
+"status": null,
+"title": "ぎふチャン「ヒダミノ」"
+},
 "h35eb953bb9633585": {
 "artists": [
 5
@@ -2667,6 +2699,22 @@
 "start": "13:50",
 "status": null,
 "title": "九州朝日放送「地元応援live Wish＋」"
+},
+"h3cf6d72211dd2441": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-08",
+"end": "15:00",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/radio/carnavi/",
+"members": [],
+"note": "",
+"start": "12:00",
+"status": null,
+"title": "HBCラジオ「カーナビラジオ午後一番！」"
 },
 "h3d0700508e3f2254": {
 "artists": [
@@ -7180,6 +7228,22 @@
 "status": null,
 "title": "今日は石田亜佑美の誕生日です！"
 },
+"hc07f02ec3c1d2d46": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-09",
+"end": "24:44",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/",
+"members": [],
+"note": "※放送時間が変更になる可能性があります。",
+"start": "24:29",
+"status": null,
+"title": "HBCテレビ「もんすけインフォメーション」"
+},
 "hc1fbcb19b41911a4": {
 "artists": [
 40
@@ -8823,7 +8887,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8843,7 +8907,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8899,7 +8963,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8919,7 +8983,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9063,6 +9127,22 @@
 "status": null,
 "title": "MUSIC ON! TV「Juice=Juice 10th ANNIVERSARY ～We are Juice=Juice!～＜#4＞」"
 },
+"hff64cecbcf1ae965": {
+"artists": [
+11
+],
+"category": "EVENT",
+"date": "2026-12-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
+},
 "hffa248e0d6b11489": {
 "artists": [
 5,
@@ -9130,22 +9210,6 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪独演会 第十九席＞～宮本佳林～』トークイベント"
-},
-"s1807": {
-"artists": [
-11
-],
-"category": "EVENT",
-"date": "2026-12-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
 },
 "s1808": {
 "artists": [
@@ -9676,22 +9740,6 @@
 "status": null,
 "title": "UHB北海道文化放送「TANTO MUSIK」"
 },
-"s2208": {
-"artists": [
-5
-],
-"category": "RADIO",
-"date": "2026-12-08",
-"end": "15:00",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/radio/carnavi/",
-"members": [],
-"note": "",
-"start": "12:00",
-"status": null,
-"title": "HBCラジオ「カーナビラジオ午後一番！」"
-},
 "s2209": {
 "artists": [
 5
@@ -9772,22 +9820,6 @@
 "status": null,
 "title": "ぎふチャン「土曜日の推し事」"
 },
-"s2319": {
-"artists": [
-5
-],
-"category": "TV",
-"date": "2026-12-09",
-"end": "18:25",
-"isFc": false,
-"label": null,
-"link": "https://www.zf-web.com/tv/news/hidamino/post.html",
-"members": [],
-"note": "※コメント",
-"start": "18:00",
-"status": null,
-"title": "ぎふチャン「ヒダミノ」"
-},
 "s2325": {
 "artists": [
 483
@@ -9819,22 +9851,6 @@
 "start": null,
 "status": null,
 "title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
-},
-"s2358": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-09",
-"end": "24:44",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/",
-"members": [],
-"note": "※放送時間が変更になる可能性があります。",
-"start": "24:29",
-"status": null,
-"title": "HBCテレビ「もんすけインフォメーション」"
 },
 "s2360": {
 "artists": [
@@ -9948,21 +9964,21 @@
 "status": null,
 "title": "大分放送「フライトPark ～ 出発時刻は夕方4時30分！」"
 },
-"s2422": {
+"s2416": {
 "artists": [
-5
+11
 ],
 "category": "RADIO",
-"date": "2026-12-09",
-"end": "25:00",
+"date": "2026-12-16",
+"end": "11:50",
 "isFc": false,
 "label": null,
-"link": "https://www.nack5.co.jp/program/shuka_radio/",
+"link": "https://www.nbc-radio.jp/radio/asakara/",
 "members": [],
-"note": "※コメント",
-"start": "24:30",
+"note": "",
+"start": "08:15",
 "status": null,
-"title": "NACK5「斉藤朱夏 しゅかラジ！」"
+"title": "NBCラジオ「あさかラ」"
 },
 "s2432": {
 "artists": [
@@ -10689,7 +10705,7 @@
 5
 ],
 "category": "TV",
-"date": "2026-12-08",
+"date": "2026-12-15",
 "end": "24:44",
 "isFc": false,
 "label": null,
@@ -10827,6 +10843,102 @@
 "start": "14:20",
 "status": null,
 "title": "HTB「イチ盛り！」"
+},
+"s2507": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-11",
+"end": "25:13",
+"isFc": false,
+"label": null,
+"link": "https://www.rsk.co.jp/tv/yutanpo/",
+"members": [],
+"note": "",
+"start": "24:43",
+"status": null,
+"title": "RSK山陽放送「ユタンポ」"
+},
+"s2509": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-14",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://radio.rcc.jp/yorunova/",
+"members": [],
+"note": "",
+"start": "21:00",
+"status": null,
+"title": "RCCラジオ「ヨルノバ」"
+},
+"s2510": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-16",
+"end": "11:00",
+"isFc": false,
+"label": null,
+"link": "https://kry.co.jp/radio/asa/",
+"members": [],
+"note": "",
+"start": "07:00",
+"status": null,
+"title": "山口放送「KRY Morning Up」"
+},
+"s2511": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-17",
+"end": "18:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fm-okayama.co.jp/passage/",
+"members": [],
+"note": "",
+"start": "17:00",
+"status": null,
+"title": "FM岡山「PASSAGE」"
+},
+"s2512": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://fm807.jp/program/tj/",
+"members": [],
+"note": "",
+"start": "18:20",
+"status": null,
+"title": "FM徳島「T-Joint」"
+},
+"s2513": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-24",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fm-sanin.co.jp/program/go",
+"members": [],
+"note": "",
+"start": "17:20",
+"status": null,
+"title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
 },
 "s788": {
 "artists": [
@@ -10973,5 +11085,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612081800-HF0rbHO3vZOR3ZZI"
+"versionDir": "2612101800-o55wcnD3dZe8YJnS"
 }
