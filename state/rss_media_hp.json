@@ -2,6 +2,32 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"BEYOOOOONDS：前田こころ・岡村美波・里吉うたの"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-10T12:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-hcd1d923e72ff7649",
+"html": "<p>出演: BEYOOOOONDS：前田こころ・岡村美波・里吉うたの</p><p>※コメント</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.nbc-radio.jp/radio/music-wolf/\">番組ページ</a></li><li><a href=\"https://radiko.jp/r_seasons/10002240\">radiko 番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=NBC&amp;t=20261215210000\">radiko タイムフリー（NBCラジオ・無料で聴けるのは佐賀・長崎）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NBC%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%8CMUSIC+WOLF%E3%80%8D&amp;dates=20261215T210000%2F20261215T213000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"name": "NBCラジオ「MUSIC WOLF」",
+"sort": "2026-12-15 21:00",
+"title": "[RADIO] 12/15(火) 21:00 NBCラジオ「MUSIC WOLF」",
+"who": [
+"beyooooonds",
+"kokoro_maeda",
+"minami_okamura",
+"utano_satoyoshi"
+]
+},
+{
+"categories": [
 "MAGAZINE",
 "Juice=Juice：工藤由愛"
 ],
@@ -2852,6 +2878,7 @@
 "hcc766dddc7280404": "2026-10-31",
 "hccbbd8630aa6b945": "2026-11-05",
 "hcd022677b2949ce2": "2026-11-28",
+"hcd1d923e72ff7649": "2026-12-15",
 "hcd3df0451a4b10af": "2026-12-11",
 "hcd60ef59ee876b5a": "2026-11-21",
 "hce7141305e44ce7c": "2026-10-20",
@@ -3046,6 +3073,7 @@
 "s2399": "2026-12-04",
 "s2400": "2026-12-06",
 "s2404": "2026-12-10",
+"s2405": "2026-12-15",
 "s2406": "2026-12-06",
 "s2417": "2026-12-07",
 "s2418": "2026-12-08",

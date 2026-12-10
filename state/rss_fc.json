@@ -11,6 +11,42 @@
 },
 "items": [
 {
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-10T12:00:00+09:00",
+"fcgroups": [
+"angerme",
+"beyooooonds",
+"morningmusume",
+"ochanorma",
+"tsubakifactory"
+],
+"guid": "fc-8RALBU9myYhaV8uk",
+"html": "<p>配信 ・ 2026.12.10</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=8RALBU9myYhaV8uk\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=8RALBU9myYhaV8uk",
+"name": "【HELLO! PROJECT STREAM】オリジナル新番組「3-Talk Room Vol.2 」配信スタート！",
+"sort": "2026-12-1099",
+"title": "2026.12.10 [配信] 【HELLO! PROJECT STREAM】オリジナル新番組「3-Talk Room Vol.2 」配信スタート！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-10T12:00:00+09:00",
+"fcgroups": [
+"rosychronicle"
+],
+"guid": "fc-h56418b19b176",
+"html": "<p>ニュース ・ 2026.12.10</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=I4RixN789rZBApr0&amp;ccid=14&amp;gid=12&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=I4RixN789rZBApr0&ccid=14&gid=12&@rst=all",
+"name": "Rosy Movieを更新しました。",
+"sort": "2026-12-1098",
+"title": "2026.12.10 [ニュース] Rosy Movieを更新しました。"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
