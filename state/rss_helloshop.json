@@ -1,6 +1,24 @@
 {
-"etag": "\"80fc3be98c070057ada4458d4628db28\"",
+"etag": "\"a9d987de7f664e288d9d122ba8013f7d\"",
 "items": [
+{
+"categories": [
+"お知らせ",
+"WebStore"
+],
+"cats": [
+"news"
+],
+"date": "2026-12-10T12:00:13+09:00",
+"general": true,
+"guid": "shop-212104",
+"html": "",
+"link": "https://www.helloshop.info/news/info/20261210_212104.html",
+"name": "ハロー！プロジェクト オフィシャルショップ WebStore ～移転のお知らせ～",
+"sort": "2026-12-10T12:00:13+09:00",
+"title": "ハロー！プロジェクト オフィシャルショップ WebStore ～移転のお知らせ～",
+"who": []
+},
 {
 "categories": [
 "お知らせ",
