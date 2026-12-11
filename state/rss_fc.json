@@ -11,6 +11,22 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-11T19:00:00+09:00",
+"fcgroups": [
+"beyooooonds"
+],
+"guid": "fc-h63007fab35b9",
+"html": "<p>ニュース ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=pxNXTWKHv4eM2dSE&amp;ccid=11&amp;gid=9&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=pxNXTWKHv4eM2dSE&ccid=11&gid=9&@rst=all",
+"name": "BEYOOOOONDS MOOOOOVIEを更新しました。",
+"sort": "2026-12-1199",
+"title": "2026.12.11 [ニュース] BEYOOOOONDS MOOOOOVIEを更新しました。"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
