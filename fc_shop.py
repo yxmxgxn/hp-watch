@@ -238,6 +238,7 @@ SHOP_CATS = [("news", "お知らせ"), ("event", "イベント"), ("goods", "グ
 SHOP_CAT_ALIASES = {"グッズ": "goods", "生写真": "photo", "ショップ": "shop", "店頭": "shops"}
 # カテゴリでも、グループでもない印（店舗名・販売方法）。これ以外の呼び名が出たら、知らせる
 SHOP_OTHER_LABELS = {"名古屋", "大阪", "WebStore"}
+SHOP_STATUS_LABELS = {"掲載期間終了"}   # 記事に、あとから付く状態の印（知っている呼び名だが、出なくなっても知らせない）
 
 
 def shop_get(url, etag=None):
@@ -271,42 +272,90 @@ def shop_classify(labels):
 def shop_unknown(items):
     """分類できない呼び名（カテゴリ・グループ・店舗名のどれでもない名前）と、カテゴリが1つも付かない記事の数。
     公式がカテゴリを作り替えたとき（リニューアルで起きた）に、気づくため"""
-    known = {l for _, l in SHOP_WHO} | {l for _, l in SHOP_CATS} | set(SHOP_CAT_ALIASES) | SHOP_OTHER_LABELS
+    known = {l for _, l in SHOP_WHO} | {l for _, l in SHOP_CATS} | set(SHOP_CAT_ALIASES) | SHOP_OTHER_LABELS | SHOP_STATUS_LABELS
     labels = sorted({l for i in items for l in i["categories"]} - known)
     return labels, sum(1 for i in items if not shop_classify(i["categories"])[1])
 
 
+SHOP_SILENT_MIN = 40    # 「出なくなった」と見る、最低の件数（その分類の最後の記事より新しい記事が、これより多い）
+SHOP_SILENT_DAYS = 14   # 同じく、最低の日数（最後の記事が、最新の記事より、これより前）。一度に何十件も載る日があるので、件数だけでは見ない
+SHOP_SILENT_MULT = 2    # 過去の最大の間隔（日）の、この倍まで待つ
+SHOP_SILENT_HISTORY = 3  # 過去に、これ以上出ていた分類だけ見る
+
+
+def shop_units(labels):
+    """見張る単位: カテゴリはキー（新旧の呼び名を、まとめる）、店舗名・販売方法の印は、呼び名そのまま"""
+    names = dict(SHOP_CATS)
+    cats = shop_classify(labels)[1]
+    return [("cat:" + k, names[k]) for k in cats] + [("label:" + l, l) for l in labels if l in SHOP_OTHER_LABELS]
+
+
+def shop_silent(items, seen_units):
+    """前は付いていたのに、出なくなった分類（キー → 名前）。items は新しい順。
+    その分類の最後の記事より、新しい記事が SHOP_SILENT_MIN 件より多く、かつ、最新の記事より max(SHOP_SILENT_DAYS, 過去の最大の間隔（日）× SHOP_SILENT_MULT) 日より前のとき。
+    溜めた記事がまだ SHOP_SILENT_MIN 件に届かない間は、見ない。溜めた記事から消えたもの（seen_units にだけ残る）も、出なくなった扱い"""
+    pos, name = {}, {}
+    for n, i in enumerate(items):
+        for u, label in shop_units(i["categories"]):
+            pos.setdefault(u, []).append((n, as_dt(i["date"]).date()))
+            name[u] = label
+    if len(items) < SHOP_SILENT_MIN:
+        return {}
+    latest = as_dt(items[0]["date"]).date()
+    out = {}
+    for u, v in pos.items():
+        if len(v) < SHOP_SILENT_HISTORY:
+            continue
+        gap = max((a[1] - b[1]).days for a, b in zip(v, v[1:]))
+        if v[0][0] > SHOP_SILENT_MIN and (latest - v[0][1]).days > max(SHOP_SILENT_DAYS, SHOP_SILENT_MULT * gap):
+            out[u] = name[u]
+    for u in seen_units:
+        if u not in pos:
+            out[u] = u.split(":", 1)[1]
+    return out
+
+
 def shop_notice(items, state_dir, hook=None):
-    """見たことの無い呼び名が出たとき・カテゴリが付かない記事が出たとき、Discord（hook）か標準出力に知らせる。同じ呼び名は1回だけ。
+    """公式のカテゴリが変わったかもしれないとき、Discord（hook）か標準出力に知らせる。同じことは1回だけ（また出たら、次の知らせに備える）。
+    ・見たことの無い呼び名／カテゴリが1つも付かない記事（呼び名が変わった・増えた）
+    ・前は付いていたのに、出なくなった分類（無くなった）
     記録は state/shop_labels_notified.json。戻り値: 知らせた件数"""
     path = os.path.join(state_dir, "shop_labels_notified.json")
     done = {}
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             done = json.load(f) or {}
-    labels, nocat = shop_unknown(items)
+    labels, _ = shop_unknown(items)
     new = [l for l in labels if l not in (done.get("labels") or [])]
     nocat_guids = [i["guid"] for i in items if not shop_classify(i["categories"])[1]]
     new_nocat = [g for g in nocat_guids if g not in (done.get("nocat") or [])]
-    if not (new or new_nocat):
-        return 0
+    seen_units = set(done.get("units") or []) | {u for i in items for u, _ in shop_units(i["categories"])}
+    silent = shop_silent(items, set(done.get("units") or []))
+    new_silent = {u: n for u, n in silent.items() if u not in (done.get("silent") or [])}
     lines = []
     if new:
         lines.append("見たことの無いカテゴリ・タグ: " + "、".join(f"「{l}」" for l in new))
-        by = {l: [i["title"] for i in items if l in i["categories"]][:2] for l in new}
-        lines += [f"・「{l}」 例: " + " / ".join(t[:40] for t in ts) for l, ts in by.items()]
+        lines += [f"・「{l}」 例: " + " / ".join(i["title"][:40] for i in [i for i in items if l in i["categories"]][:2]) for l in new]
     if new_nocat:
         lines.append(f"カテゴリが付かない記事: {len(new_nocat)}件（選んで作る RSS で、カテゴリで絞ると出ません）")
         lines += ["・" + next(i["title"] for i in items if i["guid"] == g)[:50] for g in new_nocat[:5]]
-    lines.append("公式の RSS のカテゴリの呼び名が変わったのかもしれません。fc_shop.py の SHOP_CATS・SHOP_CAT_ALIASES・SHOP_WHO・SHOP_OTHER_LABELS に足す（https://www.helloshop.info/feed で確かめる）。")
+    if new_silent:
+        lines.append("前は付いていたのに、出なくなったカテゴリ・印: " + "、".join(f"「{n}」" for n in new_silent.values())
+                     + f"（最後の記事から、新しい記事が{SHOP_SILENT_MIN}件より多く、{SHOP_SILENT_DAYS}日以上たっています。公式が止めた・呼び名を変えたのかもしれません）")
+    state_out = {"labels": sorted(set(done.get("labels") or []) | set(labels)),
+                 "nocat": (nocat_guids + [g for g in done.get("nocat") or [] if g not in nocat_guids])[:100],
+                 "units": sorted(seen_units), "silent": sorted(silent)}   # 出なくなった分類は、また出たら外れる（次に消えたとき、また知らせる）
+    if not (new or new_nocat or new_silent):
+        save_state(path, state_out)
+        return 0
+    lines.append("fc_shop.py の SHOP_CATS・SHOP_CAT_ALIASES・SHOP_WHO・SHOP_OTHER_LABELS に足す／直す（https://www.helloshop.info/feed と /category/info/feed・/category/event/feed で確かめる）。")
     embed = {"title": "ハロショ: カテゴリが変わったかもしれません", "description": "\n".join(lines)[:3500], "color": 0xE0A000}
     if hook:
         hpwatch.send_embeds(hook, [embed], "ハロショ", suffix="")
     else:
         print(embed["title"] + "\n" + embed["description"])
-    save_state(path, {"labels": sorted(set(done.get("labels") or []) | set(labels)),
-                      "nocat": (nocat_guids + [g for g in done.get("nocat") or [] if g not in nocat_guids])[:100]})
-    return len(new) + len(new_nocat)
+    save_state(path, state_out)
+    return len(new) + len(new_nocat) + len(new_silent)
 
 
 def shop_parse(xml_text):
@@ -356,6 +405,11 @@ def update_wp(state, feed, parse, pages, keep=SHOP_KEEP, reseed=False):
         if (first and pg >= pages) or (not first and any(g in have for g in guids)):
             break
         time.sleep(0.5)
+    by_guid = {i["guid"]: i for i in items}
+    for r in fetched:   # 公式は、載せたあとに、カテゴリ・タグを付け替える（リニューアルのときも、掲載期間が終わったときも）。取り直した分は、最新のものにする
+        if r["guid"] in by_guid:
+            for k in ("categories", "who", "cats", "general"):
+                by_guid[r["guid"]][k] = r[k]
     new = []
     stored = {i["guid"] for i in items}
     for r in fetched:

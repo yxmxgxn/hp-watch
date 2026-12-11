@@ -584,12 +584,37 @@ _who, _cats, _gen = fc_shop.shop_classify(["グッズ", "名古屋", "大阪", "
 check(_cats == ["goods"] and _who == ["morningmusume"] and not _gen, "ハロショ: 新しい呼び名「グッズ」も、昔の「グッズ情報」と同じ goods")
 check(fc_shop.shop_classify(["生写真"])[1] == ["photo"] and fc_shop.shop_classify(["店頭", "イベント"])[1] == ["shops", "event"] and fc_shop.shop_classify(["ショップ", "お知らせ"])[1] == ["shop", "news"], "ハロショ: 生写真・店頭・ショップ・イベント・お知らせ")
 check(fc_shop.shop_classify(["お知らせ", "WebStore"])[2], "ハロショ: グループの印が無ければ general")
-_mk = lambda g, cats, t="題名": {"guid": g, "title": t, "categories": cats}
+_mk = lambda g, cats, t="題名": {"guid": g, "title": t, "categories": cats, "date": "2026-12-09T10:00:00+09:00"}
 _dir = tempfile.mkdtemp()
 _shop_items = [_mk("a", ["お知らせ", "WebStore"]), _mk("b", ["グッズ", "大阪"])]
 check(fc_shop.shop_notice(_shop_items, _dir) == 0, "ハロショ: 知っている呼び名だけなら、知らせない")
 _shop_items2 = _shop_items + [_mk("c", ["ニュース", "グッズ"], "新しい呼び名"), _mk("d", [], "カテゴリ無し")]
 check(fc_shop.shop_notice(_shop_items2, _dir) == 2, "ハロショ: 見たことの無い呼び名と、カテゴリが付かない記事を知らせる")
 check(fc_shop.shop_notice(_shop_items2, _dir) == 0, "ハロショ: 同じものは、もう一度知らせない")
+
+# ハロショ: 前は付いていたのに、出なくなったカテゴリ・印を知らせる（件数と日数の両方。一度に何十件も載る日があるため）
+_d0 = _dt.datetime(2026, 12, 10, 12, 0, tzinfo=fc_shop.JST)
+def _arts(spec):
+    """spec: [(何日前, カテゴリ名のリスト)] を、新しい順の記事に"""
+    return [{"guid": f"g{n}", "title": f"記事{n}", "categories": c, "date": (_d0 - _dt.timedelta(days=d)).isoformat()} for n, (d, c) in enumerate(spec)]
+_busy = [(0, ["お知らせ"])] + [(1, ["グッズ", "大阪"])] * 45 + [(20 + 2 * k, ["お知らせ", "WebStore"]) for k in range(4)] + [(30 + k, ["グッズ"]) for k in range(5)]
+check(fc_shop.shop_silent(_arts(_busy), set()) == {"label:WebStore": "WebStore"}, "ハロショ: 件数も日数も超えて出なくなった印（WebStore）だけ見つける")
+_bulk = [(0, ["お知らせ"])] + [(1, ["グッズ"])] * 45 + [(12 + 5 * k, ["イベント", "店頭"]) for k in range(4)]
+check(fc_shop.shop_silent(_arts(_bulk), set()) == {}, "ハロショ: 件数は多くても、日数が過去の間隔の範囲なら、知らせない（一括投稿で誤報にしない）")
+check(fc_shop.shop_silent(_arts(_busy[:30]), set()) == {}, "ハロショ: 溜めた記事が少ない間は見ない")
+check(fc_shop.shop_silent(_arts([(0, ["お知らせ"])] + [(1, ["グッズ"])] * 45), {"label:大阪"}) == {"label:大阪": "大阪"}, "ハロショ: 溜めた記事から消えた印も、出なくなった扱い")
+_dir2 = tempfile.mkdtemp()
+check(fc_shop.shop_notice(_arts(_busy), _dir2) == 1, "ハロショ: 出なくなった印を知らせる")
+check(fc_shop.shop_notice(_arts(_busy), _dir2) == 0, "ハロショ: 同じものは、もう一度知らせない")
+_back = [(0, ["お知らせ", "WebStore"])] + _busy[1:]
+check(fc_shop.shop_notice(_arts(_back), _dir2) == 0 and fc_shop.shop_notice(_arts(_busy), _dir2) == 1, "ハロショ: また出たら備え直す（次に消えたら、また知らせる）")
+# 公式がカテゴリを付け替えたとき、取り直した分は最新にする（題名・日付は、そのまま）
+_xml = lambda cats: """<rss><channel><item><title>題</title><link>https://www.helloshop.info/?p=1</link><guid>https://www.helloshop.info/?p=1</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0900</pubDate>%s</item></channel></rss>""" % "".join(f"<category>{c}</category>" for c in cats)
+_orig_get = fc_shop.shop_get
+fc_shop.shop_get = lambda url, etag=None: (_xml(["グッズ", "掲載期間終了"]), "e2")
+_it, _stt, _nw = fc_shop.update_wp({"items": [{"guid": "shop-1", "title": "題", "date": "2026-12-09T10:00:00+09:00", "sort": "x", "categories": ["グッズ情報"], "who": [], "cats": ["goods"], "general": True}], "etag": "e1"},
+                                  "https://www.helloshop.info/feed", lambda t: (lambda r: (r, [x["guid"] for x in r]))(fc_shop.shop_parse(t)), 1)
+fc_shop.shop_get = _orig_get
+check(_nw == 0 and len(_it) == 1 and _it[0]["categories"] == ["グッズ", "掲載期間終了"] and _it[0]["cats"] == ["goods"], "ハロショ: 公式がカテゴリを付け替えたら、溜めた記事も最新にする")
 
 print(f"\nall {ok} ok")
