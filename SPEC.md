@@ -62,6 +62,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `state/rss_media_{hp,jproom,upfront}.json` | `rss.py` | 新着（MEDIA）の記事。**最初に作ったときの本文を、そのまま持つ** |
 | `state/rss_today_{hp,jproom,upfront}.json` | `rss.py` | 今日の予定のフィードの記事（その日の分を、最初に作ったときのまま） |
 | `state/rss_news_*.json`・`rss_fc*.json`・`rss_helloshop.json` ほか | `rss.py` | お知らせ・ファンクラブ・ハロショなど、各フィードの記録 |
+| `state/shop_labels_notified.json` | `fc_shop.py` | ハロショのカテゴリ名で、見たことが無くて知らせたもの（同じ呼び名は1回だけ知らせる） |
 | `state/radiko_withdraw_notified.json` | `rss.py` | 訂正の取り下げを知らせた日（訂正ごと） |
 | `state/radiko_extra.json` | `rss.py` | 遅れ局の探し直しの記録（番組ごとの、探した日・見つかった局・候補の中身〔`cands`〕） |
 | `state/radiko_seasons.json` | `rss.py` | 「局＋番組名」→ radiko の番組ページの番号（無かった番組は `""` と調べた日） |
@@ -122,6 +123,11 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 - **公式に無い放送**（ダッシュボードの確認用データ）: radiko の番組表にはあるのに、公式の予定に無い放送。毎週の番組（公式が、同じ曜日・同じ時刻で2回以上載せているもの）だけ、今日の2日先まで。出演する回だけを載せる番組・帯番組は見ない。通知はしない（画面だけ）
 - **ほかの局の探し直し**（`links.py` の `radio_extra_scan`）: 公式の局が合っていても、遅れ局が載っていないことがある。今日の前後のラジオ番組を、全局の番組表で探し（`same_program`。厳しい照合）、公式に無い局が見つかったら Discord に知らせる（自動では載せない）。新しく載った番組はすぐ、ほかは28日ごと（1回40番組まで）。記録は `state/radiko_extra.json`
 - **地域**: 無料で聴けるのは、自分の地域の局だけ。ほかの地域は、エリアフリー（有料）。
+
+### 5-4b. ハロショ（`fc_shop.py`）
+- 公式の WordPress の RSS（`/feed`）の、題名・リンク・時刻・カテゴリ名を溜める。**2026-12 のリニューアル**で、公式の画面は「お知らせ」「イベント」の2つが前に出た（`/category/news` は「ALL」、お知らせは `/category/info`、イベントは `/category/event`）。RSS のカテゴリ名は、「お知らせ」「イベント」はそのまま、「グッズ情報→グッズ」「生写真情報→生写真」「ショップ情報→ショップ」「店舗→店頭」に変わった。
+- 分け方（`shop_classify`）は、両方の呼び名を同じキー（`news`・`event`・`goods`・`photo`・`shop`・`shops`）にする（`SHOP_CAT_ALIASES`）。選んで作る RSS のキーは変えない（保存済みの URL が使えなくなるため）。溜めた記事は、作り直すたびに、今の対応表で分け直す。
+- **見張り**（`shop_notice`）: 対応表に無い呼び名（`SHOP_OTHER_LABELS` の店舗名・販売方法も含めて、知らないもの）が出たとき、カテゴリが1つも付かない記事が出たとき、Discord に1回知らせる。知らせが来たら、`SHOP_CATS`・`SHOP_CAT_ALIASES`・`SHOP_WHO`・`SHOP_OTHER_LABELS` に足す（`/feed` と `/category/info/feed`・`/category/event/feed` で確かめる）。
 
 ### 5-5. 今日の予定
 - 日ごとの行: 同じ番組・同じ時刻・同じ出演者で、局だけ違うものは、1行にまとめる。

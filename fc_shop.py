@@ -232,6 +232,12 @@ SHOP_WHO = [("morningmusume", "モーニング娘。'26"), ("angerme", "アン�
             ("rosychronicle", "ロージークロニクル"), ("sotsugyo", "ハロプロ卒業メンバー"), ("kensyu", "ハロプロ研修生"), ("other", "その他")]
 SHOP_CATS = [("news", "お知らせ"), ("event", "イベント"), ("goods", "グッズ情報"), ("photo", "生写真情報"),
              ("shop", "ショップ情報"), ("shops", "店舗"), ("extra", "臨時店")]
+# 2026-12 のリニューアルで、公式のRSSのカテゴリの呼び名が変わった（グッズ情報→グッズ、生写真情報→生写真、ショップ情報→ショップ、店舗→店頭）。
+# 画面（公式サイト）では「お知らせ」「イベント」の2つが前に出たが、RSS の呼び名は「お知らせ」「イベント」のまま（キー news・event も変えない）。
+# 溜めた記事には、両方の呼び名が混ざる。呼び名が変わったら、ここに足す（知らせが Discord に来る: shop_unknown）
+SHOP_CAT_ALIASES = {"グッズ": "goods", "生写真": "photo", "ショップ": "shop", "店頭": "shops"}
+# カテゴリでも、グループでもない印（店舗名・販売方法）。これ以外の呼び名が出たら、知らせる
+SHOP_OTHER_LABELS = {"名古屋", "大阪", "WebStore"}
 
 
 def shop_get(url, etag=None):
@@ -254,9 +260,56 @@ def shop_get(url, etag=None):
             time.sleep(3 * (i + 1))
 
 
-def shop_parse(xml_text):
+def shop_classify(labels):
+    """公式のカテゴリ・タグの名前 → (グループのキー, カテゴリのキー, グループの印が無いか)"""
     who_of = {label: key for key, label in SHOP_WHO}
-    cat_of = {label: key for key, label in SHOP_CATS}
+    cat_of = {**{label: key for key, label in SHOP_CATS}, **SHOP_CAT_ALIASES}
+    who = [who_of[x] for x in labels if x in who_of]
+    return who, list(dict.fromkeys(cat_of[x] for x in labels if x in cat_of)), not who or set(who) <= {"other"}
+
+
+def shop_unknown(items):
+    """分類できない呼び名（カテゴリ・グループ・店舗名のどれでもない名前）と、カテゴリが1つも付かない記事の数。
+    公式がカテゴリを作り替えたとき（リニューアルで起きた）に、気づくため"""
+    known = {l for _, l in SHOP_WHO} | {l for _, l in SHOP_CATS} | set(SHOP_CAT_ALIASES) | SHOP_OTHER_LABELS
+    labels = sorted({l for i in items for l in i["categories"]} - known)
+    return labels, sum(1 for i in items if not shop_classify(i["categories"])[1])
+
+
+def shop_notice(items, state_dir, hook=None):
+    """見たことの無い呼び名が出たとき・カテゴリが付かない記事が出たとき、Discord（hook）か標準出力に知らせる。同じ呼び名は1回だけ。
+    記録は state/shop_labels_notified.json。戻り値: 知らせた件数"""
+    path = os.path.join(state_dir, "shop_labels_notified.json")
+    done = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            done = json.load(f) or {}
+    labels, nocat = shop_unknown(items)
+    new = [l for l in labels if l not in (done.get("labels") or [])]
+    nocat_guids = [i["guid"] for i in items if not shop_classify(i["categories"])[1]]
+    new_nocat = [g for g in nocat_guids if g not in (done.get("nocat") or [])]
+    if not (new or new_nocat):
+        return 0
+    lines = []
+    if new:
+        lines.append("見たことの無いカテゴリ・タグ: " + "、".join(f"「{l}」" for l in new))
+        by = {l: [i["title"] for i in items if l in i["categories"]][:2] for l in new}
+        lines += [f"・「{l}」 例: " + " / ".join(t[:40] for t in ts) for l, ts in by.items()]
+    if new_nocat:
+        lines.append(f"カテゴリが付かない記事: {len(new_nocat)}件（選んで作る RSS で、カテゴリで絞ると出ません）")
+        lines += ["・" + next(i["title"] for i in items if i["guid"] == g)[:50] for g in new_nocat[:5]]
+    lines.append("公式の RSS のカテゴリの呼び名が変わったのかもしれません。fc_shop.py の SHOP_CATS・SHOP_CAT_ALIASES・SHOP_WHO・SHOP_OTHER_LABELS に足す（https://www.helloshop.info/feed で確かめる）。")
+    embed = {"title": "ハロショ: カテゴリが変わったかもしれません", "description": "\n".join(lines)[:3500], "color": 0xE0A000}
+    if hook:
+        hpwatch.send_embeds(hook, [embed], "ハロショ", suffix="")
+    else:
+        print(embed["title"] + "\n" + embed["description"])
+    save_state(path, {"labels": sorted(set(done.get("labels") or []) | set(labels)),
+                      "nocat": (nocat_guids + [g for g in done.get("nocat") or [] if g not in nocat_guids])[:100]})
+    return len(new) + len(new_nocat)
+
+
+def shop_parse(xml_text):
     rows = []
     for it in ET.fromstring(xml_text).find("channel").findall("item"):
         title = (it.findtext("title") or "").strip()
@@ -266,16 +319,16 @@ def shop_parse(xml_text):
         if not (title and pub):
             continue
         labels = [c.text.strip() for c in it.findall("category") if c.text]
-        who = [who_of[x] for x in labels if x in who_of]
         pid = re.search(r"[?&]p=(\d+)", guid)
+        who, cats, general = shop_classify(labels)
         rows.append({
             "guid": "shop-" + (pid.group(1) if pid else hashlib.sha1(guid.encode()).hexdigest()[:12]),
             "sort": parsedate_to_datetime(pub).astimezone(JST).isoformat(),
             "title": title, "name": title, "link": link, "html": "",
             "date": parsedate_to_datetime(pub).astimezone(JST).isoformat(),
             "categories": labels,  # 公式のカテゴリ・タグの名前をそのまま
-            "who": who, "cats": [cat_of[x] for x in labels if x in cat_of],
-            "general": not who or set(who) <= {"other"},  # グループのタグが無い（店舗・お知らせなど）
+            "who": who, "cats": cats,
+            "general": general,  # グループのタグが無い（店舗・お知らせなど）
         })
     return rows
 
@@ -337,6 +390,11 @@ def build_shop(out, state_dir, now):
         common.HEALTH.fail("ハロー！プロジェクト オフィシャルショップ", e)
         print(f"warn: helloshop: {e}（前回の状態で書く）", file=sys.stderr)
         items, new_state, found = state["items"], None, 0
+    for i in items:   # 溜めた記事も、今の対応表で分け直す（公式が呼び名を変えたとき、昔の分も合わせる）
+        i["who"], i["cats"], i["general"] = shop_classify(i["categories"])
+    if new_state is not None:
+        new_state["items"] = items
+    shop_notice(items, state_dir, os.environ.get("DISCORD_WEBHOOK_URL"))
     source = selectable.make_source(
         out, "helloshop", "ハロー！プロジェクト オフィシャルショップ", "news", "新着情報（タイトルだけ）", items,
         [(k, n, "group") for k, n in SHOP_WHO], SHOP_CATS, who_all=True,

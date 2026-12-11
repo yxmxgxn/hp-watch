@@ -578,4 +578,18 @@ rss.save_state(_st2, {"seen": {}, "items": _pre, "series": {}})
 _items7, _, _ = rss.update_media("hp", "https://helloproject.com", weekly_a, {}, _st2, _now, SeasonRk())
 check(len(_items7) == 1 and _items7[0]["sort"].startswith("2026-12-04"), "整理: すでに出した、連続する週の番組の記事は、いちばん早い1件（開始）だけ残す")
 
+# ハロショ: 公式のRSSのカテゴリの呼び名が変わっても（2026-12 のリニューアル）分けられる。見たことの無い呼び名は、1回だけ知らせる
+import fc_shop
+_who, _cats, _gen = fc_shop.shop_classify(["グッズ", "名古屋", "大阪", "モーニング娘。'26"])
+check(_cats == ["goods"] and _who == ["morningmusume"] and not _gen, "ハロショ: 新しい呼び名「グッズ」も、昔の「グッズ情報」と同じ goods")
+check(fc_shop.shop_classify(["生写真"])[1] == ["photo"] and fc_shop.shop_classify(["店頭", "イベント"])[1] == ["shops", "event"] and fc_shop.shop_classify(["ショップ", "お知らせ"])[1] == ["shop", "news"], "ハロショ: 生写真・店頭・ショップ・イベント・お知らせ")
+check(fc_shop.shop_classify(["お知らせ", "WebStore"])[2], "ハロショ: グループの印が無ければ general")
+_mk = lambda g, cats, t="題名": {"guid": g, "title": t, "categories": cats}
+_dir = tempfile.mkdtemp()
+_shop_items = [_mk("a", ["お知らせ", "WebStore"]), _mk("b", ["グッズ", "大阪"])]
+check(fc_shop.shop_notice(_shop_items, _dir) == 0, "ハロショ: 知っている呼び名だけなら、知らせない")
+_shop_items2 = _shop_items + [_mk("c", ["ニュース", "グッズ"], "新しい呼び名"), _mk("d", [], "カテゴリ無し")]
+check(fc_shop.shop_notice(_shop_items2, _dir) == 2, "ハロショ: 見たことの無い呼び名と、カテゴリが付かない記事を知らせる")
+check(fc_shop.shop_notice(_shop_items2, _dir) == 0, "ハロショ: 同じものは、もう一度知らせない")
+
 print(f"\nall {ok} ok")
