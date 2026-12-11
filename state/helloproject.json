@@ -3337,6 +3337,25 @@
 "status": null,
 "title": "IBC岩手放送「ミッドナイトシャッフル」"
 },
+"h0597916315f808a9": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-10",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fm-sanin.co.jp/program/go",
+"members": [
+592,
+665
+],
+"note": "※17時台～出演予定。",
+"start": "17:20",
+"status": null,
+"title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
+},
 "h059be98afe9e5269": {
 "artists": [
 634
@@ -8556,6 +8575,24 @@
 "start": null,
 "status": null,
 "title": "今日は井上春華（モーニング娘。'26）の20歳の誕生日です！"
+},
+"h1cf60b35a57644a3": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "21:54",
+"isFc": false,
+"label": null,
+"link": "https://www.ytv.co.jp/kenmin_show/",
+"members": [
+631
+],
+"note": "",
+"start": "20:54",
+"status": null,
+"title": "読売テレビ「秘密のケンミンSHOW極」"
 },
 "h1d3fc4293f055c70": {
 "artists": [
@@ -13918,6 +13955,26 @@
 "status": null,
 "title": "LuckyFes'26"
 },
+"h39dfe0893651442c": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"members": [
+462,
+540,
+593
+],
+"note": "※コメント",
+"start": "25:30",
+"status": null,
+"title": "長崎放送「MUSIC WOLF TV」"
+},
 "h3a0bfd24122ef926": {
 "artists": [
 477
@@ -15103,6 +15160,25 @@
 "start": null,
 "status": null,
 "title": "6thシングル発売記念forTUNE musicイベント"
+},
+"h401d24605c432e95": {
+"artists": [
+676
+],
+"category": "MAGAZINE",
+"date": "2026-12-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+605,
+646
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "ミニモちゃん ミニモニ。テレフォンポーチBOOK"
 },
 "h4040b185bfbd09ef": {
 "artists": [
@@ -24269,6 +24345,24 @@
 "status": null,
 "title": "関西テレビ「オトノアソビバ」"
 },
+"h70b3c80590b76514": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-12-10",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=UnU1FX3WMEzdEks3",
+"members": [
+591
+],
+"note": "一ツ橋ホール （東京）",
+"start": null,
+"status": null,
+"title": "BEYOOOOONDS/SeasoningS 平井美葉バースデーイベント2026"
+},
 "h7113ecfa0f084af5": {
 "artists": [
 477
@@ -26453,6 +26547,34 @@
 "status": null,
 "title": "AIR-G'「阿部葉菜とおはなし」"
 },
+"h7b7fa14b6b45a472": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "27:15",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "27:05",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
+},
 "h7b822be6bb3cb0a9": {
 "artists": [
 3,
@@ -28330,6 +28452,26 @@
 "start": "15:30",
 "status": null,
 "title": "​佐藤優樹 Live Tour 2026 〜Vesper〜"
+},
+"h85d1f263a380d1f5": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-10",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nack5.co.jp/program/allthefeels/",
+"members": [
+665,
+708,
+709
+],
+"note": "",
+"start": "23:00",
+"status": null,
+"title": "NACK5「ALL The Feels」"
 },
 "h85ed305ccc420d16": {
 "artists": [
@@ -40640,6 +40782,34 @@
 "status": null,
 "title": "関西テレビ「ピーチケパーチケ」"
 },
+"hc3f56685e6e28d73": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "05:40",
+"isFc": false,
+"label": null,
+"link": "https://www.teletama.jp/v-clips/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※MV",
+"start": "05:30",
+"status": null,
+"title": "テレビ埼玉「V-Clips」"
+},
 "hc42b1fc68b8e19bf": {
 "artists": [
 29
@@ -45828,6 +45998,24 @@
 "start": "23:00",
 "status": null,
 "title": "栃木放送「DeliPOPS」"
+},
+"hdbfe5be6efdef723": {
+"artists": [
+585
+],
+"category": "BIRTHDAY",
+"date": "2028-12-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/beyooooonds/miyo_hirai/",
+"members": [
+591
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は平井美葉（BEYOOOOONDS）の29歳の誕生日です！"
 },
 "hdc12b4edc3c6ad4a": {
 "artists": [
@@ -53618,24 +53806,6 @@
 "status": null,
 "title": "3WAYポーチ付き Gacha FAN BOOK"
 },
-"s1796": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-12-10",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=UnU1FX3WMEzdEks3",
-"members": [
-591
-],
-"note": "一ツ橋ホール （東京）",
-"start": null,
-"status": null,
-"title": "BEYOOOOONDS/SeasoningS 平井美葉バースデーイベント2026"
-},
 "s1809": {
 "artists": [
 477
@@ -54265,25 +54435,6 @@
 "status": null,
 "title": "BEYOOOOONDS DVD MAGAZINE Vol.17～島倉りか卒業メモリアル～"
 },
-"s2042": {
-"artists": [
-676
-],
-"category": "MAGAZINE",
-"date": "2026-12-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "",
-"members": [
-605,
-646
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "ミニモちゃん ミニモニ。テレフォンポーチBOOK"
-},
 "s2048": {
 "artists": [
 676
@@ -54563,24 +54714,6 @@
 "start": null,
 "status": null,
 "title": "CDジャーナル2027冬号"
-},
-"s2080": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-10",
-"end": "21:54",
-"isFc": false,
-"label": null,
-"link": "https://www.ytv.co.jp/kenmin_show/",
-"members": [
-631
-],
-"note": "",
-"start": "20:54",
-"status": null,
-"title": "読売テレビ「秘密のケンミンSHOW極」"
 },
 "s2099": {
 "artists": [
@@ -55914,25 +56047,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2295": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-10",
-"end": "18:30",
-"isFc": false,
-"label": null,
-"link": "https://www.fm-sanin.co.jp/program/go",
-"members": [
-592,
-665
-],
-"note": "※17時台～出演予定。",
-"start": "17:20",
-"status": null,
-"title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
-},
 "s2296": {
 "artists": [
 585
@@ -56058,62 +56172,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
-},
-"s2345": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-10",
-"end": "05:40",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "05:30",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
-},
-"s2346": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-10",
-"end": "27:15",
-"isFc": false,
-"label": null,
-"link": "https://www.teletama.jp/v-clips/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※MV",
-"start": "27:05",
-"status": null,
-"title": "テレビ埼玉「V-Clips」"
 },
 "s2347": {
 "artists": [
@@ -56284,26 +56342,6 @@
 "status": null,
 "title": "関西テレビ「オトノアソビバ」"
 },
-"s2404": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-10",
-"end": "25:45",
-"isFc": false,
-"label": null,
-"link": "https://www.nbc-radio.jp/radio/music-wolf/",
-"members": [
-462,
-540,
-593
-],
-"note": "※コメント",
-"start": "25:30",
-"status": null,
-"title": "長崎放送「MUSIC WOLF TV」"
-},
 "s2405": {
 "artists": [
 585
@@ -56323,26 +56361,6 @@
 "start": "21:00",
 "status": null,
 "title": "NBCラジオ「MUSIC WOLF」"
-},
-"s2420": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-10",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://www.nack5.co.jp/program/allthefeels/",
-"members": [
-665,
-708,
-709
-],
-"note": "",
-"start": "23:00",
-"status": null,
-"title": "NACK5「ALL The Feels」"
 },
 "s2421": {
 "artists": [
@@ -56439,7 +56457,7 @@
 670,
 671
 ],
-"note": "※開催予定",
+"note": "イオンモール幕張新都心 （千葉）",
 "start": null,
 "status": null,
 "title": "4thアルバム発売記念 ミニライブ&お見送り会"
@@ -56666,7 +56684,117 @@
 "start": null,
 "status": null,
 "title": "CDジャーナル2027冬号"
+},
+"s2516": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-28",
+"end": "09:00",
+"isFc": false,
+"label": null,
+"link": "http://www.ohast.jp/",
+"members": [
+450
+],
+"note": "",
+"start": "08:00",
+"status": null,
+"title": "テレビ東京「おはスタ」"
+},
+"s2517": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-01-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/515bcf872389c5263e6d414835a9ca5336fa49fa954c28bee27b45f9c4dce87d/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 WithLIVEオンライン個別お話し会"
+},
+"s2518": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-01-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/515bcf872389c5263e6d414835a9ca5336fa49fa954c28bee27b45f9c4dce87d/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 WithLIVEオンライン個別お話し会"
+},
+"s2538": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "22:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/",
+"members": [
+540,
+708
+],
+"note": "",
+"start": "21:45",
+"status": null,
+"title": "NHK-FM「ミュージックライン」"
+},
+"s2539": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-16",
+"end": "11:00",
+"isFc": false,
+"label": null,
+"link": "https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/",
+"members": [
+540,
+708
+],
+"note": "※再放送",
+"start": "10:15",
+"status": null,
+"title": "NHK-FM「ミュージックライン」"
 }
 },
-"versionDir": "2612101800-o55wcnD3dZe8YJnS"
+"versionDir": "2612111800-hEip68aO0rX7FikK"
 }

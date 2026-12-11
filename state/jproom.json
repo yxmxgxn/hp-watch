@@ -9,6 +9,15 @@
 "start": "2026-12-22",
 "title": "​「西乃風ブラン堂」公開収録のお知らせ"
 },
+"/ayumi_ishida/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/": {
+"artists": [
+10
+],
+"end": "2027-04-18",
+"link": "/ayumi_ishida/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"start": "2027-03-19",
+"title": "舞台『ワンダンス on STAGE』出演！"
+},
 "/ayumi_ishida/event/45924b5042f2d355d37bec9fd8d357bb05c4b98f7553359df53ed9641dfb6f73/": {
 "artists": [
 10
@@ -2425,6 +2434,22 @@
 "start": "15:30",
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
+},
+"h352910f25b28ed09": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-10",
+"end": "14:48",
+"isFc": false,
+"label": null,
+"link": "https://www.htb.co.jp/ichimori/",
+"members": [],
+"note": "",
+"start": "14:20",
+"status": null,
+"title": "HTB「イチ盛り！」"
 },
 "h3555612e2d6488ea": {
 "artists": [
@@ -5531,6 +5556,22 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE FINALE〜"
 },
+"h8e9ef6ee511f0ea4": {
+"artists": [
+11
+],
+"category": "EVENT",
+"date": "2026-12-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
+},
 "h8ec95dbd8d5a8e1a": {
 "artists": [
 5,
@@ -6948,6 +6989,22 @@
 "start": null,
 "status": null,
 "title": "2ndシングル発売記念 ミニライブ＆一言お話し会"
+},
+"hb9322657eedeb32e": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-10",
+"end": "21:30",
+"isFc": false,
+"label": null,
+"link": "https://www.kiss-fm.co.jp/moving_on/",
+"members": [],
+"note": "※コメント",
+"start": "21:00",
+"status": null,
+"title": "Kiss FM KOBE「LiVEMAX presents YUSUKE YAMAMOTO moving on」"
 },
 "hb988dfcd48092aeb": {
 "artists": [
@@ -8887,7 +8944,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8907,7 +8964,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8943,7 +9000,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8963,7 +9020,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -8983,7 +9040,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9210,22 +9267,6 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪独演会 第十九席＞～宮本佳林～』トークイベント"
-},
-"s1808": {
-"artists": [
-11
-],
-"category": "EVENT",
-"date": "2026-12-10",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b9986b41e5624a1444e379b54f7b9f9a7bea21f929a459ad36a3cfb8edea9299/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "3rdシングル発売記念 リミスタ インターネットサイン会"
 },
 "s1847": {
 "artists": [
@@ -9899,22 +9940,6 @@
 "start": "19:00",
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
-},
-"s2392": {
-"artists": [
-5
-],
-"category": "RADIO",
-"date": "2026-12-10",
-"end": "21:30",
-"isFc": false,
-"label": null,
-"link": "https://www.kiss-fm.co.jp/moving_on/",
-"members": [],
-"note": "※コメント",
-"start": "21:00",
-"status": null,
-"title": "Kiss FM KOBE「LiVEMAX presents YUSUKE YAMAMOTO moving on」"
 },
 "s2401": {
 "artists": [
@@ -10828,21 +10853,21 @@
 "status": null,
 "title": "JFN系列「ハラミちゃんのハラミファソRadio♪」"
 },
-"s2490": {
+"s2496": {
 "artists": [
 11
 ],
 "category": "TV",
-"date": "2026-12-10",
-"end": "14:48",
+"date": "2026-12-17",
+"end": "25:50",
 "isFc": false,
 "label": null,
-"link": "https://www.htb.co.jp/ichimori/",
+"link": "http://www.bbt.co.jp/bms/index.html",
 "members": [],
 "note": "",
-"start": "14:20",
+"start": "25:20",
 "status": null,
-"title": "HTB「イチ盛り！」"
+"title": "富山テレビ「bms BBT MUSIC SELECTION」"
 },
 "s2507": {
 "artists": [
@@ -10939,6 +10964,214 @@
 "start": "17:20",
 "status": null,
 "title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
+},
+"s2519": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2520": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2521": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2522": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2523": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-24",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2524": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2525": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2526": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-27",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2527": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-03-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "MoN Takanawa: The Museum of Narratives Box1000（東京）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2528": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-04-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "COOL JAPAN PARK OSAKA WWホール（大阪）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2529": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-04-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "COOL JAPAN PARK OSAKA WWホール（大阪）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2530": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2027-04-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
+"members": [],
+"note": "COOL JAPAN PARK OSAKA WWホール（大阪）",
+"start": null,
+"status": null,
+"title": "舞台『ワンダンス on STAGE』"
+},
+"s2533": {
+"artists": [
+483
+],
+"category": "RADIO",
+"date": "2026-12-13",
+"end": "24:00",
+"isFc": false,
+"label": null,
+"link": "https://www.stv.jp/radio/dominantlife/index.html",
+"members": [],
+"note": "",
+"start": "23:30",
+"status": null,
+"title": "STVラジオ「佐藤優樹のDominant Life!」"
 },
 "s788": {
 "artists": [
@@ -11085,5 +11318,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612101800-o55wcnD3dZe8YJnS"
+"versionDir": "2612111800-hEip68aO0rX7FikK"
 }
