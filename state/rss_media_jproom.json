@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"浅倉樹々"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-11T13:00:00+09:00",
+"general": false,
+"groups": [
+"483"
+],
+"guid": "jproom-media-ha2752c48a93f18d6",
+"html": "<p>出演: 浅倉樹々</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.stv.jp/radio/dominantlife/index.html\">番組ページ</a></li><li><a href=\"https://radiko.jp/r_seasons/10033911\">radiko 番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=STV&amp;t=20261213233000\">radiko タイムフリー（STVラジオ・無料で聴けるのは北海道）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=STV%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%8C%E4%BD%90%E8%97%A4%E5%84%AA%E6%A8%B9%E3%81%AEDominant+Life%21%E3%80%8D&amp;dates=20261213T233000%2F20261214T000000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.stv.jp/radio/dominantlife/index.html",
+"name": "STVラジオ「佐藤優樹のDominant Life!」",
+"sort": "2026-12-13 23:30",
+"title": "[RADIO] 12/13(日) 23:30 STVラジオ「佐藤優樹のDominant Life!」",
+"who": [
+"kiki_asakura"
+]
+},
+{
+"categories": [
 "TV",
 "佐藤優樹"
 ],
@@ -1683,6 +1706,7 @@
 "h9be7d18abd186410": "2026-10-24",
 "h9fe9dd89b8b0a2fa": "2026-12-23",
 "ha1c03081c8cc5ee9": "2026-11-14",
+"ha2752c48a93f18d6": "2026-12-13",
 "ha2fd4a00af9fe40b": "2027-01-23",
 "ha4d19d2817b2a842": "2026-11-30",
 "ha668b8842769c015": "2026-11-22",
@@ -1874,7 +1898,8 @@
 "s2510": "2026-12-16",
 "s2511": "2026-12-17",
 "s2512": "2026-12-18",
-"s2513": "2026-12-24"
+"s2513": "2026-12-24",
+"s2533": "2026-12-13"
 },
 "series": {
 "MAGAZINE|小学館cancam専属モデル": "2026-12-04",
