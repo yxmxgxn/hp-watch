@@ -32,6 +32,53 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-11T17:00:00+09:00",
+"fcgroups": [],
+"guid": "mline-xg6j1jnaJLzs66Ls",
+"html": "<p>ニュース ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=xg6j1jnaJLzs66Ls\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=xg6j1jnaJLzs66Ls",
+"name": "◆M-line clubファンクラブ年末年始業務のお知らせ",
+"sort": "2026-12-1199",
+"title": "2026.12.11 [ニュース] ◆M-line clubファンクラブ年末年始業務のお知らせ"
+},
+{
+"cat": "グッズ",
+"categories": [
+"グッズ"
+],
+"date": "2026-12-11T17:00:00+09:00",
+"fcgroups": [
+"asakurakiki",
+"yamagishiriko"
+],
+"guid": "mline-5nDq09fTEHtAYj38",
+"html": "<p>グッズ ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=5nDq09fTEHtAYj38\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=5nDq09fTEHtAYj38",
+"name": "『山岸理子＆浅倉樹々バスツアー2027 〜ちばーずと行くゆるふわ旅〜』グッズ先行通信販売決定！",
+"sort": "2026-12-1198",
+"title": "2026.12.11 [グッズ] 『山岸理子＆浅倉樹々バスツアー2027 〜ちばーずと行くゆるふわ旅〜』グッズ先行通信販売決定！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-11T17:00:00+09:00",
+"fcgroups": [
+"asakurakiki"
+],
+"guid": "mline-hf8ed00f864a4",
+"html": "<p>ニュース ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=4jZsBb9FnawMZf5w&amp;ccid=45&amp;gid=42&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=4jZsBb9FnawMZf5w&ccid=45&gid=42&@rst=all",
+"name": "Kiトーク？２を更新しました。",
+"sort": "2026-12-1197",
+"title": "2026.12.11 [ニュース] Kiトーク？２を更新しました。"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4679,51 +4726,6 @@
 "link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp10000",
 "sort": "2026-05-0146",
 "title": "2026.05.01 [FCイベント] スペシャル会員ポイントプレゼント【チケット10000】情報更新！"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-05-01T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-Evqt3XR3GXH2IEp7",
-"html": "<p>FCイベント ・ 2026.05.01</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=Evqt3XR3GXH2IEp7\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Evqt3XR3GXH2IEp7",
-"sort": "2026-05-0145",
-"title": "2026.05.01 [FCイベント] ★M-line club会員限定★矢口真里オンラインイベント「スナック真里さん」開催決定！"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-04-28T12:00:00+09:00",
-"fcgroups": [
-"nakazawayuko"
-],
-"guid": "mline-wvj51nzwADRySuJQ",
-"html": "<p>チケット ・ 2026.04.28</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=wvj51nzwADRySuJQ\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=wvj51nzwADRySuJQ",
-"sort": "2026-04-2837",
-"title": "2026.04.28 [チケット] 『中澤裕子バースデーライブ前夜祭～サブスクプレイリスト選曲秘話を語る～』FC先行受付のお知らせ"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-04-24T12:00:00+09:00",
-"fcgroups": [
-"iikuboharuna"
-],
-"guid": "mline-f98w0pBkrp3n2E8a",
-"html": "<p>チケット ・ 2026.04.24</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=f98w0pBkrp3n2E8a\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=f98w0pBkrp3n2E8a",
-"sort": "2026-04-2440",
-"title": "2026.04.24 [チケット] 飯窪春菜主演舞台、1ZA 第16回公演「黄昏の街を行け」-向日葵商店街- FC先行受付のお知らせ"
 }
 ],
 "people": [
