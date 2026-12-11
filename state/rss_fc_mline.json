@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-11T15:00:00+09:00",
+"fcgroups": [
+"yaguchimari"
+],
+"guid": "mline-h0fb06f17abeb",
+"html": "<p>コンテンツ ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=LgYhj6bR88L20zhh&amp;ccid=14&amp;gid=6&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=LgYhj6bR88L20zhh&ccid=14&gid=6&@rst=all",
+"name": "⭐︎Yagutubeを更新しました。",
+"sort": "2026-12-1199",
+"title": "2026.12.11 [コンテンツ] ⭐︎Yagutubeを更新しました。"
+},
+{
 "cat": "FCイベント",
 "categories": [
 "FCイベント"
@@ -4708,21 +4724,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=f98w0pBkrp3n2E8a",
 "sort": "2026-04-2440",
 "title": "2026.04.24 [チケット] 飯窪春菜主演舞台、1ZA 第16回公演「黄昏の街を行け」-向日葵商店街- FC先行受付のお知らせ"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-04-09T12:00:00+09:00",
-"fcgroups": [
-"nakazawayuko"
-],
-"guid": "mline-VWYHYhPjyfV4Kijq",
-"html": "<p>チケット ・ 2026.04.09</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=VWYHYhPjyfV4Kijq\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=VWYHYhPjyfV4Kijq",
-"sort": "2026-04-0936",
-"title": "2026.04.09 [チケット] 「中澤裕子 Birthday☆Live 2026 ～５ ＋ ３～」FC先行受付のお知らせ"
 }
 ],
 "people": [
