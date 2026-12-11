@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-11T18:00:00+09:00",
+"fcgroups": [
+"suzukiairi"
+],
+"guid": "mline-hb570f84367ee",
+"html": "<p>コンテンツ ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=VkRhkUdYi33Z5ZYA&amp;ccid=20&amp;gid=30&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=VkRhkUdYi33Z5ZYA&ccid=20&gid=30&@rst=all",
+"name": "＃ウゴクスズキを更新しました。",
+"sort": "2026-12-1199",
+"title": "2026.12.11 [コンテンツ] ＃ウゴクスズキを更新しました。"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4711,21 +4727,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=BZ6nibGiAqGBatjZ",
 "sort": "2026-05-0147",
 "title": "2026.05.01 [ニュース] 【EX会員の皆様へ】エグゼクティブパス2026特典『オンライン個別トーク会』のお知らせ"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-05-01T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-h62701e212353",
-"html": "<p>FCイベント ・ 2026.05.01</p><p><a href=\"https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp10000\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp10000",
-"sort": "2026-05-0146",
-"title": "2026.05.01 [FCイベント] スペシャル会員ポイントプレゼント【チケット10000】情報更新！"
 }
 ],
 "people": [
