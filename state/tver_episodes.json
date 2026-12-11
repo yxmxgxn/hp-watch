@@ -1,126 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h047db4055814043d",
-   "air": "2026-12-08",
-   "until": "2026-12-11",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-h2c9edf3bbce72c57",
-   "air": "2026-12-08",
-   "until": "2026-12-11",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h047db4055814043d",
-   "air": "2026-12-08",
-   "until": "2026-12-11",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h1156dccbc508b186",
-   "air": "2026-12-08",
-   "until": "2026-12-11",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep1leorjx7",
-     "ep": {
-      "date": "2026-12-08",
-      "kind": "air",
-      "title": "【東京・鎌倉街道】都心に残る「中道」の歴史に迫る"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-09",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h2c9edf3bbce72c57",
-   "air": "2026-12-08",
-   "until": "2026-12-11",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h2ee17cdee2d86c9d",
-   "air": "2026-12-08",
-   "until": "2026-12-11",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epewoyvyfr",
-     "ep": {
-      "date": "2026-12-08",
-      "kind": "air",
-      "title": "Da-iCE「うららか」にドラマとLOVEマシーンの記憶"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-09",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h512fdc7fa32e453d",
    "air": "2026-12-09",
    "until": "2026-12-12",
@@ -317,6 +197,26 @@
    ],
    "source": "auto",
    "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "upfront-media-ha44da3c06cea6675",
+   "air": "2026-12-11",
+   "until": "2026-12-14",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/ep6hml3uz1",
+     "ep": {
+      "date": "2026-12-11",
+      "kind": "air",
+      "title": "Episode_303 マリアが一狩りいくぜ！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-12",
    "match": "exact",
    "rule": 5
   },
