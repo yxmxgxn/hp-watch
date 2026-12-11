@@ -1,0 +1,17 @@
+{
+"labels": [],
+"nocat": [],
+"silent": [],
+"units": [
+"cat:event",
+"cat:extra",
+"cat:goods",
+"cat:news",
+"cat:photo",
+"cat:shop",
+"cat:shops",
+"label:WebStore",
+"label:名古屋",
+"label:大阪"
+]
+}
