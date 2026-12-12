@@ -108,6 +108,20 @@ check(html_now.count("単発ラジオ") == 1 and html_jp.count("単発ラジオ"
 check("Hello! Music Lab。" in html_now and "TVer 11/30(月)放送分" in html_now and "回の題名" in html_now, "いま見られる: TVer の回（放送日・題名）が出る")
 weekly_block = html_now.split("毎週ラジオ")[1].split("</li>")[0]
 check(html_now.count("毎週ラジオ") == 1 and "12/1(火)" in weekly_block and "11/26(木)" not in weekly_block, "いま見られる: 毎週のラジオは、局ごとに、いちばん新しい放送だけ")
+# 毎週のラジオ: 最新の回がまだ聴けない（放送の前・終わって30分たたない）あいだは、聴けるいちばん新しい回も残す（リンクは、聴けるまでブラウザが隠す）
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
+nw_old = item("TBSラジオ「夜の毎週」", "RADIO", "2026-11-25", "毎週水曜日", "21:00")
+nw_mid = item("TBSラジオ「夜の毎週」", "RADIO", "2026-11-18", "毎週水曜日", "21:00")
+nw_new = item("TBSラジオ「夜の毎週」", "RADIO", "2026-12-02", "毎週水曜日", "24:00")   # 12/3 0:00 の放送。_now（12/2 12:00）では、まだ聴けない
+rss.collect_now("hp", [nw_old, nw_mid, nw_new], {}, _now, NowRk(), {}, {})
+_wb = rss.now_page("hp", _now).split("夜の毎週")[1].split("</li>")[0]
+check("12/2(水)" in _wb and "11/25(水)" in _wb and "11/18(水)" not in _wb, "いま見られる: 毎週のラジオは、最新の回がまだ聴けないあいだ、聴ける最新の回も残す（その前の回は出さない）")
+_later = _dt.datetime(2026, 12, 3, 2, 0)
+rss.NOW_RADIO.clear(); rss.collect_now("hp", [nw_old, nw_mid, nw_new], {}, _later, NowRk(), {}, {})
+_wb2 = rss.now_page("hp", _later).split("夜の毎週")[1].split("</li>")[0]
+check("12/2(水)" in _wb2 and "11/25(水)" not in _wb2, "いま見られる: 最新の回が聴けるようになったら、その回だけ")
+rss.NOW_TV.clear(); rss.NOW_RADIO.clear()
+rss.collect_now("hp", [nr_new, nr_old, nr_exp, nr_single, ntv, ntv_none], {}, _now, NowRk(), mnl, {})   # 元の状態に戻す
 check(html_now.count("data-from=") == 4 and "data-until=" in html_now, "いま見られる: タイムフリーに、聴ける時刻・期限をつける（ブラウザが隠す）")
 check("radiko（番組ページ）" in html_now and "r_seasons/777" in html_now and "無料で聴けるのは関東" in html_now, "いま見られる: 番組のページと、無料で聴けるエリアが出る")
 check("リンク無し" not in html_now, "いま見られる: TVer のリンクが無い番組は出さない")
