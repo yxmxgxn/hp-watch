@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "チケット",
+"categories": [
+"チケット"
+],
+"date": "2026-12-12T12:00:00+09:00",
+"fcgroups": [
+"ishidaayumi"
+],
+"guid": "mline-wSVTiBL6MR4i8Lst",
+"html": "<p>チケット ・ 2026.12.12</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=wSVTiBL6MR4i8Lst\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=wSVTiBL6MR4i8Lst",
+"name": "石田亜佑美出演舞台『ワンダンス on STAGE』 FC先行受付のお知らせ",
+"sort": "2026-12-1299",
+"title": "2026.12.12 [チケット] 石田亜佑美出演舞台『ワンダンス on STAGE』 FC先行受付のお知らせ"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4712,21 +4728,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=5pFZ4gNtrWJ6zPuX",
 "sort": "2026-05-1135",
 "title": "2026.05.11 [グッズ] 『植村あかりファンクラブイベント～10000日バースデー～』オリジナルグッズ公開！"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2026-05-01T12:00:00+09:00",
-"fcgroups": [
-"yaguchimari"
-],
-"guid": "mline-BZ6nibGiAqGBatjZ",
-"html": "<p>ニュース ・ 2026.05.01</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=BZ6nibGiAqGBatjZ\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=BZ6nibGiAqGBatjZ",
-"sort": "2026-05-0147",
-"title": "2026.05.01 [ニュース] 【EX会員の皆様へ】エグゼクティブパス2026特典『オンライン個別トーク会』のお知らせ"
 }
 ],
 "people": [

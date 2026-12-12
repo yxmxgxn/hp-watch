@@ -2,6 +2,60 @@
 "items": [
 {
 "categories": [
+"TV",
+"BEYOOOOONDS：平井美葉・小林萌花・大坪茉乃・杉山結菜"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-12T12:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-h730d379792275f1b",
+"html": "<p>出演: BEYOOOOONDS：平井美葉・小林萌花・大坪茉乃・杉山結菜</p><p>※コメント<br>※再放送</p><ul><li><a href=\"https://www.ktv.jp/pi-ticke/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E9%96%A2%E8%A5%BF%E3%83%86%E3%83%AC%E3%83%93%E3%80%8C%E3%83%94%E3%83%BC%E3%83%81%E3%82%B1%E3%83%91%E3%83%BC%E3%83%81%E3%82%B1%E3%80%8D&amp;dates=20261219T052500%2F20261219T055500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.ktv.jp/pi-ticke/",
+"name": "関西テレビ「ピーチケパーチケ」",
+"sort": "2026-12-19 05:25",
+"title": "[TV] 12/19(土) 05:25 関西テレビ「ピーチケパーチケ」",
+"who": [
+"beyooooonds",
+"miyo_hirai",
+"honoka_kobayashi",
+"mano_otsubo",
+"yuna_sugiyama"
+]
+},
+{
+"categories": [
+"TV",
+"BEYOOOOONDS：平井美葉・小林萌花・大坪茉乃・杉山結菜"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-12T12:00:00+09:00",
+"general": false,
+"groups": [
+"585"
+],
+"guid": "hp-media-h35eb00645b51ba9f",
+"html": "<p>出演: BEYOOOOONDS：平井美葉・小林萌花・大坪茉乃・杉山結菜</p><p>※コメント</p><ul><li><a href=\"https://www.ktv.jp/pi-ticke/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E9%96%A2%E8%A5%BF%E3%83%86%E3%83%AC%E3%83%93%E3%80%8C%E3%83%94%E3%83%BC%E3%83%81%E3%82%B1%E3%83%91%E3%83%BC%E3%83%81%E3%82%B1%E3%80%8D&amp;dates=20261217T011500%2F20261217T014400&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.ktv.jp/pi-ticke/",
+"name": "関西テレビ「ピーチケパーチケ」",
+"sort": "2026-12-16 25:15",
+"title": "[TV] 12/16(水) 25:15 関西テレビ「ピーチケパーチケ」",
+"who": [
+"beyooooonds",
+"miyo_hirai",
+"honoka_kobayashi",
+"mano_otsubo",
+"yuna_sugiyama"
+]
+},
+{
+"categories": [
 "RADIO",
 "BEYOOOOONDS：岡村美波・小島はな"
 ],
@@ -2779,6 +2833,7 @@
 "h32f6f8542473b2af": "2026-11-04",
 "h34fff845e2f554c8": "2026-10-15",
 "h3593a489af176c20": "2026-12-04",
+"h35eb00645b51ba9f": "2026-12-16",
 "h36a6023628436099": "2027-04-08",
 "h36d3441a291084af": "2026-10-24",
 "h392a038d6f09ead9": "2026-11-25",
@@ -2848,6 +2903,7 @@
 "h6d53b9e69162f389": "2026-12-02",
 "h6e9d03b5fb24a09f": "2026-10-23",
 "h70c756c836a7589a": "2026-12-04",
+"h730d379792275f1b": "2026-12-19",
 "h73e7104126ffcb19": "2026-11-07",
 "h7497c63457c68275": "2026-10-31",
 "h74feb55ae66b4b54": "2026-10-14",
@@ -3144,6 +3200,8 @@
 "s2398": "2026-12-01",
 "s2399": "2026-12-04",
 "s2400": "2026-12-06",
+"s2402": "2026-12-16",
+"s2403": "2026-12-19",
 "s2404": "2026-12-10",
 "s2405": "2026-12-15",
 "s2406": "2026-12-06",
