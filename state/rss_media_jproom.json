@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"TV",
+"佐藤優樹"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-12T10:00:00+09:00",
+"general": false,
+"groups": [
+"11"
+],
+"guid": "jproom-media-h476d91bc2e1f4d98",
+"html": "<p>出演: 佐藤優樹</p><ul><li><a href=\"https://www.htb.co.jp/ichimoni/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=HTB%E3%80%8C%E3%82%A4%E3%83%81%E3%83%A2%E3%83%8B%EF%BC%81%E3%80%8D&amp;dates=20261219T063000%2F20261219T080000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.htb.co.jp/ichimoni/",
+"name": "HTB「イチモニ！」",
+"sort": "2026-12-19 06:30",
+"title": "[TV] 12/19(土) 06:30 HTB「イチモニ！」",
+"who": [
+"masaki_satou"
+]
+},
+{
+"categories": [
 "RADIO",
 "浅倉樹々"
 ],
@@ -1646,6 +1669,7 @@
 "h406dcb884c76a9d2": "2026-12-12",
 "h40b5247166e68dab": "2026-10-31",
 "h43b442589dfdb68b": "2027-01-16",
+"h476d91bc2e1f4d98": "2026-12-19",
 "h47a94b3907d5edc6": "2026-12-04",
 "h48843461093f8f3c": "2026-11-13",
 "h48ebc78af46458c2": "2026-12-05",
@@ -1891,6 +1915,7 @@
 "s2487": "2027-01-13",
 "s2488": "2027-01-14",
 "s2490": "2026-12-10",
+"s2491": "2026-12-19",
 "s2496": "2026-12-17",
 "s2507": "2026-12-11",
 "s2509": "2026-12-14",
