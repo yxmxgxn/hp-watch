@@ -1,6 +1,56 @@
 {
-"etag": "\"8218f54c68716948ee362a6271e28817\"",
+"etag": "\"2f3094f2cbf06b44fd34165c458c3cde\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"名古屋",
+"大阪",
+"店頭",
+"モーニング娘。'26",
+"BEYOOOOONDS",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"goods",
+"shops"
+],
+"date": "2026-12-11T19:00:34+09:00",
+"general": false,
+"guid": "shop-211807",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261211_211807.html",
+"name": "『CDジャーナル 2027冬号』",
+"sort": "2026-12-11T19:00:34+09:00",
+"title": "『CDジャーナル 2027冬号』",
+"who": [
+"morningmusume",
+"beyooooonds",
+"sotsugyo"
+]
+},
+{
+"categories": [
+"グッズ",
+"名古屋",
+"大阪",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-11T15:00:42+09:00",
+"general": false,
+"guid": "shop-212130",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261211_212130.html",
+"name": "佐藤優樹 CDシングル『Dominant Life!／紅い花』",
+"sort": "2026-12-11T15:00:42+09:00",
+"title": "佐藤優樹 CDシングル『Dominant Life!／紅い花』",
+"who": [
+"sotsugyo"
+]
+},
 {
 "categories": [
 "お知らせ",
