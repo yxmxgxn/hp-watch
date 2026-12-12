@@ -1,146 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h512fdc7fa32e453d",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-h792bd84d77cde166",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epgvp4s20h",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "アンジュルムが登場「おいないさ、伊勢」を深掘り！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-hcc8ccbdbda7e8155",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epz453vnvl",
-     "ep": {
-      "date": "2026-12-09",
-      "kind": "air",
-      "title": "シリーズ２０２６　第３戦　決勝"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-09",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-hf173398aa6c6b494",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epx9evc08w",
-     "ep": {
-      "date": "2026-12-09",
-      "kind": "air",
-      "title": "くら寿司を支える驚愕のシステム！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-10",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h512fdc7fa32e453d",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-hdde353e2c2dba3e6",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epewoyvyfr",
-     "ep": {
-      "date": "2026-12-08",
-      "kind": "air",
-      "title": "Da-iCE「うららか」にドラマとLOVEマシーンの記憶"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-09",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "upfront-media-hf173398aa6c6b494",
-   "air": "2026-12-09",
-   "until": "2026-12-12",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epx9evc08w",
-     "ep": {
-      "date": "2026-12-09",
-      "kind": "air",
-      "title": "くら寿司を支える驚愕のシステム！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-10",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h1046cd8ad2d607e8",
    "air": "2026-12-10",
    "until": "2026-12-13",
@@ -237,6 +97,26 @@
    ],
    "source": "auto",
    "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h7f9d630103647d81",
+   "air": "2026-12-12",
+   "until": "2026-12-15",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epyap7kcza",
+     "ep": {
+      "date": "2026-12-12",
+      "kind": "air",
+      "title": "【11】BEYOOOOONDS後半戦！アーティストとアイドルの違いは？"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-13",
    "match": "exact",
    "rule": 5
   },
