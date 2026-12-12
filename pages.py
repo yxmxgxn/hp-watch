@@ -370,12 +370,16 @@ def now_page(site, now, group=None):
     rk_groups = {True: [], False: []}
     for (weekly, key), g in rk_.items():
         occ = list(g["occ"].values())
-        if weekly:   # 局ごとに、いちばん新しい放送だけ
-            best = {}
+        if weekly:   # 局ごとに、聴けるようになっている放送のうち、いちばん新しい1つ。それより新しい、まだ聴けない放送も残す（リンクは、聴けるまで JS が隠す）
+            now_iso = now.isoformat()
+            order = lambda r: (r["air"], r["start"])
+            newest_ready, newest_any = {}, {}
             for r in occ:
-                if r["sid"] not in best or (r["air"], r["start"]) > (best[r["sid"]]["air"], best[r["sid"]]["start"]):
-                    best[r["sid"]] = r
-            occ = list(best.values())
+                if r["from"] <= now_iso and (r["sid"] not in newest_ready or order(r) > order(newest_ready[r["sid"]])):
+                    newest_ready[r["sid"]] = r
+                if r["sid"] not in newest_any or order(r) > order(newest_any[r["sid"]]):
+                    newest_any[r["sid"]] = r
+            occ = [r for r in occ if order(r) >= order(newest_ready.get(r["sid"]) or newest_any[r["sid"]])]
         occ.sort(key=lambda r: (r["air"], r["start"], r["station"]), reverse=True)
         lines = []
         for page in dict.fromkeys(r["page"] for r in occ if r["page"]):   # 番組のページ（ふつうは1つ。局が違っても、同じ番組は同じページ）
