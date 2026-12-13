@@ -141,6 +141,46 @@
    "rule": 5
   },
   {
+   "guid": "upfront-media-h76e7ec76bed7428f",
+   "air": "2026-12-12",
+   "until": "2026-12-15",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epya31bf6q",
+     "ep": {
+      "date": "2026-12-12",
+      "kind": "air",
+      "title": "浅倉樹々、大手に負けない！最北の個性派スーパーの繁盛のワケ"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-13",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "upfront-media-h8f355ad5d2b93560",
+   "air": "2026-12-12",
+   "until": "2026-12-15",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epya31bf6q",
+     "ep": {
+      "date": "2026-12-12",
+      "kind": "air",
+      "title": "浅倉樹々、大手に負けない！最北の個性派スーパーの繁盛のワケ"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-13",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h5a9d8721e435e70e",
    "air": "2026-12-13",
    "until": "2026-12-16",
