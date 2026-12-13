@@ -6094,6 +6094,118 @@
 "status": null,
 "title": "37thシングル発売記念 ミニライブ＆お見送り会"
 },
+"h11b75ab3c33f8ba0": {
+"artists": [
+3,
+29,
+36,
+42,
+477,
+509,
+585,
+634,
+676
+],
+"category": "TICKET",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://w.pia.jp/t/helloproject2027-winter/",
+"members": [
+67,
+300,
+450,
+462,
+481,
+496,
+497,
+515,
+516,
+518,
+519,
+524,
+525,
+540,
+541,
+543,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+591,
+592,
+593,
+601,
+604,
+605,
+606,
+607,
+608,
+609,
+610,
+611,
+612,
+618,
+619,
+620,
+621,
+625,
+626,
+628,
+630,
+631,
+635,
+639,
+643,
+644,
+646,
+647,
+654,
+655,
+656,
+660,
+663,
+664,
+665,
+666,
+667,
+668,
+669,
+670,
+671,
+677,
+678,
+679,
+681,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+708,
+709,
+710,
+711
+],
+"note": "1/2(土)・3(日)・4(月)・8(金)・9(土)・10(日) Shibuya LOVEZ（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 2027 Winter「Crossroads」"
+},
 "h11d122ca9a4f0b10": {
 "artists": [
 477
@@ -23432,6 +23544,24 @@
 "status": null,
 "title": "BEYOOOOONDS Live in Taipei「超越寬銀幕」"
 },
+"h6b3519c346791535": {
+"artists": [
+36
+],
+"category": "BIRTHDAY",
+"date": "2028-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/juicejuice/mifu_kawashima/",
+"members": [
+631
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は川嶋美楓（Juice=Juice）の21歳の誕生日です！"
+},
 "h6b618b6758b497d5": {
 "artists": [
 36
@@ -25421,6 +25551,25 @@
 "status": null,
 "title": "ブルーレイディスク｜「BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]」"
 },
+"h74376aeb8ec53908": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-12",
+"end": "26:15",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/otonoasobiba/",
+"members": [
+541,
+708
+],
+"note": "",
+"start": "25:45",
+"status": null,
+"title": "関西テレビ「オトノアソビバ」"
+},
 "h7455e0697a496850": {
 "artists": [
 36
@@ -27022,6 +27171,25 @@
 "start": "16:45",
 "status": null,
 "title": "Juice=Juice LIVE TOUR 2026 UP TO 11"
+},
+"h7d30e0e3aeb8e71e": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-12",
+"end": "22:30",
+"isFc": false,
+"label": null,
+"link": "https://www.bss.jp/radio/escape/",
+"members": [
+592,
+665
+],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "BSS山陰放送「エイスケとEscape！」"
 },
 "h7d36bb0b042beae4": {
 "artists": [
@@ -46181,6 +46349,34 @@
 "status": null,
 "title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
+"hdc7cf950516e2af3": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "ベルサール汐留B1F （東京）",
+"start": null,
+"status": null,
+"title": "7thシングル発売記念 forTUNE musicイベント"
+},
 "hdc8fee70226c3efe": {
 "artists": [
 676
@@ -53504,34 +53700,6 @@
 "status": null,
 "title": "IWA ROCK presented by e-Broad"
 },
-"s1693": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/710ded9c97c27513e9e2b81b98478049c11b4ea3011b4fe45cda5f0c6c366f57/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "ベルサール汐留B1F （東京）",
-"start": null,
-"status": null,
-"title": "7thシングル発売記念 forTUNE musicイベント"
-},
 "s1694": {
 "artists": [
 585
@@ -54879,118 +55047,6 @@
 "status": null,
 "title": "BS-TBS「Sound Inn S」"
 },
-"s2256": {
-"artists": [
-3,
-29,
-36,
-42,
-477,
-509,
-585,
-634,
-676
-],
-"category": "TICKET",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://w.pia.jp/t/helloproject2027-winter/",
-"members": [
-67,
-300,
-450,
-462,
-481,
-496,
-497,
-515,
-516,
-518,
-519,
-524,
-525,
-540,
-541,
-543,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-591,
-592,
-593,
-601,
-604,
-605,
-606,
-607,
-608,
-609,
-610,
-611,
-612,
-618,
-619,
-620,
-621,
-625,
-626,
-628,
-630,
-631,
-635,
-639,
-643,
-644,
-646,
-647,
-654,
-655,
-656,
-660,
-663,
-664,
-665,
-666,
-667,
-668,
-669,
-670,
-671,
-677,
-678,
-679,
-681,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-708,
-709,
-710,
-711
-],
-"note": "1/2(土)・3(日)・4(月)・8(金)・9(土)・10(日) Shibuya LOVEZ（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 2027 Winter「Crossroads」"
-},
 "s2257": {
 "artists": [
 3,
@@ -55759,25 +55815,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2296": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-12",
-"end": "22:30",
-"isFc": false,
-"label": null,
-"link": "https://www.bss.jp/radio/escape/",
-"members": [
-592,
-665
-],
-"note": "",
-"start": "22:00",
-"status": null,
-"title": "BSS山陰放送「エイスケとEscape！」"
-},
 "s2306": {
 "artists": [
 585
@@ -55978,25 +56015,6 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
-},
-"s2397": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-12",
-"end": "26:15",
-"isFc": false,
-"label": null,
-"link": "https://www.ktv.jp/otonoasobiba/",
-"members": [
-541,
-708
-],
-"note": "",
-"start": "25:45",
-"status": null,
-"title": "関西テレビ「オトノアソビバ」"
 },
 "s2402": {
 "artists": [
@@ -56476,5 +56494,5 @@
 "title": "NHK-FM「ミュージックライン」"
 }
 },
-"versionDir": "2612121800-b67pyi7ZOVAt44cf"
+"versionDir": "2612131800-l7YtbYyrU774FPDs"
 }

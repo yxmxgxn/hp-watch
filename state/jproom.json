@@ -2821,6 +2821,38 @@
 "status": null,
 "title": "九州朝日放送「ポジモン！」"
 },
+"h3ca2dd31d0173b13": {
+"artists": [
+483
+],
+"category": "TV",
+"date": "2026-12-12",
+"end": "06:15",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [],
+"note": "※再放送",
+"start": "05:45",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
+"h3ca2ef765a4f55f0": {
+"artists": [
+442
+],
+"category": "RADIO",
+"date": "2026-12-12",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs1179.com/yando/",
+"members": [],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "MBSラジオ「ヤングタウン土曜日」"
+},
 "h3cb94d448e9bca03": {
 "artists": [
 11
@@ -5206,6 +5238,22 @@
 "status": null,
 "title": "FM福岡「SATURDAY SONIC STYLE」"
 },
+"h7cc84acdfcbeefd1": {
+"artists": [
+483
+],
+"category": "TV",
+"date": "2026-12-12",
+"end": "24:58",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [],
+"note": "",
+"start": "24:28",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
 "h7d2affcb8789afd0": {
 "artists": [
 5
@@ -5896,6 +5944,22 @@
 "status": null,
 "title": "ABSラジオ「タマリバ」"
 },
+"h90b29d8dec4b6c89": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
+},
 "h90b5de157c736c63": {
 "artists": [
 5,
@@ -6403,6 +6467,22 @@
 "status": null,
 "title": "BS日テレ「アイ、語らせてください！」"
 },
+"h9fb1844fc967147c": {
+"artists": [
+5
+],
+"category": "EVENT",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/2eca4265bde8d3d5a1a215f97f96b8381a829190d29dbeebc157c7afa91ead73/",
+"members": [],
+"note": "ベルサール西新宿 （東京）",
+"start": null,
+"status": null,
+"title": "2ndシングル発売記念forTUNE musicイベント"
+},
 "h9fda88ebeac56cdc": {
 "artists": [
 40
@@ -6677,6 +6757,22 @@
 "start": "25:40",
 "status": null,
 "title": "仙台放送 「みやぎお仕事バラエティ スゴ！ジョブ！」"
+},
+"ha68708f16cdaa7eb": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-12",
+"end": "07:45",
+"isFc": false,
+"label": null,
+"link": "https://www.zf-web.com/radio/regular/oshigoto/post.html",
+"members": [],
+"note": "",
+"start": "07:15",
+"status": null,
+"title": "ぎふチャン「土曜日の推し事」"
 },
 "ha689e60d4366534e": {
 "artists": [
@@ -8074,6 +8170,22 @@
 "status": null,
 "title": "FM山形「レコメンド！」"
 },
+"hd45925c2e3d57fd9": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/5519d6d54ae75c3d139f02185a21ad325b2b6a1e433c0af1e4307cd33c7c14de/",
+"members": [],
+"note": "タワーレコード錦糸町パルコ店（東京）",
+"start": null,
+"status": null,
+"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
+},
 "hd4ebcacfbbbde1f9": {
 "artists": [
 10
@@ -9352,7 +9464,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9372,7 +9484,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9572,22 +9684,6 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
-"s1770": {
-"artists": [
-5
-],
-"category": "EVENT",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/2eca4265bde8d3d5a1a215f97f96b8381a829190d29dbeebc157c7afa91ead73/",
-"members": [],
-"note": "ベルサール西新宿 （東京）",
-"start": null,
-"status": null,
-"title": "2ndシングル発売記念forTUNE musicイベント"
-},
 "s1771": {
 "artists": [
 5
@@ -9652,12 +9748,12 @@
 "status": null,
 "title": "HARUKA KUDO LIVE 2026 REW:NEW"
 },
-"s2135": {
+"s2136": {
 "artists": [
 483
 ],
 "category": "TV",
-"date": "2026-12-12",
+"date": "2026-12-19",
 "end": "24:58",
 "isFc": false,
 "label": null,
@@ -9668,12 +9764,12 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
-"s2138": {
+"s2139": {
 "artists": [
 483
 ],
 "category": "TV",
-"date": "2026-12-12",
+"date": "2026-12-19",
 "end": "06:15",
 "isFc": false,
 "label": null,
@@ -9683,22 +9779,6 @@
 "start": "05:45",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
-},
-"s2143": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/5519d6d54ae75c3d139f02185a21ad325b2b6a1e433c0af1e4307cd33c7c14de/",
-"members": [],
-"note": "タワーレコード錦糸町パルコ店（東京）",
-"start": null,
-"status": null,
-"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
 },
 "s2144": {
 "artists": [
@@ -10036,22 +10116,6 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪独演会 第二十席＞～佐藤優樹～トークイベント"
-},
-"s2318": {
-"artists": [
-5
-],
-"category": "RADIO",
-"date": "2026-12-12",
-"end": "07:45",
-"isFc": false,
-"label": null,
-"link": "https://www.zf-web.com/radio/regular/oshigoto/post.html",
-"members": [],
-"note": "",
-"start": "07:15",
-"status": null,
-"title": "ぎふチャン「土曜日の推し事」"
 },
 "s2325": {
 "artists": [
@@ -10901,22 +10965,6 @@
 "status": null,
 "title": "チューリップテレビ「うたなびMAX!!」"
 },
-"s2480": {
-"artists": [
-442
-],
-"category": "RADIO",
-"date": "2026-12-12",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs1179.com/yando/",
-"members": [],
-"note": "",
-"start": "22:00",
-"status": null,
-"title": "MBSラジオ「ヤングタウン土曜日」"
-},
 "s2481": {
 "artists": [
 5
@@ -11397,22 +11445,6 @@
 "status": null,
 "title": "発売日｜譜久村聖 コンサート2027 ～Mizuki's Café～"
 },
-"s789": {
-"artists": [
-10
-],
-"category": "STAGE",
-"date": "2026-12-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
-"members": [],
-"note": "サンシャイン劇場（東京）",
-"start": null,
-"status": null,
-"title": "タクフェス第14弾「北の島から」"
-},
 "s790": {
 "artists": [
 10
@@ -11526,5 +11558,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612121800-b67pyi7ZOVAt44cf"
+"versionDir": "2612131800-l7YtbYyrU774FPDs"
 }
