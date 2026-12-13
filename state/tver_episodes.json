@@ -1,66 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h1046cd8ad2d607e8",
-   "air": "2026-12-10",
-   "until": "2026-12-13",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep2pz13yh8",
-     "ep": {
-      "date": "2026-12-10",
-      "kind": "air",
-      "title": "兵庫黒枝豆＆島根熱愛あたたかい蒸し寿司"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-10",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-h3577444440cb8a6b",
-   "air": "2026-12-10",
-   "until": "2026-12-13",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epz453vnvl",
-     "ep": {
-      "date": "2026-12-09",
-      "kind": "air",
-      "title": "シリーズ２０２６　第３戦　決勝"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-09",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-ha9f2983e587ee279",
-   "air": "2026-12-10",
-   "until": "2026-12-13",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epgvp4s20h",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "アンジュルムが登場「おいないさ、伊勢」を深掘り！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "upfront-media-ha44da3c06cea6675",
    "air": "2026-12-11",
    "until": "2026-12-14",
