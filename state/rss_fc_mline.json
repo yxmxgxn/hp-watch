@@ -32,6 +32,55 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-14T17:00:00+09:00",
+"fcgroups": [
+"nakajimasaki",
+"sudomaasa"
+],
+"guid": "mline-h7a92c15c00e8",
+"html": "<p>コンテンツ ・ 2026.12.14</p><p><a href=\"https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&@rst=all",
+"name": "スタッフレポートを更新しました。",
+"sort": "2026-12-1499",
+"title": "2026.12.14 [コンテンツ] スタッフレポートを更新しました。"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-14T17:00:00+09:00",
+"fcgroups": [
+"makinomaria"
+],
+"guid": "mline-h62eb32e266b8",
+"html": "<p>FCイベント ・ 2026.12.14</p><p><a href=\"https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp9000\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp9000",
+"name": "スペシャル会員ポイントプレゼント【チケット9000】情報更新！",
+"sort": "2026-12-1498",
+"title": "2026.12.14 [FCイベント] スペシャル会員ポイントプレゼント【チケット9000】情報更新！"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-14T17:00:00+09:00",
+"fcgroups": [
+"makinomaria"
+],
+"guid": "mline-R3Aqf3NDh2ULw4RJ",
+"html": "<p>FCイベント ・ 2026.12.14</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=R3Aqf3NDh2ULw4RJ\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=R3Aqf3NDh2ULw4RJ",
+"name": "★ファンクラブ会員限定イベント★『牧野真莉愛バースデーイベント』開催決定！",
+"sort": "2026-12-1497",
+"title": "2026.12.14 [FCイベント] ★ファンクラブ会員限定イベント★『牧野真莉愛バースデーイベント』開催決定！"
+},
+{
 "cat": "チケット",
 "categories": [
 "チケット"
@@ -4683,51 +4732,6 @@
 "link": "https://www.upfc.jp/m-line/fan/fan_gd_talk_info.php",
 "sort": "2026-05-1538",
 "title": "2026.05.15 [コンテンツ] スペシャルゴールド会員ポイントプレゼント【50000pt　2ショットトーク＆写真撮影】情報更新！"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-05-14T12:00:00+09:00",
-"fcgroups": [
-"uemuraakari"
-],
-"guid": "mline-SYYeJeH5j3gkR1MK",
-"html": "<p>FCイベント ・ 2026.05.14</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=SYYeJeH5j3gkR1MK\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=SYYeJeH5j3gkR1MK",
-"sort": "2026-05-1437",
-"title": "2026.05.14 [FCイベント] 『植村あかりファンクラブイベント～10000日バースデー～＜神奈川公演＞』当日券販売のお知らせ"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-05-14T12:00:00+09:00",
-"fcgroups": [
-"uemuraakari"
-],
-"guid": "mline-ZL5n8sau9HX6wxIX",
-"html": "<p>FCイベント ・ 2026.05.14</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=ZL5n8sau9HX6wxIX\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=ZL5n8sau9HX6wxIX",
-"sort": "2026-05-1436",
-"title": "2026.05.14 [FCイベント] 『植村あかりファンクラブイベント～10000日バースデー～＜大阪公演＞』当日券予約追加受付のお知らせ"
-},
-{
-"cat": "グッズ",
-"categories": [
-"グッズ"
-],
-"date": "2026-05-11T12:00:00+09:00",
-"fcgroups": [
-"uemuraakari"
-],
-"guid": "mline-5pFZ4gNtrWJ6zPuX",
-"html": "<p>グッズ ・ 2026.05.11</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=5pFZ4gNtrWJ6zPuX\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=5pFZ4gNtrWJ6zPuX",
-"sort": "2026-05-1135",
-"title": "2026.05.11 [グッズ] 『植村あかりファンクラブイベント～10000日バースデー～』オリジナルグッズ公開！"
 }
 ],
 "people": [

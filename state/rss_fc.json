@@ -11,6 +11,38 @@
 },
 "items": [
 {
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-14T17:00:00+09:00",
+"fcgroups": [
+"juicejuice"
+],
+"guid": "fc-6GjFJ3PFY2vyMSts",
+"html": "<p>イベント ・ 2026.12.14</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=6GjFJ3PFY2vyMSts\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=6GjFJ3PFY2vyMSts",
+"name": "「ENPLEX × Hello! Project 名古屋定期イベント」 2/5「Juice=Juice 江端妃咲バースデーイベント2027 in 名古屋」開催決定！",
+"sort": "2026-12-1499",
+"title": "2026.12.14 [イベント] 「ENPLEX × Hello! Project 名古屋定期イベント」 2/5「Juice=Juice 江端妃咲バースデーイベント2027 in 名古屋」開催決定！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-14T17:00:00+09:00",
+"fcgroups": [
+"morningmusume"
+],
+"guid": "fc-hcb03edd892a9",
+"html": "<p>ニュース ・ 2026.12.14</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=DWnLQVAKrKBrmUVf&amp;ccid=5&amp;gid=3&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=DWnLQVAKrKBrmUVf&ccid=5&gid=3&@rst=all",
+"name": "モーニング’ムービーを更新しました。",
+"sort": "2026-12-1498",
+"title": "2026.12.14 [ニュース] モーニング’ムービーを更新しました。"
+},
+{
 "cat": "グッズ",
 "categories": [
 "グッズ"
