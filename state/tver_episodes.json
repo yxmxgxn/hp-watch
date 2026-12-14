@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "guid": "upfront-media-ha44da3c06cea6675",
-   "air": "2026-12-11",
-   "until": "2026-12-14",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/ep6hml3uz1",
-     "ep": {
-      "date": "2026-12-11",
-      "kind": "air",
-      "title": "Episode_303 マリアが一狩りいくぜ！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-12",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h116937afad431d8a",
    "air": "2026-12-12",
    "until": "2026-12-15",
@@ -181,6 +161,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h680e63161cab32ee",
+   "air": "2026-12-14",
+   "until": "2026-12-17",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-hc9aa4af7bf8cdb41",
    "air": "2026-12-14",
    "until": "2026-12-17",
@@ -201,6 +201,26 @@
    "rule": 5
   },
   {
+   "guid": "jproom-media-h680e63161cab32ee",
+   "air": "2026-12-14",
+   "until": "2026-12-17",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-hc9aa4af7bf8cdb41",
    "air": "2026-12-14",
    "until": "2026-12-17",
@@ -217,6 +237,246 @@
    ],
    "source": "auto",
    "found": "2026-12-08",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h06077c15a0ee8280",
+   "air": "2026-12-15",
+   "until": "2026-12-18",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h9878c5e555047490",
+   "air": "2026-12-15",
+   "until": "2026-12-18",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h06077c15a0ee8280",
+   "air": "2026-12-15",
+   "until": "2026-12-18",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h9878c5e555047490",
+   "air": "2026-12-15",
+   "until": "2026-12-18",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h4d9ed01317522f1d",
+   "air": "2026-12-16",
+   "until": "2026-12-19",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h4d9ed01317522f1d",
+   "air": "2026-12-16",
+   "until": "2026-12-19",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h1791b533c4b59c56",
+   "air": "2026-12-19",
+   "until": "2026-12-22",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h1791b533c4b59c56",
+   "air": "2026-12-19",
+   "until": "2026-12-22",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-hd9ee274d26132500",
+   "air": "2026-12-20",
+   "until": "2026-12-23",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-hd9ee274d26132500",
+   "air": "2026-12-20",
+   "until": "2026-12-23",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-h4cb0de7ecd8c0543",
+   "air": "2026-12-21",
+   "until": "2026-12-24",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "jproom-media-h4cb0de7ecd8c0543",
+   "air": "2026-12-21",
+   "until": "2026-12-24",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epcn8y77ew",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
    "match": "exact",
    "rule": 5
   }
