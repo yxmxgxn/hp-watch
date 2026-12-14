@@ -107,15 +107,6 @@
 "link": "/mizuki_fukumura/event/5d634a1cd27f3f2d9334959dc9a93784a6019b49edb502722a47efccd1b1901d/",
 "start": "2027-01-09",
 "title": "譜久村聖 コンサート2027 ～Mizuki's Café～"
-},
-"/mizuki_fukumura/event/ca8d7774640045d3b7a9b7b4834696a23f3fcf6075bddc5936ed350214749bc9/": {
-"artists": [
-5
-],
-"end": "2026-12-13",
-"link": "/mizuki_fukumura/event/ca8d7774640045d3b7a9b7b4834696a23f3fcf6075bddc5936ed350214749bc9/",
-"start": "2026-10-04",
-"title": "譜久村聖 2026年11月18日発売 『もうどうでもよくなっちゃった/もしも』発売記念イベント【一覧】"
 }
 },
 "names": {
@@ -4331,6 +4322,22 @@
 "status": null,
 "title": "舞台「ネズミ狩り」石田亜佑美 主演決定！"
 },
+"h63a75682029c12d7": {
+"artists": [
+5
+],
+"category": "TICKET",
+"date": "2026-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/5d634a1cd27f3f2d9334959dc9a93784a6019b49edb502722a47efccd1b1901d/",
+"members": [],
+"note": "1/9(土)・1/10(日) BERONICA（大阪）公演\n1/30(土)・1/31(日)・2/1(月) COTTON CLUB（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜譜久村聖 コンサート2027 ～Mizuki's Café～"
+},
 "h643ca76f023d7964": {
 "artists": [
 40
@@ -4346,6 +4353,22 @@
 "start": "13:00",
 "status": null,
 "title": "ラブライブ！シリーズ『スクールアイドルミュージカル』出演！"
+},
+"h645469fa26c10ce2": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
 },
 "h645b20120de59acb": {
 "artists": [
@@ -4650,6 +4673,22 @@
 "start": null,
 "status": null,
 "title": "今日は譜久村聖の誕生日です！"
+},
+"h6e6679b4813a0cba": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-13",
+"end": "25:10",
+"isFc": false,
+"label": null,
+"link": "https://www.oab.co.jp/programguide/oab_soldout/",
+"members": [],
+"note": "※コメント",
+"start": "25:05",
+"status": null,
+"title": "大分朝日放送「SOLD OUT」"
 },
 "h6f49509a5781a219": {
 "artists": [
@@ -5157,6 +5196,22 @@
 "start": null,
 "status": null,
 "title": "5thシングル発売記念トーク&一言お話し会"
+},
+"h7b42469672c00cd3": {
+"artists": [
+483
+],
+"category": "RADIO",
+"date": "2026-12-13",
+"end": "24:00",
+"isFc": false,
+"label": null,
+"link": "https://www.stv.jp/radio/dominantlife/index.html",
+"members": [],
+"note": "",
+"start": "23:30",
+"status": null,
+"title": "STVラジオ「佐藤優樹のDominant Life!」"
 },
 "h7bd1d3328a6c4414": {
 "artists": [
@@ -6933,6 +6988,22 @@
 "start": "09:30",
 "status": null,
 "title": "HTB「onちゃん6チャン秋まつり イチモニ！イチオシ!! 笑顔がいっぱい 御輿だワッショイSP」"
+},
+"haba1fbc2f5317b8e": {
+"artists": [
+5
+],
+"category": "EVENT",
+"date": "2026-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/2eca4265bde8d3d5a1a215f97f96b8381a829190d29dbeebc157c7afa91ead73/",
+"members": [],
+"note": "ベルサール西新宿 （東京）",
+"start": null,
+"status": null,
+"title": "2ndシングル発売記念forTUNE musicイベント"
 },
 "had0f6fdf422f1ef6": {
 "artists": [
@@ -9464,7 +9535,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9484,7 +9555,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9504,7 +9575,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9683,22 +9754,6 @@
 "start": "15:45",
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
-},
-"s1771": {
-"artists": [
-5
-],
-"category": "EVENT",
-"date": "2026-12-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/2eca4265bde8d3d5a1a215f97f96b8381a829190d29dbeebc157c7afa91ead73/",
-"members": [],
-"note": "ベルサール西新宿 （東京）",
-"start": null,
-"status": null,
-"title": "2ndシングル発売記念forTUNE musicイベント"
 },
 "s1866": {
 "artists": [
@@ -10212,22 +10267,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」「Parfait Party」"
-},
-"s2410": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-13",
-"end": "25:10",
-"isFc": false,
-"label": null,
-"link": "https://www.oab.co.jp/programguide/oab_soldout/",
-"members": [],
-"note": "※コメント",
-"start": "25:05",
-"status": null,
-"title": "大分朝日放送「SOLD OUT」"
 },
 "s2411": {
 "artists": [
@@ -11413,53 +11452,213 @@
 "status": null,
 "title": "舞台『ワンダンス on STAGE』"
 },
-"s2533": {
+"s2542": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://datefm.jp/datemon/",
+"members": [],
+"note": "※コメント",
+"start": "20:00",
+"status": null,
+"title": "Datefm「響鳴乱舞！仙台だてもん DATE-MON」"
+},
+"s2543": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "12:00",
+"isFc": false,
+"label": null,
+"link": "http://www.fmnagano.co.jp/whatfmn/satd/index.html",
+"members": [],
+"note": "※コメント",
+"start": "11:00",
+"status": null,
+"title": "FM長野「SATURDAY D」"
+},
+"s2545": {
 "artists": [
 483
 ],
-"category": "RADIO",
-"date": "2026-12-13",
-"end": "24:00",
+"category": "EVENT",
+"date": "2027-01-07",
+"end": null,
 "isFc": false,
 "label": null,
-"link": "https://www.stv.jp/radio/dominantlife/index.html",
+"link": "/event/fbcb95c226858e3e68431d86ceb5e622c7d75e22df5d4c1cc17dd6ec83928f96/",
 "members": [],
 "note": "",
-"start": "23:30",
+"start": null,
 "status": null,
-"title": "STVラジオ「佐藤優樹のDominant Life!」"
+"title": "ソロデビューシングル発売記念 WithLIVEオンラインお話し会"
 },
-"s2540": {
+"s2546": {
 "artists": [
-5
+483
 ],
-"category": "TICKET",
-"date": "2026-12-13",
+"category": "EVENT",
+"date": "2027-01-28",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/5d634a1cd27f3f2d9334959dc9a93784a6019b49edb502722a47efccd1b1901d/",
+"link": "/event/fbcb95c226858e3e68431d86ceb5e622c7d75e22df5d4c1cc17dd6ec83928f96/",
 "members": [],
-"note": "1/9(土)・1/10(日) BERONICA（大阪）公演\n1/30(土)・1/31(日)・2/1(月) COTTON CLUB（東京）公演",
+"note": "",
 "start": null,
 "status": null,
-"title": "発売日｜譜久村聖 コンサート2027 ～Mizuki's Café～"
+"title": "ソロデビューシングル発売記念 WithLIVEオンラインお話し会"
 },
-"s790": {
+"s2547": {
 "artists": [
-10
+483
 ],
-"category": "STAGE",
-"date": "2026-12-13",
+"category": "EVENT",
+"date": "2027-01-14",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"link": "/event/d1aef78d3460b8fec7b6ddab6e6085e2681bbc0b687ceea677415ec4028cf8e7/",
 "members": [],
-"note": "サンシャイン劇場（東京）",
+"note": "ハロー！プロジェクト オフィシャルショップ大阪店（大阪）",
 "start": null,
 "status": null,
-"title": "タクフェス第14弾「北の島から」"
+"title": "＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント"
+},
+"s2548": {
+"artists": [
+483
+],
+"category": "STREAM",
+"date": "2027-01-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [],
+"note": "※配信開始",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント"
+},
+"s2549": {
+"artists": [
+483
+],
+"category": "STREAM",
+"date": "2027-02-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [],
+"note": "※配信終了",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント"
+},
+"s2552": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-17",
+"end": "27:28",
+"isFc": false,
+"label": null,
+"link": "https://www.ibc.co.jp/tv/midnightshuffle",
+"members": [],
+"note": "※コメント",
+"start": "26:58",
+"status": null,
+"title": "IBC岩手放送「ミッドナイトシャッフル」"
+},
+"s2553": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-18",
+"end": "20:58",
+"isFc": false,
+"label": null,
+"link": "https://www.fukushima-tv.co.jp/program/musictime.html",
+"members": [],
+"note": "※コメント",
+"start": "20:54",
+"status": null,
+"title": "福島テレビ「MUSIC TIME」"
+},
+"s2554": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "25:10",
+"isFc": false,
+"label": null,
+"link": "https://www.fct.co.jp/program/2johan/",
+"members": [],
+"note": "※放送予定\n※コメント",
+"start": "24:55",
+"status": null,
+"title": "福島中央テレビ「二畳半レコード」"
+},
+"s2555": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "16:00",
+"isFc": false,
+"label": null,
+"link": "https://www.rab.co.jp/radio/radisq/",
+"members": [],
+"note": "※コメント",
+"start": "11:55",
+"status": null,
+"title": "RABラジオ「らじすく！エア」"
+},
+"s2556": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "18:55",
+"isFc": false,
+"label": null,
+"link": "https://www.fmii.co.jp/youcanradio/",
+"members": [],
+"note": "※コメント",
+"start": "16:30",
+"status": null,
+"title": "FM岩手「夕刊ラジオ」"
+},
+"s2557": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-17",
+"end": "16:50",
+"isFc": false,
+"label": null,
+"link": "https://www.ibc.co.jp/radio/",
+"members": [],
+"note": "※コメント",
+"start": "16:30",
+"status": null,
+"title": "IBCラジオ「音楽のハコ」"
 },
 "s791": {
 "artists": [
@@ -11558,5 +11757,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612131800-l7YtbYyrU774FPDs"
+"versionDir": "2612141800-PYhqsLocm2sWbNVZ"
 }

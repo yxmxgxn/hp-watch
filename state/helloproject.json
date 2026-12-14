@@ -3086,6 +3086,26 @@
 "status": null,
 "title": "今日は杉原明紗（モーニング娘。'26）の15歳の誕生日です！"
 },
+"h047e9d809299b3a5": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-13",
+"end": "24:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmosaka.net/",
+"members": [
+462,
+540,
+593
+],
+"note": "※コメント",
+"start": "23:55",
+"status": null,
+"title": "FM大阪「Girls Street」"
+},
 "h048b101f16eb5539": {
 "artists": [
 585
@@ -4168,6 +4188,32 @@
 "start": null,
 "status": null,
 "title": "配信｜「ハイ！テンション」"
+},
+"h0a0ccffe9c79efbf": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2026-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "ベルサール飯田橋ファースト（東京）",
+"start": null,
+"status": null,
+"title": "4thシングル発売記念 forTUNE musicイベント"
 },
 "h0a4b4250dbe72b37": {
 "artists": [
@@ -14990,6 +15036,31 @@
 "start": null,
 "status": null,
 "title": "郡山駅西口リニューアル25周年記念 福テレ『MUSIC TIME』公開収録イベント『MUSIC TIME LIVE』"
+},
+"h3f0f02584aa40406": {
+"artists": [
+634
+],
+"category": "TICKET",
+"date": "2026-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/1021fd971a30baf5ddc3a93e91c976a12f1005846d9ed020c41d44e8c5df9092/",
+"members": [
+497,
+544,
+568,
+586,
+604,
+606,
+608,
+635
+],
+"note": "1/6(水) Shibuya LOVEZ（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027-OCHA NORMA-」"
 },
 "h3f138d16dd4c43ee": {
 "artists": [
@@ -35100,6 +35171,24 @@
 "status": null,
 "title": "アンジュルム 2026秋 風林火山・弐"
 },
+"ha09b34f70c63f0c4": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-13",
+"end": "25:30",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/nanami/",
+"members": [
+496
+],
+"note": "",
+"start": "25:00",
+"status": null,
+"title": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」"
+},
 "ha0dbea40139ceaf4": {
 "artists": [
 3,
@@ -43398,6 +43487,32 @@
 "start": null,
 "status": null,
 "title": "Juice=Juice 林仁愛バースデーイベント2026 in 名古屋"
+},
+"hcd0f07864924a7e7": {
+"artists": [
+676
+],
+"category": "TICKET",
+"date": "2026-12-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/603fccb379bf2c215982dbd34c52a9b9364a1347514f761b46992b2b05eda5ae/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "1/7(木) Shibuya LOVEZ（東京）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
 },
 "hcd185f197c60ee79": {
 "artists": [
@@ -53565,32 +53680,6 @@
 "status": null,
 "title": "OCHA NORMA FCイベント2026 メリクリティーパーティー 〜 聖なる鐘がCHA CHA CHA CHA〜N！〜"
 },
-"s1440": {
-"artists": [
-676
-],
-"category": "EVENT",
-"date": "2026-12-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "ベルサール飯田橋ファースト（東京）",
-"start": null,
-"status": null,
-"title": "4thシングル発売記念 forTUNE musicイベント"
-},
 "s1441": {
 "artists": [
 676
@@ -54713,7 +54802,6 @@
 },
 "s2124": {
 "artists": [
-3,
 36
 ],
 "category": "EVENT",
@@ -54723,17 +54811,7 @@
 "label": null,
 "link": "/event/5c60b63582760eaf6ad72c8ff16f39467c0982324fff535b76118085d4287f06/",
 "members": [
-67,
-300,
-516,
-601,
-643,
-655,
-656,
-667,
-679,
-681,
-711
+67
 ],
 "note": "LINE CUBE SHIBUYA （東京）",
 "start": null,
@@ -54868,24 +54946,6 @@
 "start": null,
 "status": null,
 "title": "アンジュルム 伊勢鈴蘭・川名凜バースデーイベント in 大阪"
-},
-"s2210": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-13",
-"end": "25:30",
-"isFc": false,
-"label": null,
-"link": "https://www.1242.com/nanami/",
-"members": [
-496
-],
-"note": "",
-"start": "25:00",
-"status": null,
-"title": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」"
 },
 "s2211": {
 "artists": [
@@ -55815,26 +55875,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2306": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-13",
-"end": "24:00",
-"isFc": false,
-"label": null,
-"link": "https://www.fmosaka.net/",
-"members": [
-462,
-540,
-593
-],
-"note": "※コメント",
-"start": "23:55",
-"status": null,
-"title": "FM大阪「Girls Street」"
-},
 "s2310": {
 "artists": [
 477
@@ -55870,57 +55910,6 @@
 "start": null,
 "status": null,
 "title": "ロージークロニクル 植村葉純バースデーイベント2027"
-},
-"s2329": {
-"artists": [
-634
-],
-"category": "TICKET",
-"date": "2026-12-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/1021fd971a30baf5ddc3a93e91c976a12f1005846d9ed020c41d44e8c5df9092/",
-"members": [
-497,
-544,
-568,
-586,
-604,
-606,
-608,
-635
-],
-"note": "1/6(水) Shibuya LOVEZ（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027-OCHA NORMA-」"
-},
-"s2330": {
-"artists": [
-676
-],
-"category": "TICKET",
-"date": "2026-12-13",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/603fccb379bf2c215982dbd34c52a9b9364a1347514f761b46992b2b05eda5ae/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "1/7(木) Shibuya LOVEZ（東京）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
 },
 "s2357": {
 "artists": [
@@ -56316,6 +56305,24 @@
 "status": null,
 "title": "CS TBSチャンネル1「CDTVライブ！ライブ！秋の大感謝祭2026」"
 },
+"s2489": {
+"artists": [
+36
+],
+"category": "EVENT",
+"date": "2027-02-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/9146d3f1b9cc06d95433d49caa99074a338318fa/",
+"members": [
+609
+],
+"note": "ミッドランドスクエア シネマ2 （愛知）",
+"start": null,
+"status": null,
+"title": "Juice=Juice 江端妃咲バースデーイベント2027 in 名古屋"
+},
 "s2492": {
 "artists": [
 676
@@ -56494,5 +56501,5 @@
 "title": "NHK-FM「ミュージックライン」"
 }
 },
-"versionDir": "2612131800-l7YtbYyrU774FPDs"
+"versionDir": "2612141800-PYhqsLocm2sWbNVZ"
 }
