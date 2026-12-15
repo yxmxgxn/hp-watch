@@ -36,6 +36,28 @@
 "categories": [
 "コンテンツ"
 ],
+"date": "2026-12-15T14:00:00+09:00",
+"fcgroups": [
+"iikuboharuna",
+"ishidaayumi",
+"suzukiairi",
+"tanakareina",
+"uemuraakari",
+"yaguchimari",
+"yasudakei"
+],
+"guid": "mline-h30bf51a65f28",
+"html": "<p>コンテンツ ・ 2026.12.15</p><p><a href=\"https://www.upfc.jp/m-line/fan/greeting.php\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/fan/greeting.php",
+"name": "Webグリーティングカード 2026年冬　更新！",
+"sort": "2026-12-1599",
+"title": "2026.12.15 [コンテンツ] Webグリーティングカード 2026年冬　更新！"
+},
+{
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
 "date": "2026-12-14T17:00:00+09:00",
 "fcgroups": [
 "nakajimasaki",
@@ -4718,21 +4740,6 @@
 "link": "https://www.upfc.jp/m-line/fan/fan_gd_pola_info.php",
 "sort": "2026-05-1539",
 "title": "2026.05.15 [コンテンツ] スペシャルゴールド会員ポイントプレゼント【30000pt　ポラロイド撮影】情報更新！"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-05-15T12:00:00+09:00",
-"fcgroups": [
-"nakazawayuko"
-],
-"guid": "mline-hdb7bfd451ec2",
-"html": "<p>コンテンツ ・ 2026.05.15</p><p><a href=\"https://www.upfc.jp/m-line/fan/fan_gd_talk_info.php\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/fan/fan_gd_talk_info.php",
-"sort": "2026-05-1538",
-"title": "2026.05.15 [コンテンツ] スペシャルゴールド会員ポイントプレゼント【50000pt　2ショットトーク＆写真撮影】情報更新！"
 }
 ],
 "people": [
