@@ -11,6 +11,56 @@
 },
 "items": [
 {
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-15T17:00:00+09:00",
+"fcgroups": [
+"morningmusume"
+],
+"guid": "fc-s2YubXUATNpGX9nZ",
+"html": "<p>イベント ・ 2026.12.15</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=s2YubXUATNpGX9nZ\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=s2YubXUATNpGX9nZ",
+"name": "Hello! Project会員の皆様へ、「エムハロイベント vol.14 ～中澤裕子×モーニング娘。'27 野中美希～」当日券予約販売のお知らせ",
+"sort": "2026-12-1599",
+"title": "2026.12.15 [イベント] Hello! Project会員の皆様へ、「エムハロイベント vol.14 ～中澤裕子×モーニング娘。'27 野中美希～」当日券予約販売のお知らせ"
+},
+{
+"cat": "コンサート",
+"categories": [
+"コンサート"
+],
+"date": "2026-12-15T17:00:00+09:00",
+"fcgroups": [
+"beyooooonds",
+"ochanorma",
+"tsubakifactory"
+],
+"guid": "fc-Lm9PktfKB8xnPE0X",
+"html": "<p>コンサート ・ 2026.12.15</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=Lm9PktfKB8xnPE0X\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=Lm9PktfKB8xnPE0X",
+"name": "『Hello! Project 30th Anniversary 「タイム・マシーン XXXX」』FC先行受付のお知らせ",
+"sort": "2026-12-1598",
+"title": "2026.12.15 [コンサート] 『Hello! Project 30th Anniversary 「タイム・マシーン XXXX」』FC先行受付のお知らせ"
+},
+{
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-15T17:00:00+09:00",
+"fcgroups": [
+"juicejuice"
+],
+"guid": "fc-A682wQG9rsDgYUvA",
+"html": "<p>イベント ・ 2026.12.15</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=A682wQG9rsDgYUvA\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=A682wQG9rsDgYUvA",
+"name": "「Juice=Juice 川嶋美楓バースデーイベント2027」当日券予約販売のお知らせ",
+"sort": "2026-12-1597",
+"title": "2026.12.15 [イベント] 「Juice=Juice 川嶋美楓バースデーイベント2027」当日券予約販売のお知らせ"
+},
+{
 "cat": "その他",
 "categories": [
 "その他"
