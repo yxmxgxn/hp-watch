@@ -114,6 +114,17 @@
 "start": "2026-12-19",
 "title": "BEYOOOOONDS「IWA ROCK presented by e-Broad」出演！"
 },
+"/beyooooonds/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
+"artists": [
+477,
+585,
+634
+],
+"end": "2027-02-04",
+"link": "/beyooooonds/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"start": "2026-10-20",
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "/beyooooonds/event/bc8d1a3660aa3b854fd78cb6769c1d3a1a9cc63251451363d2ee698e0baff48a/": {
 "artists": [
 585
@@ -122,6 +133,16 @@
 "link": "/beyooooonds/event/bc8d1a3660aa3b854fd78cb6769c1d3a1a9cc63251451363d2ee698e0baff48a/",
 "start": "2027-03-03",
 "title": "billboard classics BEYOOOOOPHONIC Ⅳ"
+},
+"/beyooooonds/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/": {
+"artists": [
+36,
+585
+],
+"end": "2027-04-04",
+"link": "/beyooooonds/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+"start": "2027-04-04",
+"title": "Juice=Juice・BEYOOOOONDS「CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE」出演！"
 },
 "/beyooooonds/event/de87dd57fac7c8c4b22be57d13a09c365269b61bca329cb1934536ed7a15c1b2/": {
 "artists": [
@@ -281,6 +302,16 @@
 "start": "2026-12-26",
 "title": "「COUNTDOWN JAPAN 26/27」Juice=Juice出演決定！！"
 },
+"/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/": {
+"artists": [
+36,
+585
+],
+"end": "2027-04-04",
+"link": "/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+"start": "2027-04-04",
+"title": "Juice=Juice・BEYOOOOONDS「CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE」出演！"
+},
 "/morningmusume/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/": {
 "artists": [
 3,
@@ -367,6 +398,17 @@
 "link": "/ochanorma/event/64cd7698df8b7de3d18049bea5b4d61c5f2d5f79919d51b5c53b7e4b77a19813/",
 "start": "2026-12-22",
 "title": "​「西乃風ブラン堂」公開収録のお知らせ"
+},
+"/ochanorma/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
+"artists": [
+477,
+585,
+634
+],
+"end": "2027-02-04",
+"link": "/ochanorma/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"start": "2026-10-20",
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "/ochanorma/event/be5a5bb4002e4289c6120ea34a45073bfb0270a1cd1d8271fa2d3babebd9cdd7/": {
 "artists": [
@@ -482,6 +524,17 @@
 "link": "/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
 "start": "2027-01-27",
 "title": "つばきファクトリー 2027年2月17日発売4thアルバム『4th -daybreak-』発売記念イベント【一覧】"
+},
+"/tsubakifactory/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
+"artists": [
+477,
+585,
+634
+],
+"end": "2027-02-04",
+"link": "/tsubakifactory/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"start": "2026-10-20",
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 }
 },
 "names": {
@@ -995,7 +1048,7 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
-"MBSラジオ「ヤングタウン土曜日」※12/12はお休みとなります。|http://www.mbs1179.com/yando/|毎週土曜日|22:00": {
+"MBSラジオ「ヤングタウン土曜日」|http://www.mbs1179.com/yando/|毎週土曜日|22:00": {
 "artists": [
 3
 ],
@@ -1009,7 +1062,7 @@
 "note": "",
 "start": "22:00",
 "status": null,
-"title": "MBSラジオ「ヤングタウン土曜日」※12/12はお休みとなります。"
+"title": "MBSラジオ「ヤングタウン土曜日」"
 },
 "MBSラジオ「西乃風ブラン堂ラジオ」|https://www.mbs1179.com/burandou/|毎週日曜日|16:30": {
 "artists": [
@@ -2208,64 +2261,6 @@
 "start": null,
 "status": null,
 "title": "アンジュルム 長野桃羽バースデーイベント2026"
-},
-"h00e6d3f34c680164": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h0113a30d5948e1a5": {
 "artists": [
@@ -8004,6 +7999,54 @@
 "start": "19:00",
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
+},
+"h1add8beff812771e": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2027-02-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "I 'M A SHOW（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h1b49dad74c5ec94f": {
 "artists": [
@@ -14625,6 +14668,72 @@
 "status": null,
 "title": "MUSIC ON! TV「Juice=Juice 10th ANNIVERSARY ～We are Juice=Juice!～＜#2＞」"
 },
+"h3c7dbb0ae1de66f4": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-12-14",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
+"h3c8d166170955ae8": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2027-02-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "I 'M A SHOW（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h3cae872d4c065f9c": {
 "artists": [
 585
@@ -16760,64 +16869,6 @@
 "status": null,
 "title": "YBSラジオ「URUSAGOZEN」"
 },
-"h492b6a0459b394b2": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "h4934d1bfbfc8969e": {
 "artists": [
 477
@@ -18146,6 +18197,54 @@
 "start": null,
 "status": null,
 "title": "TJ Hiroshima 7月号"
+},
+"h4f521e2d6c35c804": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2027-02-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "I 'M A SHOW（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h4f5f7559d9ebaa64": {
 "artists": [
@@ -19621,6 +19720,54 @@
 "status": null,
 "title": "長崎放送「MUSIC WOLF TV」"
 },
+"h5593f54a93281db6": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-11-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h559e640eb5193add": {
 "artists": [
 477
@@ -20848,6 +20995,54 @@
 "start": null,
 "status": null,
 "title": "『MORE! MORE! EP』発売記念 WithLIVE オンライン個別お話し会"
+},
+"h5e1ca52dda3e0a60": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-11-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h5e2c0d8cb19f8c60": {
 "artists": [
@@ -22176,6 +22371,54 @@
 "start": null,
 "status": null,
 "title": "今日は後藤花（アンジュルム）の18歳の誕生日です！"
+},
+"h6531704dc47e0490": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-10-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h655df678dfe1f223": {
 "artists": [
@@ -23529,64 +23772,6 @@
 "status": null,
 "title": "ロージークロニクルFCイベント2026 〜Rosy Christmas!〜"
 },
-"h6ae3ab005e9f7111": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "h6b198cb95c1ac3d6": {
 "artists": [
 585
@@ -24467,6 +24652,54 @@
 "status": null,
 "title": "KANSAI PRESS"
 },
+"h70121de4167b2da8": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2027-02-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "I 'M A SHOW（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h7014649e9cf5a9c3": {
 "artists": [
 477
@@ -25065,6 +25298,31 @@
 "start": null,
 "status": null,
 "title": "IDOL RUNWAY COLLECTION 2026 AUTUMN / WINTER Supported by TGC"
+},
+"h72a42f1a59f68961": {
+"artists": [
+634
+],
+"category": "EVENT",
+"date": "2026-12-14",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=yuFfKQHK8F2t3J86",
+"members": [
+497,
+544,
+568,
+586,
+604,
+606,
+608,
+635
+],
+"note": "一ツ橋ホール （東京）",
+"start": null,
+"status": null,
+"title": "OCHA NORMA FCイベント2026 メリクリティーパーティー 〜 聖なる鐘がCHA CHA CHA CHA〜N！〜"
 },
 "h72bebbbdf4ca7157": {
 "artists": [
@@ -27381,6 +27639,54 @@
 "status": null,
 "title": "TOKYO FM「鞘師里保のライフアップ・チョイス supported by マイベスト」"
 },
+"h7db0e468ef541a87": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-10-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h7dda3a3b9a0fb26d": {
 "artists": [
 36
@@ -28280,6 +28586,54 @@
 "start": "23:55",
 "status": null,
 "title": "AIR-G'「It's me」"
+},
+"h824f61f64ba93b75": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-10-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h8250bff1c3d6b565": {
 "artists": [
@@ -30528,64 +30882,6 @@
 "status": null,
 "title": "今日は長野桃羽（アンジュルム）の16歳の誕生日です！"
 },
-"h8c4714ca74afec4d": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "h8c58931b8530a1f6": {
 "artists": [
 3,
@@ -32213,6 +32509,54 @@
 "start": "24:26",
 "status": null,
 "title": "MBS「ライバルたちがめっちゃ褒めてくる！」"
+},
+"h9366837f2f6f7d42": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-10-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h939a00b4235575a8": {
 "artists": [
@@ -35188,64 +35532,6 @@
 "start": "25:00",
 "status": null,
 "title": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」"
-},
-"ha0dbea40139ceaf4": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-21",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "ha14606606e6f7e26": {
 "artists": [
@@ -40174,6 +40460,54 @@
 "status": null,
 "title": "CSテレ朝チャンネル1「行くぜ！つばきファクトリー〜秋山眞緒卒業スペシャル〜」"
 },
+"hbcefecdbb5dac1ab": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-11-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "hbd241634d864acb4": {
 "artists": [
 634
@@ -41326,64 +41660,6 @@
 "status": null,
 "title": "MBSラジオ「松井愛のすこ～し愛して♡MORE」"
 },
-"hc2f0414f26ebb02b": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-10-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "hc314191c515abc5c": {
 "artists": [
 676
@@ -41654,64 +41930,6 @@
 "start": "05:30",
 "status": null,
 "title": "テレビ埼玉「V-Clips」"
-},
-"hc408ae91793a6908": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "19:30",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "hc42b1fc68b8e19bf": {
 "artists": [
@@ -43384,6 +43602,54 @@
 "start": null,
 "status": null,
 "title": "77thシングル発売記念 ミニライブ＆お見送り会"
+},
+"hcc6239c6d48206cd": {
+"artists": [
+477,
+585,
+634
+],
+"category": "CONCERT",
+"date": "2026-11-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [
+462,
+481,
+496,
+497,
+518,
+519,
+524,
+540,
+541,
+544,
+568,
+586,
+591,
+592,
+593,
+604,
+606,
+608,
+610,
+626,
+628,
+635,
+663,
+665,
+669,
+670,
+671,
+708,
+709
+],
+"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "hcc9440d10663d444": {
 "artists": [
@@ -50460,64 +50726,6 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
 },
-"hf10fb657f085172f": {
-"artists": [
-3,
-29,
-634,
-676
-],
-"category": "CONCERT",
-"date": "2026-11-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"members": [
-300,
-497,
-516,
-525,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-601,
-604,
-605,
-606,
-607,
-608,
-611,
-612,
-618,
-619,
-630,
-635,
-639,
-643,
-646,
-647,
-655,
-656,
-660,
-664,
-666,
-667,
-677,
-678,
-679,
-681,
-711
-],
-"note": "スタァライト劇場【旧：飛行船シアター】（東京）",
-"start": "17:00",
-"status": null,
-"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
-},
 "hf12e79d7a7296882": {
 "artists": [
 3
@@ -53655,31 +53863,6 @@
 "status": null,
 "title": "エアトリ presents 毎日がクリスマス 2026"
 },
-"s1415": {
-"artists": [
-634
-],
-"category": "EVENT",
-"date": "2026-12-14",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=yuFfKQHK8F2t3J86",
-"members": [
-497,
-544,
-568,
-586,
-604,
-606,
-608,
-635
-],
-"note": "一ツ橋ホール （東京）",
-"start": null,
-"status": null,
-"title": "OCHA NORMA FCイベント2026 メリクリティーパーティー 〜 聖なる鐘がCHA CHA CHA CHA〜N！〜"
-},
 "s1441": {
 "artists": [
 676
@@ -55969,23 +56152,25 @@
 "status": null,
 "title": "FM NORTH WAVE「RADIO GROOVE」"
 },
-"s2389": {
+"s2384": {
 "artists": [
-29
+585
 ],
-"category": "TV",
-"date": "2026-12-14",
-"end": "25:29",
+"category": "RADIO",
+"date": "2026-12-21",
+"end": "22:00",
 "isFc": false,
 "label": null,
-"link": "https://www.mbs.jp/nishinokazebrand/",
+"link": "https://www.stv.jp/radio/clap/index.html",
 "members": [
-647
+524,
+591,
+709
 ],
 "note": "",
-"start": "24:59",
+"start": "21:30",
 "status": null,
-"title": "MBS「西乃風ブラン堂」"
+"title": "STVラジオ「クラップリスト」"
 },
 "s2390": {
 "artists": [
@@ -56408,6 +56593,24 @@
 "status": null,
 "title": "CDジャーナル2027冬号"
 },
+"s2516": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-28",
+"end": "09:00",
+"isFc": false,
+"label": null,
+"link": "http://www.ohast.jp/",
+"members": [
+450
+],
+"note": "",
+"start": "08:00",
+"status": null,
+"title": "テレビ東京「おはスタ」"
+},
 "s2517": {
 "artists": [
 477
@@ -56499,7 +56702,66 @@
 "start": "10:15",
 "status": null,
 "title": "NHK-FM「ミュージックライン」"
+},
+"s2550": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "11:50",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/asakara/",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "08:15",
+"status": null,
+"title": "NBCラジオ「あさかラ」"
+},
+"s2574": {
+"artists": [
+36,
+585
+],
+"category": "EVENT",
+"date": "2027-04-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
+"members": [
+67,
+450,
+462,
+496,
+515,
+524,
+540,
+541,
+543,
+591,
+592,
+593,
+609,
+620,
+621,
+625,
+631,
+644,
+654,
+665,
+708,
+709
+],
+"note": "Kアリーナ横浜 / ぴあアリーナMM / KT Zepp Yokohama / 横浜赤レンガ倉庫 赤レンガパーク特設会場＆イベント広場 / 臨港パーク （神奈川）",
+"start": null,
+"status": null,
+"title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE"
 }
 },
-"versionDir": "2612141800-PYhqsLocm2sWbNVZ"
+"versionDir": "2612151800-M0TBvWREcC0bGLhO"
 }

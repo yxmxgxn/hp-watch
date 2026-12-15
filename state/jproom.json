@@ -45,6 +45,25 @@
 "start": "2027-02-13",
 "title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
 },
+"/karin_miyamoto/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
+"artists": [
+40,
+442
+],
+"end": "2027-02-04",
+"link": "/karin_miyamoto/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"start": "2026-10-20",
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
+"/kiki_asakura/event/d1aef78d3460b8fec7b6ddab6e6085e2681bbc0b687ceea677415ec4028cf8e7/": {
+"artists": [
+483
+],
+"end": "2027-01-14",
+"link": "/kiki_asakura/event/d1aef78d3460b8fec7b6ddab6e6085e2681bbc0b687ceea677415ec4028cf8e7/",
+"start": "2027-01-14",
+"title": "1/14(木)ハロショ大阪店にて 『＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！"
+},
 "/kiki_asakura/event/e0e18e7a2edf29a56e229ac03f2dec25c5160e0fd3a7b928f34f97372c280657/": {
 "artists": [
 483
@@ -53,6 +72,16 @@
 "link": "/kiki_asakura/event/e0e18e7a2edf29a56e229ac03f2dec25c5160e0fd3a7b928f34f97372c280657/",
 "start": "2026-11-24",
 "title": "浅倉樹々 ソロデビューシングル発売記念イベントのお知らせ(一覧)"
+},
+"/mai_ozeki/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
+"artists": [
+40,
+442
+],
+"end": "2027-02-04",
+"link": "/mai_ozeki/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"start": "2026-10-20",
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "/manaka_inaba/event/0bfdb667b71357ae034291182b319fc51dc9a64a0096e8eb37f684e190941b2e/": {
 "artists": [
@@ -806,6 +835,22 @@
 "status": null,
 "title": "5thシングル発売記念 ミニライブ＆一言お話し会"
 },
+"h02d373a63fe8a969": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-14",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://radio.rcc.jp/yorunova/",
+"members": [],
+"note": "",
+"start": "21:00",
+"status": null,
+"title": "RCCラジオ「ヨルノバ」"
+},
 "h02f6dd4664ce0917": {
 "artists": [
 442
@@ -853,6 +898,22 @@
 "start": "12:30",
 "status": null,
 "title": "舞台『横浜グラフィティ・フォーエバー』出演決定！"
+},
+"h04a59c3cb75c0bfd": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
 },
 "h04ccfdc9da35b4da": {
 "artists": [
@@ -1105,6 +1166,23 @@
 "status": null,
 "title": "AIR-G'「IMAREAL」"
 },
+"h0b63b1c8868669c3": {
+"artists": [
+40,
+442
+],
+"category": "CONCERT",
+"date": "2027-02-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [],
+"note": "I 'M A SHOW（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h0ba489c8e5df55c7": {
 "artists": [
 5
@@ -1353,6 +1431,23 @@
 "status": null,
 "title": "Date fm「BANG! BANG!!」"
 },
+"h12013b5e2272fbaa": {
+"artists": [
+40,
+442
+],
+"category": "CONCERT",
+"date": "2027-02-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [],
+"note": "I 'M A SHOW（東京）",
+"start": "19:30",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
 "h1250a4cd76c9ee4b": {
 "artists": [
 11
@@ -1468,10 +1563,8 @@
 },
 "h16867cb71a904c53": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-10-21",
@@ -3936,10 +4029,8 @@
 },
 "h5c43a479258a16fa": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-10-21",
@@ -5000,6 +5091,22 @@
 "status": null,
 "title": "梅棒21st STAGE『ラヴ・オール!!』石田亜佑美出演！"
 },
+"h755e540328d2f9a9": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-14",
+"end": "24:55",
+"isFc": false,
+"label": null,
+"link": "https://www.uhb.jp/program/tantomusik/",
+"members": [],
+"note": "※放送時間が変更になる可能性があります。",
+"start": "24:45",
+"status": null,
+"title": "UHB北海道文化放送「TANTO MUSIK」"
+},
 "h758076b31919de9c": {
 "artists": [
 40
@@ -5390,6 +5497,22 @@
 "status": null,
 "title": "北陸放送「うたなびMAX!!」"
 },
+"h7f56cf9c55594ee3": {
+"artists": [
+5
+],
+"category": "RADIO",
+"date": "2026-12-14",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.stv.jp/radio/clap/index.html",
+"members": [],
+"note": "",
+"start": "21:30",
+"status": null,
+"title": "STVラジオ「クラップリスト」"
+},
 "h803d0eb6c4c32773": {
 "artists": [
 483
@@ -5581,10 +5704,8 @@
 },
 "h8397f8bc90c4022e": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-10-20",
@@ -6052,10 +6173,8 @@
 },
 "h9139f96435ceefa4": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-10-20",
@@ -6297,6 +6416,23 @@
 "start": null,
 "status": null,
 "title": "発売日｜宮本佳林 5周年記念LIVE TOUR 2026 〜ぼくのかんがえたさいきょうの「宮本佳林」〜 〜ぼくのかんがえたさいきょうの「セトリ」〜"
+},
+"h9962689eea03e704": {
+"artists": [
+40,
+442
+],
+"category": "CONCERT",
+"date": "2027-02-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [],
+"note": "I 'M A SHOW（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "h999341fd411f5994": {
 "artists": [
@@ -6556,10 +6692,8 @@
 },
 "h9feb468ba23ac986": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-11-19",
@@ -6732,6 +6866,23 @@
 "start": "07:00",
 "status": null,
 "title": "FM愛媛「新・流行音楽堂」"
+},
+"ha52fefb81e5f1217": {
+"artists": [
+40,
+442
+],
+"category": "CONCERT",
+"date": "2027-02-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
+"members": [],
+"note": "I 'M A SHOW（東京）",
+"start": "17:00",
+"status": null,
+"title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "ha532556ff005703f": {
 "artists": [
@@ -7858,10 +8009,8 @@
 },
 "hc5c570f1fd87bdf3": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-11-18",
@@ -9041,10 +9190,8 @@
 },
 "hecb4cd564d940c77": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-11-18",
@@ -9582,10 +9729,8 @@
 },
 "hfb41c61c2a70e8b1": {
 "artists": [
-5,
-59,
-442,
-483
+40,
+442
 ],
 "category": "CONCERT",
 "date": "2026-11-19",
@@ -10091,38 +10236,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜佐藤優樹 Live Tour 2027 (仮タイトル)"
-},
-"s2206": {
-"artists": [
-5
-],
-"category": "TV",
-"date": "2026-12-14",
-"end": "24:55",
-"isFc": false,
-"label": null,
-"link": "https://www.uhb.jp/program/tantomusik/",
-"members": [],
-"note": "※放送時間が変更になる可能性があります。",
-"start": "24:45",
-"status": null,
-"title": "UHB北海道文化放送「TANTO MUSIK」"
-},
-"s2209": {
-"artists": [
-5
-],
-"category": "RADIO",
-"date": "2026-12-14",
-"end": "22:00",
-"isFc": false,
-"label": null,
-"link": "https://www.stv.jp/radio/clap/index.html",
-"members": [],
-"note": "",
-"start": "21:30",
-"status": null,
-"title": "STVラジオ「クラップリスト」"
 },
 "s2232": {
 "artists": [
@@ -11180,22 +11293,6 @@
 "status": null,
 "title": "テレビせとうち「ピリッとサタデー」"
 },
-"s2509": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-14",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://radio.rcc.jp/yorunova/",
-"members": [],
-"note": "",
-"start": "21:00",
-"status": null,
-"title": "RCCラジオ「ヨルノバ」"
-},
 "s2510": {
 "artists": [
 11
@@ -11660,21 +11757,37 @@
 "status": null,
 "title": "IBCラジオ「音楽のハコ」"
 },
-"s791": {
+"s2575": {
 "artists": [
-10
+59
 ],
-"category": "STAGE",
-"date": "2026-12-14",
-"end": null,
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "23:30",
 "isFc": false,
 "label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"link": "https://www.mbs1179.com/yando/",
 "members": [],
-"note": "サンシャイン劇場（東京）",
-"start": null,
+"note": "",
+"start": "22:00",
 "status": null,
-"title": "タクフェス第14弾「北の島から」"
+"title": "MBSラジオ「ヤングタウン土曜日」"
+},
+"s2588": {
+"artists": [
+442
+],
+"category": "RADIO",
+"date": "2026-12-16",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.jorf.co.jp/?program=60trybu",
+"members": [],
+"note": "※スペシャルパーソナリティとして出演。",
+"start": "18:00",
+"status": null,
+"title": "ラジオ日本「60TRY部」"
 },
 "s792": {
 "artists": [
@@ -11757,5 +11870,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612141800-PYhqsLocm2sWbNVZ"
+"versionDir": "2612151800-M0TBvWREcC0bGLhO"
 }
