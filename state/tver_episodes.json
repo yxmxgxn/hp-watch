@@ -101,6 +101,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h3433ea29a6683597",
+   "air": "2026-12-13",
+   "until": "2026-12-16",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjqsawhja",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "佐藤優樹が登場「Dominant Life!」を深掘り！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h5a9d8721e435e70e",
    "air": "2026-12-13",
    "until": "2026-12-16",
@@ -172,6 +192,26 @@
       "date": "2026-12-14",
       "kind": "air",
       "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-hbbd15191c82bc797",
+   "air": "2026-12-14",
+   "until": "2026-12-17",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjqsawhja",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "佐藤優樹が登場「Dominant Life!」を深掘り！"
      }
     }
    ],
@@ -341,6 +381,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h73f9a1cc81de63d1",
+   "air": "2026-12-16",
+   "until": "2026-12-19",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjqsawhja",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "佐藤優樹が登場「Dominant Life!」を深掘り！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "jproom-media-h4d9ed01317522f1d",
    "air": "2026-12-16",
    "until": "2026-12-19",
@@ -352,6 +412,26 @@
       "date": "2026-12-14",
       "kind": "air",
       "title": "＃218「ラグジュアリーホテルから依頼が殺到する清水焼！その400年の歴史に革命を起こす女性四代目の挑戦とは？」"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-15",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "hp-media-hf70cb76ca9e204a4",
+   "air": "2026-12-17",
+   "until": "2026-12-20",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epjqsawhja",
+     "ep": {
+      "date": "2026-12-14",
+      "kind": "air",
+      "title": "佐藤優樹が登場「Dominant Life!」を深掘り！"
      }
     }
    ],
