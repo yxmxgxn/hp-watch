@@ -2,6 +2,54 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"Juice=Juice：遠藤彩加里"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-16T15:00:00+09:00",
+"general": false,
+"groups": [
+"36"
+],
+"guid": "hp-media-h9ad0769cce406055",
+"html": "<p>出演: Juice=Juice：遠藤彩加里</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.1242.com/bokuao/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=LFR&amp;t=20261226214000\">radiko タイムフリー（ニッポン放送・無料で聴けるのは関東）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E6%94%BE%E9%80%81%E3%80%8C%E5%83%95%E3%81%8C%E8%A6%8B%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E9%9D%92%E7%A9%BA+%E5%90%9B%E3%81%A8%E5%A5%8F%E3%81%A7%E3%82%8B%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%8D&amp;dates=20261226T214000%2F20261226T220000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.1242.com/bokuao/",
+"name": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」",
+"sort": "2026-12-26 21:40",
+"title": "[RADIO] 12/26(土) 21:40 ニッポン放送「僕が見たかった青空 君と奏でるラジオ」",
+"who": [
+"juicejuice",
+"akari_endo"
+]
+},
+{
+"categories": [
+"RADIO",
+"Juice=Juice：遠藤彩加里"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-16T15:00:00+09:00",
+"general": false,
+"groups": [
+"36"
+],
+"guid": "hp-media-h43d12ff4d46201f8",
+"html": "<p>出演: Juice=Juice：遠藤彩加里</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.1242.com/bokuao/\">番組ページ</a></li><li><a href=\"https://radiko.jp/r_seasons/10023768\">radiko 番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=LFR&amp;t=20261219214000\">radiko タイムフリー（ニッポン放送・無料で聴けるのは関東）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E6%94%BE%E9%80%81%E3%80%8C%E5%83%95%E3%81%8C%E8%A6%8B%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F%E9%9D%92%E7%A9%BA+%E5%90%9B%E3%81%A8%E5%A5%8F%E3%81%A7%E3%82%8B%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%8D&amp;dates=20261219T214000%2F20261219T220000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.1242.com/bokuao/",
+"name": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」",
+"sort": "2026-12-19 21:40",
+"title": "[RADIO] 12/19(土) 21:40 ニッポン放送「僕が見たかった青空 君と奏でるラジオ」",
+"who": [
+"juicejuice",
+"akari_endo"
+]
+},
+{
+"categories": [
 "TV",
 "Juice=Juice：井上玲音・松永里愛・遠藤彩加里・川嶋美楓"
 ],
@@ -2943,6 +2991,7 @@
 "h42a4a586b8670f92": "2026-11-30",
 "h437ceac6725b308f": "2026-10-24",
 "h438f30589672aed0": "2026-11-23",
+"h43d12ff4d46201f8": "2026-12-19",
 "h43d40ed1bea6f5d1": "2026-11-06",
 "h44662eb8c16872b3": "2026-10-22",
 "h44c3d9eb8ac6b671": "2026-11-30",
@@ -3041,6 +3090,7 @@
 "h9681f7b2f5c81fcf": "2026-11-01",
 "h99ee08d5e8831347": "2027-06-10",
 "h9ab014ce4f975b5b": "2026-11-26",
+"h9ad0769cce406055": "2026-12-26",
 "h9b4a8f369315b92b": "2026-11-28",
 "h9bccd120b5a28b32": "2026-11-12",
 "h9c87262554dd130b": "2027-05-14",
@@ -3314,7 +3364,9 @@
 "s2539": "2026-12-16",
 "s2550": "2026-12-15",
 "s2551": "2026-12-22",
-"s2577": "2026-12-22"
+"s2577": "2026-12-22",
+"s2592": "2026-12-19",
+"s2593": "2026-12-26"
 },
 "series": {
 "MAGAZINE|ワニブックスアップトゥボーイ連載さくらをつける": "2026-12-04",
