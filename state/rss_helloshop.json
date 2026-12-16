@@ -1,6 +1,109 @@
 {
-"etag": "\"82d7d99802b67a79e29dd07052d70354\"",
+"etag": "\"95f4ef8163c539f2af1e375e7dcd8588\"",
 "items": [
+{
+"categories": [
+"お知らせ",
+"東京",
+"ショップ",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"news",
+"shop"
+],
+"date": "2026-12-16T16:00:47+09:00",
+"general": false,
+"guid": "shop-212324",
+"html": "",
+"link": "https://www.helloshop.info/shop/20261216_212324.html",
+"name": "12/21（月）新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ",
+"sort": "2026-12-16T16:00:47+09:00",
+"title": "12/21（月）新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle",
+"sotsugyo"
+]
+},
+{
+"categories": [
+"お知らせ",
+"東京",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"news"
+],
+"date": "2026-12-16T15:59:25+09:00",
+"general": false,
+"guid": "shop-212445",
+"html": "",
+"link": "https://www.helloshop.info/news/info/20261216_212445.html",
+"name": "12/21（月）～『東京店オープンキャンペーン』開催！",
+"sort": "2026-12-16T15:59:25+09:00",
+"title": "12/21（月）～『東京店オープンキャンペーン』開催！",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"生写真",
+"東京",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-16T15:58:13+09:00",
+"general": false,
+"guid": "shop-212449",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261216_212449.html",
+"name": "生写真『ハロー！プロジェクト オフィシャルショップ 東京店NEW OPEN』＜東京店限定＞",
+"sort": "2026-12-16T15:58:13+09:00",
+"title": "生写真『ハロー！プロジェクト オフィシャルショップ 東京店NEW OPEN』＜東京店限定＞",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
 {
 "categories": [
 "お知らせ",
