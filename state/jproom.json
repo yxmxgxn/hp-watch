@@ -1199,6 +1199,22 @@
 "status": null,
 "title": "2ndシングル発売記念 ミニライブ＆一言お話し会"
 },
+"h0bf310466bada6af": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://datefm.jp/datemon/",
+"members": [],
+"note": "※コメント",
+"start": "20:00",
+"status": null,
+"title": "Datefm「響鳴乱舞！仙台だてもん DATE-MON」"
+},
 "h0ca918659d520528": {
 "artists": [
 5,
@@ -3016,6 +3032,22 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪独演会 第十九席＞～宮本佳林～』トークイベント"
+},
+"h3ed921d87d83029b": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "16:00",
+"isFc": false,
+"label": null,
+"link": "https://www.rab.co.jp/radio/radisq/",
+"members": [],
+"note": "※コメント",
+"start": "11:55",
+"status": null,
+"title": "RABラジオ「らじすく！エア」"
 },
 "h3fcb56818a864343": {
 "artists": [
@@ -5497,6 +5529,22 @@
 "status": null,
 "title": "北陸放送「うたなびMAX!!」"
 },
+"h7f164e63c58bfca1": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "18:55",
+"isFc": false,
+"label": null,
+"link": "https://www.fmii.co.jp/youcanradio/",
+"members": [],
+"note": "※コメント",
+"start": "16:30",
+"status": null,
+"title": "FM岩手「夕刊ラジオ」"
+},
 "h7f56cf9c55594ee3": {
 "artists": [
 5
@@ -7923,6 +7971,22 @@
 "status": null,
 "title": "FM山形「レコメンド！」"
 },
+"hc21b12e825abffb8": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-12-15",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/f19c4daff76c45b0f2b2d164a280f89070a1ad3fc6d0d0dc98c252d7e8fb207d/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
+},
 "hc2fa8f5c879e2fb0": {
 "artists": [
 33
@@ -8159,6 +8223,22 @@
 "start": null,
 "status": null,
 "title": "今日は石田亜佑美の誕生日です！"
+},
+"hcb7a828d54b94d78": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-15",
+"end": "24:44",
+"isFc": false,
+"label": null,
+"link": "https://hicbc.com/tv/michi/",
+"members": [],
+"note": "",
+"start": "23:56",
+"status": null,
+"title": "CBCテレビ「道との遭遇」"
 },
 "hccc63f87a1e25e0d": {
 "artists": [
@@ -9514,6 +9594,22 @@
 "status": null,
 "title": "エフエム福岡「ナカニワスタジオ」"
 },
+"hf64a719a5165da00": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-10",
+"end": "24:30",
+"isFc": false,
+"label": null,
+"link": "https://kbc.co.jp/r-radio/musahaji/",
+"members": [],
+"note": "",
+"start": "24:00",
+"status": null,
+"title": "KBCラジオ「ムサシハジメました。」"
+},
 "hf7868e592b0291f5": {
 "artists": [
 10
@@ -9626,7 +9722,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9646,7 +9742,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9702,7 +9798,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9722,7 +9818,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10285,22 +10381,6 @@
 "status": null,
 "title": "＜ハロショ大阪独演会 第二十席＞～佐藤優樹～トークイベント"
 },
-"s2325": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-12-15",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/f19c4daff76c45b0f2b2d164a280f89070a1ad3fc6d0d0dc98c252d7e8fb207d/",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
-},
 "s2326": {
 "artists": [
 483
@@ -10396,22 +10476,6 @@
 "start": "25:25",
 "status": null,
 "title": "長崎文化放送「みゅーじっくら部」"
-},
-"s2416": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-16",
-"end": "11:50",
-"isFc": false,
-"label": null,
-"link": "https://www.nbc-radio.jp/radio/asakara/",
-"members": [],
-"note": "",
-"start": "08:15",
-"status": null,
-"title": "NBCラジオ「あさかラ」"
 },
 "s2432": {
 "artists": [
@@ -11117,22 +11181,6 @@
 "status": null,
 "title": "チューリップテレビ「うたなびMAX!!」"
 },
-"s2481": {
-"artists": [
-5
-],
-"category": "TV",
-"date": "2026-12-15",
-"end": "24:44",
-"isFc": false,
-"label": null,
-"link": "https://hicbc.com/tv/michi/",
-"members": [],
-"note": "",
-"start": "23:56",
-"status": null,
-"title": "CBCテレビ「道との遭遇」"
-},
 "s2482": {
 "artists": [
 11
@@ -11549,21 +11597,21 @@
 "status": null,
 "title": "舞台『ワンダンス on STAGE』"
 },
-"s2542": {
+"s2531": {
 "artists": [
-11
+5
 ],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "21:00",
+"category": "TV",
+"date": "2026-12-19",
+"end": "07:30",
 "isFc": false,
 "label": null,
-"link": "https://datefm.jp/datemon/",
+"link": "https://www.mbs.jp/homeruchan/",
 "members": [],
-"note": "※コメント",
-"start": "20:00",
+"note": "",
+"start": "06:30",
 "status": null,
-"title": "Datefm「響鳴乱舞！仙台だてもん DATE-MON」"
+"title": "MBSテレビ「土曜のあさはほめるちゃん」"
 },
 "s2543": {
 "artists": [
@@ -11709,38 +11757,6 @@
 "status": null,
 "title": "福島中央テレビ「二畳半レコード」"
 },
-"s2555": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "16:00",
-"isFc": false,
-"label": null,
-"link": "https://www.rab.co.jp/radio/radisq/",
-"members": [],
-"note": "※コメント",
-"start": "11:55",
-"status": null,
-"title": "RABラジオ「らじすく！エア」"
-},
-"s2556": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "18:55",
-"isFc": false,
-"label": null,
-"link": "https://www.fmii.co.jp/youcanradio/",
-"members": [],
-"note": "※コメント",
-"start": "16:30",
-"status": null,
-"title": "FM岩手「夕刊ラジオ」"
-},
 "s2557": {
 "artists": [
 11
@@ -11870,5 +11886,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612151800-M0TBvWREcC0bGLhO"
+"versionDir": "2612161800-XCsS7i9PChqyB7so"
 }

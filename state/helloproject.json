@@ -4983,6 +4983,25 @@
 "status": null,
 "title": "テレビ朝日「BREAK OUT」"
 },
+"h0cce087069ef790c": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "11:50",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/asakara/",
+"members": [
+592,
+665
+],
+"note": "※コメント",
+"start": "08:15",
+"status": null,
+"title": "NBCラジオ「あさかラ」"
+},
 "h0ccf4d232cac0889": {
 "artists": [
 36
@@ -18630,6 +18649,25 @@
 "status": null,
 "title": "ハロー！プロジェクトモバイル ハロー！ラジオ「宣伝会議」"
 },
+"h50bf2b4186bad10c": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "11:59",
+"isFc": false,
+"label": null,
+"link": "https://program.bayfm.co.jp/anna/",
+"members": [
+524,
+541
+],
+"note": "※「ヤマサ・デイリー・ティップス」コーナーにコメント出演予定。",
+"start": "09:00",
+"status": null,
+"title": "bayfm「miracle!!」"
+},
 "h50fa52fd388deabb": {
 "artists": [
 3
@@ -23328,6 +23366,26 @@
 "status": null,
 "title": "STV「どさんこWEEKEND」"
 },
+"h68f821e401122072": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "21:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"members": [
+462,
+540,
+593
+],
+"note": "※コメント",
+"start": "21:00",
+"status": null,
+"title": "NBCラジオ「MUSIC WOLF」"
+},
 "h68fcc0ffc42df3c7": {
 "artists": [
 29
@@ -24536,6 +24594,24 @@
 "start": "17:30",
 "status": null,
 "title": "ハロ！コン 2026"
+},
+"h6e2fe76b0197d6f9": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2026-12-15",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=rFKHfb6tHLhFEB14",
+"members": [
+610
+],
+"note": "一ツ橋ホール （東京）",
+"start": null,
+"status": null,
+"title": "つばきファクトリー 豫風瑠乃バースデーイベント2026"
 },
 "h6e5a9430f7031f73": {
 "artists": [
@@ -29379,6 +29455,26 @@
 "status": null,
 "title": "FM沖縄「インフォミュージック」"
 },
+"h873a0d02da3f3991": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmnorth.co.jp/radiogroove/",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "19:00",
+"status": null,
+"title": "FM NORTH WAVE「RADIO GROOVE」"
+},
 "h87491355bfab8777": {
 "artists": [
 477
@@ -32987,6 +33083,26 @@
 "start": "12:00",
 "status": null,
 "title": "CSテレ朝チャンネル1「BEYOOOOONDS島倉りか 卒業特番 ～1日限定OPEN！りか様の昭和歌謡カフェ～」"
+},
+"h961561f4d8f355e4": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "15:00",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/radio/carnavi/",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "12:00",
+"status": null,
+"title": "HBCラジオ「カーナビラジオ午後一番！」"
 },
 "h9626500fc44921c9": {
 "artists": [
@@ -41679,6 +41795,25 @@
 "start": "07:00",
 "status": null,
 "title": "山口放送「KRY Morning Up」"
+},
+"hc317f88c3632f96a": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-15",
+"end": "22:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/",
+"members": [
+540,
+708
+],
+"note": "",
+"start": "21:45",
+"status": null,
+"title": "NHK-FM「ミュージックライン」"
 },
 "hc392a8a9efbe9d12": {
 "artists": [
@@ -54018,24 +54153,6 @@
 "status": null,
 "title": "3WAYポーチ付き Gacha FAN BOOK"
 },
-"s1809": {
-"artists": [
-477
-],
-"category": "EVENT",
-"date": "2026-12-15",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=rFKHfb6tHLhFEB14",
-"members": [
-610
-],
-"note": "一ツ橋ホール （東京）",
-"start": null,
-"status": null,
-"title": "つばきファクトリー 豫風瑠乃バースデーイベント2026"
-},
 "s1829": {
 "artists": [
 477
@@ -56112,46 +56229,6 @@
 "status": null,
 "title": "BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027"
 },
-"s2382": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "15:00",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/radio/carnavi/",
-"members": [
-524,
-591,
-709
-],
-"note": "",
-"start": "12:00",
-"status": null,
-"title": "HBCラジオ「カーナビラジオ午後一番！」"
-},
-"s2383": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "21:00",
-"isFc": false,
-"label": null,
-"link": "https://www.fmnorth.co.jp/radiogroove/",
-"members": [
-524,
-591,
-709
-],
-"note": "",
-"start": "19:00",
-"status": null,
-"title": "FM NORTH WAVE「RADIO GROOVE」"
-},
 "s2384": {
 "artists": [
 585
@@ -56231,45 +56308,6 @@
 "start": "05:25",
 "status": null,
 "title": "関西テレビ「ピーチケパーチケ」"
-},
-"s2405": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "21:30",
-"isFc": false,
-"label": null,
-"link": "https://www.nbc-radio.jp/radio/music-wolf/",
-"members": [
-462,
-540,
-593
-],
-"note": "※コメント",
-"start": "21:00",
-"status": null,
-"title": "NBCラジオ「MUSIC WOLF」"
-},
-"s2421": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "11:59",
-"isFc": false,
-"label": null,
-"link": "https://program.bayfm.co.jp/anna/",
-"members": [
-524,
-541
-],
-"note": "※「ヤマサ・デイリー・ティップス」コーナーにコメント出演予定。",
-"start": "09:00",
-"status": null,
-"title": "bayfm「miracle!!」"
 },
 "s2423": {
 "artists": [
@@ -56665,25 +56703,6 @@
 "status": null,
 "title": "4thアルバム発売記念 WithLIVEオンライン個別お話し会"
 },
-"s2538": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "22:30",
-"isFc": false,
-"label": null,
-"link": "https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/",
-"members": [
-540,
-708
-],
-"note": "",
-"start": "21:45",
-"status": null,
-"title": "NHK-FM「ミュージックライン」"
-},
 "s2539": {
 "artists": [
 585
@@ -56703,24 +56722,26 @@
 "status": null,
 "title": "NHK-FM「ミュージックライン」"
 },
-"s2550": {
+"s2551": {
 "artists": [
-585
+36
 ],
-"category": "RADIO",
-"date": "2026-12-15",
-"end": "11:50",
+"category": "TV",
+"date": "2026-12-22",
+"end": "25:58",
 "isFc": false,
 "label": null,
-"link": "https://www.nbc-radio.jp/radio/asakara/",
+"link": "https://rkb.jp/tv/mlw/",
 "members": [
-592,
-665
+450,
+543,
+631,
+644
 ],
 "note": "※コメント",
-"start": "08:15",
+"start": "25:29",
 "status": null,
-"title": "NBCラジオ「あさかラ」"
+"title": "RKB毎日放送「Music Lab W」"
 },
 "s2574": {
 "artists": [
@@ -56761,7 +56782,115 @@
 "start": null,
 "status": null,
 "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE"
+},
+"s2577": {
+"artists": [
+477
+],
+"category": "TV",
+"date": "2026-12-22",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.ntv.co.jp/goten/info/",
+"members": [
+610
+],
+"note": "",
+"start": "20:00",
+"status": null,
+"title": "日本テレビ「踊る！さんま御殿!!」"
+},
+"s2590": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-01-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a3f25888a5afbf460ccefacf5db3f0a4d24cd1ac6c4d11f29d64bd298df3da12/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 リミスタ インターネットサイン会"
+},
+"s2591": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-01-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a3f25888a5afbf460ccefacf5db3f0a4d24cd1ac6c4d11f29d64bd298df3da12/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "4thアルバム発売記念 リミスタ インターネットサイン会"
+},
+"s2592": {
+"artists": [
+36
+],
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/bokuao/",
+"members": [
+644
+],
+"note": "",
+"start": "21:40",
+"status": null,
+"title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
+},
+"s2593": {
+"artists": [
+36
+],
+"category": "RADIO",
+"date": "2026-12-26",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/bokuao/",
+"members": [
+644
+],
+"note": "",
+"start": "21:40",
+"status": null,
+"title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
 }
 },
-"versionDir": "2612151800-M0TBvWREcC0bGLhO"
+"versionDir": "2612161800-XCsS7i9PChqyB7so"
 }
