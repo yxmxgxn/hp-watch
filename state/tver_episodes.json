@@ -1,66 +1,6 @@
 {
  "items": [
   {
-   "guid": "hp-media-h3433ea29a6683597",
-   "air": "2026-12-13",
-   "until": "2026-12-16",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epjqsawhja",
-     "ep": {
-      "date": "2026-12-14",
-      "kind": "air",
-      "title": "佐藤優樹が登場「Dominant Life!」を深掘り！"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-15",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "hp-media-h5a9d8721e435e70e",
-   "air": "2026-12-13",
-   "until": "2026-12-16",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
-   "guid": "jproom-media-h5a9d8721e435e70e",
-   "air": "2026-12-13",
-   "until": "2026-12-16",
-   "links": [
-    {
-     "label": "TVer",
-     "url": "https://tver.jp/episodes/epivm1cc31",
-     "ep": {
-      "date": "2026-12-07",
-      "kind": "air",
-      "title": "＃217「のどかな田園風景に観光客が殺到!?職人が作る究極の新名物“焼き芋”で新たな需要を喚起する」"
-     }
-    }
-   ],
-   "source": "auto",
-   "found": "2026-12-08",
-   "match": "exact",
-   "rule": 5
-  },
-  {
    "guid": "hp-media-h19c3988a4e15a64c",
    "air": "2026-12-14",
    "until": "2026-12-17",
@@ -281,6 +221,26 @@
    "rule": 5
   },
   {
+   "guid": "hp-media-h24b548b38c5d2672",
+   "air": "2026-12-16",
+   "until": "2026-12-19",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epp5gn1ipp",
+     "ep": {
+      "date": "2026-12-16",
+      "kind": "air",
+      "title": "くら寿司の店舗戦略に迫る！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-17",
+   "match": "exact",
+   "rule": 5
+  },
+  {
    "guid": "hp-media-h4d9ed01317522f1d",
    "air": "2026-12-16",
    "until": "2026-12-19",
@@ -357,6 +317,26 @@
    ],
    "source": "auto",
    "found": "2026-12-16",
+   "match": "exact",
+   "rule": 5
+  },
+  {
+   "guid": "upfront-media-h24b548b38c5d2672",
+   "air": "2026-12-16",
+   "until": "2026-12-19",
+   "links": [
+    {
+     "label": "TVer",
+     "url": "https://tver.jp/episodes/epp5gn1ipp",
+     "ep": {
+      "date": "2026-12-16",
+      "kind": "air",
+      "title": "くら寿司の店舗戦略に迫る！"
+     }
+    }
+   ],
+   "source": "auto",
+   "found": "2026-12-17",
    "match": "exact",
    "rule": 5
   },
