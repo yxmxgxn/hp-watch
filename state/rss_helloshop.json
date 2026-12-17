@@ -1,5 +1,5 @@
 {
-"etag": "\"872350218ca8bcf9f764bca6b7d22d05\"",
+"etag": "\"2192300be05fd9f48a770ff4fd5c7c80\"",
 "items": [
 {
 "categories": [
@@ -83,6 +83,48 @@
 "title": "Juice=Juice 生写真『“Juice=Juice 新聞 2026年末号”』",
 "who": [
 "juicejuice"
+]
+},
+{
+"categories": [
+"グッズ",
+"WebStore",
+"モーニング娘。'26"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-17T17:55:59+09:00",
+"general": false,
+"guid": "shop-203682",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261217_203682.html",
+"name": "モーニング娘。'26 小田さくら Blu-ray『さくらのしらべFINAL』",
+"sort": "2026-12-17T17:55:59+09:00",
+"title": "モーニング娘。'26 小田さくら Blu-ray『さくらのしらべFINAL』",
+"who": [
+"morningmusume"
+]
+},
+{
+"categories": [
+"グッズ",
+"WebStore",
+"モーニング娘。'26"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-17T17:54:47+09:00",
+"general": false,
+"guid": "shop-212600",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261217_212600.html",
+"name": "小田さくら（モーニング娘。'26）卒業記念『Graduation Memorial CD』",
+"sort": "2026-12-17T17:54:47+09:00",
+"title": "小田さくら（モーニング娘。'26）卒業記念『Graduation Memorial CD』",
+"who": [
+"morningmusume"
 ]
 },
 {
