@@ -5084,6 +5084,24 @@
 "status": null,
 "title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
+"h0d298089cc955a79": {
+"artists": [
+477
+],
+"category": "BIRTHDAY",
+"date": "2028-12-17",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/tsubakifactory/saori_onoda/",
+"members": [
+519
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は小野田紗栞（つばきファクトリー）の27歳の誕生日です！"
+},
 "h0d58cf20de59ca6e": {
 "artists": [
 29
@@ -5715,6 +5733,34 @@
 "start": null,
 "status": null,
 "title": "クロフェス2026 7年目 ラッキー7アイドルフィーバーだしん！"
+},
+"h103a055eeaec58c2": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-16",
+"end": "23:50",
+"isFc": false,
+"label": null,
+"link": "https://www.tbs.co.jp/tbs-ch/item/o3062/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "※再放送",
+"start": "21:00",
+"status": null,
+"title": "CS TBSチャンネル1「CDTVライブ！ライブ！秋の大感謝祭2026」"
 },
 "h1046a84dc770bf95": {
 "artists": [
@@ -23903,6 +23949,25 @@
 "start": "15:15",
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
+},
+"h6b65a87ce6f53d4c": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-16",
+"end": "11:00",
+"isFc": false,
+"label": null,
+"link": "https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/",
+"members": [
+540,
+708
+],
+"note": "※再放送",
+"start": "10:15",
+"status": null,
+"title": "NHK-FM「ミュージックライン」"
 },
 "h6b79f77370e75204": {
 "artists": [
@@ -47872,6 +47937,27 @@
 "status": null,
 "title": "今日は遠藤彩加里（Juice=Juice）の19歳の誕生日です！"
 },
+"he124c8ab20b335ef": {
+"artists": [
+585
+],
+"category": "TV",
+"date": "2026-12-16",
+"end": "25:44",
+"isFc": false,
+"label": null,
+"link": "https://www.ktv.jp/pi-ticke/",
+"members": [
+591,
+592,
+665,
+709
+],
+"note": "※コメント",
+"start": "25:15",
+"status": null,
+"title": "関西テレビ「ピーチケパーチケ」"
+},
 "he153bfa4533e5dab": {
 "artists": [
 477
@@ -52776,6 +52862,33 @@
 "status": null,
 "title": "FM長崎「Colors」"
 },
+"hfa98bdf847e54bc7": {
+"artists": [
+3
+],
+"category": "EVENT",
+"date": "2026-12-16",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=FG2J3J8AZwHAFvxE",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "Zepp Haneda （東京）",
+"start": null,
+"status": null,
+"title": "モーニング娘。'26 FCイベント ～娘。×FAN×Fun！×クリスマス～"
+},
 "hfaa445d234dc7ac5": {
 "artists": [
 42
@@ -54023,33 +54136,6 @@
 "start": null,
 "status": null,
 "title": "4thシングル発売記念 forTUNE musicイベント"
-},
-"s1490": {
-"artists": [
-3
-],
-"category": "EVENT",
-"date": "2026-12-16",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=FG2J3J8AZwHAFvxE",
-"members": [
-300,
-516,
-601,
-643,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "Zepp Haneda （東京）",
-"start": null,
-"status": null,
-"title": "モーニング娘。'26 FCイベント ～娘。×FAN×Fun！×クリスマス～"
 },
 "s1491": {
 "artists": [
@@ -56175,6 +56261,26 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
+"s2298": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "23:00",
+"isFc": false,
+"label": null,
+"link": "https://hfm.jp/program/music-voice/",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "22:55",
+"status": null,
+"title": "広島FM「MUSIC VOICE」"
+},
 "s2310": {
 "artists": [
 477
@@ -56266,27 +56372,6 @@
 "start": "24:59",
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
-},
-"s2402": {
-"artists": [
-585
-],
-"category": "TV",
-"date": "2026-12-16",
-"end": "25:44",
-"isFc": false,
-"label": null,
-"link": "https://www.ktv.jp/pi-ticke/",
-"members": [
-591,
-592,
-665,
-709
-],
-"note": "※コメント",
-"start": "25:15",
-"status": null,
-"title": "関西テレビ「ピーチケパーチケ」"
 },
 "s2403": {
 "artists": [
@@ -56500,34 +56585,6 @@
 "status": null,
 "title": "ABEMA「第10回 ももいろ歌合戦」"
 },
-"s2476": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-16",
-"end": "23:50",
-"isFc": false,
-"label": null,
-"link": "https://www.tbs.co.jp/tbs-ch/item/o3062/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "※再放送",
-"start": "21:00",
-"status": null,
-"title": "CS TBSチャンネル1「CDTVライブ！ライブ！秋の大感謝祭2026」"
-},
 "s2489": {
 "artists": [
 36
@@ -56703,25 +56760,6 @@
 "status": null,
 "title": "4thアルバム発売記念 WithLIVEオンライン個別お話し会"
 },
-"s2539": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-16",
-"end": "11:00",
-"isFc": false,
-"label": null,
-"link": "https://www.nhk.jp/p/ml/rs/Z9WGYY3GP5/",
-"members": [
-540,
-708
-],
-"note": "※再放送",
-"start": "10:15",
-"status": null,
-"title": "NHK-FM「ミュージックライン」"
-},
 "s2551": {
 "artists": [
 36
@@ -56800,6 +56838,34 @@
 "start": "20:00",
 "status": null,
 "title": "日本テレビ「踊る！さんま御殿!!」"
+},
+"s2578": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2027-05-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/32443d8388a3138caa6e2d7d783e25ff6b976ddb28e867842e5619a3ee9f7a2d/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "千葉市蘇我スポーツ公園 （千葉）",
+"start": null,
+"status": null,
+"title": "JAPAN JAM 2027"
 },
 "s2590": {
 "artists": [
@@ -56892,5 +56958,5 @@
 "title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
 }
 },
-"versionDir": "2612161800-XCsS7i9PChqyB7so"
+"versionDir": "2612171800-rjhCzn5m9cD09jaF"
 }

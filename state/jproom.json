@@ -5123,6 +5123,22 @@
 "status": null,
 "title": "梅棒21st STAGE『ラヴ・オール!!』石田亜佑美出演！"
 },
+"h74c0616a05dae525": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-16",
+"end": "11:00",
+"isFc": false,
+"label": null,
+"link": "https://kry.co.jp/radio/asa/",
+"members": [],
+"note": "",
+"start": "07:00",
+"status": null,
+"title": "山口放送「KRY Morning Up」"
+},
 "h755e540328d2f9a9": {
 "artists": [
 5
@@ -8454,6 +8470,22 @@
 "status": null,
 "title": "青森テレビ「わっち!!」"
 },
+"hd3c7ca272813581c": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
+},
 "hd3cd68a6bb551c68": {
 "artists": [
 5
@@ -9778,7 +9810,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9798,7 +9830,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9818,7 +9850,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9895,6 +9927,22 @@
 "start": "14:00",
 "status": null,
 "title": "梅棒21st STAGE『ラヴ・オール!!』石田亜佑美出演！"
+},
+"hfd78109eb8968de6": {
+"artists": [
+442
+],
+"category": "RADIO",
+"date": "2026-12-16",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.jorf.co.jp/?program=60trybu",
+"members": [],
+"note": "※スペシャルパーソナリティとして出演。",
+"start": "18:00",
+"status": null,
+"title": "ラジオ日本「60TRY部」"
 },
 "hff1ba82e784a43a0": {
 "artists": [
@@ -11341,22 +11389,6 @@
 "status": null,
 "title": "テレビせとうち「ピリッとサタデー」"
 },
-"s2510": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-16",
-"end": "11:00",
-"isFc": false,
-"label": null,
-"link": "https://kry.co.jp/radio/asa/",
-"members": [],
-"note": "",
-"start": "07:00",
-"status": null,
-"title": "山口放送「KRY Morning Up」"
-},
 "s2511": {
 "artists": [
 11
@@ -11789,37 +11821,53 @@
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
 },
-"s2588": {
+"s2595": {
 "artists": [
-442
+483
 ],
 "category": "RADIO",
-"date": "2026-12-16",
-"end": "21:00",
+"date": "2026-12-19",
+"end": "11:55",
 "isFc": false,
 "label": null,
-"link": "https://www.jorf.co.jp/?program=60trybu",
+"link": "https://www.air-g.co.jp/doasobi/",
 "members": [],
-"note": "※スペシャルパーソナリティとして出演。",
-"start": "18:00",
+"note": "※生出演",
+"start": "11:00",
 "status": null,
-"title": "ラジオ日本「60TRY部」"
+"title": "AIR-G’「土曜日の遊び」"
 },
-"s792": {
+"s2596": {
 "artists": [
-10
+11
 ],
-"category": "STAGE",
-"date": "2026-12-16",
-"end": null,
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "11:00",
 "isFc": false,
 "label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"link": "https://www.obc1314.co.jp/bangumi/tokimeki/",
 "members": [],
-"note": "サンシャイン劇場（東京）",
-"start": null,
+"note": "※生出演",
+"start": "09:00",
 "status": null,
-"title": "タクフェス第14弾「北の島から」"
+"title": "OBC「～ときめきラジオ～ 若宮テイ子のハッピー・パラダイス」"
+},
+"s2597": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "12:00",
+"isFc": false,
+"label": null,
+"link": "https://www.knb.ne.jp/bangumi/asanama/",
+"members": [],
+"note": "※コメント",
+"start": "08:30",
+"status": null,
+"title": "KNB「とれたてワイド朝生！」"
 },
 "s793": {
 "artists": [
@@ -11886,5 +11934,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612161800-XCsS7i9PChqyB7so"
+"versionDir": "2612171800-rjhCzn5m9cD09jaF"
 }
