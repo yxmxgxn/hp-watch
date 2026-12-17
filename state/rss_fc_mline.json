@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-17T17:00:00+09:00",
+"fcgroups": [
+"asakurakiki"
+],
+"guid": "mline-h82c019fa0c9f",
+"html": "<p>コンテンツ ・ 2026.12.11</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=4jZsBb9FnawMZf5w&amp;ccid=45&amp;gid=42&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=4jZsBb9FnawMZf5w&ccid=45&gid=42&@rst=all",
+"name": "Kiトーク？２を更新しました。",
+"sort": "2026-12-1148",
+"title": "2026.12.11 [コンテンツ] Kiトーク？２を更新しました。"
+},
+{
 "cat": "グッズ",
 "categories": [
 "グッズ"
@@ -4738,22 +4754,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=6HzrTfv6n1QMhmJw",
 "sort": "2026-06-0239",
 "title": "2026.06.02 [FCイベント] ★ファンクラブ会員限定イベント★『譜久村聖・石田亜佑美・佐藤優樹×竹内朱莉・勝田里奈FCイベント　～ガチ☆キラ2026～』追加受付のお知らせ"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-06-01T12:00:00+09:00",
-"fcgroups": [
-"katsutarina",
-"suzukiairi"
-],
-"guid": "mline-hbcdaaa63eaab",
-"html": "<p>コンテンツ ・ 2026.06.01</p><p><a href=\"https://www.upfc.jp/m-line/fan/spgold_wallpaper.php\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
-"sort": "2026-06-0136",
-"title": "2026.06.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
 }
 ],
 "people": [
