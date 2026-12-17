@@ -3,6 +3,52 @@
 {
 "categories": [
 "RADIO",
+"佐藤優樹"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-17T15:00:00+09:00",
+"general": false,
+"groups": [
+"11"
+],
+"guid": "jproom-media-hbce24d0fd814b83b",
+"html": "<p>出演: 佐藤優樹</p><p>※生出演</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.obc1314.co.jp/bangumi/tokimeki/\">番組ページ</a></li><li><a href=\"https://radiko.jp/r_seasons/10029347\">radiko 番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=OBC&amp;t=20261218090000\">radiko タイムフリー（OBCラジオ大阪・無料で聴けるのは関西）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=OBC%E3%80%8C%EF%BD%9E%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D%E3%83%A9%E3%82%B8%E3%82%AA%EF%BD%9E+%E8%8B%A5%E5%AE%AE%E3%83%86%E3%82%A4%E5%AD%90%E3%81%AE%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%BB%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9%E3%80%8D&amp;dates=20261218T090000%2F20261218T110000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.obc1314.co.jp/bangumi/tokimeki/",
+"name": "OBC「～ときめきラジオ～ 若宮テイ子のハッピー・パラダイス」",
+"sort": "2026-12-18 09:00",
+"title": "[RADIO] 12/18(金) 09:00 OBC「～ときめきラジオ～ 若宮テイ子のハッピー・パラダイス」",
+"who": [
+"masaki_satou"
+]
+},
+{
+"categories": [
+"RADIO",
+"佐藤優樹"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-17T15:00:00+09:00",
+"general": false,
+"groups": [
+"11"
+],
+"guid": "jproom-media-h8d644cdf43c4bc5e",
+"html": "<p>出演: 佐藤優樹</p><p>※コメント</p><p>KNBラジオ: radiko のタイムフリーの対象外です</p><ul><li><a href=\"https://www.knb.ne.jp/bangumi/asanama/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=KNB%E3%80%8C%E3%81%A8%E3%82%8C%E3%81%9F%E3%81%A6%E3%83%AF%E3%82%A4%E3%83%89%E6%9C%9D%E7%94%9F%EF%BC%81%E3%80%8D&amp;dates=20261218T083000%2F20261218T120000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.knb.ne.jp/bangumi/asanama/",
+"name": "KNB「とれたてワイド朝生！」",
+"sort": "2026-12-18 08:30",
+"title": "[RADIO] 12/18(金) 08:30 KNB「とれたてワイド朝生！」",
+"who": [
+"masaki_satou"
+]
+},
+{
+"categories": [
+"RADIO",
 "浅倉樹々"
 ],
 "cats": [
@@ -2037,6 +2083,7 @@
 "h83cf3038d59d790a": "2027-01-25",
 "h84a629d89fd25e88": "2026-11-19",
 "h89a811de734b5c59": "2026-11-29",
+"h8d644cdf43c4bc5e": "2026-12-18",
 "h8ebb62c0aeed0d9b": "2026-10-23",
 "h8f1002d05d059eee": "2027-01-19",
 "h8f16e6a7cfbc8185": "2026-12-18",
@@ -2075,6 +2122,7 @@
 "hba0492a95c70d605": "2026-11-04",
 "hbbcda72ad8da8b6e": "2026-12-10",
 "hbcc4db82c88f708a": "2027-01-10",
+"hbce24d0fd814b83b": "2026-12-18",
 "hbf59e6e3b81020ec": "2026-12-07",
 "hbf9dfa0f01242b52": "2026-12-14",
 "hc057b6a3a730501a": "2026-12-18",
@@ -2265,7 +2313,9 @@
 "s2557": "2026-12-17",
 "s2575": "2026-12-19",
 "s2588": "2026-12-16",
-"s2595": "2026-12-19"
+"s2595": "2026-12-19",
+"s2596": "2026-12-18",
+"s2597": "2026-12-18"
 },
 "series": {
 "MAGAZINE|小学館cancam専属モデル": "2026-12-04",
