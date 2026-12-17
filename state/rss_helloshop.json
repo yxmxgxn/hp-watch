@@ -1,6 +1,90 @@
 {
-"etag": "\"01831b816c08428c6884473de19405b6\"",
+"etag": "\"29f4a7e8d7499643395962f966a34247\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-17T18:04:23+09:00",
+"general": false,
+"guid": "shop-212582",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261217_212582.html",
+"name": "『トートバッグ』",
+"sort": "2026-12-17T18:04:23+09:00",
+"title": "『トートバッグ』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"Juice=Juice"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-17T18:01:32+09:00",
+"general": false,
+"guid": "shop-212572",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261217_212572.html",
+"name": "『Juice=Juice＜ Juice=Juice 新聞 2026年末号 ＞ フィギュアスタンドキーホルダー』",
+"sort": "2026-12-17T18:01:32+09:00",
+"title": "『Juice=Juice＜ Juice=Juice 新聞 2026年末号 ＞ フィギュアスタンドキーホルダー』",
+"who": [
+"juicejuice"
+]
+},
+{
+"categories": [
+"生写真",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"Juice=Juice"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-17T18:00:07+09:00",
+"general": false,
+"guid": "shop-212565",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261217_212565.html",
+"name": "Juice=Juice 生写真『“Juice=Juice 新聞 2026年末号”』",
+"sort": "2026-12-17T18:00:07+09:00",
+"title": "Juice=Juice 生写真『“Juice=Juice 新聞 2026年末号”』",
+"who": [
+"juicejuice"
+]
+},
 {
 "categories": [
 "グッズ",
