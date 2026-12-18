@@ -711,4 +711,33 @@ check("RSSはありません。このサイトが作ります" in _top_ws and "h
 check("ハロショ WebStore ― お知らせ" in rss.opml(_wf) and "/webstore/*" in rss.headers_file(), "WebStore: OPML と配信のヘッダーに入る")
 check("ハロショ WebStore" in rss.about_page(_dt.datetime(2026, 12, 18, 12, 0)) and [s for s in _sel.SOURCE_ORDER][_sel.SOURCE_ORDER.index("helloshop") + 1] == "webstore", "WebStore: このサイトについて・選ぶ画面の並び順にも入る")
 
+
+# ---- 人・グループ・カテゴリの見張り（roster.py）
+import datetime as _dt
+import roster as _roster
+_rd = tempfile.mkdtemp()
+_pm = {"1": ("angerme", "アンジュルム", "group"), "2": ("a_taro", "太郎", "member")}
+_sch = [{"category": "TV"}, {"category": "RADIO"}]
+_nw = [{"category": "NEWS"}, {"category": "EVENT"}]
+_d0 = _dt.date(2026, 12, 1)
+check(_roster.check("jproom", "JPROOM", "https://x", _pm, _sch, _nw, _rd, _d0) == [], "見張り: 初めては覚えるだけで知らせない")
+check(_roster.check("jproom", "JPROOM", "https://x", _pm, _sch, _nw, _rd, _d0) == [], "見張り: 変わらなければ知らせない")
+_pm2 = {**_pm, "3": ("rika", "島倉りか", "member"), "4": ("newg", "新グループ", "group")}
+_l = _roster.check("jproom", "JPROOM", "https://x", _pm2, _sch + [{"category": "STAGE"}], _nw, _rd, _d0)
+check(len(_l) == 3 and any("新しい人: 島倉りか" in x for x in _l) and any("新しいグループ: 新グループ" in x for x in _l) and any("新しいカテゴリ（スケジュール）: STAGE" in x for x in _l), "見張り: 新しい人・グループ・カテゴリを知らせる")
+check(_roster.check("jproom", "JPROOM", "https://x", _pm2, _sch + [{"category": "STAGE"}], _nw, _rd, _d0) == [], "見張り: 同じものは、もう一度知らせない")
+_pm3 = {**_pm2, "2": ("a_taro", "太郎", "unit")}
+check(_roster.check("jproom", "JPROOM", "https://x", _pm3, _sch + [{"category": "STAGE"}], _nw, _rd, _d0) == [], "見張り: 所属・種別が変わっても知らせない")
+_d1 = _d0 + _dt.timedelta(days=10)
+check(_roster.check("jproom", "JPROOM", "https://x", _pm2, _sch, _nw, _rd, _d1) == [], "見張り: 消えてすぐは知らせない（猶予）")
+_d2 = _d0 + _dt.timedelta(days=15)
+_l = _roster.check("jproom", "JPROOM", "https://x", _pm2, _sch, _nw, _rd, _d2)
+check(len(_l) == 1 and "出なくなったカテゴリ（スケジュール）: STAGE" in _l[0], "見張り: 出なくなったカテゴリを知らせる")
+check(_roster.check("jproom", "JPROOM", "https://x", _pm2, _sch, _nw, _rd, _d2) == [], "見張り: 出なくなったものは、一度だけ")
+check(_roster.check("jproom", "JPROOM", "https://x", _pm2, _sch + [{"category": "STAGE"}], _nw, _rd, _d2) == [], "見張り: また出ても知らせない（新しくはない）")
+_roster.check("upfront", "UF", "https://u", _pm, _sch, _nw, _rd, _d0, {"x"})
+_l = _roster.check("upfront", "UF", "https://u", _pm2, _sch, _nw, _rd, _d0, {"x"})
+check(any("hp_people.txt に無い" in x for x in _l), "見張り: アップフロントは、名簿に無い人を、そう書いて知らせる")
+check(_roster.notice("jproom", "JPROOM", []) == 0, "見張り: 知らせることが無ければ、何も出さない")
+
 print(f"\nall {ok} ok")
