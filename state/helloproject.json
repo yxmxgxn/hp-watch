@@ -60,6 +60,15 @@
 "start": "2027-01-02",
 "title": "Hello! Project 2027 Winter「Crossroads」"
 },
+"/beyooooonds/event/32443d8388a3138caa6e2d7d783e25ff6b976ddb28e867842e5619a3ee9f7a2d/": {
+"artists": [
+585
+],
+"end": "2027-05-02",
+"link": "/beyooooonds/event/32443d8388a3138caa6e2d7d783e25ff6b976ddb28e867842e5619a3ee9f7a2d/",
+"start": "2027-05-02",
+"title": "「JAPAN JAM 2027」BEYOOOOONDS出演決定！！"
+},
 "/beyooooonds/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/": {
 "artists": [
 3,
@@ -122,7 +131,7 @@
 ],
 "end": "2027-02-04",
 "link": "/beyooooonds/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"start": "2026-10-20",
+"start": "2026-02-03",
 "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "/beyooooonds/event/bc8d1a3660aa3b854fd78cb6769c1d3a1a9cc63251451363d2ee698e0baff48a/": {
@@ -407,7 +416,7 @@
 ],
 "end": "2027-02-04",
 "link": "/ochanorma/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"start": "2026-10-20",
+"start": "2026-02-03",
 "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 },
 "/ochanorma/event/be5a5bb4002e4289c6120ea34a45073bfb0270a1cd1d8271fa2d3babebd9cdd7/": {
@@ -533,7 +542,7 @@
 ],
 "end": "2027-02-04",
 "link": "/tsubakifactory/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-"start": "2026-10-20",
+"start": "2026-02-03",
 "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
 }
 },
@@ -3698,6 +3707,34 @@
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
 },
+"h073f2ea262926eb0": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-09-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juiceのメジャーデビュー日です！"
+},
 "h075d5b4511bc6df0": {
 "artists": [
 29
@@ -5212,6 +5249,33 @@
 "start": "15:15",
 "status": null,
 "title": "Juice=Juice Room Tour 2026 「5ROOMS」"
+},
+"h0dc8175411cfa4f3": {
+"artists": [
+477
+],
+"category": "RELEASE",
+"date": "2027-02-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7723/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "写真集｜つばきファクトリー石井泉羽写真集 「mihane」"
 },
 "h0dc9e5490e567d0c": {
 "artists": [
@@ -7150,6 +7214,25 @@
 "status": null,
 "title": "NBCラジオ「MUSIC WOLF」"
 },
+"h154dd1932537430b": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+515,
+543
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice工藤由愛・松永里愛の加入日です！"
+},
 "h15500914799a72ac": {
 "artists": [
 477
@@ -7748,6 +7831,25 @@
 "status": null,
 "title": "Juice=Juice 遠藤彩加里バースデーイベント2026 in 名古屋"
 },
+"h18a147f672616d69": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+621,
+644
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice石山咲良・遠藤彩加里の加入日です！"
+},
 "h18a6fc6924d3c71b": {
 "artists": [
 585
@@ -7882,6 +7984,33 @@
 "start": "26:50",
 "status": null,
 "title": "テレビ東京「プレミアMelodiX!」"
+},
+"h19802ebe5f618f68": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-11-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。のインディーズシングル「愛の種」5万枚完売日です！"
 },
 "h1a1aa02f0bd9eb04": {
 "artists": [
@@ -9644,6 +9773,24 @@
 "start": "17:20",
 "status": null,
 "title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
+},
+"h24104c384599c733": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-09-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+300
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。12期の加入日です！"
 },
 "h2433c12373bd533e": {
 "artists": [
@@ -11446,6 +11593,25 @@
 "status": null,
 "title": "和歌山放送「なーさんち。」"
 },
+"h2ce43fd89c88ba39": {
+"artists": [
+477
+],
+"category": "ANNIVERSARY",
+"date": "2026-08-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+518,
+519
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はつばきファクトリー小野瑞歩・小野田紗栞・秋山眞緒の加入日です！"
+},
 "h2ce867b5f50fddf6": {
 "artists": [
 29
@@ -11973,6 +12139,24 @@
 "start": null,
 "status": null,
 "title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
+"h2f9eb8890674fb6a": {
+"artists": [
+477
+],
+"category": "TV",
+"date": "2026-12-17",
+"end": "23:00",
+"isFc": false,
+"label": null,
+"link": "https://www.nhk.jp/g/ts/G8ILDESSLH/",
+"members": [
+628
+],
+"note": "",
+"start": "22:45",
+"status": null,
+"title": "NHK総合「夜ドラ『青の花 器の森』」"
 },
 "h2fc56862cea13db9": {
 "artists": [
@@ -15310,6 +15494,34 @@
 "status": null,
 "title": "BEYOOOOONDS CONCERT TOUR 2026 SPRING [BEYOSCOOOOOPE]"
 },
+"h3f662d01550e7dc5": {
+"artists": [
+585
+],
+"category": "ANNIVERSARY",
+"date": "2026-12-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はBEYOOOOONDSの12名お披露目日です！"
+},
 "h3f8395aca425dd1d": {
 "artists": [
 634
@@ -15794,6 +16006,24 @@
 "status": null,
 "title": "今日は中山夏月姫（OCHA NORMA）の23歳の誕生日です！"
 },
+"h42ff8774879d4cad": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+643
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。16期の加入日です！"
+},
 "h433c0b9e01093542": {
 "artists": [
 634
@@ -15932,6 +16162,32 @@
 "start": "09:00",
 "status": null,
 "title": "YBSラジオ「URUSAGOZEN」"
+},
+"h43d9355d0c3a19a1": {
+"artists": [
+676
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はロージークロニクルの結成日です！"
 },
 "h4428419a8e7e75ed": {
 "artists": [
@@ -16375,6 +16631,25 @@
 "start": "23:30",
 "status": null,
 "title": "西日本放送「アイドルしか勝たん！」"
+},
+"h46f19889c97cbee4": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-05-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+639,
+647
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム下井谷幸穂・後藤花の加入日です！"
 },
 "h46fe484bd4889258": {
 "artists": [
@@ -17153,6 +17428,25 @@
 "start": "25:14",
 "status": null,
 "title": "日本テレビ「バズリズム02」"
+},
+"h4a1643d042c3679b": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-12-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+666,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム吉田光里・坂本葵花の加入日です！"
 },
 "h4a34bfca0a853bde": {
 "artists": [
@@ -20218,6 +20512,33 @@
 "status": null,
 "title": "27th Ani-Com & Games Hong Kong 2026"
 },
+"h585add062fa0e97a": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-09-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。11期の加入日です！"
+},
 "h585e55915d2682b0": {
 "artists": [
 3
@@ -20558,6 +20879,54 @@
 "status": null,
 "title": "ANGERME 2026 Spring Tour ～陰と陽～"
 },
+"h5adc08ff82767d8c": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-10-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juiceの日です！"
+},
+"h5b1d1e8ee68c267f": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-11-02",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+567,
+618,
+619
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム川名凜・為永幸音・松本わかなの加入日です！"
+},
 "h5b2f890052e7d8fe": {
 "artists": [
 29
@@ -20764,6 +21133,24 @@
 "start": null,
 "status": null,
 "title": "発売日｜つばきファクトリー CONCERT TOUR 2026 AUTUMN ～Bloomy Groovy Story～"
+},
+"h5c62b09afde953aa": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+67
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice段原瑠々の加入日です！"
 },
 "h5c6acad80acfd33d": {
 "artists": [
@@ -23316,6 +23703,26 @@
 "start": null,
 "status": null,
 "title": "『MORE! MORE! EP』発売記念 リミスタ インターネットサイン会"
+},
+"h6862e995e4764c26": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-24",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+679,
+681,
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。18期 安田美結・鈴木もあ・石川華望の加入日です！"
 },
 "h686c8385da0860a2": {
 "artists": [
@@ -26761,6 +27168,26 @@
 "status": null,
 "title": "今日は石川華望（モーニング娘。'26）の13歳の誕生日です！"
 },
+"h778e933f90160f78": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-07-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+609,
+620,
+625
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice有澤一華・入江里咲・江端妃咲の加入日です！"
+},
 "h77a39bc2a7032d09": {
 "artists": [
 634
@@ -27513,6 +27940,24 @@
 "start": "20:55",
 "status": null,
 "title": "FM沖縄「インフォミュージック」"
+},
+"h7c118f77091857a8": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-08-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+677
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム長野桃羽の加入日です！"
 },
 "h7c55c6c224ca57a4": {
 "artists": [
@@ -29426,6 +29871,24 @@
 "status": null,
 "title": "FM滋賀「MUSIC BREAK」"
 },
+"h86c078b2abad1711": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-05-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+631
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice川嶋美楓の加入日です！"
+},
 "h86d1e11bd7b81e0d": {
 "artists": [
 676
@@ -30448,6 +30911,33 @@
 "start": null,
 "status": null,
 "title": "ハロー！プロジェクト 体験レッスン2026"
+},
+"h8a0b88ec8a11ebba": {
+"artists": [
+477
+],
+"category": "ANNIVERSARY",
+"date": "2026-04-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はつばきファクトリーの結成日です！"
 },
 "h8a18bf50c8b65184": {
 "artists": [
@@ -33349,6 +33839,31 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
+"h966bf1edae0f6e5c": {
+"artists": [
+634
+],
+"category": "ANNIVERSARY",
+"date": "2026-12-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+497,
+544,
+568,
+586,
+604,
+606,
+608,
+635
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はOCHA NORMAの結成日です！"
+},
 "h967501a480fc064e": {
 "artists": [
 477
@@ -35856,6 +36371,26 @@
 "status": null,
 "title": "YBS山梨放送「やまなし調ベラーズ ててて！TV」"
 },
+"ha22f44f5f2cace33": {
+"artists": [
+477
+],
+"category": "ANNIVERSARY",
+"date": "2026-07-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+610,
+626,
+628
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はつばきファクトリー河西結心・福田真琳・豫風瑠乃の加入日です！"
+},
 "ha23e77ec16f42bc1": {
 "artists": [
 676
@@ -36067,6 +36602,24 @@
 "start": "21:00",
 "status": null,
 "title": "ニコニコ生放送「OCHA NORMA 斉藤円香・広本瑠璃・窪田七海・西﨑美空のハロ通GAMES【バイオハザード4/リズム天国 ミラクルスターズ】」"
+},
+"ha3294396ea995cc2": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-07-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+525
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム橋迫鈴の加入日です！"
 },
 "ha33ce1170e6346ea": {
 "artists": [
@@ -36648,6 +37201,24 @@
 "start": "18:00",
 "status": null,
 "title": "Hulu「Juice=Juice Summer Camp in Korea Episode5」"
+},
+"ha5a196e2448931ba": {
+"artists": [
+477
+],
+"category": "ANNIVERSARY",
+"date": "2026-08-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+663
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はつばきファクトリー西村乙輝の加入日です！"
 },
 "ha5a1a3cbfb56d52e": {
 "artists": [
@@ -41247,6 +41818,26 @@
 "status": null,
 "title": "発売日｜宮本佳林 5周年記念LIVE TOUR 2026 〜ぼくのかんがえたさいきょうの「宮本佳林MAX」〜"
 },
+"hbfe40dd9e9886e57": {
+"artists": [
+585
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+665,
+708,
+709
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はBEYOOOOONDS小島はな・大坪茉乃・杉山結菜の加入日です！"
+},
 "hc005977ec64e0265": {
 "artists": [
 3
@@ -42879,6 +43470,34 @@
 "status": null,
 "title": "モーニング娘。'26 小田さくら「さくらのしらべFINAL」"
 },
+"hc84ea0bfa30d6aef": {
+"artists": [
+29
+],
+"category": "EVENT",
+"date": "2026-12-17",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=3ZfrkH61shWEJauG",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "市川市文化会館 大ホール （千葉）",
+"start": null,
+"status": null,
+"title": "アンジュルムFCイベント2026 ～Angermerry Xmas～"
+},
 "hc8d487853f399966": {
 "artists": [
 36
@@ -44267,6 +44886,24 @@
 "status": null,
 "title": "ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
+"hceab4328d51e51e0": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-11-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+590
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム伊勢鈴蘭の加入日です！"
+},
 "hceb3dfd5745749e0": {
 "artists": [
 3
@@ -44400,6 +45037,34 @@
 "start": "17:45",
 "status": null,
 "title": "つばきファクトリー LIVE TOUR 2026 SPRING ～HEAT IT UP～"
+},
+"hcf4b475e03ddaeca": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-05-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム(スマイレージ)のメジャーデビュー日です！"
 },
 "hcf59483513d1fc25": {
 "artists": [
@@ -44925,6 +45590,62 @@
 "status": null,
 "title": "DVD｜「モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～」"
 },
+"hd26ba42279c74b60": {
+"artists": [
+585
+],
+"category": "ANNIVERSARY",
+"date": "2026-08-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はBEYOOOOONDSのメジャーデビュー日です！"
+},
+"hd272e6948ca42587": {
+"artists": [
+585
+],
+"category": "ANNIVERSARY",
+"date": "2026-10-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はBEYOOOOONDSの結成日です！"
+},
 "hd27cd57866a63fc6": {
 "artists": [
 676
@@ -45289,6 +46010,25 @@
 "start": "21:25",
 "status": null,
 "title": "TOKYO MX「70号室の住人」"
+},
+"hd460f1c004143e15": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+516,
+601
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。15期の加入日です！"
 },
 "hd47558ff3a1f2ac7": {
 "artists": [
@@ -46200,6 +46940,24 @@
 "status": null,
 "title": "MORNING MUSUME。'25 DVD MAGAZINE Vol.155"
 },
+"hd888417ef7e351a9": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2026-06-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+654
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice林仁愛の加入日です！"
+},
 "hd88bcccf5de11acb": {
 "artists": [
 3
@@ -46478,6 +47236,31 @@
 "start": "19:00",
 "status": null,
 "title": "TOKYO MX「バンマニ!リアルアイカツ！チャレンジ 〜現役アイドルがアイカツ！ゲームバトル〜」"
+},
+"hd9f90f2552a7d409": {
+"artists": [
+634
+],
+"category": "ANNIVERSARY",
+"date": "2026-07-13",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+497,
+544,
+568,
+586,
+604,
+606,
+608,
+635
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はOCHA NORMAのメジャーデビュー日です！"
 },
 "hd9fd4d73149767df": {
 "artists": [
@@ -50334,6 +51117,25 @@
 "status": null,
 "title": "今日は鈴木琴美（ハロプロ研修生）の15歳の誕生日です！"
 },
+"hed8d70672af563bf": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-05-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+655,
+656
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。17期の加入日です！"
+},
 "hed92462e122d1811": {
 "artists": [
 3
@@ -53238,6 +54040,33 @@
 "status": null,
 "title": "日本映画専門チャンネル オリジナルドラマ「がんばって、がんばらない」"
 },
+"hfbd8264090d90b95": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2026-09-14",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。の結成日です！"
+},
 "hfbf3d25ba9053802": {
 "artists": [
 634
@@ -54085,6 +54914,216 @@
 "status": null,
 "title": "MBS「西乃風ブラン堂」"
 },
+"s1071": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2027-03-21",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+667
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。18期 杉原明紗の加入日です！"
+},
+"s1075": {
+"artists": [
+3
+],
+"category": "ANNIVERSARY",
+"date": "2027-01-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はモーニング娘。のメジャーデビュー日です！"
+},
+"s1082": {
+"artists": [
+477
+],
+"category": "ANNIVERSARY",
+"date": "2027-02-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はつばきファクトリー石井泉羽・村田結生・土居楓奏の加入日です！"
+},
+"s1083": {
+"artists": [
+477
+],
+"category": "ANNIVERSARY",
+"date": "2027-02-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はつばきファクトリーのメジャーデビュー日です！"
+},
+"s1093": {
+"artists": [
+676
+],
+"category": "ANNIVERSARY",
+"date": "2027-03-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はロージークロニクルのメジャーデビュー日です！"
+},
+"s1184": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2027-02-03",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juiceの結成日です！"
+},
+"s1185": {
+"artists": [
+36
+],
+"category": "ANNIVERSARY",
+"date": "2027-04-01",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+450
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はJuice=Juice井上玲音の加入日です！"
+},
+"s1288": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2026-12-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+607
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルム平山遊季の加入日です！"
+},
+"s1292": {
+"artists": [
+29
+],
+"category": "ANNIVERSARY",
+"date": "2027-04-04",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日はアンジュルムの結成日です！"
+},
 "s1412": {
 "artists": [
 676
@@ -54136,34 +55175,6 @@
 "start": null,
 "status": null,
 "title": "4thシングル発売記念 forTUNE musicイベント"
-},
-"s1491": {
-"artists": [
-29
-],
-"category": "EVENT",
-"date": "2026-12-17",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=3ZfrkH61shWEJauG",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-666,
-677,
-678
-],
-"note": "市川市文化会館 大ホール （千葉）",
-"start": null,
-"status": null,
-"title": "アンジュルムFCイベント2026 ～Angermerry Xmas～"
 },
 "s1662": {
 "artists": [
@@ -56261,6 +57272,26 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
+"s2297": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-24",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.rsk.co.jp/radio/kyun/",
+"members": [
+524,
+591,
+709
+],
+"note": "※19時台～出演予定。",
+"start": "19:00",
+"status": null,
+"title": "RSK山陽放送「キューン！MUSIC」"
+},
 "s2298": {
 "artists": [
 585
@@ -56280,24 +57311,6 @@
 "start": "22:55",
 "status": null,
 "title": "広島FM「MUSIC VOICE」"
-},
-"s2310": {
-"artists": [
-477
-],
-"category": "TV",
-"date": "2026-12-17",
-"end": "23:00",
-"isFc": false,
-"label": null,
-"link": "https://www.nhk.jp/g/ts/G8ILDESSLH/",
-"members": [
-628
-],
-"note": "",
-"start": "22:45",
-"status": null,
-"title": "NHK総合「夜ドラ『青の花 器の森』」"
 },
 "s2312": {
 "artists": [
@@ -56688,6 +57701,26 @@
 "status": null,
 "title": "CDジャーナル2027冬号"
 },
+"s2504": {
+"artists": [
+676
+],
+"category": "TV",
+"date": "2026-12-23",
+"end": "26:19",
+"isFc": false,
+"label": null,
+"link": "https://www.ntv.co.jp/e-osi/",
+"members": [
+588,
+646,
+660
+],
+"note": "",
+"start": "25:29",
+"status": null,
+"title": "日本テレビ「e推し！いつかはナイスゥ！」"
+},
 "s2516": {
 "artists": [
 36
@@ -56956,7 +57989,123 @@
 "start": "21:40",
 "status": null,
 "title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
+},
+"s2600": {
+"artists": [
+3,
+36
+],
+"category": "WEB",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://live.nicovideo.jp/watch/lv352031767",
+"members": [
+621,
+643,
+644
+],
+"note": "※本編終了後、ニコ生「ファミ通チャンネル」にておまけ配信を予定。",
+"start": "21:00",
+"status": null,
+"title": "ニコニコ生放送「【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」。さくらいりんご集合！【SONIC PICO PARK / オーバークック】」"
+},
+"s2601": {
+"artists": [
+3,
+36
+],
+"category": "WEB",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/watch?v=Fhy9BC0peWA",
+"members": [
+621,
+643,
+644
+],
+"note": "",
+"start": "21:00",
+"status": null,
+"title": "YouTube「【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」。さくらいりんご集合！【SONIC PICO PARK / オーバークック】」"
+},
+"s2603": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2027-03-18",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=5uL15n2N7fXRax5a",
+"members": [
+670
+],
+"note": "スクエア荏原 ひらつかホール （東京）",
+"start": null,
+"status": null,
+"title": "つばきファクトリー 村田結生バースデーイベント2027"
+},
+"s2604": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-23",
+"end": "11:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fujitv.co.jp/nonstop/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "※生出演",
+"start": "09:00",
+"status": null,
+"title": "フジテレビ「ノンストップ！」"
+},
+"s2605": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "27:20",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-tokyo.co.jp/melodix_premium/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "26:50",
+"status": null,
+"title": "テレビ東京「プレミアMelodiX!」"
 }
 },
-"versionDir": "2612171800-rjhCzn5m9cD09jaF"
+"versionDir": "2612181800-6jyBTgu0sfkhGz1Z"
 }
