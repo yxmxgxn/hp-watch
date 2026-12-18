@@ -539,3 +539,30 @@ if (dataDir) {
     globalThis.fetch = prev;
   }
 }
+
+// 一覧の「確かめる」ボタン用の中継（/feedcheck）。許可した公式のRSS以外は取りに行かない
+{
+  const { allowed } = await import("./src/feedcheck.js");
+  const ok = ["https://www.helloshop.info/feed", "https://www.helloshop.info/category/info/feed", "https://www.helloshop.info/category/event/feed", "https://www.helloshop.info/category/news/feed",
+    "https://rssblog.ameba.jp/angerme-new/rss20.xml", "https://www.youtube.com/feeds/videos.xml?channel_id=UCAnEQSCJ8zlKFlJ6Wb7sXDA"];
+  const ng = ["https://example.com/feed", "http://www.helloshop.info/feed", "https://www.helloshop.info.evil.test/feed", "https://www.helloshop.info/wp-admin/", "https://www.helloshop.info/category/../feed",
+    "https://rssblog.ameba.jp/a/b/rss20.xml", "https://www.youtube.com/feeds/videos.xml?channel_id=a&x=1", "https://www.youtube.com/feeds/videos.xml", ""];
+  assert(ok.every(allowed) && !ng.some(allowed), "確かめる: 許可した公式のRSSだけ取りに行く（ほかのホスト・http・寄り道の URL は取らない）");
+  const calls2 = [];
+  const prev = globalThis.fetch;
+  globalThis.fetch = async (url, opts = {}) => { calls2.push(String(url)); return new Response('<rss><channel><item><title>題</title></item></channel></rss>', { status: 200 }); };
+  try {
+    const ask = (u, method = "GET") => watcher.fetch(new Request("https://hello-rss.example/feedcheck?u=" + encodeURIComponent(u), { method }), env);
+    let r = await ask("https://example.com/feed");
+    assert(r.status === 400 && calls2.length === 0, "確かめる: 許可していない URL は400で、取りに行かない");
+    r = await ask("https://www.helloshop.info/category/event/feed", "POST");
+    assert(r.status === 405 && calls2.length === 0, "確かめる: GET 以外は405");
+    r = await ask("https://www.helloshop.info/category/event/feed");
+    assert(r.status === 200 && (await r.text()).includes("<title>題</title>") && /xml/.test(r.headers.get("content-type")) && calls2.length === 1, "確かめる: 許可した URL は、中身をそのまま返す");
+    globalThis.fetch = async () => new Response("x", { status: 404 });
+    r = await ask("https://rssblog.ameba.jp/angerme-new/rss20.xml");
+    assert(r.status === 502, "確かめる: 公式がエラーなら502");
+  } finally {
+    globalThis.fetch = prev;
+  }
+}

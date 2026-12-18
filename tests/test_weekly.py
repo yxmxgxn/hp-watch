@@ -391,7 +391,7 @@ import datetime as dt
 fx = [{"site": "hp", "kind": "media", "name": "全体", "url": "https://example.test/hp/media/all.xml"},
       {"site": "hp", "kind": "today", "name": "全体", "url": "https://example.test/hp/today.xml"}]
 page = rss.index_html(fx, dt.datetime(2026, 11, 24, 12, 0, tzinfo=rss.JST))
-check(page.count('<li class="feed">') == 2 and page.count('class="cp"') == 2 and page.count('class="ck"') == 2, "トップページ: フィードごとに、コピーと確かめるのボタン")
+check(page.count('<li class="feed">') == 5 and page.count('class="cp"') == 5 and page.count('class="ck"') == 5, "トップページ: フィードごとに、コピーと確かめるのボタン（自分の2本＋ハロショの3本）")
 check('data-url="https://example.test/hp/today.xml"' in page and "<ol class=\"chk\" hidden>" in page, "トップページ: ボタンは、そのフィードのURLを持つ。5件の一覧は、押すまで隠れている")
 check("slice.call(items, 0, 5)" in page and "textContent" in page and "innerHTML" not in page, "トップページ: 最新5件を、textContent で並べる（フィードの中身を HTML として入れない）")
 
@@ -630,5 +630,18 @@ _it, _stt, _nw = fc_shop.update_wp({"items": [{"guid": "shop-1", "title": "題",
                                   "https://www.helloshop.info/feed", lambda t: (lambda r: (r, [x["guid"] for x in r]))(fc_shop.shop_parse(t)), 1)
 fc_shop.shop_get = _orig_get
 check(_nw == 0 and len(_it) == 1 and _it[0]["categories"] == ["グッズ", "掲載期間終了"] and _it[0]["cats"] == ["goods"], "ハロショ: 公式がカテゴリを付け替えたら、溜めた記事も最新にする")
+
+# トップ: 一覧のフィードには、全部に「コピー」「確かめる」のボタンがある（アメブロ・YouTube・ハロショの、公式のRSSにも）
+_src_idx = [{"site": "ameblo", "who": [{"type": "group", "label": "アンジュルム", "blogs": ["angerme-new", "angerme-ss-shin"]}]},
+            {"site": "youtube", "who": [{"label": "ハロプロ公式", "channels": ["UCAnEQSCJ8zlKFlJ6Wb7sXDA"]}]}]
+_top = rss.index_html(_feeds, _dt.datetime(2026, 12, 18, 12, 0), _src_idx)
+_lis = re.findall(r"<li[ >].*?</li>", _top, re.S)
+_rss_lis = [x for x in _lis if "<code>" in x]
+check(len(_rss_lis) >= 5 and all('class="ck"' in x and 'class="cp"' in x for x in _rss_lis), "トップ: URL を載せた行は、全部に「コピー」「確かめる」のボタン")
+check(_top.count('class="ck"') == len(_rss_lis) and "rssblog.ameba.jp/angerme-new/rss20.xml" in _top and "videos.xml?channel_id=UCAnEQSCJ8zlKFlJ6Wb7sXDA" in _top, "トップ: アメブロ・YouTube にもボタン")
+check("/feedcheck?u=" in _top and 'querySelectorAll("item, entry")' in _top, "トップ: ほかのサイトのRSSは、中継（/feedcheck）で読む。Atom（YouTube）も読む")
+_shop_top = _top[_top.index("ハロー！プロジェクト オフィシャルショップ（公式のRSS"):]
+_shop_top = _shop_top[:_shop_top.index("</details>")]
+check([m for m in re.findall(r"<code>(https://www.helloshop.info/[^<]*)</code>", _shop_top)] == ["https://www.helloshop.info/category/news/feed", "https://www.helloshop.info/category/info/feed", "https://www.helloshop.info/category/event/feed"], "トップ: ハロショは、公式の画面と同じ3つ（ALL・お知らせ・イベント）")
 
 print(f"\nall {ok} ok")

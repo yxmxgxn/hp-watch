@@ -13,6 +13,7 @@
 import { customFeed } from "./custom.js";
 import { importRoutes } from "./import.js";
 import { reportRoute } from "./report.js";
+import { feedCheck } from "./feedcheck.js";
 
 // 公式の更新を見るページ（HEAD の Last-Modified）。ハロプロ・JPROOM・アップフロントは同じ版で作り直される（/schedule/）。
 // ハロショ（WordPress）は別のサイトなので、別に見る（/feed。記事が載ると更新される）。ファンクラブのページには更新の印が無いので見られない
@@ -196,6 +197,8 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/custom.xml") return customFeed(req, env);
+    // 一覧の「確かめる」ボタンが、ほかのサイトの公式のRSSを読むための中継（feedcheck.js）
+    if (url.pathname === "/feedcheck") return feedCheck(req);
     // 「ご連絡」のフォームの受け口（このサイトについて、のページ）
     const rep = await reportRoute(req, env);
     if (rep) return rep;
