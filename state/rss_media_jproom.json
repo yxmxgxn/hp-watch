@@ -8,6 +8,29 @@
 "cats": [
 "RADIO"
 ],
+"date": "2026-12-18T21:00:00+09:00",
+"general": false,
+"groups": [
+"11"
+],
+"guid": "jproom-media-hf92cd092c3a6cdcf",
+"html": "<p>出演: 佐藤優樹</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.e-radio.co.jp/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=E-RADIO&amp;t=20261225205500\">radiko タイムフリー（e-radio FM滋賀・無料で聴けるのは滋賀）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FM%E6%BB%8B%E8%B3%80%E3%80%8CMUSIC+BREAK%E3%80%8D&amp;dates=20261225T205500%2F20261225T210000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.e-radio.co.jp/",
+"name": "FM滋賀「MUSIC BREAK」",
+"sort": "2026-12-25 20:55",
+"title": "[RADIO] 12/25(金) 20:55 FM滋賀「MUSIC BREAK」",
+"who": [
+"masaki_satou"
+]
+},
+{
+"categories": [
+"RADIO",
+"佐藤優樹"
+],
+"cats": [
+"RADIO"
+],
 "date": "2026-12-18T13:00:00+09:00",
 "general": false,
 "groups": [
@@ -2260,6 +2283,7 @@
 "hf3e71d13bdab84c6": "2026-12-16",
 "hf4f3e14fe214c263": "2026-12-14",
 "hf55c7aaddfa1a093": "2027-01-31",
+"hf92cd092c3a6cdcf": "2026-12-25",
 "hf93ff5b889a69352": "2026-11-17",
 "hfb865fd982b7b6dc": "2026-12-19",
 "hfba94e148d623571": "2027-01-20",
@@ -2398,6 +2422,7 @@
 "s2512": "2026-12-18",
 "s2513": "2026-12-24",
 "s2514": "2026-12-24",
+"s2515": "2026-12-25",
 "s2531": "2026-12-19",
 "s2533": "2026-12-13",
 "s2542": "2026-12-15",

@@ -11,6 +11,38 @@
 },
 "items": [
 {
+"cat": "コンサート",
+"categories": [
+"コンサート"
+],
+"date": "2026-12-18T21:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-rjXYhazMiXXqvRAL",
+"html": "<p>コンサート ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=rjXYhazMiXXqvRAL\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=rjXYhazMiXXqvRAL",
+"name": "『つばきファクトリー BAND LIVE 2027 SPRING 「Blaze Up」』FC先行受付のお知らせ",
+"sort": "2026-12-1899",
+"title": "2026.12.18 [コンサート] 『つばきファクトリー BAND LIVE 2027 SPRING 「Blaze Up」』FC先行受付のお知らせ"
+},
+{
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-18T21:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-RZXrKmJ8MDv9B0LR",
+"html": "<p>イベント ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=RZXrKmJ8MDv9B0LR\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=RZXrKmJ8MDv9B0LR",
+"name": "12/28(月)『つばきファクトリー FCイベント2026「CAMELLyear end Party」～大忘年会スッペシャル～』皆さんからの「2026年ベストつばき想い出」を大募集！",
+"sort": "2026-12-1898",
+"title": "2026.12.18 [イベント] 12/28(月)『つばきファクトリー FCイベント2026「CAMELLyear end Party」～大忘年会スッペシャル～』皆さんからの「2026年ベストつばき想い出」を大募集！"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
