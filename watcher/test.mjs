@@ -274,6 +274,31 @@ if (dataDir) {
   assert(x.split("<item>").slice(1).every((b) => b.includes("<category>グッズ情報</category>") && b.includes("<category>アンジュルム</category>")) && x.includes("アンジュルム（グッズ情報）"), "ハロショ: グループ × カテゴリ");
   r = await get("?site=helloshop&kind=news&x=" + encodeURIComponent("生写真"));
   assert(guids(await r.text()).every((g) => !data("helloshop-news").find((i) => i.guid === g).name.includes("生写真")), "ハロショ: 含まない言葉（マイナス検索）");
+  {
+    // 店舗・販売（store）。カテゴリとは別の項目で、組み合わせて絞る。画面から外した「店舗」（shops）も、昔の URL のために受け付ける
+    const hs = data("helloshop-news"), hsrc = options.find((q) => q.site === "helloshop");
+    const has = (g, f) => f(hs.find((i) => i.guid === g));
+    r = await get("?site=helloshop&kind=news&store=tokyo");
+    let gs = guids(await r.text());
+    assert(gs.length > 0 && gs.every((g) => has(g, (i) => (i.stores || []).includes("tokyo"))), "ハロショ: 店舗・販売（東京）で絞る");
+    r = await get("?site=helloshop&kind=news&store=tokyo,osaka");
+    gs = guids(await r.text());
+    assert(gs.length > 0 && gs.every((g) => has(g, (i) => (i.stores || []).some((k) => ["tokyo", "osaka"].includes(k)))), "ハロショ: 店舗・販売は、複数なら「どれか」");
+    r = await get("?site=helloshop&kind=news&cat=news&store=osaka");
+    gs = guids(await r.text());
+    assert(gs.length > 0 && gs.every((g) => has(g, (i) => i.cats.includes("news") && i.stores.includes("osaka"))), "ハロショ: カテゴリと店舗・販売は「かつ」（お知らせ かつ 大阪）");
+    assert((await titleOf("?site=helloshop&kind=news&cat=news&store=osaka")).includes("お知らせ・大阪"), "ハロショ: 題名に、カテゴリと店舗・販売の名前が入る");
+    r = await get("?site=helloshop&kind=news&store=mars");
+    assert(r.status === 400 && (await r.text()).includes("store=mars"), "ハロショ: 選べない店舗・販売は400");
+    r = await get("?site=hp&kind=news&store=tokyo");
+    assert(r.status === 400, "店舗・販売（store）が無いサイトで store を付けると400");
+    assert(hsrc.store.map((o) => o.key).join() === "tokyo,nagoya,osaka,webstore" && !hsrc.cat.some((o) => o.key === "shops") && hsrc.cat_hidden.some((o) => o.key === "shops"), "ハロショ: 選択肢は、店舗・販売の4つ。「店舗」は画面から外れて、受け付けだけ残る");
+    r = await get("?site=helloshop&kind=news&cat=shops");
+    gs = guids(await r.text());
+    assert(r.status === 200 && gs.length > 0 && gs.every((g) => has(g, (i) => i.cats.includes("shops"))), "ハロショ: 昔の URL（cat=shops）は、今も使える");
+    assert((await titleOf("?site=helloshop&kind=news&cat=shops")).includes("店舗"), "ハロショ: 画面から外した「店舗」も、題名に名前が出る");
+    assert(hsrc.cat.map((o) => o.label).join() === "お知らせ,イベント,その他グッズ,生写真,ショップ情報,臨時店", "ハロショ: カテゴリの名前は、公式のメニューの呼び方");
+  }
 
   // --- site= の名前は、公式のURLの名前。昔の名前も、今の名前として受け付ける（登録済みのURLが切れない）
   for (const [oldName, newName] of Object.entries({ hp: "helloproject", jproom: "jp-r", upfront: "up-front-create", mline: "upfc-m-line", fc: "upfc-helloproject" })) {

@@ -230,15 +230,20 @@ SHOP_PAGES = 3    # 初回に見るページ数（1ページ10件。約30日分�
 SHOP_WHO = [("morningmusume", "モーニング娘。'26"), ("angerme", "アンジュルム"), ("juicejuice", "Juice=Juice"),
             ("tsubakifactory", "つばきファクトリー"), ("beyooooonds", "BEYOOOOONDS"), ("ocha-norma", "OCHA NORMA"),
             ("rosychronicle", "ロージークロニクル"), ("sotsugyo", "ハロプロ卒業メンバー"), ("kensyu", "ハロプロ研修生"), ("other", "その他")]
-SHOP_CATS = [("news", "お知らせ"), ("event", "イベント"), ("goods", "グッズ情報"), ("photo", "生写真情報"),
-             ("shop", "ショップ情報"), ("shops", "店舗"), ("extra", "臨時店")]
-# 2026-12 のリニューアルで、公式のRSSのカテゴリの呼び名が変わった（グッズ情報→グッズ、生写真情報→生写真、ショップ情報→ショップ、店舗→店頭）。
-# 画面（公式サイト）では「お知らせ」「イベント」の2つが前に出たが、RSS の呼び名は「お知らせ」「イベント」のまま（キー news・event も変えない）。
-# 溜めた記事には、両方の呼び名が混ざる。呼び名が変わったら、ここに足す（知らせが Discord に来る: shop_unknown）
-SHOP_CAT_ALIASES = {"グッズ": "goods", "生写真": "photo", "ショップ": "shop", "店頭": "shops"}
-# カテゴリでも、グループでもない印（店舗名・販売方法）。これ以外の呼び名が出たら、知らせる
-SHOP_OTHER_LABELS = {"名古屋", "大阪", "WebStore"}
-SHOP_STATUS_LABELS = {"掲載期間終了"}   # 記事に、あとから付く状態の印（知っている呼び名だが、出なくなっても知らせない）
+# 画面（選んで作る RSS）に出すカテゴリ。名前は、公式のメニューの呼び方（2026-12 のリニューアル後）。キーは、保存済みの URL が使えるように、変えない
+SHOP_CATS = [("news", "お知らせ"), ("event", "イベント"), ("goods", "その他グッズ"), ("photo", "生写真"),
+             ("shop", "ショップ情報"), ("extra", "臨時店")]
+# 画面からは外したが、キーは受け付けるカテゴリ（リニューアルで付かなくなった。昔の記事には付いている）
+SHOP_RETIRED = {"shops": "店舗"}
+# 公式のRSSのカテゴリの名前 → キー。リニューアルで、呼び名が変わった（グッズ情報→グッズ、生写真情報→生写真、ショップ情報→ショップ、店舗→店頭）。
+# 溜めた記事には、昔の呼び名も新しい呼び名も混ざる。画面（公式のメニュー）では「お知らせ」「イベント」が前に出たが、RSS の呼び名は同じ。
+# 呼び名が変わったら、ここに足す（知らせが Discord に来る: shop_unknown）
+SHOP_CAT_LABELS = {"お知らせ": "news", "イベント": "event", "グッズ": "goods", "グッズ情報": "goods", "生写真": "photo", "生写真情報": "photo",
+                   "ショップ": "shop", "ショップ情報": "shop", "店頭": "shops", "店舗": "shops", "臨時店": "extra"}
+# 店舗・販売の印（リニューアルで、「店舗」の代わりに付くようになった）。画面では、カテゴリとは別の項目（カテゴリと組み合わせて絞れる）
+SHOP_STORES = [("tokyo", "東京"), ("nagoya", "名古屋"), ("osaka", "大阪"), ("webstore", "WebStore")]
+# 記事に、あとから付く状態の印（知っている呼び名だが、出なくなっても知らせない）
+SHOP_STATUS_LABELS = {"掲載期間終了"}
 
 
 def shop_get(url, etag=None):
@@ -264,15 +269,20 @@ def shop_get(url, etag=None):
 def shop_classify(labels):
     """公式のカテゴリ・タグの名前 → (グループのキー, カテゴリのキー, グループの印が無いか)"""
     who_of = {label: key for key, label in SHOP_WHO}
-    cat_of = {**{label: key for key, label in SHOP_CATS}, **SHOP_CAT_ALIASES}
     who = [who_of[x] for x in labels if x in who_of]
-    return who, list(dict.fromkeys(cat_of[x] for x in labels if x in cat_of)), not who or set(who) <= {"other"}
+    return who, list(dict.fromkeys(SHOP_CAT_LABELS[x] for x in labels if x in SHOP_CAT_LABELS)), not who or set(who) <= {"other"}
+
+
+def shop_stores(labels):
+    """公式のカテゴリ・タグの名前 → 店舗・販売のキー（東京・名古屋・大阪・WebStore）"""
+    of = {label: key for key, label in SHOP_STORES}
+    return [of[x] for x in dict.fromkeys(labels) if x in of]
 
 
 def shop_unknown(items):
-    """分類できない呼び名（カテゴリ・グループ・店舗名のどれでもない名前）と、カテゴリが1つも付かない記事の数。
+    """分類できない呼び名（カテゴリ・グループ・店舗・販売のどれでもない名前）と、カテゴリが1つも付かない記事の数。
     公式がカテゴリを作り替えたとき（リニューアルで起きた）に、気づくため"""
-    known = {l for _, l in SHOP_WHO} | {l for _, l in SHOP_CATS} | set(SHOP_CAT_ALIASES) | SHOP_OTHER_LABELS | SHOP_STATUS_LABELS
+    known = {l for _, l in SHOP_WHO} | set(SHOP_CAT_LABELS) | {l for _, l in SHOP_STORES} | SHOP_STATUS_LABELS
     labels = sorted({l for i in items for l in i["categories"]} - known)
     return labels, sum(1 for i in items if not shop_classify(i["categories"])[1])
 
@@ -284,10 +294,11 @@ SHOP_SILENT_HISTORY = 3  # 過去に、これ以上出ていた分類だけ見�
 
 
 def shop_units(labels):
-    """見張る単位: カテゴリはキー（新旧の呼び名を、まとめる）、店舗名・販売方法の印は、呼び名そのまま"""
+    """見張る単位: カテゴリはキー（新旧の呼び名を、まとめる。付かなくなったものは見ない）、店舗・販売の印は、呼び名そのまま"""
     names = dict(SHOP_CATS)
-    cats = shop_classify(labels)[1]
-    return [("cat:" + k, names[k]) for k in cats] + [("label:" + l, l) for l in labels if l in SHOP_OTHER_LABELS]
+    cats = [k for k in shop_classify(labels)[1] if k in names]
+    stores = {l for _, l in SHOP_STORES}
+    return [("cat:" + k, names[k]) for k in cats] + [("label:" + l, l) for l in dict.fromkeys(labels) if l in stores]
 
 
 def shop_silent(items, seen_units):
@@ -309,8 +320,9 @@ def shop_silent(items, seen_units):
         gap = max((a[1] - b[1]).days for a, b in zip(v, v[1:]))
         if v[0][0] > SHOP_SILENT_MIN and (latest - v[0][1]).days > max(SHOP_SILENT_DAYS, SHOP_SILENT_MULT * gap):
             out[u] = name[u]
+    retired = {"cat:" + k for k in SHOP_RETIRED}
     for u in seen_units:
-        if u not in pos:
+        if u not in pos and u not in retired:
             out[u] = u.split(":", 1)[1]
     return out
 
@@ -348,7 +360,7 @@ def shop_notice(items, state_dir, hook=None):
     if not (new or new_nocat or new_silent):
         save_state(path, state_out)
         return 0
-    lines.append("fc_shop.py の SHOP_CATS・SHOP_CAT_ALIASES・SHOP_WHO・SHOP_OTHER_LABELS に足す／直す（https://www.helloshop.info/feed と /category/info/feed・/category/event/feed で確かめる）。")
+    lines.append("fc_shop.py の SHOP_CATS・SHOP_CAT_LABELS・SHOP_STORES・SHOP_WHO・SHOP_STATUS_LABELS に足す／直す（https://www.helloshop.info/feed と /category/info/feed・/category/event/feed で確かめる）。")
     embed = {"title": "ハロショ: カテゴリが変わったかもしれません", "description": "\n".join(lines)[:3500], "color": 0xE0A000}
     if hook:
         hpwatch.send_embeds(hook, [embed], "ハロショ", suffix="")
@@ -376,7 +388,7 @@ def shop_parse(xml_text):
             "title": title, "name": title, "link": link, "html": "",
             "date": parsedate_to_datetime(pub).astimezone(JST).isoformat(),
             "categories": labels,  # 公式のカテゴリ・タグの名前をそのまま
-            "who": who, "cats": cats,
+            "who": who, "cats": cats, "stores": shop_stores(labels),
             "general": general,  # グループのタグが無い（店舗・お知らせなど）
         })
     return rows
@@ -408,7 +420,7 @@ def update_wp(state, feed, parse, pages, keep=SHOP_KEEP, reseed=False):
     by_guid = {i["guid"]: i for i in items}
     for r in fetched:   # 公式は、載せたあとに、カテゴリ・タグを付け替える（リニューアルのときも、掲載期間が終わったときも）。取り直した分は、最新のものにする
         if r["guid"] in by_guid:
-            for k in ("categories", "who", "cats", "general"):
+            for k in ("categories", "who", "cats", "stores", "general"):
                 by_guid[r["guid"]][k] = r[k]
     new = []
     stored = {i["guid"] for i in items}
@@ -446,12 +458,13 @@ def build_shop(out, state_dir, now):
         items, new_state, found = state["items"], None, 0
     for i in items:   # 溜めた記事も、今の対応表で分け直す（公式が呼び名を変えたとき、昔の分も合わせる）
         i["who"], i["cats"], i["general"] = shop_classify(i["categories"])
+        i["stores"] = shop_stores(i["categories"])
     if new_state is not None:
         new_state["items"] = items
     shop_notice(items, state_dir, os.environ.get("DISCORD_WEBHOOK_URL"))
     source = selectable.make_source(
         out, "helloshop", "ハロー！プロジェクト オフィシャルショップ", "news", "新着情報（タイトルだけ）", items,
-        [(k, n, "group") for k, n in SHOP_WHO], SHOP_CATS, who_all=True,
+        [(k, n, "group") for k, n in SHOP_WHO], SHOP_CATS, who_all=True, store_info=SHOP_STORES, cat_hidden=list(SHOP_RETIRED.items()),
         note="ハロショの公式のRSSから溜めた記事の、タイトルだけを返します（本文・画像は返しません）。最初は直近30日分から始まります。")
     if new_state is not None:
         save_state(path, new_state)
