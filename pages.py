@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape, quoteattr
 import radiko
 import sitemeta
 from fc_shop import FC_SITES
-from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
+from siteconf import SITES, KINDS, SHOP_NAV, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
 from links import load_programs
 
 from common import JST
@@ -564,12 +564,15 @@ def index_html(feeds, now, sources=()):
         out.append("</ul></details>")
     out.append('<details class="sec"><summary>ハロー！プロジェクト オフィシャルショップ（公式のRSSがあります）</summary>'
                "<p>ハロー！プロジェクト オフィシャルショップ（<a href=\"https://www.helloshop.info/\">https://www.helloshop.info/</a>）は、公式がRSSを出しています（本文・画像つき）。"
-               "公式サイトの「新着情報」は、ALL・お知らせ・イベントの3つです。"
-               "タイトルだけにしたいときや、グループ・カテゴリ（グッズ・生写真を含む）・店舗・人名で絞りたいときは、"
-               '<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ」が使えます。</p><ul>')
-    for name, path in (("ALL（お知らせ・イベント）", "news"), ("お知らせ", "info"), ("イベント", "event")):
-        out.append(feed_li({"name": name, "url": f"https://www.helloshop.info/category/{path}/feed"}))
-    out.append("</ul></details>")
+               "公式サイトのメニューと同じ並びです。「Web Store 限定」は、公式では RSS の無いページなので、同じ WebStore の印の付いた記事のRSSです。"
+               "タイトルだけにしたいときや、カテゴリ・店舗・人名・言葉で絞りたいときは、"
+               '<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ」が使えます。</p>')
+    for head, rows in SHOP_NAV:
+        out.append(f'<p class="mute">{escape(head)}</p><ul>')
+        for name, path in rows:
+            out.append(feed_li({"name": name, "url": f"https://www.helloshop.info/{path}/feed"}))
+        out.append("</ul>")
+    out.append("</details>")
     out.append(sitemeta.footer_html())
     out.append(f'<p class="mute">更新: {now:%Y-%m-%d %H:%M} JST</p></main><script>{FEED_JS}</script></body></html>\n')
     return "\n".join(out)

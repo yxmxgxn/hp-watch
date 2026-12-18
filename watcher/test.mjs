@@ -544,8 +544,10 @@ if (dataDir) {
 {
   const { allowed } = await import("./src/feedcheck.js");
   const ok = ["https://www.helloshop.info/feed", "https://www.helloshop.info/category/info/feed", "https://www.helloshop.info/category/event/feed", "https://www.helloshop.info/category/news/feed",
+    "https://www.helloshop.info/category/goods-all/feed", "https://www.helloshop.info/category/goods/feed", "https://www.helloshop.info/category/photo/feed", "https://www.helloshop.info/category/mall/feed", "https://www.helloshop.info/category/shop/feed",
+    "https://www.helloshop.info/tag/morningmusume/feed", "https://www.helloshop.info/tag/ocha-norma/feed",
     "https://rssblog.ameba.jp/angerme-new/rss20.xml", "https://www.youtube.com/feeds/videos.xml?channel_id=UCAnEQSCJ8zlKFlJ6Wb7sXDA"];
-  const ng = ["https://example.com/feed", "http://www.helloshop.info/feed", "https://www.helloshop.info.evil.test/feed", "https://www.helloshop.info/wp-admin/", "https://www.helloshop.info/category/../feed",
+  const ng = ["https://example.com/feed", "http://www.helloshop.info/feed", "https://www.helloshop.info.evil.test/feed", "https://www.helloshop.info/wp-admin/", "https://www.helloshop.info/category/../feed", "https://www.helloshop.info/tag/a/b/feed", "https://www.helloshop.info/tag/UP/feed", "https://www.helloshop.info/category/secret/feed",
     "https://rssblog.ameba.jp/a/b/rss20.xml", "https://www.youtube.com/feeds/videos.xml?channel_id=a&x=1", "https://www.youtube.com/feeds/videos.xml", ""];
   assert(ok.every(allowed) && !ng.some(allowed), "確かめる: 許可した公式のRSSだけ取りに行く（ほかのホスト・http・寄り道の URL は取らない）");
   const calls2 = [];

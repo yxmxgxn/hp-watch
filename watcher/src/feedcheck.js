@@ -7,7 +7,7 @@ const UA = "hello-rss (feed check)";
 const CACHE_SEC = 60;
 const MAX_BYTES = 2_000_000;
 const ALLOW = [
-  /^https:\/\/www\.helloshop\.info\/(?:category\/(?:news|info|event|goods|photo)\/)?feed$/,
+  /^https:\/\/www\.helloshop\.info\/(?:category\/(?:news|info|event|goods-all|goods|photo|mall|shop)\/|tag\/[a-z0-9-]{1,40}\/)?feed$/,
   /^https:\/\/rssblog\.ameba\.jp\/[A-Za-z0-9_-]{1,64}\/rss20\.xml$/,
   /^https:\/\/www\.youtube\.com\/feeds\/videos\.xml\?channel_id=[A-Za-z0-9_-]{1,64}$/,
 ];

@@ -39,7 +39,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `watcher/src/custom.js` | `/custom.xml`（選んで作る RSS） | `public/data/` | なし |
 | `watcher/src/import.js` | `/import`（ダッシュボード。鍵つき。タブ2つ: 「番組のリンク」＝テレビ・ラジオの番組の、TVer・radiko の番組のページを入れる／「ラジオの訂正」＝公式のラジオの予定と、いまの radiko の番組表を見比べて、訂正を足す・取り下げる） | `data/programs.json`、`data/radio_check.json`、`manual/programs.json`、`manual/radio_fixes.json` | `manual/programs.json`・`manual/radio_fixes.json` を GitHub に書き、`rss.yml` を呼ぶ |
 | `watcher/src/ameblo.js`・`youtube.js` | アメブロ・YouTube を、取りに来たときに取る（保存しない） | 公式の RSS | なし |
-| `watcher/src/feedcheck.js` | `/feedcheck?u=`（トップの「確かめる」ボタンが、ほかのサイトの公式のRSSを読むための中継。ブラウザからは CORS で読めない）。取りに行くのは、許可した公式のRSS（ハロショ・アメブロ・YouTube）の URL の形だけ。ほかは400 | 公式のRSS | なし |
+| `watcher/src/feedcheck.js` | `/feedcheck?u=`（トップの「確かめる」ボタンが、ほかのサイトの公式のRSSを読むための中継。ブラウザからは CORS で読めない）。取りに行くのは、許可した公式のRSS（ハロショの `SHOP_NAV` のもの・アメブロ・YouTube）の URL の形だけ。ほかは400 | 公式のRSS | なし |
 | `watcher/src/report.js` | `/report`（このサイトについての連絡フォーム） | なし | 作者への通知 |
 
 ### 2-2. 手で編集するファイル
@@ -72,7 +72,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 
 ## 3. 出力（公開されるもの）
 
-- **トップの一覧**: URL を載せた行は、全部に「コピー」「確かめる」のボタンを付ける（`feed_li`。自分のフィードも、アメブロ・YouTube・ハロショの公式のRSSも）。自分のフィードは直接、ほかのサイトのRSSは `/feedcheck` 経由で読む（RSS も Atom も読む）。ハロショは、公式の画面（2026-12 のリニューアル）と同じ3本: ALL（`/category/news/feed`）・お知らせ（`/category/info/feed`）・イベント（`/category/event/feed`）。グッズ・生写真は、選んで作る RSS で選ぶ。
+- **トップの一覧**: URL を載せた行は、全部に「コピー」「確かめる」のボタンを付ける（`feed_li`。自分のフィードも、アメブロ・YouTube・ハロショの公式のRSSも）。自分のフィードは直接、ほかのサイトのRSSは `/feedcheck` 経由で読む（RSS も Atom も読む）。ハロショは、公式のメニュー（2026-12 のリニューアル後）と同じ並びで、公式のRSS 18本（`siteconf.py` の `SHOP_NAV`）: 新着情報（ALL＝`/category/news`・お知らせ＝`/category/info`・イベント＝`/category/event`）／商品情報（ALL＝`/category/goods-all`・生写真・その他グッズ＝`/category/goods`・Web Store 限定）／アーティスト別（`/tag/{ID}` の10）／ショップ情報（`/category/shop`）。**公式のメニューが変わったら `SHOP_NAV` を直す**（`/feedcheck` の許可リストも）。「Web Store 限定」は、公式では RSS の無い固定ページ（`/mall-only`）なので、同じ WebStore の印の付いた記事のRSS（`/category/mall/feed`）で代える。グループ・店舗・人名・言葉で絞るのは、選んで作る RSS。
 
 - **フィード**（`/{site}/news/*.xml`・`/{site}/media/*.xml`・`/{site}/today.xml` ほか。`site` は `hp`・`jproom`・`upfront`。ファンクラブ・ハロショ・アメブロ・YouTube もある）。一覧は、トップページと `all.opml`。
 - **ページ**: `/`（一覧）、`/about/`、`/custom/`（選んで作る RSS）、`/now/`・`/now/jproom/`・`/now/upfront/`・`/now/group/{グループ}/`（いま見られる・聴けるもの。グループごとはハロプロだけ）、`/today/`（ハロプロ）・`/today/jproom/`・`/today/upfront/`（今日の予定）、`/import`（ダッシュボード）。

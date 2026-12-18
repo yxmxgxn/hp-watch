@@ -391,7 +391,7 @@ import datetime as dt
 fx = [{"site": "hp", "kind": "media", "name": "全体", "url": "https://example.test/hp/media/all.xml"},
       {"site": "hp", "kind": "today", "name": "全体", "url": "https://example.test/hp/today.xml"}]
 page = rss.index_html(fx, dt.datetime(2026, 11, 24, 12, 0, tzinfo=rss.JST))
-check(page.count('<li class="feed">') == 5 and page.count('class="cp"') == 5 and page.count('class="ck"') == 5, "トップページ: フィードごとに、コピーと確かめるのボタン（自分の2本＋ハロショの3本）")
+check(page.count('<li class="feed">') == 20 and page.count('class="cp"') == 20 and page.count('class="ck"') == 20, "トップページ: フィードごとに、コピーと確かめるのボタン（自分の2本＋ハロショの18本）")
 check('data-url="https://example.test/hp/today.xml"' in page and "<ol class=\"chk\" hidden>" in page, "トップページ: ボタンは、そのフィードのURLを持つ。5件の一覧は、押すまで隠れている")
 check("slice.call(items, 0, 5)" in page and "textContent" in page and "innerHTML" not in page, "トップページ: 最新5件を、textContent で並べる（フィードの中身を HTML として入れない）")
 
@@ -642,6 +642,14 @@ check(_top.count('class="ck"') == len(_rss_lis) and "rssblog.ameba.jp/angerme-ne
 check("/feedcheck?u=" in _top and 'querySelectorAll("item, entry")' in _top, "トップ: ほかのサイトのRSSは、中継（/feedcheck）で読む。Atom（YouTube）も読む")
 _shop_top = _top[_top.index("ハロー！プロジェクト オフィシャルショップ（公式のRSS"):]
 _shop_top = _shop_top[:_shop_top.index("</details>")]
-check([m for m in re.findall(r"<code>(https://www.helloshop.info/[^<]*)</code>", _shop_top)] == ["https://www.helloshop.info/category/news/feed", "https://www.helloshop.info/category/info/feed", "https://www.helloshop.info/category/event/feed"], "トップ: ハロショは、公式の画面と同じ3つ（ALL・お知らせ・イベント）")
+_heads = re.findall(r'<p class="mute">([^<]*)</p><ul>', _shop_top)
+_urls = re.findall(r"<code>(https://www.helloshop.info/[^<]*)</code>", _shop_top)
+check(_heads == ["新着情報", "商品情報", "アーティスト別", "ショップ情報"], "トップ: ハロショは、公式のメニューと同じ4つの見出し（新着情報・商品情報・アーティスト別・ショップ情報）")
+check(_urls[:3] == [f"https://www.helloshop.info/category/{x}/feed" for x in ("news", "info", "event")]
+      and _urls[3:7] == [f"https://www.helloshop.info/category/{x}/feed" for x in ("goods-all", "photo", "goods", "mall")]
+      and _urls[-1] == "https://www.helloshop.info/category/shop/feed" and len(_urls) == 18, "トップ: ハロショは、公式の導線の順（新着情報3・商品情報4・アーティスト10・ショップ1）")
+import siteconf, fc_shop
+_artists = dict(siteconf.SHOP_NAV)["アーティスト別"]
+check([(p.split("/")[1], n) for n, p in _artists] == [(k, l) for k, l in fc_shop.SHOP_WHO], "トップ: アーティスト別は、取り込みの対応表（SHOP_WHO）と、タグのIDも名前も同じ")
 
 print(f"\nall {ok} ok")
