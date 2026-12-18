@@ -166,6 +166,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 - コミットメッセージと PR の本文に、モデル名を書かない。コミットの末尾は `Claude-Session: …` だけ。PR の本文の末尾は `🤖 Generated with [Claude Code](https://claude.com/claude-code)` と、セッションの URL。
 - 秘密（`GH_TOKEN`・`GH_DATA_TOKEN`・`DASHBOARD_KEY`・Webhook）は、Worker の Secret。**値は、チャットにも、ファイルにも出さない**。
 - 一時ファイルは、作業用の置き場（scratchpad）に置く。リポジトリには入れない。ファイルを消すコマンド（`rm`）は、避ける。
+- `/about/` の更新履歴（`pages.py` の `CHANGELOG`）は、利用者に関係のあることだけを、短く（8行まで。内部のページ・仕組みのことは書かない。古いものは、まとめる）。更新したら先頭に1行足す。
 - 公開の文書（`README.md`・`/about/`・このファイル）に、内部の JSON の名前を出しすぎない（このファイルは、引き継ぎ用で、例外）。
 
 ## 8. テスト・確認の方法

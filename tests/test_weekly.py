@@ -378,6 +378,10 @@ check("json" not in about_text.lower() and "radio/" not in about_text and "Disco
 check("<strong>個人が作った非公式のサイト</strong>" in about and "Instagram" not in about and "Meta" not in about and "投稿" not in about_text, "ご連絡: インスタの文面を、このサイト用に直した（インスタ・Meta・投稿の語を出さない）")
 check('<form id="td"' in about and 'name="target" required' in about and 'class="hp"' in about and 'fetch("/report"' in about, "ご連絡: フォーム（対象は必須・見えない欄・/report へ送る）")
 check('<h3 id="changes">更新履歴</h3>' in about and '<time datetime="2026-11-24">2026/11/24</time>　ひな形完成' in about, "更新履歴: 2026/11/24 ひな形完成")
+_log = about[about.index('<h3 id="changes">'):]
+_log = _log[:_log.index("</ul>")]
+check(_log.count("<li>") <= 8 and "WebStore のお知らせ" in _log and "リニューアルに対応" in _log, "更新履歴: 短く（8行まで）。ハロショのリニューアル対応と WebStore が入っている")
+check(not any(w in _log for w in ("ダッシュボード", "読み替え", "/import", "手で入れ", "JSON", "Worker")), "更新履歴: 内部のページ・仕組みのことは書かない")
 import selectable
 sel_out = tempfile.mkdtemp(); selectable.write_options(sel_out, [])
 custom_html = open(os.path.join(sel_out, "custom/index.html"), encoding="utf-8").read()
