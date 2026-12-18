@@ -299,6 +299,23 @@ if (dataDir) {
     assert((await titleOf("?site=helloshop&kind=news&cat=shops")).includes("店舗"), "ハロショ: 画面から外した「店舗」も、題名に名前が出る");
     assert(hsrc.cat.map((o) => o.label).join() === "お知らせ,イベント,その他グッズ,生写真,ショップ情報,臨時店", "ハロショ: カテゴリの名前は、公式のメニューの呼び方");
   }
+  if (options.some((q) => q.site === "webstore")) {
+    // ハロショ WebStore: 公式にRSSが無い。言葉だけで絞る（人・カテゴリ・全体のものは無い）
+    const wsrc = options.find((q) => q.site === "webstore"), ws = data("webstore-news");
+    r = await get("?site=webstore&kind=news");
+    assert(r.status === 200 && items(await r.text()) === ws.length, "WebStore: 全部");
+    r = await get("?site=webstore&kind=news&q=" + encodeURIComponent("販売開始"));
+    let gs = guids(await r.text());
+    assert(gs.length > 0 && gs.every((g) => ws.find((i) => i.guid === g).name.includes("販売開始")), "WebStore: 含む言葉で絞る");
+    r = await get("?site=webstore&kind=news&x=" + encodeURIComponent("販売開始"));
+    assert(guids(await r.text()).every((g) => !ws.find((i) => i.guid === g).name.includes("販売開始")), "WebStore: 含まない言葉で除く");
+    r = await get("?site=webstore&kind=news&who=angerme");
+    assert(r.status === 400, "WebStore: 人・グループは選べない（400）");
+    r = await get("?site=webstore&kind=news&general=1");
+    assert(r.status === 400, "WebStore: 全体のもの（general）は指定できない（400）");
+    assert(wsrc.who.length === 0 && wsrc.cat.length === 0 && wsrc.general === false && !wsrc.store, "WebStore: 選択肢は、言葉だけ");
+    assert((await titleOf("?site=webstore&kind=news&q=" + encodeURIComponent("販売"))).includes("WebStore"), "WebStore: 題名にサイトの名前");
+  }
 
   // --- site= の名前は、公式のURLの名前。昔の名前も、今の名前として受け付ける（登録済みのURLが切れない）
   for (const [oldName, newName] of Object.entries({ hp: "helloproject", jproom: "jp-r", upfront: "up-front-create", mline: "upfc-m-line", fc: "upfc-helloproject" })) {

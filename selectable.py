@@ -47,7 +47,7 @@ SITE_IDS = {
     "upfront": "up-front-create",    # up-front-create.com
     "fc": "upfc-helloproject",       # www.upfc.jp/helloproject
     "mline": "upfc-m-line",          # www.upfc.jp/m-line
-}                                    # helloshop（helloshop.info）・ameblo（ameblo.jp）・youtube（youtube.com）は、そのまま
+}                                    # helloshop（helloshop.info）・webstore（webstore.helloshop.info）・ameblo（ameblo.jp）・youtube（youtube.com）は、そのまま
 
 
 def site_id(site):
@@ -149,7 +149,7 @@ def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_in
 
 
 # 選ぶ画面の、サイトと種類の並び順（サイトの順。同じサイトの中は、お知らせ → スケジュール）
-SOURCE_ORDER = ["helloproject", "jp-r", "up-front-create", "upfc-helloproject", "upfc-m-line", "helloshop", "ameblo", "youtube"]
+SOURCE_ORDER = ["helloproject", "jp-r", "up-front-create", "upfc-helloproject", "upfc-m-line", "helloshop", "webstore", "ameblo", "youtube"]
 
 
 def ordered_sources(sources):
@@ -238,6 +238,8 @@ function pick(i){
   $('cat').innerHTML=cur.cat.map(c=>box('cat',c)).join('');
   $('store').innerHTML=(cur.store||[]).map(c=>box('store',c)).join('');
   document.querySelectorAll('input[type=checkbox]').forEach(c=>c.addEventListener('change',update));
+  // 見出しの番号は、出している項目だけの連番にする（人・カテゴリ・店舗の無いサイトで、番号が飛ばないように）
+  let n=0; document.querySelectorAll('main fieldset').forEach(f=>{if(f.hidden)return; n++; const l=f.querySelector('legend'); l.textContent=n+'. '+l.textContent.slice(l.textContent.indexOf('. ')+2)});
   setGeneral(); update();
 }
 // 「全体のものだけ」を選ぶと、人・グループは選べない（一緒には使えない）。「全体のものを除く」は、人・グループと一緒に使える

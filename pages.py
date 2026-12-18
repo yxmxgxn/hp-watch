@@ -6,13 +6,15 @@ from xml.sax.saxutils import escape, quoteattr
 import radiko
 import sitemeta
 from fc_shop import FC_SITES
-from siteconf import SITES, KINDS, SHOP_NAV, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
+from siteconf import SITES, KINDS, SHOP_NAV, WEBSTORE, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
 from links import load_programs
 
 from common import JST
 
 
 def feed_title(f):
+    if f["site"] == "webstore":
+        return f"{WEBSTORE['title']} ― {f['name']}"
     if f["site"] in FC_SITES:
         return f"{FC_SITES[f['site']]['title']} ― {f['name']}"
     return f"{SITES[f['site']]['label']} {KINDS[f['kind']]} ― {f['name']}"
@@ -65,6 +67,7 @@ ABOUT_BODY = (
     "<li><b>ハロー！プロジェクト</b>・<b>JPROOM</b>・<b>アップフロント</b>: お知らせとスケジュール。</li>"
     "<li><b>ファンクラブ</b>（Hello! Project オフィシャルファンクラブ・M-line club）: ニュース。</li>"
     "<li><b>ハロショ</b>: 新着情報。</li>"
+    "<li><b>ハロショ WebStore</b>: お知らせ。公式にRSSが無いので、お知らせの一覧のページから作っています。</li>"
     "<li><b>アメブロ・YouTube</b>: 公式が出している RSS（ハロプロのブログ、公式チャンネルと、今の事務所に所属している人の個人チャンネル）。</li>"
     "<li>放送のあとに付くリンクのために、radiko・TVer も見ています（ポッドキャスト・YouTube は、番組のリンクだけです）。</li>"
     "</ul>"
@@ -82,6 +85,8 @@ ABOUT_BODY = (
     "<li><b>ファンクラブ</b>: ニュースを、タブ別（ニュース・イベント・コンサート・グッズなど）とグループ別に配ります。"
     "更新の印が無いので、動かすたびに「すべて」の一覧を見て、新しい記事を足します。グループ別は、そのグループのページの一覧に載っているかで決めます。</li>"
     "<li><b>ハロショ</b>: 公式の RSS から、題名・リンク・日時・カテゴリだけにして溜めます。選んで作る RSS で読みます。</li>"
+    "<li><b>ハロショ WebStore</b>: 公式にRSSが無いので、お知らせの一覧のページ（全件が1ページに並んでいます）を、フィードを作り直すたびに読んで、新しく載ったお知らせを足します。"
+    "お知らせごとのページが無いので、リンクは一覧のページです（お知らせごとの位置には飛びません）。見出しが変わったお知らせ（【更新】など）は、新しいお知らせとして出ます。選んで作る RSS では、言葉だけで絞れます。</li>"
     "<li><b>アメブロ・YouTube</b>: 溜めずに、読むたびに、公式の RSS を取りに行って、題名・リンク・日時だけにして返します。</li>"
     "<li><b>JPROOM・アップフロント</b>は、所属が個人なので、全員まとめて1本です。人ごとに見たいときは、選んで作る RSS で選びます。</li>"
     "</ul>"
@@ -114,19 +119,14 @@ main.about ul.log{list-style:none;padding-left:0}
 """
 
 
-# 更新履歴（新しい順。更新したら、先頭に1行足す）
+# 更新履歴（新しい順。更新したら、先頭に1行足す）。利用者に関係のあることだけを、短く（内部のページ・仕組みのことは書かない。古いものは、まとめる）
 CHANGELOG = [
-    ("2026/12/02", "公式の局が間違っているラジオ（アンジュルムステーション1422 は RKK ではなく KRY山口放送）を、手で書く読み替え表で直せるようにしました"),
-    ("2026/12/02", "radiko: 公式の時刻が1時間ずれていても、違う番組にリンクしないようにしました。「いま見られる・聴けるもの」を、ハロプロのグループごとのページにも分けました"),
-    ("2026/12/02", "TVer: 遅れて放送する局には、放送の前から、見られる回を付けるようにしました。これから放送される番組の、番組のページも、前もって探します"),
-    ("2026/12/02", "今日の予定と、いま見られる・聴けるものを、サイトごとに行き来できるようにしました。トップページから、どちらにも行けます"),
-    ("2026/12/02", "トップページと選んで作る RSS の名前を、公式の名前（ハロー！プロジェクト・J.P ROOM・アップフロントクリエイトなど）にしました。トップページには、公式の URL をのせました。選んで作る RSS の、できたURLの確認は、10件にしました"),
-    ("2026/12/02", "アップフロントの今日の予定・いま見られる・聴けるものは、ハロプロ関係の人が出る予定だけにしました。選んで作る RSS の、サイトと種類の並びを直しました"),
-    ("2026/12/02", "「いま見られる・聴けるもの」を、ハロプロ・JPROOM・アップフロントに分けて、番組名の後ろに出演者を付けました"),
-    ("2026/12/02", "「いま見られる・聴けるもの」のページ（/now/）を作りました。TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめています"),
-    ("2026/12/01", "番組のリンク（TVer・radiko の番組のページ）を、手で入れられるようにしました"),
-    ("2026/12/01", "TVer は、同じ放送日の回だけ付けるようにしました（近い日の回・先週分・前の回はやめました。遅れて放送する局にも、同じ回を付けます）"),
-    ("2026/12/01", "ポッドキャスト・YouTube は、回ごとのリンクをやめて、番組のリンクだけにしました"),
+    ("2026/12/18", "ハロショ WebStore のお知らせを、フィードにしました（公式にRSSが無いので、お知らせの一覧から作っています）"),
+    ("2026/12/18", "トップページのハロショの欄を、公式のメニューと同じ並びにしました。どのフィードにも「確かめる」ボタンを付けました"),
+    ("2026/12/18", "選んで作る RSS（ハロショ）に、店舗・販売（東京・名古屋・大阪・WebStore）の項目を足しました。カテゴリの名前も、公式に合わせました"),
+    ("2026/12/11", "ハロショのサイトのリニューアルに対応しました（カテゴリの名前が変わったので、合わせました）"),
+    ("2026/12/02", "「いま見られる・聴けるもの」のページを作りました。TVer で見られる回と、radiko のタイムフリーで聴ける局を、番組ごとにまとめています"),
+    ("2026/12/01", "TVer は、同じ放送日の回だけ付けるようにしました。ポッドキャスト・YouTube は、番組のリンクだけにしました"),
     ("2026/11/24", "ひな形完成"),
 ]
 
@@ -573,6 +573,15 @@ def index_html(feeds, now, sources=()):
             out.append(feed_li({"name": name, "url": f"https://www.helloshop.info/{path}/feed"}))
         out.append("</ul>")
     out.append("</details>")
+    ws = [f for f in feeds if f["site"] == "webstore"]
+    if ws:
+        out.append(f'<details class="sec"><summary>{escape(WEBSTORE["label"])}（RSSはありません。このサイトが作ります）</summary>'
+                   f'<p>WebStore（<a href={quoteattr(WEBSTORE["base"] + "/")}>{escape(WEBSTORE["base"])}/</a>）の公式には、RSSがありません。'
+                   f'<a href={quoteattr(WEBSTORE["list"])}>お知らせの一覧</a>を読んで作っています（題名とリンクだけ。リンクは一覧のページで、お知らせごとの位置には飛びません）。'
+                   '言葉で絞りたいときは、<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ WebStore」が使えます。</p><ul>')
+        for f in ws:
+            out.append(feed_li(f))
+        out.append("</ul></details>")
     out.append(sitemeta.footer_html())
     out.append(f'<p class="mute">更新: {now:%Y-%m-%d %H:%M} JST</p></main><script>{FEED_JS}</script></body></html>\n')
     return "\n".join(out)
@@ -581,6 +590,6 @@ def index_html(feeds, now, sources=()):
 # Cloudflare（Workers の静的配信）に渡すヘッダー。フィードの種類を正しく伝える
 def headers_file():
     rss = "  Content-Type: application/rss+xml; charset=utf-8"
-    rules = [f"/{k}/*\n{rss}" for k in (*SITES, *FC_SITES)]
+    rules = [f"/{k}/*\n{rss}" for k in (*SITES, *FC_SITES, "webstore")]
     rules += ["/all.opml\n  Content-Type: text/x-opml; charset=utf-8", "/data/*\n  Cache-Control: public, max-age=300"]
     return "\n".join(rules) + "\n"
