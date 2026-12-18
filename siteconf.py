@@ -16,6 +16,11 @@ SITES = {
 KINDS = {"news": "お知らせ", "media": "MEDIA", "today": "今日の予定"}
 
 
+# ハロショ WebStore（公式にRSSが無い。お知らせの一覧のページから作る: webstore.py）
+WEBSTORE = {"label": "ハロー！プロジェクト オフィシャルショップ WebStore", "title": "ハロショ WebStore",
+            "base": "https://webstore.helloshop.info", "list": "https://webstore.helloshop.info/news/list"}
+
+
 # ハロショ（helloshop.info）の公式の導線（2026-12 のリニューアル後のメニュー）。トップの一覧は、これと同じ並びで、公式のRSSを載せる。
 # 公式のメニューが変わったら、ここを直す。(名前, 公式のパス)。RSS は、パスの末尾に /feed。
 # 「Web Store 限定」は、公式では固定ページ（/mall-only。RSS は無い）。同じ WebStore の印の付いた記事の RSS（/category/mall/feed）を使う

@@ -661,4 +661,50 @@ _srcx = _sel.make_source(tempfile.mkdtemp(), "helloshop", "ハロショ", "news"
 check([o["key"] for o in _srcx["store"]] == ["tokyo", "nagoya", "osaka", "webstore"] and _srcx["cat_hidden"] == [{"key": "shops", "label": "店舗"}], "選択肢: store・cat_hidden が出る")
 check(fc_shop.shop_silent([{"guid": f"g{n}", "title": "x", "categories": ["グッズ", "店舗"] if n > 45 else ["グッズ"], "date": (_d0 - _dt.timedelta(days=n)).isoformat()} for n in range(60)], {"cat:shops"}) == {}, "ハロショ: 付かなくなった「店舗」は、出なくなったと知らせない")
 
+# ハロショ WebStore: 公式にRSSが無いので、お知らせの一覧のページを読む（webstore.py）
+import webstore
+_art = lambda n, d, body: f'<article class="p-newsList-content__main" id="newsId-{n}"><section class="p-newsList-content__article"><p class="p-newsList-content__article-date-posted">{d}</p>{body}</section></article>'
+_page = lambda *arts: '<main><article><div class="p-newsList-content"><h1>お知らせ</h1>' + "".join(arts) + "</div></article></main>"
+_ws_arts = [_art(1, "2026.12.14", "<p><strong>12/26（土）販売開始商品</strong></p><hr><p>■生写真</p><ul><li><p>「A」</p></li></ul>"),
+            _art(2, "2026.12.14", "<p><strong>【更新】12/19（土）販売開始商品</strong></p><p>● 『トートバッグ』</p>"),
+            _art(3, "2026.12.10", "<p><strong>12/16（水）　リニューアルオープン</strong></p>")]
+_rows = webstore.parse(_page(*_ws_arts))
+check([r["title"] for r in _rows] == ["12/26（土）販売開始商品", "【更新】12/19（土）販売開始商品", "12/16（水） リニューアルオープン"] and [r["day"].isoformat() for r in _rows] == ["2026-12-14", "2026-12-14", "2026-12-10"], "WebStore: お知らせの見出しと日付を読む（ページの上が新しい）")
+check(len({r["link"] for r in _rows}) == 3 and all(r["link"].startswith("https://webstore.helloshop.info/news/list#hr-2026") and "newsId" not in r["link"] for r in _rows), "WebStore: リンクは一覧のページ＋記事ごとに違う印（並び順の番号 #newsId-N は使わない）")
+_shifted = webstore.parse(_page(_art(1, "2026.12.20", "<p><strong>新しいお知らせ</strong></p>"), *[a.replace(f'id="newsId-{n}"', f'id="newsId-{n + 1}"') for n, a in enumerate(_ws_arts, 1)]))
+check({r["guid"] for r in _rows} <= {r["guid"] for r in _shifted} and {r["link"] for r in _rows} <= {r["link"] for r in _shifted}, "WebStore: 新しいお知らせが増えて、並び順の番号がずれても、guid・リンクは変わらない")
+check(len(webstore.parse(_page(_ws_arts[0], _ws_arts[0]))) == 1, "WebStore: 同じ日の同じ見出しは、1つにする")
+_ws_t = dt.datetime(2026, 12, 18, 12, tzinfo=rss.JST)
+_it, _stt, _n = webstore.update(None, _ws_t, _page(*_ws_arts))
+check(_n == 0 and len(_it) == 3 and [i["title"] for i in _it] == [r["title"] for r in _rows] and all(i["date"].endswith("12:00:00+09:00") for i in _it), "WebStore: 初回は、日付の正午。同じ日は、ページの上のほうが新しい")
+_it2, _stt2, _n2 = webstore.update(_stt, _ws_t, _page(_art(1, "2026.12.17", "<p><strong>新着の告知</strong></p>"), *_ws_arts))
+check(_n2 == 1 and _it2[0]["title"] == "新着の告知" and _it2[0]["date"] == _ws_t.isoformat() and [i["guid"] for i in _it2[1:]] == [i["guid"] for i in _it], "WebStore: 新しく載ったお知らせは、見つけた時刻で足す。出したものは、そのまま")
+_it3, _, _n3 = webstore.update(_stt2, _ws_t, _page(_art(1, "2026.12.17", "<p><strong>【更新】新着の告知</strong></p>"), *_ws_arts))
+check(_n3 == 1 and _it3[0]["title"] == "【更新】新着の告知" and any(i["title"] == "新着の告知" for i in _it3), "WebStore: 見出しが変わったお知らせは、新しいお知らせとして出る（出したものは、編集しない）")
+_bad = False
+try:
+    webstore.update(_stt, _ws_t, "<html>書式が変わった</html>")
+except ValueError:
+    _bad = True
+check(_bad, "WebStore: お知らせが1件も読めなければ、エラー（書式が変わった）")
+# 通しで書く（取得は偽物にする）。取得に失敗したら、前回の状態で書く
+_wout, _wst = tempfile.mkdtemp(), tempfile.mkdtemp()
+_orig_ws = fc_shop.shop_get
+fc_shop.shop_get = lambda url, etag=None: (_page(*_ws_arts), None)
+_wf, _wsrc = webstore.build(_wout, _wst, "https://hello-rss.example", _ws_t)
+_wxml = open(os.path.join(_wout, "webstore/news/all.xml"), encoding="utf-8").read()
+check(_wf == [{"site": "webstore", "kind": "news", "name": "お知らせ", "url": "https://hello-rss.example/webstore/news/all.xml"}] and _wxml.count("<item>") == 3, "WebStore: フィード（webstore/news/all.xml）に3件")
+check(_wsrc[0]["site"] == "webstore" and _wsrc[0]["who"] == [] and _wsrc[0]["cat"] == [] and _wsrc[0]["general"] is False and json.load(open(os.path.join(_wout, "data/webstore-news.json"), encoding="utf-8"))["items"][0]["title"].startswith("12/26"), "WebStore: 選んで作る RSS は、言葉だけ（人・カテゴリ・全体のものの項目は無い）")
+def _down(url, etag=None):
+    raise OSError("down")
+fc_shop.shop_get = _down
+_wout2 = tempfile.mkdtemp()
+webstore.build(_wout2, _wst, "https://hello-rss.example", _ws_t)
+check(open(os.path.join(_wout2, "webstore/news/all.xml"), encoding="utf-8").read().count("<item>") == 3, "WebStore: 取得に失敗したら、前回の状態で書く")
+fc_shop.shop_get = _orig_ws
+_top_ws = rss.index_html(_wf, _dt.datetime(2026, 12, 18, 12, 0), [])
+check("RSSはありません。このサイトが作ります" in _top_ws and "https://hello-rss.example/webstore/news/all.xml" in _top_ws and _top_ws.count('class="ck"') == 18 + 1, "トップ: WebStore の欄（ボタンつき）")
+check("ハロショ WebStore ― お知らせ" in rss.opml(_wf) and "/webstore/*" in rss.headers_file(), "WebStore: OPML と配信のヘッダーに入る")
+check("ハロショ WebStore" in rss.about_page(_dt.datetime(2026, 12, 18, 12, 0)) and [s for s in _sel.SOURCE_ORDER][_sel.SOURCE_ORDER.index("helloshop") + 1] == "webstore", "WebStore: このサイトについて・選ぶ画面の並び順にも入る")
+
 print(f"\nall {ok} ok")
