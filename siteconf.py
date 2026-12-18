@@ -16,6 +16,19 @@ SITES = {
 KINDS = {"news": "お知らせ", "media": "MEDIA", "today": "今日の予定"}
 
 
+# ハロショ（helloshop.info）の公式の導線（2026-12 のリニューアル後のメニュー）。トップの一覧は、これと同じ並びで、公式のRSSを載せる。
+# 公式のメニューが変わったら、ここを直す。(名前, 公式のパス)。RSS は、パスの末尾に /feed。
+# 「Web Store 限定」は、公式では固定ページ（/mall-only。RSS は無い）。同じ WebStore の印の付いた記事の RSS（/category/mall/feed）を使う
+SHOP_NAV = [
+    ("新着情報", [("ALL", "category/news"), ("お知らせ", "category/info"), ("イベント", "category/event")]),
+    ("商品情報", [("ALL", "category/goods-all"), ("生写真", "category/photo"), ("その他グッズ", "category/goods"), ("Web Store 限定", "category/mall")]),
+    ("アーティスト別", [("モーニング娘。'26", "tag/morningmusume"), ("アンジュルム", "tag/angerme"), ("Juice=Juice", "tag/juicejuice"),
+                   ("つばきファクトリー", "tag/tsubakifactory"), ("BEYOOOOONDS", "tag/beyooooonds"), ("OCHA NORMA", "tag/ocha-norma"),
+                   ("ロージークロニクル", "tag/rosychronicle"), ("ハロプロ卒業メンバー", "tag/sotsugyo"), ("ハロプロ研修生", "tag/kensyu"), ("その他", "tag/other")]),
+    ("ショップ情報", [("ショップからのお知らせ", "category/shop")]),
+]
+
+
 WEEK = "月火水木金土日"
 
 

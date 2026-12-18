@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape, quoteattr
 import radiko
 import sitemeta
 from fc_shop import FC_SITES
-from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
+from siteconf import SITES, KINDS, SHOP_NAV, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
 from links import load_programs
 
 from common import JST
@@ -461,6 +461,8 @@ FEED_JS = r"""
     });
   }
   function txt(el, sel) { var n = el.querySelector(sel); return n ? n.textContent.trim() : ""; }
+  // RSS は link が文字、Atom（YouTube）は link の href
+  function linkOf(el) { var t = txt(el, "link"); if (t) return t; var n = el.querySelector("link[href]"); return n ? n.getAttribute("href") : ""; }
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest && ev.target.closest("button.cp, button.ck");
     if (!b) return;
@@ -471,17 +473,20 @@ FEED_JS = r"""
     }
     var list = li.querySelector("ol.chk");
     msg.textContent = "確かめています…";
-    fetch(new URL(url, location.href).pathname, { cache: "no-store" }).then(function (r) {
+    var u = new URL(url, location.href);
+    // 自分のサイトのフィードは、そのまま読む。ほかのサイト（アメブロ・YouTube・ハロショ）は、読めないので、Worker に取りに行ってもらう
+    var target = u.origin === location.origin ? u.pathname : "/feedcheck?u=" + encodeURIComponent(u.href);
+    fetch(target, { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.text();
     }).then(function (t) {
       var doc = new DOMParser().parseFromString(t, "application/xml");
-      var items = doc.querySelectorAll("item");
+      var items = doc.querySelectorAll("item, entry");
       list.textContent = "";
       Array.prototype.slice.call(items, 0, 5).forEach(function (it) {
-        var row = document.createElement("li"), d = document.createElement("span"), link = txt(it, "link"), title = txt(it, "title") || "（題名なし）";
+        var row = document.createElement("li"), d = document.createElement("span"), link = linkOf(it), title = txt(it, "title") || "（題名なし）";
         d.className = "d";
-        var p = new Date(txt(it, "pubDate"));
+        var p = new Date(txt(it, "pubDate") || txt(it, "published") || txt(it, "updated"));
         d.textContent = isNaN(p) ? "" : fmt.format(p);
         row.appendChild(d);
         if (/^https?:\/\//.test(link)) { var a = document.createElement("a"); a.href = link; a.target = "_blank"; a.rel = "noopener"; a.textContent = title; row.appendChild(a); }
@@ -545,7 +550,7 @@ def index_html(feeds, now, sources=()):
         for g in [w for w in ameblo["who"] if w["type"] == "group"]:
             for b in g["blogs"]:
                 u = f"https://rssblog.ameba.jp/{b}/rss20.xml"
-                out.append(f'<li><a href={quoteattr(u)}>{escape(g["label"])}（{escape(b)}）</a><code>{escape(u)}</code></li>')
+                out.append(feed_li({"name": f'{g["label"]}（{b}）', "url": u}))
         out.append("</ul></details>")
     yt = next((s for s in sources if s["site"] == "youtube"), None)
     if yt:
@@ -555,16 +560,19 @@ def index_html(feeds, now, sources=()):
                    '<a href="custom/">選んで作る RSS</a> の「YouTube（ハロプロ公式）」が使えます。</p><ul>')
         for w in yt["who"]:
             u = f"https://www.youtube.com/feeds/videos.xml?channel_id={w['channels'][0]}"
-            out.append(f'<li><a href={quoteattr(u)}>{escape(w["label"])}</a><code>{escape(u)}</code></li>')
+            out.append(feed_li({"name": w["label"], "url": u}))
         out.append("</ul></details>")
     out.append('<details class="sec"><summary>ハロー！プロジェクト オフィシャルショップ（公式のRSSがあります）</summary>'
                "<p>ハロー！プロジェクト オフィシャルショップ（<a href=\"https://www.helloshop.info/\">https://www.helloshop.info/</a>）は、公式がRSSを出しています（本文・画像つき）。"
-               "タイトルだけにしたいときや、グループ・カテゴリ・人名で絞りたいときは、"
-               '<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ」が使えます。</p><ul>'
-               '<li><a href="https://www.helloshop.info/feed">新着情報（全部）</a><code>https://www.helloshop.info/feed</code></li>'
-               '<li><a href="https://www.helloshop.info/category/goods/feed">グッズ情報</a><code>https://www.helloshop.info/category/goods/feed</code></li>'
-               '<li><a href="https://www.helloshop.info/category/photo/feed">生写真情報</a><code>https://www.helloshop.info/category/photo/feed</code></li>'
-               '<li><a href="https://www.helloshop.info/category/news/feed">お知らせ</a><code>https://www.helloshop.info/category/news/feed</code></li></ul></details>')
+               "公式サイトのメニューと同じ並びです。「Web Store 限定」は、公式では RSS の無いページなので、同じ WebStore の印の付いた記事のRSSです。"
+               "タイトルだけにしたいときや、カテゴリ・店舗・人名・言葉で絞りたいときは、"
+               '<a href="custom/">選んで作る RSS</a> の「ハロー！プロジェクト オフィシャルショップ」が使えます。</p>')
+    for head, rows in SHOP_NAV:
+        out.append(f'<p class="mute">{escape(head)}</p><ul>')
+        for name, path in rows:
+            out.append(feed_li({"name": name, "url": f"https://www.helloshop.info/{path}/feed"}))
+        out.append("</ul>")
+    out.append("</details>")
     out.append(sitemeta.footer_html())
     out.append(f'<p class="mute">更新: {now:%Y-%m-%d %H:%M} JST</p></main><script>{FEED_JS}</script></body></html>\n')
     return "\n".join(out)
