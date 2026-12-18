@@ -66,6 +66,7 @@ from xml.sax.saxutils import escape, quoteattr
 import hpwatch
 import radiko
 import health
+import roster as roster_mod
 import selectable
 import sitemeta
 import common
@@ -762,6 +763,12 @@ def build_site(site, cfg, out, state_dir, feed_base, now, rk):
 
     if site == "hp":
         sources.append(ameblo_source(profiles, pm))
+
+    try:   # 人・グループ・カテゴリが変わったかの通知（失敗しても、公開は止めない）
+        roster_lines = roster_mod.check(site, cfg["official"], base, pm, schedules, raw, state_dir, now.date(), roster)
+        roster_mod.notice(site, cfg["official"], roster_lines, os.environ.get("DISCORD_WEBHOOK_URL"))
+    except Exception as e:
+        print(f"warn: {site}: 人・カテゴリの見張り: {e}", file=sys.stderr)
 
     # フィードを書けてから状態を保存する
     save_state(state_path, state)

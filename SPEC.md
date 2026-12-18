@@ -27,6 +27,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `rss.py` | フィードと `data/` を作る（お知らせ・MEDIA・今日の予定の組み立てと `main`）。ページは `pages.py`、ほかの源は `fc_shop.py` | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json` |
 | `fc_shop.py` | ファンクラブ・ハロショ・アメブロ・YouTube の取得と整形（`rss.py` から呼ぶ） | upfc.jp・helloshop.info・アメブロ・YouTube | `state/rss_fc*.json`、`state/rss_helloshop.json`、`state/youtube_channels.json` |
 | `webstore.py` | ハロショ WebStore のお知らせ（公式にRSSが無い。お知らせの一覧のページを読む）。フィードと、選んで作る RSS の元データ（`rss.py` から呼ぶ） | `webstore.helloshop.info/news/list` | `public/webstore/`、`state/rss_webstore.json` |
+| `roster.py` | 公式（ハロプロ・JPROOM・アップフロント）の、新しい人・グループ・カテゴリ、出なくなったカテゴリの見張り（Discord に知らせる）。`rss.py` の `build_site` から呼ぶ | 公式の名簿（プロフィール）・スケジュール・お知らせ、`state/roster_seen.json` | `state/roster_seen.json`、Discord |
 | `common.py` | `rss.py` と `fc_shop.py` が共に使う小さな部品（`write`・`save_state`・`rss_xml`・取得失敗の見張り `HEALTH`） | なし | なし |
 | `links.py` | 番組のリンク（TVer・radiko・Spotify・YouTube）、公式の読み替え（`manual/radio_fixes.json`）、番組表と合わない番組の通知（`rss.py` から呼ぶ） | `manual/programs.json`・`sources.json`・`radio_fixes.json`、radiko | なし（通知だけ） |
 | `pages.py` | 一覧ページ・OPML・about・今日の予定・いま見られる・聴けるものの各ページ（HTML・CSS・JS）（`rss.py` から呼ぶ） | `rss.py` から受け取る中身 | なし（文字列を返す） |
@@ -65,6 +66,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `state/rss_today_{hp,jproom,upfront}.json` | `rss.py` | 今日の予定のフィードの記事（その日の分を、最初に作ったときのまま） |
 | `state/rss_news_*.json`・`rss_fc*.json`・`rss_helloshop.json` ほか | `rss.py` | お知らせ・ファンクラブ・ハロショなど、各フィードの記録 |
 | `state/shop_labels_notified.json` | `fc_shop.py` | ハロショのカテゴリ名で、見たことが無くて知らせたもの（同じ呼び名は1回だけ知らせる） |
+| `state/roster_seen.json` | `roster.py` | サイトごとに、見たことのある人・グループ（キー→名前・種別）と、お知らせ・スケジュールのカテゴリ（最後に見た日）、出なくなったと知らせたもの。**初めてのサイトは、覚えるだけで知らせない** |
 | `state/rss_webstore.json` | `webstore.py` | ハロショ WebStore のお知らせ（見出し・日付・リンク。最初に見つけたときのまま） |
 | `state/radiko_withdraw_notified.json` | `rss.py` | 訂正の取り下げを知らせた日（訂正ごと） |
 | `state/radiko_extra.json` | `rss.py` | 遅れ局の探し直しの記録（番組ごとの、探した日・見つかった局・候補の中身〔`cands`〕） |
@@ -144,6 +146,12 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 - 更新の印（ETag・Last-Modified）が無く、HEAD も使えない。`rss.yml` が動くたびに一覧を取る（1日に十数回。5:00 の次が10時ごろになることがある）。WebStore だけが更新されたときの反映は、次の実行まで。足りなければ、Worker に検知（記事部分のハッシュ）を足す。
 - 取得に失敗したとき・お知らせが1件も読めないとき（書式の変更）は、前回の状態で書き、`HEALTH`（取得の失敗の見張り）が Discord に知らせる。状態がまだ無いときは、失敗にする。
 - 商品（ピックアップ商品・新着）は入れない（JavaScript で描くページで、別の取り方になる）。WebStore の商品情報の記事は、ハロショの `/category/mall/feed` で追える。
+
+### 5-4d. 公式の人・グループ・カテゴリの見張り（`roster.py`）
+- ハロプロ・JPROOM・アップフロントごとに、`rss.py` が動くたび、次を Discord に1回ずつ知らせる。(1) **新しい人・グループ**（プロフィールに、前は無かったもの。種別が group・unit ならグループ）。(2) **新しいカテゴリ**（お知らせ・スケジュールの `category`）。(3) **出なくなったカテゴリ**（前は出ていたのに、データから消えて14日以上。また出たら、次に備える）。
+- **見ないもの**: 人の所属・種別の変化（お知らせの出方でわかる）、人が消えたこと。初めて見るサイトは、覚えるだけ。
+- アップフロントの新しい人には、`hp_people.txt` に無いことを書く（ハロプロ関係なら、名簿に足す。足すまで、「人」の選択肢には出ない）。人は、ほかのサイトでは、記事が出れば選択肢に自動で出る（スケジュールは、プロフィールにいれば出る）。
+- 知らせが来たら: 新しいカテゴリは、`rss.py` の `CAT_LABELS`・`MEDIA_CATS` に足すか、無視してよいかを決める。失敗しても、フィードの公開は止めない。
 
 ### 5-5. 今日の予定
 - 日ごとの行: 同じ番組・同じ時刻・同じ出演者で、局だけ違うものは、1行にまとめる。
