@@ -11,6 +11,104 @@
 },
 "items": [
 {
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-tZBsvJdFsa9HRgAp",
+"html": "<p>配信 ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=tZBsvJdFsa9HRgAp\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=tZBsvJdFsa9HRgAp",
+"name": "ファンクラブ会員限定イベント「つばきファクトリー 小野田紗栞バースデーイベント2026」配信決定！",
+"sort": "2026-12-1899",
+"title": "2026.12.18 [配信] ファンクラブ会員限定イベント「つばきファクトリー 小野田紗栞バースデーイベント2026」配信決定！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [
+"morningmusume"
+],
+"guid": "fc-hbed0c831199f",
+"html": "<p>ニュース ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=vvPDbWWTQSqEPZW7&amp;ccid=5&amp;gid=3&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=vvPDbWWTQSqEPZW7&ccid=5&gid=3&@rst=all",
+"name": "モーニング’ムービーを更新しました。",
+"sort": "2026-12-1898",
+"title": "2026.12.18 [ニュース] モーニング’ムービーを更新しました。"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [
+"angerme",
+"beyooooonds",
+"juicejuice",
+"morningmusume",
+"ochanorma",
+"rosychronicle",
+"tsubakifactory"
+],
+"guid": "fc-Q5ySpX0iYTDKFuPp",
+"html": "<p>ニュース ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=Q5ySpX0iYTDKFuPp\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=Q5ySpX0iYTDKFuPp",
+"name": "「Hello! Projectデジタルコレクション」に新トレカが追加されました！",
+"sort": "2026-12-1897",
+"title": "2026.12.18 [ニュース] 「Hello! Projectデジタルコレクション」に新トレカが追加されました！"
+},
+{
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [],
+"guid": "fc-X8ptxwU3VuMtG1Nq",
+"html": "<p>イベント ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=X8ptxwU3VuMtG1Nq\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=X8ptxwU3VuMtG1Nq",
+"name": "★ファンクラブ会員限定イベント★『矢口真里バースデーイベントLevel44～ギャル矢口平成スペシャル～』NEXT先行受付のお知らせ",
+"sort": "2026-12-1896",
+"title": "2026.12.18 [イベント] ★ファンクラブ会員限定イベント★『矢口真里バースデーイベントLevel44～ギャル矢口平成スペシャル～』NEXT先行受付のお知らせ"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [],
+"guid": "fc-h2b148555a7e8",
+"html": "<p>ニュース ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=HHZ9K7BjwuFNfuE9&amp;ccid=6&amp;gid=&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=HHZ9K7BjwuFNfuE9&ccid=6&gid=&@rst=all",
+"name": "アンジュルムービーを更新しました。",
+"sort": "2026-12-1895",
+"title": "2026.12.18 [ニュース] アンジュルムービーを更新しました。"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [
+"ochanorma"
+],
+"guid": "fc-hc6feae0c1e5d",
+"html": "<p>ニュース ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=hrwbx3NsL3kvaRNG&amp;ccid=8&amp;gid=10&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=hrwbx3NsL3kvaRNG&ccid=8&gid=10&@rst=all",
+"name": "OCHA MOVIEを更新しました。",
+"sort": "2026-12-1894",
+"title": "2026.12.18 [ニュース] OCHA MOVIEを更新しました。"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"

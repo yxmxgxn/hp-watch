@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-18T17:00:00+09:00",
+"fcgroups": [
+"yaguchimari"
+],
+"guid": "mline-3PeMmtr4ZK1LXf9y",
+"html": "<p>FCイベント ・ 2026.12.18</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=3PeMmtr4ZK1LXf9y\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=3PeMmtr4ZK1LXf9y",
+"name": "★ファンクラブ会員限定イベント★『矢口真里バースデーイベントLevel44～ギャル矢口平成スペシャル～』2次受付のお知らせ",
+"sort": "2026-12-1899",
+"title": "2026.12.18 [FCイベント] ★ファンクラブ会員限定イベント★『矢口真里バースデーイベントLevel44～ギャル矢口平成スペシャル～』2次受付のお知らせ"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4739,21 +4755,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Ug5zgA3ifFw72ALz",
 "sort": "2026-06-0341",
 "title": "2026.06.03 [チケット] 飯窪春菜出演 123seasons AND ENDLESS『Anti Clockwise sprinter』FC先行受付のお知らせ"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-06-02T12:00:00+09:00",
-"fcgroups": [
-"katsutarina"
-],
-"guid": "mline-6HzrTfv6n1QMhmJw",
-"html": "<p>FCイベント ・ 2026.06.02</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=6HzrTfv6n1QMhmJw\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=6HzrTfv6n1QMhmJw",
-"sort": "2026-06-0239",
-"title": "2026.06.02 [FCイベント] ★ファンクラブ会員限定イベント★『譜久村聖・石田亜佑美・佐藤優樹×竹内朱莉・勝田里奈FCイベント　～ガチ☆キラ2026～』追加受付のお知らせ"
 }
 ],
 "people": [
