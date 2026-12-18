@@ -1,0 +1,716 @@
+{
+"hp": {
+"cats": {
+"news": {
+"EVENT": "2026-12-19",
+"NEWS": "2026-12-19"
+},
+"schedule": {
+"ANNIVERSARY": "2026-12-19",
+"BIRTHDAY": "2026-12-19",
+"CONCERT": "2026-12-19",
+"EVENT": "2026-12-19",
+"MAGAZINE": "2026-12-19",
+"OTHER": "2026-12-19",
+"RADIO": "2026-12-19",
+"RELEASE": "2026-12-19",
+"STAGE": "2026-12-19",
+"STREAM": "2026-12-19",
+"TICKET": "2026-12-19",
+"TV": "2026-12-19",
+"WEB": "2026-12-19"
+}
+},
+"gone": [],
+"people": {
+"aika_higuchi": [
+"樋口愛海",
+"member"
+],
+"airi_ohno": [
+"大野愛莉",
+"member"
+],
+"akari_endo": [
+"遠藤彩加里",
+"member"
+],
+"ako_yumigeta": [
+"弓桁朱琴",
+"member"
+],
+"amenomori_kawaumi": [
+"雨ノ森 川海",
+"unit"
+],
+"ami_tanimoto": [
+"谷本安美",
+"member"
+],
+"angerme": [
+"アンジュルム",
+"group"
+],
+"aoi_sakamoto": [
+"坂本葵花",
+"member"
+],
+"ayana_murakoshi": [
+"村越彩菜",
+"member"
+],
+"ayane_sato": [
+"佐藤絢音",
+"member"
+],
+"beyooooonds": [
+"BEYOOOOONDS",
+"group"
+],
+"chicatetsu": [
+"CHICA#TETSU",
+"unit"
+],
+"fuka_doi": [
+"土居楓奏",
+"member"
+],
+"hana_goto": [
+"後藤花",
+"member"
+],
+"hana_kojima": [
+"小島はな",
+"member"
+],
+"hana_shimakawa": [
+"島川波菜",
+"member"
+],
+"hana_yamamoto": [
+"山本はな",
+"member"
+],
+"hanano_ishikawa": [
+"石川華望",
+"member"
+],
+"haruka_inoue": [
+"井上春華",
+"member"
+],
+"hasumi_uemura": [
+"植村葉純",
+"member"
+],
+"helloprokenshusei": [
+"ハロプロ研修生",
+"group"
+],
+"helloprokenshuseihokkaido": [
+"ハロプロ研修生北海道",
+"group"
+],
+"hikari_yoshida": [
+"吉田光里",
+"member"
+],
+"hinoha_yoshida": [
+"吉田姫杷",
+"member"
+],
+"homare_okamura": [
+"岡村ほまれ",
+"member"
+],
+"honoka_hashida": [
+"橋田歩果",
+"member"
+],
+"honoka_kobayashi": [
+"小林萌花",
+"member"
+],
+"ichika_arisawa": [
+"有澤一華",
+"member"
+],
+"id706": [
+"SeasoningS",
+"unit"
+],
+"id707": [
+" ",
+"unit"
+],
+"itsuki_nishimura": [
+"西村乙輝",
+"member"
+],
+"juicejuice": [
+"Juice=Juice",
+"group"
+],
+"karin_nemoto": [
+"根本花凛",
+"member"
+],
+"karin_onoda": [
+"小野田華凜",
+"member"
+],
+"kirara_yonemura": [
+"米村姫良々",
+"member"
+],
+"kisaki_ebata": [
+"江端妃咲",
+"member"
+],
+"kokoro_maeda": [
+"前田こころ",
+"member"
+],
+"kotomi_suzuki": [
+"鈴木琴美",
+"member"
+],
+"layla_ise": [
+"伊勢鈴蘭",
+"member"
+],
+"madoka_saito": [
+"斉藤円香",
+"member"
+],
+"mano_otsubo": [
+"大坪茉乃",
+"member"
+],
+"marine_fukuda": [
+"福田真琳",
+"member"
+],
+"mei_yamazaki": [
+"山﨑愛生",
+"member"
+],
+"meisa_sugihara": [
+"杉原明紗",
+"member"
+],
+"mifu_kawashima": [
+"川嶋美楓",
+"member"
+],
+"mihane_ishii": [
+"石井泉羽",
+"member"
+],
+"miki_nonaka": [
+"野中美希",
+"member"
+],
+"miku_nishizaki": [
+"西﨑美空",
+"member"
+],
+"minami_okamura": [
+"岡村美波",
+"member"
+],
+"miyo_hirai": [
+"平井美葉",
+"member"
+],
+"miyu_yasuda": [
+"安田美結",
+"member"
+],
+"mizuho_ono": [
+"小野瑞歩",
+"member"
+],
+"moa_suzuki": [
+"鈴木もあ",
+"member"
+],
+"momo_kitahara": [
+"北原もも",
+"member"
+],
+"momoha_nagano": [
+"長野桃羽",
+"member"
+],
+"momohime_kiyono": [
+"清野桃々姫",
+"member"
+],
+"momoka_kishida": [
+"岸田桃果",
+"member"
+],
+"morningmusume": [
+"モーニング娘。'26",
+"group"
+],
+"nana_tamura": [
+"田村梛々",
+"member"
+],
+"nanami_kubota": [
+"窪田七海",
+"member"
+],
+"natsume_nakayama": [
+"中山夏月姫",
+"member"
+],
+"niina_hayashi": [
+"林仁愛",
+"member"
+],
+"ochanorma": [
+"OCHA NORMA",
+"group"
+],
+"rei_inoue": [
+"井上玲音",
+"member"
+],
+"rena_kamimura": [
+"上村麗菜",
+"member"
+],
+"riai_matsunaga": [
+"松永里愛",
+"member"
+],
+"riho_miyazaki": [
+"宮﨑理帆",
+"member"
+],
+"riina_nagai": [
+"長井莉依那",
+"member"
+],
+"rin_hashisako": [
+"橋迫鈴",
+"member"
+],
+"rin_kawana": [
+"川名凜",
+"member"
+],
+"rio_sakurai": [
+"櫻井梨央",
+"member"
+],
+"risa_irie": [
+"入江里咲",
+"member"
+],
+"roko_tsutsui": [
+"筒井澪心",
+"member"
+],
+"rosychronicle": [
+"ロージークロニクル",
+"group"
+],
+"rua_hattori": [
+"服部琉愛",
+"member"
+],
+"ruli_hiromoto": [
+"広本瑠璃",
+"member"
+],
+"runo_yofu": [
+"豫風瑠乃",
+"member"
+],
+"ruru_dambara": [
+"段原瑠々",
+"member"
+],
+"sakura_ishiyama": [
+"石山咲良",
+"member"
+],
+"saori_onoda": [
+"小野田紗栞",
+"member"
+],
+"sara_karibe": [
+"苅部咲良",
+"member"
+],
+"sara_someya": [
+"染谷彩良",
+"member"
+],
+"saya_eguchi": [
+"江口紗耶",
+"member"
+],
+"shiharu_saeki": [
+"佐伯詩春",
+"member"
+],
+"shion_tamenaga": [
+"為永幸音",
+"member"
+],
+"shiori_nishida": [
+"西田汐里",
+"member"
+],
+"shiori_sakata": [
+"坂田しおり",
+"member"
+],
+"tsubakifactory": [
+"つばきファクトリー",
+"group"
+],
+"utano_satoyoshi": [
+"里吉うたの",
+"member"
+],
+"wakana_matsumoto": [
+"松本わかな",
+"member"
+],
+"yuki_hirayama": [
+"平山遊季",
+"member"
+],
+"yukiho_shimoitani": [
+"下井谷幸穂",
+"member"
+],
+"yulia_matsubara": [
+"松原ユリヤ",
+"member"
+],
+"yume_kudou": [
+"工藤由愛",
+"member"
+],
+"yume_soma": [
+"相馬優芽",
+"member"
+],
+"yuna_aoki": [
+"青木優奈",
+"member"
+],
+"yuna_sugiyama": [
+"杉山結菜",
+"member"
+],
+"yurika_saito": [
+"斎藤ゆり夏",
+"member"
+],
+"yuu_murata": [
+"村田結生",
+"member"
+],
+"yuumi_kasai": [
+"河西結心",
+"member"
+]
+}
+},
+"jproom": {
+"cats": {
+"news": {
+"EVENT": "2026-12-19",
+"NEWS": "2026-12-19"
+},
+"schedule": {
+"BIRTHDAY": "2026-12-19",
+"CONCERT": "2026-12-19",
+"EVENT": "2026-12-19",
+"MAGAZINE": "2026-12-19",
+"RADIO": "2026-12-19",
+"RELEASE": "2026-12-19",
+"STAGE": "2026-12-19",
+"STREAM": "2026-12-19",
+"TICKET": "2026-12-19",
+"TV": "2026-12-19",
+"WEB": "2026-12-19"
+}
+},
+"gone": [],
+"people": {
+"akari_takeuchi": [
+"竹内朱莉",
+"solo"
+],
+"akari_uemura": [
+"植村あかり",
+"solo"
+],
+"ayumi_ishida": [
+"石田亜佑美",
+"solo"
+],
+"chisaki_morito": [
+"森戸知沙希",
+"solo"
+],
+"karin_miyamoto": [
+"宮本佳林",
+"solo"
+],
+"kiki_asakura": [
+"浅倉樹々",
+"solo"
+],
+"mai_ozeki": [
+"小関舞",
+"solo"
+],
+"manaka_inaba": [
+"稲場愛香",
+"solo"
+],
+"masaki_satou": [
+"佐藤優樹",
+"solo"
+],
+"mizuki_fukumura": [
+"譜久村聖",
+"solo"
+],
+"rika_shimakura": [
+"島倉りか",
+"solo"
+],
+"rikako_sasaki": [
+"佐々木莉佳子",
+"solo"
+],
+"yuka_miyazaki": [
+"宮崎由加",
+"solo"
+]
+}
+},
+"upfront": {
+"cats": {
+"news": {
+"EVENT": "2026-12-19",
+"NEWS": "2026-12-19"
+},
+"schedule": {
+"BIRTHDAY": "2026-12-19",
+"CONCERT": "2026-12-19",
+"EVENT": "2026-12-19",
+"MAGAZINE": "2026-12-19",
+"RADIO": "2026-12-19",
+"RELEASE": "2026-12-19",
+"STAGE": "2026-12-19",
+"STREAM": "2026-12-19",
+"TICKET": "2026-12-19",
+"TV": "2026-12-19",
+"WEB": "2026-12-19"
+}
+},
+"gone": [],
+"people": {
+"ai_takahashi": [
+"高橋愛",
+"solo"
+],
+"aina_hashimoto": [
+"橋本愛奈",
+"solo"
+],
+"airi_suzuki": [
+"鈴木愛理",
+"solo"
+],
+"akira_inaba": [
+"因幡晃",
+"solo"
+],
+"akira_kagawa": [
+"加川明",
+"solo"
+],
+"brothers5": [
+"ブラザーズ5",
+"group"
+],
+"chisato_moritaka": [
+"森高千里",
+"solo"
+],
+"erina_mano": [
+"真野恵里菜",
+"solo"
+],
+"gen_takayama": [
+"高山厳",
+"solo"
+],
+"haruna_iikubo": [
+"飯窪春菜",
+"solo"
+],
+"hasegawa_moemi": [
+"長谷川萌美",
+"solo"
+],
+"hirofumi_bannba": [
+"ばんばひろふみ",
+"solo"
+],
+"jirou_sugita": [
+"杉田二郎",
+"solo"
+],
+"junko_shinoda": [
+"篠田潤子",
+"solo"
+],
+"junko_yanagisawa": [
+"栁澤純子",
+"solo"
+],
+"jyoujyougundan": [
+"上々軍団",
+"group"
+],
+"kanami_morozuka": [
+"諸塚香奈実",
+"solo"
+],
+"kaori_iida": [
+"飯田圭織",
+"solo"
+],
+"kei_yasuda": [
+"保田圭",
+"solo"
+],
+"keita_suzuki": [
+"鈴木啓太",
+"member"
+],
+"maasa_sudou": [
+"須藤茉麻",
+"solo"
+],
+"mai_satoda": [
+"里田まい",
+"solo"
+],
+"maimi_yajima": [
+"矢島舞美",
+"solo"
+],
+"maki_watase": [
+"渡瀬マキ",
+"solo"
+],
+"makoto": [
+"まこと",
+"solo"
+],
+"mari_yaguchi": [
+"矢口真里",
+"solo"
+],
+"maria_makino": [
+"牧野真莉愛",
+"solo"
+],
+"masako_omata": [
+"小俣雅子",
+"solo"
+],
+"maya_hayashi": [
+"林マヤ",
+"solo"
+],
+"miki_fujimoto": [
+"藤本美貴",
+"solo"
+],
+"natsumi_abe": [
+"安倍なつみ",
+"solo"
+],
+"noriko_katou": [
+"加藤紀子",
+"solo"
+],
+"nozomi_tsuji": [
+"辻希美",
+"solo"
+],
+"reina_tanaka": [
+"田中れいな",
+"solo"
+],
+"rika_ishikawa": [
+"石川梨華",
+"solo"
+],
+"riko_yamagishi": [
+"山岸理子",
+"solo"
+],
+"rina_katsuta": [
+"勝田里奈",
+"solo"
+],
+"saki_nakajima": [
+"中島早貴",
+"solo"
+],
+"sawayakagoro": [
+"さわやか五郎",
+"member"
+],
+"shoko_aida": [
+"相田翔子",
+"solo"
+],
+"taisei": [
+"たいせい",
+"solo"
+],
+"takao_horiuchi": [
+"堀内孝雄",
+"solo"
+],
+"takeshi_matsubara": [
+"松原健之",
+"solo"
+],
+"yoshitake_tanaka": [
+"田中義剛",
+"solo"
+],
+"yuki_goto": [
+"後藤夕貴",
+"solo"
+],
+"yuko_nakazawa": [
+"中澤裕子",
+"solo"
+],
+"yurina_kumai": [
+"熊井友理奈",
+"solo"
+]
+}
+}
+}
