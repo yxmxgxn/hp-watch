@@ -1,6 +1,7 @@
 // 選択式フィード: /custom.xml?site=helloproject&kind=news&who=angerme,juicejuice&cat=EVENT&q=ツアー&x=抽選
 //   site / kind … 必須。1つのサイトの、お知らせ（news）かスケジュール（schedule）のどちらか（またがない）。site は公式のURLの名前（helloproject・jp-r・up-front-create など）
 //   who / cat   … 任意。カンマ区切りで複数。who は人・グループ、cat はカテゴリ。同じ項目の中は「どれか」
+//   store       … 任意。店舗・販売（ハロショだけ。東京・名古屋・大阪・WebStore）。カンマ区切りで複数（どれか）。cat とは別の項目なので、組み合わせて絞れる（お知らせ かつ 東京）
 //   general     … 特定の人・グループに紐づかない「全体のもの」の扱い。1＝全体のものだけ（who とは一緒に使えない）／0＝全体のものを除く
 //                 （例: who=angerme&general=0 で、アンジュルムだけのタグの記事）。無ければ、含める
 //   embed       … 1＝動画を埋め込む（YouTube だけ。公式の埋め込みプレーヤーを本文に入れる）。無ければ、題名だけ
@@ -79,7 +80,7 @@ export async function customFeed(req, env) {
     const ok = options.sources.map((s) => `site=${s.site}&kind=${s.kind}`).join(" / ");
     return text(400, `site と kind を指定してください（${ok}）`);
   }
-  const who = list(u.searchParams.get("who")), cat = list(u.searchParams.get("cat"));
+  const who = list(u.searchParams.get("who")), cat = list(u.searchParams.get("cat")), store = list(u.searchParams.get("store"));
   const gRaw = u.searchParams.get("general");
   if (gRaw !== null && !["1", "true", "0", "false"].includes(gRaw)) return text(400, "general は 1（全体のものだけ）か 0（全体のものを除く）です");
   const general = ["1", "true"].includes(gRaw || "");        // 全体のものだけ
@@ -89,16 +90,18 @@ export async function customFeed(req, env) {
   const embed = ["1", "true"].includes(eRaw || "");
   if (embed && !src.embed) return text(400, "この組み合わせでは、embed（埋め込み）は指定できません");
   const qRaw = (u.searchParams.get("q") || "").trim(), xRaw = (u.searchParams.get("x") || "").trim();
-  if (who.length > MAX_VALUES || cat.length > MAX_VALUES) return text(400, "選びすぎです");
+  if (who.length > MAX_VALUES || cat.length > MAX_VALUES || store.length > MAX_VALUES) return text(400, "選びすぎです");
   if (qRaw.length > MAX_QUERY || xRaw.length > MAX_QUERY || words(qRaw).length > MAX_WORDS || words(xRaw).length > MAX_WORDS) {
     return text(400, `言葉は、${MAX_WORDS}個・${MAX_QUERY}文字までです`);
   }
   if (general && who.length) return text(400, "general（全体のものだけ）と who（人・グループ）は、一緒に使えません");
   if ((general || noGeneral) && src.general === false) return text(400, "この組み合わせでは、general（全体のもの）は指定できません");
   const badWho = who.filter((k) => !src.who.some((o) => o.key === k));
-  const badCat = cat.filter((k) => !src.cat.some((o) => o.key === k));
-  if (badWho.length || badCat.length) {
-    return text(400, `選べない値があります: ${[...badWho.map((k) => `who=${k}`), ...badCat.map((k) => `cat=${k}`)].join(", ")}\n選べる値は /custom/ の画面で確かめてください`);
+  // 昔の URL が切れないように、画面から外したカテゴリ（店舗）も受け付ける（src.cat_hidden）
+  const badCat = cat.filter((k) => !src.cat.some((o) => o.key === k) && !(src.cat_hidden || []).some((o) => o.key === k));
+  const badStore = store.filter((k) => !(src.store || []).some((o) => o.key === k));
+  if (badWho.length || badCat.length || badStore.length) {
+    return text(400, `選べない値があります: ${[...badWho.map((k) => `who=${k}`), ...badCat.map((k) => `cat=${k}`), ...badStore.map((k) => `store=${k}`)].join(", ")}\n選べる値は /custom/ の画面で確かめてください`);
   }
 
   let data;
@@ -123,6 +126,7 @@ export async function customFeed(req, env) {
       if (noGeneral && i.general) return false;
       if (who.length && !(i.who || []).some((k) => who.includes(k))) return false;
       if (cat.length && !(i.cats || []).some((c) => cat.includes(c))) return false;
+      if (store.length && !(i.stores || []).some((c) => store.includes(c))) return false;
       if (!inc.length && !exc.length) return true;
       const name = norm(i.name || i.title);
       return inc.every((w) => name.includes(w)) && !exc.some((w) => name.includes(w));
@@ -130,9 +134,10 @@ export async function customFeed(req, env) {
     .slice(0, LIMIT);
 
   // 題名の条件: 全体のもの／グループ（カテゴリ）／「含む言葉」／除く「含まない言葉」。どれも選んでいなければ「全部」
-  const label = (arr, sel) => src[arr].filter((o) => sel.includes(o.key)).map((o) => o.label);
-  const cats = label("cat", cat).join("・");
-  const head = general ? "全体のもの" + (cat.length ? `（${cats}）` : "") : who.length ? label("who", who).join("・") + (cat.length ? `（${cats}）` : "") : cats;
+  const label = (arr, sel) => (src[arr] || []).filter((o) => sel.includes(o.key)).map((o) => o.label);
+  const catLabels = [...label("cat", cat), ...label("cat_hidden", cat), ...label("store", store)];   // カテゴリと店舗・販売
+  const cats = catLabels.join("・");
+  const head = general ? "全体のもの" + (catLabels.length ? `（${cats}）` : "") : who.length ? label("who", who).join("・") + (catLabels.length ? `（${cats}）` : "") : cats;
   const what = [head, noGeneral ? "全体のものを除く" : "", qRaw ? `「${qRaw}」` : "", xRaw ? `除く「${xRaw}」` : ""].filter(Boolean).join(" ");
   return new Response(renderRss({
     title: `${src.siteLabel} ${src.kindLabel} ― ${what || "全部"}`,

@@ -107,13 +107,15 @@ def plain_title(title):
     return _TAIL.sub("", t).strip() or (title or "")
 
 
-def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_info, who_all=False, note=None, who_keep=None):
+def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_info, who_all=False, note=None, who_keep=None, store_info=None, cat_hidden=None):
     """元データを書いて、選ぶ画面用の選択肢を返す。
     items: "who"（キーのリスト）・"cats"（カテゴリのキーのリスト）・"general"・"name"（飾りの無い題名）が付いた記事
     who_info: [(キー, 名前, 種別)] をプロフィールの順に。cat_info: [(キー, 名前)] を画面に出す順に。
     名前が空のプロフィール（未発表のユニットなど）は出さない。カテゴリは、記事がまだ無くても全部出す。人・グループは、記事に出てくるものだけ
     （who_all なら全員。スケジュールは新しく載ったものから溜めるので、使い始めは記事が少なくても、見たい人を選べるようにする）
-    who_keep: 「人」の選択肢に出す名前の条件（名前 → 真偽）。記事のデータは絞らない（全部・言葉の検索には出る）"""
+    who_keep: 「人」の選択肢に出す名前の条件（名前 → 真偽）。記事のデータは絞らない（全部・言葉の検索には出る）
+    cat_hidden: [(キー, 名前)] 画面には出さないが、受け付けるカテゴリ（付かなくなったもの。昔の URL が切れないように）
+    store_info: [(キー, 名前)] 店舗・販売の選択肢（ハロショだけ）。記事に "stores"（キーのリスト）が付く。カテゴリとは別の項目（組み合わせて絞れる）"""
     site = site_id(site)
     rows = sorted(items, key=lambda i: (iso(i["date"]), str(i["sort"])), reverse=True)[:DATA_LIMIT]
     used_who = {k for i in rows for k in i.get("who") or []}
@@ -125,6 +127,8 @@ def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_in
             "cats": i.get("cats") or [], "who": i.get("who") or [],
             "air": str(i.get("sort") or "")[:10],  # 放送日（sort は「日付 開始時刻」）。ダッシュボードの期限に使う
         }
+        if store_info:
+            row["stores"] = i.get("stores") or []
         if i.get("general"):
             row["general"] = True
         data["items"].append(row)
@@ -135,6 +139,10 @@ def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_in
         "who": [{"key": k, "label": n, "type": "group" if t in GROUP_TYPES else "person"} for k, n, t in who_info if n.strip() and (who_all or k in used_who) and (who_keep is None or who_keep(n))],
         "cat": [{"key": k, "label": n} for k, n in cat_info],
     }
+    if cat_hidden:
+        src["cat_hidden"] = [{"key": k, "label": n} for k, n in cat_hidden]
+    if store_info:
+        src["store"] = [{"key": k, "label": n} for k, n in store_info]
     if note:
         src["note"] = note
     return src
@@ -196,12 +204,14 @@ ol{padding-left:1.3em;margin:6px 0}
 <button type="button" class="sub" id="clearWho">選択を外す</button></fieldset>
 <fieldset id="catBox"><legend>3. カテゴリ</legend><div id="cat" class="grid"></div>
 <button type="button" class="sub" id="clearCat">選択を外す</button></fieldset>
-<fieldset><legend>4. 言葉（題名に含まれる言葉）</legend>
+<fieldset id="storeBox" hidden><legend>4. 店舗・販売</legend><p class="mute">どれかの店舗・販売の記事。カテゴリを選んでいれば、「そのカテゴリで、かつ、この店舗・販売」の記事になります</p><div id="store" class="grid"></div>
+<button type="button" class="sub" id="clearStore">選択を外す</button></fieldset>
+<fieldset><legend>5. 言葉（題名に含まれる言葉）</legend>
 <label class="field" for="q"><span class="mute">含む言葉（スペースで区切ると、全部を含む記事）</span></label>
 <input type="text" id="q" maxlength="60" placeholder="例: 譜久村" autocomplete="off">
 <label class="field" for="x"><span class="mute">含まない言葉（スペースで区切ると、どれかを含む記事を除く）</span></label>
 <input type="text" id="x" maxlength="60" placeholder="例: 写真集" autocomplete="off"></fieldset>
-<fieldset id="embedBox" hidden><legend>5. 動画の埋め込み</legend>
+<fieldset id="embedBox" hidden><legend>6. 動画の埋め込み</legend>
 <label><input type="checkbox" id="embed"> 動画を埋め込む（公式の埋め込みプレーヤーを、記事に入れる。リーダーによっては、表示されません）</label></fieldset>
 <div class="out"><strong>できたURL</strong>
 <input type="text" id="url" readonly aria-label="できたURL">
@@ -221,11 +231,12 @@ function box(name,o){return `<label><input type="checkbox" data-k="${esc(o.key)}
 function pick(i){
   cur=SOURCES[i]; document.querySelector(`input[name=src][value="${i}"]`).checked=true;
   const g=cur.who.filter(w=>w.type==='group'), p=cur.who.filter(w=>w.type!=='group');
-  $('whoBox').hidden=!cur.who.length&&cur.general===false; $('catBox').hidden=!cur.cat.length; $('embedBox').hidden=!cur.embed; $('embed').checked=false; $('genBox').hidden=cur.general===false; $('q').value=''; $('x').value=''; document.querySelector('input[name=gen][value=""]').checked=true;
+  $('whoBox').hidden=!cur.who.length&&cur.general===false; $('catBox').hidden=!cur.cat.length; $('storeBox').hidden=!(cur.store||[]).length; $('embedBox').hidden=!cur.embed; $('embed').checked=false; $('genBox').hidden=cur.general===false; $('q').value=''; $('x').value=''; document.querySelector('input[name=gen][value=""]').checked=true;
   $('note').hidden=!cur.note; $('note').textContent=cur.note||'';
   $('who').innerHTML=(g.length?`<div class="grid">${g.map(w=>box('who',w)).join('')}</div>`:'')+
     (p.length?`<details${g.length?'':' open'}><summary>${g.length?'メンバー・個人（'+p.length+'人）':'人'}</summary><div class="grid">${p.map(w=>box('who',w)).join('')}</div></details>`:'');
   $('cat').innerHTML=cur.cat.map(c=>box('cat',c)).join('');
+  $('store').innerHTML=(cur.store||[]).map(c=>box('store',c)).join('');
   document.querySelectorAll('input[type=checkbox]').forEach(c=>c.addEventListener('change',update));
   setGeneral(); update();
 }
@@ -240,10 +251,11 @@ document.querySelectorAll('input[name=gen]').forEach(r=>r.addEventListener('chan
 const checked=n=>[...document.querySelectorAll(`input[data-n=${n}]:checked`)].map(c=>c.dataset.k);
 let timer;
 function update(){
-  const w=checked('who'), c=checked('cat'), q=$('q').value.trim(), x=$('x').value.trim();
+  const w=checked('who'), c=checked('cat'), st=checked('store'), q=$('q').value.trim(), x=$('x').value.trim();
   let u=location.origin+'/custom.xml?site='+cur.site+'&kind='+cur.kind;
   if(gen()==='1')u+='&general=1'; else{ if(w.length)u+='&who='+w.map(encodeURIComponent).join(','); if(gen()==='0')u+='&general=0'; }
   if(c.length)u+='&cat='+c.map(encodeURIComponent).join(',');
+  if(st.length)u+='&store='+st.map(encodeURIComponent).join(',');
   if(q)u+='&q='+encodeURIComponent(q);
   if(x)u+='&x='+encodeURIComponent(x);
   if(cur.embed&&$('embed').checked)u+='&embed=1';
@@ -267,5 +279,6 @@ $('embed').addEventListener('change',update);
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('url').value);$('msg').textContent='コピーしました'}catch(e){$('url').select();$('msg').textContent='選択しました。コピーしてください'}});
 $('clearWho').addEventListener('click',()=>{document.querySelectorAll('input[data-n=who]').forEach(c=>c.checked=false);update()});
 $('clearCat').addEventListener('click',()=>{document.querySelectorAll('input[data-n=cat]').forEach(c=>c.checked=false);update()});
+$('clearStore').addEventListener('click',()=>{document.querySelectorAll('input[data-n=store]').forEach(c=>c.checked=false);update()});
 </script><!--FOOTER--></main></body></html>
 """

@@ -652,4 +652,13 @@ import siteconf, fc_shop
 _artists = dict(siteconf.SHOP_NAV)["アーティスト別"]
 check([(p.split("/")[1], n) for n, p in _artists] == [(k, l) for k, l in fc_shop.SHOP_WHO], "トップ: アーティスト別は、取り込みの対応表（SHOP_WHO）と、タグのIDも名前も同じ")
 
+# ハロショ: 店舗・販売（東京・名古屋・大阪・WebStore）は、カテゴリとは別の項目。「店舗」は画面から外れて、キーだけ残る
+check(fc_shop.shop_stores(["グッズ", "東京", "名古屋", "大阪", "WebStore", "モーニング娘。'26"]) == ["tokyo", "nagoya", "osaka", "webstore"] and fc_shop.shop_stores(["お知らせ"]) == [], "ハロショ: 東京・名古屋・大阪・WebStore を、店舗・販売のキーにする")
+check([n for _, n in fc_shop.SHOP_CATS] == ["お知らせ", "イベント", "その他グッズ", "生写真", "ショップ情報", "臨時店"] and "shops" not in dict(fc_shop.SHOP_CATS) and "shops" in fc_shop.SHOP_RETIRED, "ハロショ: カテゴリの名前は公式のメニューの呼び方。「店舗」は画面から外す")
+check(fc_shop.shop_classify(["店舗"])[1] == ["shops"] and fc_shop.shop_classify(["グッズ情報", "生写真情報", "ショップ情報"])[1] == ["goods", "photo", "shop"], "ハロショ: 昔の呼び名（店舗・グッズ情報・生写真情報・ショップ情報）も、同じキー")
+_srcx = _sel.make_source(tempfile.mkdtemp(), "helloshop", "ハロショ", "news", "新着", [{"guid": "a", "title": "t", "date": "2026-12-10T10:00:00+09:00", "sort": "x", "link": "https://x", "html": "", "categories": ["お知らせ", "東京"], "cats": ["news"], "who": [], "stores": ["tokyo"]}],
+                         [], fc_shop.SHOP_CATS, store_info=fc_shop.SHOP_STORES, cat_hidden=list(fc_shop.SHOP_RETIRED.items()))
+check([o["key"] for o in _srcx["store"]] == ["tokyo", "nagoya", "osaka", "webstore"] and _srcx["cat_hidden"] == [{"key": "shops", "label": "店舗"}], "選択肢: store・cat_hidden が出る")
+check(fc_shop.shop_silent([{"guid": f"g{n}", "title": "x", "categories": ["グッズ", "店舗"] if n > 45 else ["グッズ"], "date": (_d0 - _dt.timedelta(days=n)).isoformat()} for n in range(60)], {"cat:shops"}) == {}, "ハロショ: 付かなくなった「店舗」は、出なくなったと知らせない")
+
 print(f"\nall {ok} ok")
