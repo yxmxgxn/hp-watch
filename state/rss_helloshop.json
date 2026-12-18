@@ -1,6 +1,98 @@
 {
-"etag": "\"2192300be05fd9f48a770ff4fd5c7c80\"",
+"etag": "\"04ab6cf1343a18db5fac2d0b47acd4af\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"その他"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-18T18:30:53+09:00",
+"general": true,
+"guid": "shop-212622",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261218_212622.html",
+"name": "『ミニモちゃんグッズ』",
+"sort": "2026-12-18T18:30:53+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka"
+],
+"title": "『ミニモちゃんグッズ』",
+"who": [
+"other"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"その他"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-18T18:29:05+09:00",
+"general": true,
+"guid": "shop-212632",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261218_212632.html",
+"name": "『ミニモちゃん ミニモニ。テレフォンポーチBOOK』",
+"sort": "2026-12-18T18:29:05+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka"
+],
+"title": "『ミニモちゃん ミニモニ。テレフォンポーチBOOK』",
+"who": [
+"other"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-18T18:00:49+09:00",
+"general": false,
+"guid": "shop-212646",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261218_212646.html",
+"name": "『缶バッジロゼット』＜東京店先行＞",
+"sort": "2026-12-18T18:00:49+09:00",
+"stores": [
+"tokyo"
+],
+"title": "『缶バッジロゼット』＜東京店先行＞",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
 {
 "categories": [
 "グッズ",
