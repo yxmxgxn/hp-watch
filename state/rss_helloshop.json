@@ -26,6 +26,12 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261217_212582.html",
 "name": "『トートバッグ』",
 "sort": "2026-12-17T18:04:23+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
 "title": "『トートバッグ』",
 "who": [
 "morningmusume",
@@ -56,6 +62,12 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261217_212572.html",
 "name": "『Juice=Juice＜ Juice=Juice 新聞 2026年末号 ＞ フィギュアスタンドキーホルダー』",
 "sort": "2026-12-17T18:01:32+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
 "title": "『Juice=Juice＜ Juice=Juice 新聞 2026年末号 ＞ フィギュアスタンドキーホルダー』",
 "who": [
 "juicejuice"
@@ -80,6 +92,12 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261217_212565.html",
 "name": "Juice=Juice 生写真『“Juice=Juice 新聞 2026年末号”』",
 "sort": "2026-12-17T18:00:07+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
 "title": "Juice=Juice 生写真『“Juice=Juice 新聞 2026年末号”』",
 "who": [
 "juicejuice"
@@ -101,6 +119,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261217_203682.html",
 "name": "モーニング娘。'26 小田さくら Blu-ray『さくらのしらべFINAL』",
 "sort": "2026-12-17T17:55:59+09:00",
+"stores": [
+"webstore"
+],
 "title": "モーニング娘。'26 小田さくら Blu-ray『さくらのしらべFINAL』",
 "who": [
 "morningmusume"
@@ -122,6 +143,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261217_212600.html",
 "name": "小田さくら（モーニング娘。'26）卒業記念『Graduation Memorial CD』",
 "sort": "2026-12-17T17:54:47+09:00",
+"stores": [
+"webstore"
+],
 "title": "小田さくら（モーニング娘。'26）卒業記念『Graduation Memorial CD』",
 "who": [
 "morningmusume"
@@ -146,6 +170,12 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261216_211411.html",
 "name": "鈴木愛理 『じぶんを生きる、365マインド日めくり。』★Shop限定L判特典写真付き★",
 "sort": "2026-12-16T18:00:48+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
 "title": "鈴木愛理 『じぶんを生きる、365マインド日めくり。』★Shop限定L判特典写真付き★",
 "who": [
 "sotsugyo"
@@ -176,6 +206,9 @@
 "link": "https://www.helloshop.info/shop/20261216_212324.html",
 "name": "12/21（月）新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ",
 "sort": "2026-12-16T16:00:47+09:00",
+"stores": [
+"tokyo"
+],
 "title": "12/21（月）新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ",
 "who": [
 "morningmusume",
@@ -210,6 +243,9 @@
 "link": "https://www.helloshop.info/news/info/20261216_212445.html",
 "name": "12/21（月）～『東京店オープンキャンペーン』開催！",
 "sort": "2026-12-16T15:59:25+09:00",
+"stores": [
+"tokyo"
+],
 "title": "12/21（月）～『東京店オープンキャンペーン』開催！",
 "who": [
 "morningmusume",
@@ -243,6 +279,9 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261216_212449.html",
 "name": "生写真『ハロー！プロジェクト オフィシャルショップ 東京店NEW OPEN』＜東京店限定＞",
 "sort": "2026-12-16T15:58:13+09:00",
+"stores": [
+"tokyo"
+],
 "title": "生写真『ハロー！プロジェクト オフィシャルショップ 東京店NEW OPEN』＜東京店限定＞",
 "who": [
 "morningmusume",
@@ -276,6 +315,9 @@
 "link": "https://www.helloshop.info/news/info/20261215_156722.html",
 "name": "12/16（水）～『大阪店リニューアルオープンキャンペーン』開催！",
 "sort": "2026-12-15T18:30:23+09:00",
+"stores": [
+"osaka"
+],
 "title": "12/16（水）～『大阪店リニューアルオープンキャンペーン』開催！",
 "who": [
 "morningmusume",
@@ -309,6 +351,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261215_212370.html",
 "name": "WebStore販売『ハロショLucky Pack “ビジュアルキーホルダーセット”』",
 "sort": "2026-12-15T15:01:15+09:00",
+"stores": [
+"webstore"
+],
 "title": "WebStore販売『ハロショLucky Pack “ビジュアルキーホルダーセット”』",
 "who": [
 "morningmusume",
@@ -342,6 +387,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261215_212349.html",
 "name": "12/16（水）～1/3（日）WebStore受注予約商品『1/8スケールフィギュアプレート』",
 "sort": "2026-12-15T15:00:14+09:00",
+"stores": [
+"webstore"
+],
 "title": "12/16（水）～1/3（日）WebStore受注予約商品『1/8スケールフィギュアプレート』",
 "who": [
 "morningmusume",
@@ -369,6 +417,9 @@
 "link": "https://www.helloshop.info/news/event/20261214_212331.html",
 "name": "1/14（木）大阪店にて 『＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "sort": "2026-12-14T18:00:12+09:00",
+"stores": [
+"osaka"
+],
 "title": "1/14（木）大阪店にて 『＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "who": [
 "sotsugyo"
@@ -394,6 +445,11 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261211_211807.html",
 "name": "『CDジャーナル 2027冬号』",
 "sort": "2026-12-11T19:00:34+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka"
+],
 "title": "『CDジャーナル 2027冬号』",
 "who": [
 "morningmusume",
@@ -418,6 +474,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261211_212130.html",
 "name": "佐藤優樹 CDシングル『Dominant Life!／紅い花』",
 "sort": "2026-12-11T15:00:42+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "佐藤優樹 CDシングル『Dominant Life!／紅い花』",
 "who": [
 "sotsugyo"
@@ -438,6 +498,9 @@
 "link": "https://www.helloshop.info/news/info/20261210_212104.html",
 "name": "ハロー！プロジェクト オフィシャルショップ WebStore ～移転のお知らせ～",
 "sort": "2026-12-10T12:00:13+09:00",
+"stores": [
+"webstore"
+],
 "title": "ハロー！プロジェクト オフィシャルショップ WebStore ～移転のお知らせ～",
 "who": []
 },
@@ -458,6 +521,7 @@
 "link": "https://www.helloshop.info/news/info/20261209_212048.html",
 "name": "12/11（金）『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』臨時出店情報",
 "sort": "2026-12-09T18:50:49+09:00",
+"stores": [],
 "title": "12/11（金）『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』臨時出店情報",
 "who": [
 "morningmusume"
@@ -487,6 +551,11 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_212025.html",
 "name": "『2026 クリスマスカード＆フォト』",
 "sort": "2026-12-09T18:21:44+09:00",
+"stores": [
+"nagoya",
+"osaka",
+"webstore"
+],
 "title": "『2026 クリスマスカード＆フォト』",
 "who": [
 "morningmusume",
@@ -521,6 +590,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_211983.html",
 "name": "『おなまえ缶バッジ』",
 "sort": "2026-12-09T18:20:20+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "『おなまえ缶バッジ』",
 "who": [
 "morningmusume",
@@ -549,6 +622,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_212015.html",
 "name": "『コレクション商品 モーニング娘。衣装キーホルダー 第二弾』",
 "sort": "2026-12-09T18:19:04+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "『コレクション商品 モーニング娘。衣装キーホルダー 第二弾』",
 "who": [
 "morningmusume"
@@ -571,6 +648,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_211976.html",
 "name": "『モーニング娘。'26 ＜ Lonely...But not Alone ／ YesかNoか私か ＞ フィギュアスタンドキーホルダー』",
 "sort": "2026-12-09T18:18:14+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "『モーニング娘。'26 ＜ Lonely...But not Alone ／ YesかNoか私か ＞ フィギュアスタンドキーホルダー』",
 "who": [
 "morningmusume"
@@ -593,6 +674,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_211964.html",
 "name": "『小田さくら 卒業記念 ポストカードセット／アクリルスタンドパネル／フィギュアスタンドキーホルダー』",
 "sort": "2026-12-09T18:17:21+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "『小田さくら 卒業記念 ポストカードセット／アクリルスタンドパネル／フィギュアスタンドキーホルダー』",
 "who": [
 "morningmusume"
@@ -615,6 +700,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_211957.html",
 "name": "『小田さくら 卒業記念 B2ポスター』",
 "sort": "2026-12-09T18:16:06+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "『小田さくら 卒業記念 B2ポスター』",
 "who": [
 "morningmusume"
@@ -637,6 +726,10 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261209_211896.html",
 "name": "12/11（金）～1/3（日）受注予約商品『小田さくら プレイバック フィギュアスタンドキーホルダー』",
 "sort": "2026-12-09T18:15:05+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "12/11（金）～1/3（日）受注予約商品『小田さくら プレイバック フィギュアスタンドキーホルダー』",
 "who": [
 "morningmusume"
@@ -659,6 +752,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261209_211890.html",
 "name": "モーニング娘。'26 生写真『“Lonely...But not Alone／YesかNoか私か”発売記念パート2』",
 "sort": "2026-12-09T18:08:10+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "モーニング娘。'26 生写真『“Lonely...But not Alone／YesかNoか私か”発売記念パート2』",
 "who": [
 "morningmusume"
@@ -681,6 +778,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261209_211885.html",
 "name": "モーニング娘。'26 生写真『幸せでいてね 小田さくらさん』",
 "sort": "2026-12-09T18:07:15+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "モーニング娘。'26 生写真『幸せでいてね 小田さくらさん』",
 "who": [
 "morningmusume"
@@ -703,6 +804,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261209_211876.html",
 "name": "モーニング娘。'26 生写真『“ハロ！コン 2026”ライブバーション』",
 "sort": "2026-12-09T18:05:29+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "モーニング娘。'26 生写真『“ハロ！コン 2026”ライブバーション』",
 "who": [
 "morningmusume"
@@ -725,6 +830,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261209_211872.html",
 "name": "小田さくら 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light -”』",
 "sort": "2026-12-09T18:03:09+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "小田さくら 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light -”』",
 "who": [
 "morningmusume"
@@ -747,6 +856,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261209_211867.html",
 "name": "小田さくら 生写真『“Shopオリジナル ギークコア”パート1・パート2』",
 "sort": "2026-12-09T18:02:45+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "小田さくら 生写真『“Shopオリジナル ギークコア”パート1・パート2』",
 "who": [
 "morningmusume"
@@ -769,6 +882,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261209_211858.html",
 "name": "小田さくら 生写真『“小田さくら 卒業記念”パート3・パート4・パート5』",
 "sort": "2026-12-09T18:00:26+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "小田さくら 生写真『“小田さくら 卒業記念”パート3・パート4・パート5』",
 "who": [
 "morningmusume"
@@ -791,6 +908,10 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261208_211880.html",
 "name": "モーニング娘。'26 生写真『“ Shopオリジナル レトロポップ”パート2』",
 "sort": "2026-12-08T18:06:27+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "モーニング娘。'26 生写真『“ Shopオリジナル レトロポップ”パート2』",
 "who": [
 "morningmusume"
@@ -813,6 +934,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261207_211778.html",
 "name": "モーニング娘。'26 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～”ライブバーション』",
 "sort": "2026-12-07T18:10:15+09:00",
+"stores": [],
 "title": "モーニング娘。'26 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～”ライブバーション』",
 "who": [
 "morningmusume"
@@ -836,6 +958,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261207_211749.html",
 "name": "牧野真莉愛 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～”』",
 "sort": "2026-12-07T18:01:57+09:00",
+"stores": [],
 "title": "牧野真莉愛 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～”』",
 "who": [
 "morningmusume",
@@ -860,6 +983,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261207_211753.html",
 "name": "牧野真莉愛 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light -”』",
 "sort": "2026-12-07T18:00:21+09:00",
+"stores": [],
 "title": "牧野真莉愛 生写真『“モーニング娘。'26 コンサートツアー春 - Rays Of Light -”』",
 "who": [
 "morningmusume",
@@ -889,6 +1013,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261205_211706.html",
 "name": "『＜ Shopオリジナル ギークコア ＞フィギュアスタンドキーホルダー』",
 "sort": "2026-12-05T11:59:31+09:00",
+"stores": [],
 "title": "『＜ Shopオリジナル ギークコア ＞フィギュアスタンドキーホルダー』",
 "who": [
 "morningmusume",
@@ -917,6 +1042,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261205_211696.html",
 "name": "『モーニング娘。'26 ＜ Lonely...But not Alone ／ YesかNoか私か ＞ フィギュアスタンドキーホルダー』",
 "sort": "2026-12-05T11:58:10+09:00",
+"stores": [],
 "title": "『モーニング娘。'26 ＜ Lonely...But not Alone ／ YesかNoか私か ＞ フィギュアスタンドキーホルダー』",
 "who": [
 "morningmusume"
@@ -939,6 +1065,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261205_211666.html",
 "name": "『つばきファクトリー ミニフォト』",
 "sort": "2026-12-05T11:57:52+09:00",
+"stores": [],
 "title": "『つばきファクトリー ミニフォト』",
 "who": [
 "tsubakifactory"
@@ -961,6 +1088,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261205_211691.html",
 "name": "『つばきファクトリー＜ Concert Costume ＞ フィギュアスタンドキーホルダー』",
 "sort": "2026-12-05T11:57:13+09:00",
+"stores": [],
 "title": "『つばきファクトリー＜ Concert Costume ＞ フィギュアスタンドキーホルダー』",
 "who": [
 "tsubakifactory"
@@ -983,6 +1111,7 @@
 "link": "https://www.helloshop.info/news/info/20261204_211682.html",
 "name": "12/11（金）『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』臨時出店情報",
 "sort": "2026-12-04T19:00:51+09:00",
+"stores": [],
 "title": "12/11（金）『モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～』臨時出店情報",
 "who": [
 "morningmusume"
@@ -1005,6 +1134,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261203_211327.html",
 "name": "DVD・Blu-ray『モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～』★Shop限定特典写真付き★",
 "sort": "2026-12-03T19:00:30+09:00",
+"stores": [],
 "title": "DVD・Blu-ray『モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～』★Shop限定特典写真付き★",
 "who": [
 "morningmusume"
@@ -1027,6 +1157,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261203_211447.html",
 "name": "『小田さくら 卒業記念 ポストカード5枚セット／フィギュアスタンドキーホルダー』",
 "sort": "2026-12-03T18:15:18+09:00",
+"stores": [],
 "title": "『小田さくら 卒業記念 ポストカード5枚セット／フィギュアスタンドキーホルダー』",
 "who": [
 "morningmusume"
@@ -1051,6 +1182,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211455.html",
 "name": "モーニング娘。'26／アンジュルム／Juice=Juice 生写真『“ Shopオリジナル ウィッシュコア ”パート2』",
 "sort": "2026-12-03T18:13:48+09:00",
+"stores": [],
 "title": "モーニング娘。'26／アンジュルム／Juice=Juice 生写真『“ Shopオリジナル ウィッシュコア ”パート2』",
 "who": [
 "morningmusume",
@@ -1076,6 +1208,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211450.html",
 "name": "BEYOOOOONDS／OCHA NORMA 生写真『“ Shopオリジナル 令和ガーリー ”パート2』",
 "sort": "2026-12-03T18:12:00+09:00",
+"stores": [],
 "title": "BEYOOOOONDS／OCHA NORMA 生写真『“ Shopオリジナル 令和ガーリー ”パート2』",
 "who": [
 "beyooooonds",
@@ -1099,6 +1232,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211438.html",
 "name": "モーニング娘。'26 生写真『“Lonely...But not Alone／YesかNoか私か”発売記念パート1』",
 "sort": "2026-12-03T18:11:31+09:00",
+"stores": [],
 "title": "モーニング娘。'26 生写真『“Lonely...But not Alone／YesかNoか私か”発売記念パート1』",
 "who": [
 "morningmusume"
@@ -1121,6 +1255,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211431.html",
 "name": "小田さくら 生写真『“小田さくら 卒業記念”パート1・パート2』",
 "sort": "2026-12-03T18:10:01+09:00",
+"stores": [],
 "title": "小田さくら 生写真『“小田さくら 卒業記念”パート1・パート2』",
 "who": [
 "morningmusume"
@@ -1143,6 +1278,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211425.html",
 "name": "大阪店限定 『OCHA NORMA 北原もも 大阪店来店写真』",
 "sort": "2026-12-03T18:03:34+09:00",
+"stores": [],
 "title": "大阪店限定 『OCHA NORMA 北原もも 大阪店来店写真』",
 "who": [
 "ocha-norma"
@@ -1165,6 +1301,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211421.html",
 "name": "大阪店限定 『宮本佳林 大阪店来店写真』",
 "sort": "2026-12-03T18:01:36+09:00",
+"stores": [],
 "title": "大阪店限定 『宮本佳林 大阪店来店写真』",
 "who": [
 "sotsugyo"
@@ -1187,6 +1324,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261203_211417.html",
 "name": "大阪店限定 『佐々木莉佳子 大阪店来店写真』",
 "sort": "2026-12-03T18:00:03+09:00",
+"stores": [],
 "title": "大阪店限定 『佐々木莉佳子 大阪店来店写真』",
 "who": [
 "sotsugyo"
@@ -1209,6 +1347,7 @@
 "link": "https://www.helloshop.info/news/info/20261130_208353.html",
 "name": "12/1（火）～『モーニング娘。'26 小田さくら 卒業記念キャンペーン』開催！",
 "sort": "2026-11-30T18:30:09+09:00",
+"stores": [],
 "title": "12/1（火）～『モーニング娘。'26 小田さくら 卒業記念キャンペーン』開催！",
 "who": [
 "morningmusume"
@@ -1235,6 +1374,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261129_211380.html",
 "name": "杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデー生写真『Birthday Memorial』",
 "sort": "2026-11-29T17:59:07+09:00",
+"stores": [],
 "title": "杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデー生写真『Birthday Memorial』",
 "who": [
 "morningmusume",
@@ -1265,6 +1405,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261129_211364.html",
 "name": "『杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデーメッセージカード』",
 "sort": "2026-11-29T17:58:30+09:00",
+"stores": [],
 "title": "『杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデーメッセージカード』",
 "who": [
 "morningmusume",
@@ -1295,6 +1436,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261129_211356.html",
 "name": "『杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデーキーホルダー』",
 "sort": "2026-11-29T17:57:29+09:00",
+"stores": [],
 "title": "『杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデーキーホルダー』",
 "who": [
 "morningmusume",
@@ -1325,6 +1467,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261128_211347.html",
 "name": "『杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデーコースター』",
 "sort": "2026-11-28T18:00:46+09:00",
+"stores": [],
 "title": "『杉原明紗／川名凜／有澤一華／川嶋美楓／小野田紗栞／豫風瑠乃／清野桃々姫／平井美葉 バースデーコースター』",
 "who": [
 "morningmusume",
@@ -1360,6 +1503,7 @@
 "link": "https://www.helloshop.info/shop/20261127_172998.html",
 "name": "2026-2027 年末年始（12/29～1/3）名古屋大須店・大阪店 営業時間のお知らせ",
 "sort": "2026-11-27T18:00:00+09:00",
+"stores": [],
 "title": "2026-2027 年末年始（12/29～1/3）名古屋大須店・大阪店 営業時間のお知らせ",
 "who": [
 "morningmusume",
@@ -1390,6 +1534,7 @@
 "link": "https://www.helloshop.info/shop/20261127_151466.html",
 "name": "12/8（火）〜12/15（火）大阪店 臨時休業のお知らせ",
 "sort": "2026-11-27T00:00:59+09:00",
+"stores": [],
 "title": "12/8（火）〜12/15（火）大阪店 臨時休業のお知らせ",
 "who": []
 },
@@ -1410,6 +1555,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261126_201364.html",
 "name": "アンジュルム Blu-ray『ANGERME 2026 Spring final 陰と陽 DUALITY』",
 "sort": "2026-11-26T18:30:51+09:00",
+"stores": [],
 "title": "アンジュルム Blu-ray『ANGERME 2026 Spring final 陰と陽 DUALITY』",
 "who": [
 "angerme"
@@ -1438,6 +1584,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261126_211212.html",
 "name": "『スライド缶タブレット』",
 "sort": "2026-11-26T18:10:39+09:00",
+"stores": [],
 "title": "『スライド缶タブレット』",
 "who": [
 "morningmusume",
@@ -1472,6 +1619,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261126_114339.html",
 "name": "『グループ缶バッジ』",
 "sort": "2026-11-26T18:05:49+09:00",
+"stores": [],
 "title": "『グループ缶バッジ』",
 "who": [
 "morningmusume",
@@ -1500,6 +1648,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261126_211319.html",
 "name": "小田さくら 生写真『“小田さくら プレイバック”パート1・パート2』",
 "sort": "2026-11-26T18:00:32+09:00",
+"stores": [],
 "title": "小田さくら 生写真『“小田さくら プレイバック”パート1・パート2』",
 "who": [
 "morningmusume"
@@ -1522,6 +1671,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261126_211216.html",
 "name": "橋田歩果 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
 "sort": "2026-11-26T17:59:11+09:00",
+"stores": [],
 "title": "橋田歩果 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
 "who": [
 "rosychronicle"
@@ -1544,6 +1694,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261126_211285.html",
 "name": "大阪店限定 『アンジュルム 橋迫鈴＆長野桃羽 大阪店来店写真』",
 "sort": "2026-11-26T17:32:31+09:00",
+"stores": [],
 "title": "大阪店限定 『アンジュルム 橋迫鈴＆長野桃羽 大阪店来店写真』",
 "who": [
 "angerme"
@@ -1566,6 +1717,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261126_211280.html",
 "name": "大阪店限定 『OCHA NORMA 広本瑠璃＆米村姫良々 大阪店来店写真』",
 "sort": "2026-11-26T17:30:38+09:00",
+"stores": [],
 "title": "大阪店限定 『OCHA NORMA 広本瑠璃＆米村姫良々 大阪店来店写真』",
 "who": [
 "ocha-norma"
@@ -1588,6 +1740,7 @@
 "link": "https://www.helloshop.info/news/event/20261125_211256.html",
 "name": "12/19（土）大阪店にて『山岸理子 トークイベント』開催決定！！",
 "sort": "2026-11-25T17:00:16+09:00",
+"stores": [],
 "title": "12/19（土）大阪店にて『山岸理子 トークイベント』開催決定！！",
 "who": [
 "sotsugyo"
@@ -1610,6 +1763,7 @@
 "link": "https://www.helloshop.info/news/event/20261125_211251.html",
 "name": "12/19（土）大阪店にて『山岸理子 生写真・グッズ発売サイン会』開催決定！！",
 "sort": "2026-11-25T16:59:07+09:00",
+"stores": [],
 "title": "12/19（土）大阪店にて『山岸理子 生写真・グッズ発売サイン会』開催決定！！",
 "who": [
 "sotsugyo"
@@ -1632,6 +1786,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261125_211263.html",
 "name": "大阪店にて販売『山岸理子 生写真・グッズ』",
 "sort": "2026-11-25T16:58:11+09:00",
+"stores": [],
 "title": "大阪店にて販売『山岸理子 生写真・グッズ』",
 "who": [
 "sotsugyo"
@@ -1654,6 +1809,7 @@
 "link": "https://www.helloshop.info/news/info/20261124_171410.html",
 "name": "11/28（土）・11/29（日）名古屋大須店・大阪店『BEYOOOOONDS メンバー直筆ソロサイン入りポスター』プレゼントのお知らせ",
 "sort": "2026-11-24T18:00:12+09:00",
+"stores": [],
 "title": "11/28（土）・11/29（日）名古屋大須店・大阪店『BEYOOOOONDS メンバー直筆ソロサイン入りポスター』プレゼントのお知らせ",
 "who": [
 "beyooooonds"
@@ -1676,6 +1832,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261124_211201.html",
 "name": "『Juice＝Juice新聞 2026年末号』",
 "sort": "2026-11-24T12:00:56+09:00",
+"stores": [],
 "title": "『Juice＝Juice新聞 2026年末号』",
 "who": [
 "juicejuice"
@@ -1698,6 +1855,7 @@
 "link": "https://www.helloshop.info/news/event/20261120_211193.html",
 "name": "12/23（水）大阪店にて 『＜ハロショ大阪二人会 第五十席＞～BEYOOOOONDS 西田汐里＆小島はな～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "sort": "2026-11-20T18:00:49+09:00",
+"stores": [],
 "title": "12/23（水）大阪店にて 『＜ハロショ大阪二人会 第五十席＞～BEYOOOOONDS 西田汐里＆小島はな～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "who": [
 "beyooooonds"
@@ -1720,6 +1878,9 @@
 "link": "https://www.helloshop.info/shop/20261119_211243.html",
 "name": "e-LineUP!Mall内ハロー！プロジェクト オフィシャルショップWebStore 緊急メンテナンスのお知らせ",
 "sort": "2026-11-19T20:00:58+09:00",
+"stores": [
+"webstore"
+],
 "title": "e-LineUP!Mall内ハロー！プロジェクト オフィシャルショップWebStore 緊急メンテナンスのお知らせ",
 "who": []
 },
@@ -1740,6 +1901,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261119_208138.html",
 "name": "BEYOOOOONDS CDシングル『笑止千万／勝利のセンタク』",
 "sort": "2026-11-19T18:30:37+09:00",
+"stores": [],
 "title": "BEYOOOOONDS CDシングル『笑止千万／勝利のセンタク』",
 "who": [
 "beyooooonds"
@@ -1762,6 +1924,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261119_211181.html",
 "name": "『UTB 2027年1月号（アップトゥボーイVol.369）』★杉山結菜 Shop限定L判特典写真付き★",
 "sort": "2026-11-19T18:25:33+09:00",
+"stores": [],
 "title": "『UTB 2027年1月号（アップトゥボーイVol.369）』★杉山結菜 Shop限定L判特典写真付き★",
 "who": [
 "beyooooonds"
@@ -1790,6 +1953,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261119_203561.html",
 "name": "生写真『ハロー！プロジェクト オフィシャルショップ 26th Anniversary』",
 "sort": "2026-11-19T18:00:27+09:00",
+"stores": [],
 "title": "生写真『ハロー！プロジェクト オフィシャルショップ 26th Anniversary』",
 "who": [
 "morningmusume",
@@ -1817,6 +1981,7 @@
 "link": "https://www.helloshop.info/news/info/20261119_211166.html",
 "name": "11/21（土）～11/23（月/祝）『ハロショポイント2倍キャンペーン』",
 "sort": "2026-11-19T00:31:57+09:00",
+"stores": [],
 "title": "11/21（土）～11/23（月/祝）『ハロショポイント2倍キャンペーン』",
 "who": []
 },
@@ -1837,6 +2002,7 @@
 "link": "https://www.helloshop.info/news/info/20261118_210816.html",
 "name": "11/20（金）『つばきファクトリー 福田真琳バースデーイベント2026 in 名古屋』臨時出店情報",
 "sort": "2026-11-18T18:00:01+09:00",
+"stores": [],
 "title": "11/20（金）『つばきファクトリー 福田真琳バースデーイベント2026 in 名古屋』臨時出店情報",
 "who": [
 "tsubakifactory"
@@ -1859,6 +2025,7 @@
 "link": "https://www.helloshop.info/news/event/20261117_211142.html",
 "name": "12/17（木）大阪店にて 『＜ハロショ大阪独演会 第二十席＞～佐藤優樹～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "sort": "2026-11-17T18:00:09+09:00",
+"stores": [],
 "title": "12/17（木）大阪店にて 『＜ハロショ大阪独演会 第二十席＞～佐藤優樹～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "who": [
 "sotsugyo"
@@ -1881,6 +2048,10 @@
 "link": "https://www.helloshop.info/news/info/20261113_211135.html",
 "name": "11/21（土）・11/22（日）名古屋大須店・大阪店『譜久村聖 直筆サイン入りポスター』プレゼントのお知らせ",
 "sort": "2026-11-13T15:00:22+09:00",
+"stores": [
+"nagoya",
+"osaka"
+],
 "title": "11/21（土）・11/22（日）名古屋大須店・大阪店『譜久村聖 直筆サイン入りポスター』プレゼントのお知らせ",
 "who": [
 "sotsugyo"
@@ -1906,6 +2077,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261112_210869.html",
 "name": "ハロプロ研修生 DVD『Hello! Project 研修生発表会 2026 6月 〜若葉〜』",
 "sort": "2026-11-12T18:32:55+09:00",
+"stores": [],
 "title": "ハロプロ研修生 DVD『Hello! Project 研修生発表会 2026 6月 〜若葉〜』",
 "who": [
 "morningmusume",
@@ -1931,6 +2103,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261112_201748.html",
 "name": "譜久村聖 CDシングル『もうどうでもよくなっちゃった／もしも』",
 "sort": "2026-11-12T18:31:58+09:00",
+"stores": [],
 "title": "譜久村聖 CDシングル『もうどうでもよくなっちゃった／もしも』",
 "who": [
 "sotsugyo"
@@ -1959,6 +2132,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261112_211084.html",
 "name": "『＜ Shopオリジナル レトロポップ ＞メタルキーホルダー』",
 "sort": "2026-11-12T18:30:23+09:00",
+"stores": [],
 "title": "『＜ Shopオリジナル レトロポップ ＞メタルキーホルダー』",
 "who": [
 "morningmusume",
@@ -1987,6 +2161,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261112_211112.html",
 "name": "松本わかな 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
 "sort": "2026-11-12T18:29:03+09:00",
+"stores": [],
 "title": "松本わかな 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
 "who": [
 "angerme"
@@ -2009,6 +2184,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261112_211090.html",
 "name": "大阪店限定 『アンジュルム 平山遊季 大阪店来店写真』",
 "sort": "2026-11-12T18:28:38+09:00",
+"stores": [],
 "title": "大阪店限定 『アンジュルム 平山遊季 大阪店来店写真』",
 "who": [
 "angerme"
@@ -2031,6 +2207,7 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261112_211087.html",
 "name": "大阪店限定 『つばきファクトリー 秋山眞緒 大阪店来店写真』",
 "sort": "2026-11-12T18:27:33+09:00",
+"stores": [],
 "title": "大阪店限定 『つばきファクトリー 秋山眞緒 大阪店来店写真』",
 "who": [
 "tsubakifactory"
@@ -2053,6 +2230,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261112_211105.html",
 "name": "秋山眞緒（つばきファクトリー）卒業記念『Graduation Memorial CD』",
 "sort": "2026-11-12T18:27:13+09:00",
+"stores": [],
 "title": "秋山眞緒（つばきファクトリー）卒業記念『Graduation Memorial CD』",
 "who": [
 "tsubakifactory"
@@ -2075,6 +2253,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261111_210873.html",
 "name": "11/13（金）～ 11/29（日）予約受付 DVD・Blu-ray『モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～』★Shop限定特典写真13枚セット付き★",
 "sort": "2026-11-11T18:00:34+09:00",
+"stores": [],
 "title": "11/13（金）～ 11/29（日）予約受付 DVD・Blu-ray『モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～』★Shop限定特典写真13枚セット付き★",
 "who": [
 "morningmusume"
@@ -2103,6 +2282,7 @@
 "link": "https://www.helloshop.info/news/info/20261110_165221.html",
 "name": "11/11（水）～11/23（月/祝）『ハロー！プロジェクト オフィシャルショップ 26th Anniversary』開催！",
 "sort": "2026-11-10T18:00:07+09:00",
+"stores": [],
 "title": "11/11（水）～11/23（月/祝）『ハロー！プロジェクト オフィシャルショップ 26th Anniversary』開催！",
 "who": [
 "morningmusume",
@@ -2132,6 +2312,9 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261106_210840.html",
 "name": "BEYOOOOONDS 生写真『“BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]”ライブバーション』",
 "sort": "2026-11-06T18:01:13+09:00",
+"stores": [
+"webstore"
+],
 "title": "BEYOOOOONDS 生写真『“BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]”ライブバーション』",
 "who": [
 "beyooooonds"
@@ -2155,6 +2338,9 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261106_210836.html",
 "name": "高瀬くるみ 生写真『“BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]”』",
 "sort": "2026-11-06T18:00:49+09:00",
+"stores": [
+"webstore"
+],
 "title": "高瀬くるみ 生写真『“BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]”』",
 "who": [
 "beyooooonds"
@@ -2178,6 +2364,7 @@
 "link": "https://www.helloshop.info/shop/20261106_210831.html",
 "name": "新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ",
 "sort": "2026-11-06T12:00:15+09:00",
+"stores": [],
 "title": "新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ",
 "who": []
 },
@@ -2198,6 +2385,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261105_210806.html",
 "name": "Blu-ray『BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]』★Shop限定特典写真付き★",
 "sort": "2026-11-05T18:28:34+09:00",
+"stores": [],
 "title": "Blu-ray『BEYOOOOONDS CONCERT 2026 SPRING [HIGH! TENSION BEYOSCOOOOOPE]』★Shop限定特典写真付き★",
 "who": [
 "beyooooonds"
@@ -2220,6 +2408,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261105_210801.html",
 "name": "OCHA NORMA 西﨑美空 写真集 『MIKU』★Shop限定L判特典写真付き★",
 "sort": "2026-11-05T18:27:26+09:00",
+"stores": [],
 "title": "OCHA NORMA 西﨑美空 写真集 『MIKU』★Shop限定L判特典写真付き★",
 "who": [
 "ocha-norma"
@@ -2249,6 +2438,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261105_210878.html",
 "name": "11/7（土）～11/15（日）受注予約商品『2027カレンダー』",
 "sort": "2026-11-05T00:00:25+09:00",
+"stores": [
+"webstore"
+],
 "title": "11/7（土）～11/15（日）受注予約商品『2027カレンダー』",
 "who": [
 "morningmusume",
@@ -2277,6 +2469,7 @@
 "link": "https://www.helloshop.info/news/event/20261104_192004.html",
 "name": "11/22（日）大阪店にて『八木沙季イベント』開催決定！！",
 "sort": "2026-11-04T18:00:43+09:00",
+"stores": [],
 "title": "11/22（日）大阪店にて『八木沙季イベント』開催決定！！",
 "who": [
 "other"
@@ -2300,6 +2493,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261029_210795.html",
 "name": "『浅倉樹々 2027年 カレンダー』★Shop限定L判特典写真付き★",
 "sort": "2026-10-29T18:34:44+09:00",
+"stores": [
+"webstore"
+],
 "title": "『浅倉樹々 2027年 カレンダー』★Shop限定L判特典写真付き★",
 "who": [
 "sotsugyo"
@@ -2322,6 +2518,7 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261029_210787.html",
 "name": "ロージークロニクル CDシングル『だって大凶じゃん☆／なじられたって泣けない 愛されたって泣けない』",
 "sort": "2026-10-29T18:30:23+09:00",
+"stores": [],
 "title": "ロージークロニクル CDシングル『だって大凶じゃん☆／なじられたって泣けない 愛されたって泣けない』",
 "who": [
 "rosychronicle"
@@ -2346,6 +2543,9 @@
 "link": "https://www.helloshop.info/goods-all/photo/20261029_210783.html",
 "name": "櫻井梨央／谷本安美 バースデー生写真『Birthday Memorial』",
 "sort": "2026-10-29T18:06:17+09:00",
+"stores": [
+"webstore"
+],
 "title": "櫻井梨央／谷本安美 バースデー生写真『Birthday Memorial』",
 "who": [
 "morningmusume",
@@ -2371,6 +2571,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261029_210780.html",
 "name": "『櫻井梨央／谷本安美 バースデーメッセージカード』",
 "sort": "2026-10-29T18:04:05+09:00",
+"stores": [
+"webstore"
+],
 "title": "『櫻井梨央／谷本安美 バースデーメッセージカード』",
 "who": [
 "morningmusume",
@@ -2396,6 +2599,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261029_210774.html",
 "name": "『櫻井梨央／谷本安美 バースデーキーホルダー』",
 "sort": "2026-10-29T18:01:41+09:00",
+"stores": [
+"webstore"
+],
 "title": "『櫻井梨央／谷本安美 バースデーキーホルダー』",
 "who": [
 "morningmusume",
@@ -2421,6 +2627,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261029_210770.html",
 "name": "『櫻井梨央／谷本安美 バースデーコースター』",
 "sort": "2026-10-29T18:00:25+09:00",
+"stores": [
+"webstore"
+],
 "title": "『櫻井梨央／谷本安美 バースデーコースター』",
 "who": [
 "morningmusume",
@@ -2443,6 +2652,9 @@
 "link": "https://www.helloshop.info/goods-all/goods/20261028_210756.html",
 "name": "10/29（木）～11/8（日）WebStore二次受注予約商品『秋山眞緒 プレイバック フィギュアスタンドキーホルダー』",
 "sort": "2026-10-28T15:00:33+09:00",
+"stores": [
+"webstore"
+],
 "title": "10/29（木）～11/8（日）WebStore二次受注予約商品『秋山眞緒 プレイバック フィギュアスタンドキーホルダー』",
 "who": [
 "tsubakifactory"
