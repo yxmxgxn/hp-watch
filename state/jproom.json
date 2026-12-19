@@ -2944,6 +2944,22 @@
 "status": null,
 "title": "5thシングル発売記念 ミニライブ＆一言お話し会"
 },
+"h3b9046de4022cc66": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
+},
 "h3bd62936e298830c": {
 "artists": [
 5
@@ -3039,6 +3055,22 @@
 "start": "13:00",
 "status": null,
 "title": "OBSラジオ「土イチ de much-on!」"
+},
+"h3d367da95050f5e2": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-18",
+"end": "20:58",
+"isFc": false,
+"label": null,
+"link": "https://www.fukushima-tv.co.jp/program/musictime.html",
+"members": [],
+"note": "※コメント",
+"start": "20:54",
+"status": null,
+"title": "福島テレビ「MUSIC TIME」"
 },
 "h3d6c0b146f968965": {
 "artists": [
@@ -3793,6 +3825,23 @@
 "start": "18:00",
 "status": null,
 "title": "梅棒21st STAGE『ラヴ・オール!!』石田亜佑美出演！"
+},
+"h5356bbfe263ae5b5": {
+"artists": [
+5,
+11
+],
+"category": "MAGAZINE",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "CDジャーナル2027冬号"
 },
 "h535c2943a68ab74e": {
 "artists": [
@@ -7243,6 +7292,22 @@
 "status": null,
 "title": "石川テレビ「N-18 凸」"
 },
+"hab59c71066dd0be7": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "12:00",
+"isFc": false,
+"label": null,
+"link": "https://www.knb.ne.jp/bangumi/asanama/",
+"members": [],
+"note": "※コメント",
+"start": "08:30",
+"status": null,
+"title": "KNB「とれたてワイド朝生！」"
+},
 "hab8090f288ae271b": {
 "artists": [
 11
@@ -7795,6 +7860,22 @@
 "status": null,
 "title": "＜ハロショ大阪独演会 第十六席＞～石田亜佑美～"
 },
+"hb9916674da77b007": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "11:00",
+"isFc": false,
+"label": null,
+"link": "https://www.obc1314.co.jp/bangumi/tokimeki/",
+"members": [],
+"note": "※生出演",
+"start": "09:00",
+"status": null,
+"title": "OBC「～ときめきラジオ～ 若宮テイ子のハッピー・パラダイス」"
+},
 "hb9bd5e986c83dd96": {
 "artists": [
 40
@@ -7894,6 +7975,22 @@
 "start": null,
 "status": null,
 "title": "今日は小関舞の誕生日です！"
+},
+"hbc57b38daabcebce": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-18",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.ncctv.co.jp/5ch/musiclove/",
+"members": [],
+"note": "",
+"start": "25:25",
+"status": null,
+"title": "長崎文化放送「みゅーじっくら部」"
 },
 "hbc5bc097326953b4": {
 "artists": [
@@ -8125,6 +8222,22 @@
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
+},
+"hc3cc770fbdb1ee27": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://fm807.jp/program/tj/",
+"members": [],
+"note": "",
+"start": "18:20",
+"status": null,
+"title": "FM徳島「T-Joint」"
 },
 "hc49c3a2241a5d29a": {
 "artists": [
@@ -10387,23 +10500,6 @@
 "status": null,
 "title": "HERO GATE"
 },
-"s2174": {
-"artists": [
-5,
-11
-],
-"category": "MAGAZINE",
-"date": "2026-12-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "",
-"members": [],
-"note": "",
-"start": null,
-"status": null,
-"title": "CDジャーナル2027冬号"
-},
 "s2184": {
 "artists": [
 11
@@ -10579,22 +10675,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」「Parfait Party」"
-},
-"s2411": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-18",
-"end": "25:45",
-"isFc": false,
-"label": null,
-"link": "https://www.ncctv.co.jp/5ch/musiclove/",
-"members": [],
-"note": "",
-"start": "25:25",
-"status": null,
-"title": "長崎文化放送「みゅーじっくら部」"
 },
 "s2432": {
 "artists": [
@@ -11444,22 +11524,6 @@
 "status": null,
 "title": "テレビせとうち「ピリッとサタデー」"
 },
-"s2512": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-18",
-"end": "18:30",
-"isFc": false,
-"label": null,
-"link": "https://fm807.jp/program/tj/",
-"members": [],
-"note": "",
-"start": "18:20",
-"status": null,
-"title": "FM徳島「T-Joint」"
-},
 "s2513": {
 "artists": [
 11
@@ -11489,6 +11553,22 @@
 "members": [],
 "note": "",
 "start": "19:55",
+"status": null,
+"title": "FM滋賀「MUSIC BREAK」"
+},
+"s2515": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-25",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.e-radio.co.jp/",
+"members": [],
+"note": "",
+"start": "20:55",
 "status": null,
 "title": "FM滋賀「MUSIC BREAK」"
 },
@@ -11796,22 +11876,6 @@
 "status": null,
 "title": "＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント"
 },
-"s2553": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-18",
-"end": "20:58",
-"isFc": false,
-"label": null,
-"link": "https://www.fukushima-tv.co.jp/program/musictime.html",
-"members": [],
-"note": "※コメント",
-"start": "20:54",
-"status": null,
-"title": "福島テレビ「MUSIC TIME」"
-},
 "s2554": {
 "artists": [
 11
@@ -11859,38 +11923,6 @@
 "start": "11:00",
 "status": null,
 "title": "AIR-G’「土曜日の遊び」"
-},
-"s2596": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-18",
-"end": "11:00",
-"isFc": false,
-"label": null,
-"link": "https://www.obc1314.co.jp/bangumi/tokimeki/",
-"members": [],
-"note": "※生出演",
-"start": "09:00",
-"status": null,
-"title": "OBC「～ときめきラジオ～ 若宮テイ子のハッピー・パラダイス」"
-},
-"s2597": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-18",
-"end": "12:00",
-"isFc": false,
-"label": null,
-"link": "https://www.knb.ne.jp/bangumi/asanama/",
-"members": [],
-"note": "※コメント",
-"start": "08:30",
-"status": null,
-"title": "KNB「とれたてワイド朝生！」"
 },
 "s2610": {
 "artists": [
@@ -11940,22 +11972,6 @@
 "status": null,
 "title": "FM山形「レコメンド！」"
 },
-"s794": {
-"artists": [
-10
-],
-"category": "STAGE",
-"date": "2026-12-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
-"members": [],
-"note": "サンシャイン劇場（東京）",
-"start": null,
-"status": null,
-"title": "タクフェス第14弾「北の島から」"
-},
 "s795": {
 "artists": [
 10
@@ -11989,5 +12005,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612181800-6jyBTgu0sfkhGz1Z"
+"versionDir": "2612191800-g1ngoyKaBJZJo9QF"
 }

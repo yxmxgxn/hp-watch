@@ -462,6 +462,15 @@
 "start": "2027-03-27",
 "title": "イベント「カーボンニュートラルを考える 2027 by SATOYAMA & SATOUMI movement」開催決定！！"
 },
+"/rosychronicle/event/3bbfd0efacf488518d0e07ac7e129a2722b008f3034a4eae72ad1c44b1748b3f/": {
+"artists": [
+676
+],
+"end": "2027-01-19",
+"link": "/rosychronicle/event/3bbfd0efacf488518d0e07ac7e129a2722b008f3034a4eae72ad1c44b1748b3f/",
+"start": "2027-01-19",
+"title": "ロージークロニクル「GiRLS POWER LiVE supported by STARIGHT」出演！"
+},
 "/rosychronicle/event/603fccb379bf2c215982dbd34c52a9b9364a1347514f761b46992b2b05eda5ae/": {
 "artists": [
 676
@@ -533,6 +542,15 @@
 "link": "/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
 "start": "2027-01-27",
 "title": "つばきファクトリー 2027年2月17日発売4thアルバム『4th -daybreak-』発売記念イベント【一覧】"
+},
+"/tsubakifactory/event/a1c7fdc1e4323318d1ef929a59bb82d25121f7c2de96a2b96ad76074f50f6f57/": {
+"artists": [
+477
+],
+"end": "2027-03-08",
+"link": "/tsubakifactory/event/a1c7fdc1e4323318d1ef929a59bb82d25121f7c2de96a2b96ad76074f50f6f57/",
+"start": "2027-03-08",
+"title": "つばきファクトリー BAND LIVE 2027 SPRING「Blaze Up」"
 },
 "/tsubakifactory/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
 "artists": [
@@ -12213,6 +12231,27 @@
 "status": null,
 "title": "NBCラジオ「MUSIC WOLF」"
 },
+"h2ff2dcd7218d3000": {
+"artists": [
+3,
+36
+],
+"category": "WEB",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/watch?v=Fhy9BC0peWA",
+"members": [
+621,
+643,
+644
+],
+"note": "",
+"start": "21:00",
+"status": null,
+"title": "YouTube「【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」。さくらいりんご集合！【SONIC PICO PARK / オーバークック】」"
+},
 "h2ff64b1ccb97be6a": {
 "artists": [
 676
@@ -13955,6 +13994,24 @@
 "status": null,
 "title": "テレビ朝日「バラバラマンスリー『モーニング娘。'26のちょっと大人になったので確かめに行きます。』」"
 },
+"h38eb8a87b9444829": {
+"artists": [
+585
+],
+"category": "MAGAZINE",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+496
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "CDジャーナル2027冬号"
+},
 "h38f9919e39979567": {
 "artists": [
 477
@@ -15579,6 +15636,26 @@
 "status": null,
 "title": "今日は小野田紗栞（つばきファクトリー）の26歳の誕生日です！"
 },
+"h3fcfd85b6826986e": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-18",
+"end": "23:00",
+"isFc": false,
+"label": null,
+"link": "https://hfm.jp/program/music-voice/",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "22:55",
+"status": null,
+"title": "広島FM「MUSIC VOICE」"
+},
 "h3ff77666d3e42c43": {
 "artists": [
 634
@@ -16612,6 +16689,33 @@
 "status": null,
 "title": "今日は野中美希（モーニング娘。'26）の28歳の誕生日です！"
 },
+"h465ce4509e003317": {
+"artists": [
+477
+],
+"category": "CONCERT",
+"date": "2027-03-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a1c7fdc1e4323318d1ef929a59bb82d25121f7c2de96a2b96ad76074f50f6f57/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "川口総合文化センター リリア フカガワみらいホール（埼玉）",
+"start": "19:15",
+"status": null,
+"title": "つばきファクトリー BAND LIVE 2027 SPRING「Blaze Up」"
+},
 "h46868f2a84fd9eeb": {
 "artists": [
 634
@@ -17553,6 +17657,24 @@
 "start": "16:45",
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
+},
+"h4ae5a23a34987013": {
+"artists": [
+477
+],
+"category": "EVENT",
+"date": "2026-12-18",
+"end": null,
+"isFc": true,
+"label": null,
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=3V1nPJeuDSem5AR8",
+"members": [
+519
+],
+"note": "LANDMARK HALL （神奈川）",
+"start": null,
+"status": null,
+"title": "つばきファクトリー 小野田紗栞バースデーイベント2026"
 },
 "h4af29377cfa83962": {
 "artists": [
@@ -27581,6 +27703,33 @@
 "start": "24:45",
 "status": null,
 "title": "岩手めんこいテレビ「BEATNIKS」"
+},
+"h795f54365a20f1e9": {
+"artists": [
+477
+],
+"category": "CONCERT",
+"date": "2027-03-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/a1c7fdc1e4323318d1ef929a59bb82d25121f7c2de96a2b96ad76074f50f6f57/",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "川口総合文化センター リリア フカガワみらいホール（埼玉）",
+"start": "16:30",
+"status": null,
+"title": "つばきファクトリー BAND LIVE 2027 SPRING「Blaze Up」"
 },
 "h79702c3c99355d48": {
 "artists": [
@@ -37781,6 +37930,27 @@
 "start": "19:57",
 "status": null,
 "title": "NHK総合「うたコン」"
+},
+"ha902adeb30a0ce8f": {
+"artists": [
+3,
+36
+],
+"category": "WEB",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://live.nicovideo.jp/watch/lv352031767",
+"members": [
+621,
+643,
+644
+],
+"note": "※本編終了後、ニコ生「ファミ通チャンネル」にておまけ配信を予定。",
+"start": "21:00",
+"status": null,
+"title": "ニコニコ生放送「【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」。さくらいりんご集合！【SONIC PICO PARK / オーバークック】」"
 },
 "ha93678db00c03603": {
 "artists": [
@@ -52734,6 +52904,25 @@
 "status": null,
 "title": "37thシングル発売記念 ミニライブ＆お見送り会"
 },
+"hf6b31aca655824cc": {
+"artists": [
+477
+],
+"category": "STREAM",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [
+663,
+671
+],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 第四十九席＞～つばきファクトリー土居楓奏＆西村乙輝～トークイベント"
+},
 "hf6c10b3e6870ad76": {
 "artists": [
 477
@@ -53772,6 +53961,32 @@
 "start": null,
 "status": null,
 "title": "発売日｜モーニング娘。'26 コンサートツアー秋「超 Heartful 11 コスモス」～小田さくら FINAL～"
+},
+"hfafa614a27f934b4": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2026-12-18",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/d40d71fbba5046383a72600c9d4cefc4532be0bb4a82fc236f307bfc3685bcf6/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "横浜赤レンガホール （神奈川）",
+"start": null,
+"status": null,
+"title": "エアトリ presents 毎日がクリスマス 2026"
 },
 "hfb061afcd6fb08c6": {
 "artists": [
@@ -55124,32 +55339,6 @@
 "status": null,
 "title": "今日はアンジュルムの結成日です！"
 },
-"s1412": {
-"artists": [
-676
-],
-"category": "EVENT",
-"date": "2026-12-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/d40d71fbba5046383a72600c9d4cefc4532be0bb4a82fc236f307bfc3685bcf6/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "横浜赤レンガホール （神奈川）",
-"start": null,
-"status": null,
-"title": "エアトリ presents 毎日がクリスマス 2026"
-},
 "s1441": {
 "artists": [
 676
@@ -55250,24 +55439,6 @@
 "status": null,
 "title": "3WAYポーチ付き Gacha FAN BOOK"
 },
-"s1829": {
-"artists": [
-477
-],
-"category": "EVENT",
-"date": "2026-12-18",
-"end": null,
-"isFc": true,
-"label": null,
-"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=3V1nPJeuDSem5AR8",
-"members": [
-519
-],
-"note": "LANDMARK HALL （神奈川）",
-"start": null,
-"status": null,
-"title": "つばきファクトリー 小野田紗栞バースデーイベント2026"
-},
 "s1866": {
 "artists": [
 585,
@@ -55336,25 +55507,6 @@
 "start": null,
 "status": null,
 "title": "Juice=Juice 川嶋美楓バースデーイベント2027"
-},
-"s1932": {
-"artists": [
-477
-],
-"category": "STREAM",
-"date": "2026-12-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://helloproject-stream.com/",
-"members": [
-663,
-671
-],
-"note": "※配信終了日",
-"start": null,
-"status": null,
-"title": "＜ハロショ大阪二人会 第四十九席＞～つばきファクトリー土居楓奏＆西村乙輝～トークイベント"
 },
 "s1939": {
 "artists": [
@@ -57292,26 +57444,6 @@
 "status": null,
 "title": "RSK山陽放送「キューン！MUSIC」"
 },
-"s2298": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-18",
-"end": "23:00",
-"isFc": false,
-"label": null,
-"link": "https://hfm.jp/program/music-voice/",
-"members": [
-524,
-591,
-709
-],
-"note": "",
-"start": "22:55",
-"status": null,
-"title": "広島FM「MUSIC VOICE」"
-},
 "s2312": {
 "artists": [
 676
@@ -57683,24 +57815,6 @@
 "status": null,
 "title": "ロージークロニクル 松原ユリヤバースデーイベント2027"
 },
-"s2497": {
-"artists": [
-585
-],
-"category": "MAGAZINE",
-"date": "2026-12-18",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "",
-"members": [
-496
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "CDジャーナル2027冬号"
-},
 "s2504": {
 "artists": [
 676
@@ -57990,47 +58104,58 @@
 "status": null,
 "title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
 },
-"s2600": {
+"s2598": {
 "artists": [
-3,
-36
+477
 ],
-"category": "WEB",
-"date": "2026-12-18",
+"category": "TICKET",
+"date": "2027-02-13",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "https://live.nicovideo.jp/watch/lv352031767",
+"link": "/event/a1c7fdc1e4323318d1ef929a59bb82d25121f7c2de96a2b96ad76074f50f6f57/",
 "members": [
-621,
-643,
-644
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
 ],
-"note": "※本編終了後、ニコ生「ファミ通チャンネル」にておまけ配信を予定。",
-"start": "21:00",
+"note": "3/8(月) 川口総合文化センター リリア フカガワみらいホール（埼玉）公演",
+"start": null,
 "status": null,
-"title": "ニコニコ生放送「【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」。さくらいりんご集合！【SONIC PICO PARK / オーバークック】」"
+"title": "発売日｜つばきファクトリー BAND LIVE 2027 SPRING「Blaze Up」"
 },
-"s2601": {
+"s2599": {
 "artists": [
-3,
-36
+676
 ],
-"category": "WEB",
-"date": "2026-12-18",
+"category": "EVENT",
+"date": "2027-01-19",
 "end": null,
 "isFc": false,
 "label": null,
-"link": "https://www.youtube.com/watch?v=Fhy9BC0peWA",
+"link": "/event/3bbfd0efacf488518d0e07ac7e129a2722b008f3034a4eae72ad1c44b1748b3f/",
 "members": [
-621,
-643,
-644
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
 ],
-"note": "",
-"start": "21:00",
+"note": "Zepp DiverCity(TOKYO) （東京）",
+"start": null,
 "status": null,
-"title": "YouTube「【ハロプロ】モーニング娘。'26櫻井梨央とJuice=Juice石山咲良・遠藤彩加里の「ハロ通GAMES」。さくらいりんご集合！【SONIC PICO PARK / オーバークック】」"
+"title": "GiRLS POWER LiVE supported by STARIGHT"
 },
 "s2603": {
 "artists": [
@@ -58107,5 +58232,5 @@
 "title": "テレビ東京「プレミアMelodiX!」"
 }
 },
-"versionDir": "2612181800-6jyBTgu0sfkhGz1Z"
+"versionDir": "2612191800-g1ngoyKaBJZJo9QF"
 }
