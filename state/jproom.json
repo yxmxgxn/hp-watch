@@ -101,15 +101,6 @@
 "start": "2027-02-07",
 "title": "稲場愛香 Live Tour 2027～LOVElectric～"
 },
-"/masaki_satou/event/006feb74b8da455d4d8e8d30b5f54904965d113acebc5cffe84c79f8d2b7cc76/": {
-"artists": [
-11
-],
-"end": "2026-12-19",
-"link": "/masaki_satou/event/006feb74b8da455d4d8e8d30b5f54904965d113acebc5cffe84c79f8d2b7cc76/",
-"start": "2026-11-02",
-"title": "佐藤優樹 2026年12月16日発売3rdシングル『Dominant Life!/紅い花』発売記念イベント【一覧】"
-},
 "/masaki_satou/event/b739ebb7a9d7fb34af94621156139af16691eb87cda6315b7846fd28574e8734/": {
 "artists": [
 11
@@ -1069,6 +1060,22 @@
 "start": "22:00",
 "status": null,
 "title": "CBCラジオ「推しマシ」"
+},
+"h0843c1f7d52d2f53": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "11:30",
+"isFc": false,
+"label": null,
+"link": "https://www.webtsc.com/program/pirisat/",
+"members": [],
+"note": "",
+"start": "11:00",
+"status": null,
+"title": "テレビせとうち「ピリッとサタデー」"
 },
 "h08ade29676d22f7f": {
 "artists": [
@@ -2928,6 +2935,22 @@
 "status": null,
 "title": "NHK-FM「ミュージックライン」"
 },
+"h3b04556a8ba5f6f4": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "25:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmnorth.co.jp/jhitsfloor/",
+"members": [],
+"note": "",
+"start": "24:00",
+"status": null,
+"title": "FM NORTH WAVE「J-HITS FLOOR」"
+},
 "h3b2aa3d53467d403": {
 "artists": [
 40
@@ -3167,6 +3190,22 @@
 "start": "21:00",
 "status": null,
 "title": "Kiss FM KOBE「LiVEMAX presents YUSUKE YAMAMOTO moving on」"
+},
+"h40d4ef205edf95c2": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "12:00",
+"isFc": false,
+"label": null,
+"link": "http://www.fmnagano.co.jp/whatfmn/satd/index.html",
+"members": [],
+"note": "※コメント",
+"start": "11:00",
+"status": null,
+"title": "FM長野「SATURDAY D」"
 },
 "h41472420bf066c4d": {
 "artists": [
@@ -3826,6 +3865,22 @@
 "status": null,
 "title": "梅棒21st STAGE『ラヴ・オール!!』石田亜佑美出演！"
 },
+"h52eed4e17e7161e7": {
+"artists": [
+483
+],
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "11:55",
+"isFc": false,
+"label": null,
+"link": "https://www.air-g.co.jp/doasobi/",
+"members": [],
+"note": "※生出演",
+"start": "11:00",
+"status": null,
+"title": "AIR-G’「土曜日の遊び」"
+},
 "h5356bbfe263ae5b5": {
 "artists": [
 5,
@@ -3890,6 +3945,22 @@
 "start": null,
 "status": null,
 "title": "竹内朱莉が描く日本酒ラベル「雪月風花」限定発売記念イベント"
+},
+"h539eca3775483e0c": {
+"artists": [
+11
+],
+"category": "EVENT",
+"date": "2026-12-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b64b698882963db7ae293d44220c05d033cf9cf9e0ef3ccfd461003f6d23d764/",
+"members": [],
+"note": "神戸ハーバーランド（兵庫）",
+"start": null,
+"status": null,
+"title": "3rdシングル発売記念 ミニライブ＆一言お話し会"
 },
 "h53a0c3475e793f6b": {
 "artists": [
@@ -4740,6 +4811,22 @@
 "start": "14:00",
 "status": null,
 "title": "宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Parfait Party」"
+},
+"h68aff6a1ceb59b17": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
 },
 "h6922dd5bad7a4872": {
 "artists": [
@@ -6167,6 +6254,22 @@
 "status": null,
 "title": "タクフェス第14弾「北の島から」"
 },
+"h8df6c7a81bd7dd84": {
+"artists": [
+483
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "24:58",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [],
+"note": "",
+"start": "24:28",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
 "h8e54a25237eb040d": {
 "artists": [
 40
@@ -6371,6 +6474,22 @@
 "start": "19:30",
 "status": null,
 "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」"
+},
+"h91c0d80e459dbfcc": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-12-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/62a9cebc9105f97f7a693b695ba1e334716ee3c51f030d2b5d7f125255bf9321/",
+"members": [],
+"note": "HMV札幌ステラプレイス（北海道）",
+"start": null,
+"status": null,
+"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
 },
 "h92936cba70cad7ae": {
 "artists": [
@@ -6746,6 +6865,22 @@
 "status": null,
 "title": "『石田亜佑美カレンダー2027』発売記念イベント"
 },
+"h9bf807ebaaf62211": {
+"artists": [
+483
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "06:15",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
+"members": [],
+"note": "※再放送",
+"start": "05:45",
+"status": null,
+"title": "HBCテレビ「キタコイ」"
+},
 "h9d6a761210089070": {
 "artists": [
 40
@@ -6761,6 +6896,22 @@
 "start": null,
 "status": null,
 "title": "5thシングル発売記念 WithLIVEオンライン個別お話し会"
+},
+"h9d8e8d07e0b70c53": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "08:00",
+"isFc": false,
+"label": null,
+"link": "https://www.htb.co.jp/ichimoni/",
+"members": [],
+"note": "",
+"start": "06:30",
+"status": null,
+"title": "HTB「イチモニ！」"
 },
 "h9daad0f042049957": {
 "artists": [
@@ -6922,6 +7073,22 @@
 "start": "25:00",
 "status": null,
 "title": "ABC朝日放送「小西陸斗 #よどオシ！」"
+},
+"ha25ecf933ac6cd53": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "07:30",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/homeruchan/",
+"members": [],
+"note": "",
+"start": "06:30",
+"status": null,
+"title": "MBSテレビ「土曜のあさはほめるちゃん」"
 },
 "ha268fc23ae14aa39": {
 "artists": [
@@ -7179,6 +7346,22 @@
 "start": "14:30",
 "status": null,
 "title": "FM AICHI「AFTERNOON COLORS」"
+},
+"ha6e9bbf4a6c38862": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-19",
+"end": "25:10",
+"isFc": false,
+"label": null,
+"link": "https://www.fct.co.jp/program/2johan/",
+"members": [],
+"note": "※放送予定\n※コメント",
+"start": "24:55",
+"status": null,
+"title": "福島中央テレビ「二畳半レコード」"
 },
 "ha7652b30b2d2ee72": {
 "artists": [
@@ -8371,6 +8554,22 @@
 "start": "24:55",
 "status": null,
 "title": "福島中央テレビ「二畳半レコード」"
+},
+"hc85e6602c8ebb45f": {
+"artists": [
+59
+],
+"category": "RADIO",
+"date": "2026-12-19",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs1179.com/yando/",
+"members": [],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "MBSラジオ「ヤングタウン土曜日」"
 },
 "hc88af292427160ff": {
 "artists": [
@@ -9954,7 +10153,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -9974,7 +10173,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10010,7 +10209,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10050,7 +10249,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10260,22 +10459,6 @@
 "status": null,
 "title": "西乃風ブラン堂 ～西日本の魅力、お茶の間にもっと届けるDOOOOO！～"
 },
-"s1934": {
-"artists": [
-11
-],
-"category": "EVENT",
-"date": "2026-12-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/b64b698882963db7ae293d44220c05d033cf9cf9e0ef3ccfd461003f6d23d764/",
-"members": [],
-"note": "神戸ハーバーランド（兵庫）",
-"start": null,
-"status": null,
-"title": "3rdシングル発売記念 ミニライブ＆一言お話し会"
-},
 "s2039": {
 "artists": [
 10
@@ -10292,28 +10475,12 @@
 "status": null,
 "title": "HARUKA KUDO LIVE 2026 REW:NEW"
 },
-"s2136": {
+"s2140": {
 "artists": [
 483
 ],
 "category": "TV",
-"date": "2026-12-19",
-"end": "24:58",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/tv/kitakoi/",
-"members": [],
-"note": "",
-"start": "24:28",
-"status": null,
-"title": "HBCテレビ「キタコイ」"
-},
-"s2139": {
-"artists": [
-483
-],
-"category": "TV",
-"date": "2026-12-19",
+"date": "2026-12-26",
 "end": "06:15",
 "isFc": false,
 "label": null,
@@ -10323,22 +10490,6 @@
 "start": "05:45",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
-},
-"s2144": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-12-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/62a9cebc9105f97f7a693b695ba1e334716ee3c51f030d2b5d7f125255bf9321/",
-"members": [],
-"note": "HMV札幌ステラプレイス（北海道）",
-"start": null,
-"status": null,
-"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
 },
 "s2145": {
 "artists": [
@@ -10611,22 +10762,6 @@
 "start": null,
 "status": null,
 "title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
-},
-"s2360": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-19",
-"end": "25:00",
-"isFc": false,
-"label": null,
-"link": "https://www.fmnorth.co.jp/jhitsfloor/",
-"members": [],
-"note": "",
-"start": "24:00",
-"status": null,
-"title": "FM NORTH WAVE「J-HITS FLOOR」"
 },
 "s2361": {
 "artists": [
@@ -11492,38 +11627,6 @@
 "status": null,
 "title": "JFN系列「ハラミちゃんのハラミファソRadio♪」"
 },
-"s2491": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-19",
-"end": "08:00",
-"isFc": false,
-"label": null,
-"link": "https://www.htb.co.jp/ichimoni/",
-"members": [],
-"note": "",
-"start": "06:30",
-"status": null,
-"title": "HTB「イチモニ！」"
-},
-"s2508": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-19",
-"end": "11:30",
-"isFc": false,
-"label": null,
-"link": "https://www.webtsc.com/program/pirisat/",
-"members": [],
-"note": "",
-"start": "11:00",
-"status": null,
-"title": "テレビせとうち「ピリッとサタデー」"
-},
 "s2513": {
 "artists": [
 11
@@ -11764,38 +11867,6 @@
 "status": null,
 "title": "舞台『ワンダンス on STAGE』"
 },
-"s2531": {
-"artists": [
-5
-],
-"category": "TV",
-"date": "2026-12-19",
-"end": "07:30",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs.jp/homeruchan/",
-"members": [],
-"note": "",
-"start": "06:30",
-"status": null,
-"title": "MBSテレビ「土曜のあさはほめるちゃん」"
-},
-"s2543": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-19",
-"end": "12:00",
-"isFc": false,
-"label": null,
-"link": "http://www.fmnagano.co.jp/whatfmn/satd/index.html",
-"members": [],
-"note": "※コメント",
-"start": "11:00",
-"status": null,
-"title": "FM長野「SATURDAY D」"
-},
 "s2545": {
 "artists": [
 483
@@ -11876,53 +11947,21 @@
 "status": null,
 "title": "＜ハロショ大阪独演会 第二十一席＞～浅倉樹々～トークイベント"
 },
-"s2554": {
+"s2580": {
 "artists": [
-11
+33
 ],
 "category": "TV",
-"date": "2026-12-19",
-"end": "25:10",
+"date": "2027-01-09",
+"end": "24:58",
 "isFc": false,
 "label": null,
-"link": "https://www.fct.co.jp/program/2johan/",
-"members": [],
-"note": "※放送予定\n※コメント",
-"start": "24:55",
-"status": null,
-"title": "福島中央テレビ「二畳半レコード」"
-},
-"s2575": {
-"artists": [
-59
-],
-"category": "RADIO",
-"date": "2026-12-19",
-"end": "23:30",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs1179.com/yando/",
+"link": "https://www.hbc.co.jp/tv/kitakoi/",
 "members": [],
 "note": "",
-"start": "22:00",
+"start": "24:28",
 "status": null,
-"title": "MBSラジオ「ヤングタウン土曜日」"
-},
-"s2595": {
-"artists": [
-483
-],
-"category": "RADIO",
-"date": "2026-12-19",
-"end": "11:55",
-"isFc": false,
-"label": null,
-"link": "https://www.air-g.co.jp/doasobi/",
-"members": [],
-"note": "※生出演",
-"start": "11:00",
-"status": null,
-"title": "AIR-G’「土曜日の遊び」"
+"title": "HBCテレビ「キタコイ」"
 },
 "s2610": {
 "artists": [
@@ -11972,22 +12011,6 @@
 "status": null,
 "title": "FM山形「レコメンド！」"
 },
-"s795": {
-"artists": [
-10
-],
-"category": "STAGE",
-"date": "2026-12-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
-"members": [],
-"note": "サンシャイン劇場（東京）",
-"start": null,
-"status": null,
-"title": "タクフェス第14弾「北の島から」"
-},
 "s796": {
 "artists": [
 10
@@ -12005,5 +12028,5 @@
 "title": "タクフェス第14弾「北の島から」"
 }
 },
-"versionDir": "2612191800-g1ngoyKaBJZJo9QF"
+"versionDir": "2612201800-sRIoXAzyK83BbpnE"
 }
