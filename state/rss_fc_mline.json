@@ -32,6 +32,38 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-21T18:00:00+09:00",
+"fcgroups": [
+"nakajimasaki"
+],
+"guid": "mline-02xB4fUndvSMePYh",
+"html": "<p>ニュース ・ 2026.12.21</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=02xB4fUndvSMePYh\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=02xB4fUndvSMePYh",
+"name": "「Hello! Project 研修生発表会 2026 12月 ～光星～」配信決定！",
+"sort": "2026-12-2199",
+"title": "2026.12.21 [ニュース] 「Hello! Project 研修生発表会 2026 12月 ～光星～」配信決定！"
+},
+{
+"cat": "チケット",
+"categories": [
+"チケット"
+],
+"date": "2026-12-21T18:00:00+09:00",
+"fcgroups": [
+"suzukiairi"
+],
+"guid": "mline-NtPT6qTz3b9ESPS3",
+"html": "<p>チケット ・ 2026.12.21</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=NtPT6qTz3b9ESPS3\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=NtPT6qTz3b9ESPS3",
+"name": "鈴木愛理出演『SUSTAINABLE BEAUTY FES 2027 -Butterfly Effect-』FC先行受付のお知らせ",
+"sort": "2026-12-2198",
+"title": "2026.12.21 [チケット] 鈴木愛理出演『SUSTAINABLE BEAUTY FES 2027 -Butterfly Effect-』FC先行受付のお知らせ"
+},
+{
 "cat": "FCイベント",
 "categories": [
 "FCイベント"
@@ -4727,36 +4759,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Z6XxyjKbqbdfx5z6",
 "sort": "2026-06-1235",
 "title": "2026.06.12 [ニュース] 「Hello! Projectデジタルコレクション」に新トレカが追加されました！"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-06-09T12:00:00+09:00",
-"fcgroups": [
-"suzukiairi"
-],
-"guid": "mline-h9502a04b20cd",
-"html": "<p>コンテンツ ・ 2026.06.09</p><p><a href=\"https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/staff_report.php?CategoryClear=on&@rst=all",
-"sort": "2026-06-0938",
-"title": "2026.06.09 [コンテンツ] スタッフレポートを更新しました。"
-},
-{
-"cat": "グッズ",
-"categories": [
-"グッズ"
-],
-"date": "2026-06-09T12:00:00+09:00",
-"fcgroups": [
-"suzukiairi"
-],
-"guid": "mline-Fg706UGwaSwhJ6UD",
-"html": "<p>グッズ ・ 2026.06.09</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=Fg706UGwaSwhJ6UD\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Fg706UGwaSwhJ6UD",
-"sort": "2026-06-0937",
-"title": "2026.06.09 [グッズ] 【CM公開！】　【DVD】「鈴木愛理バースデーイベント2026 第9回あいりまにあ会」"
 }
 ],
 "people": [

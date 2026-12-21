@@ -11,6 +11,39 @@
 },
 "items": [
 {
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-21T18:00:00+09:00",
+"fcgroups": [
+"helloprokenshusei",
+"rosychronicle"
+],
+"guid": "fc-2qXzr2MJtwy41r3z",
+"html": "<p>配信 ・ 2026.12.21</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=2qXzr2MJtwy41r3z\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=2qXzr2MJtwy41r3z",
+"name": "「Hello! Project 研修生発表会 2026 12月 ～光星～」配信決定！",
+"sort": "2026-12-2199",
+"title": "2026.12.21 [配信] 「Hello! Project 研修生発表会 2026 12月 ～光星～」配信決定！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-21T18:00:00+09:00",
+"fcgroups": [
+"juicejuice"
+],
+"guid": "fc-hkR6961WMTwTkdn5",
+"html": "<p>ニュース ・ 2026.12.21</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=hkR6961WMTwTkdn5\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=hkR6961WMTwTkdn5",
+"name": "Juice=Juice出演「ミュージックステーション　SUPER LIVE 2026」観覧募集のお知らせ",
+"sort": "2026-12-2198",
+"title": "2026.12.21 [ニュース] Juice=Juice出演「ミュージックステーション　SUPER LIVE 2026」観覧募集のお知らせ"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
