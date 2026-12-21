@@ -1,5 +1,5 @@
 {
-"etag": "\"fb0708cf47883702e1bf0da1ee26842d\"",
+"etag": "\"922e9bf015835bc6f7af13f08de927bb\"",
 "items": [
 {
 "categories": [
@@ -23,6 +23,36 @@
 "title": "1/22（金）大阪店にて 『＜ハロショ大阪二人会 第五十一席＞～モーニング娘。’27岡村ほまれ＆井上春華～トークイベント』開催＆【HELLO! PROJECT STREAM】にて配信決定！",
 "who": [
 "morningmusume"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"モーニング娘。'26",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-21T00:00:26+09:00",
+"general": false,
+"guid": "shop-212690",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261221_212690.html",
+"name": "『UTB 2027年2月号（アップトゥボーイvol.370）』",
+"sort": "2026-12-21T00:00:26+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka"
+],
+"title": "『UTB 2027年2月号（アップトゥボーイvol.370）』",
+"who": [
+"morningmusume",
+"sotsugyo"
 ]
 },
 {
