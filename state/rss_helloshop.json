@@ -1,6 +1,46 @@
 {
-"etag": "\"04ab6cf1343a18db5fac2d0b47acd4af\"",
+"etag": "\"ef195a5948585bd1303ea87e336345fa\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル",
+"ハロプロ卒業メンバー",
+"その他"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-21T00:00:00+09:00",
+"general": false,
+"guid": "shop-212661",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261221_212661.html",
+"name": "WebStore予約受付『MOLESKINE for つんく♂パンチライン』★先行予約特典★",
+"sort": "2026-12-21T00:00:00+09:00",
+"stores": [
+"webstore"
+],
+"title": "WebStore予約受付『MOLESKINE for つんく♂パンチライン』★先行予約特典★",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle",
+"sotsugyo",
+"other"
+]
+},
 {
 "categories": [
 "グッズ",
