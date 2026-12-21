@@ -36,6 +36,38 @@
 "categories": [
 "FCイベント"
 ],
+"date": "2026-12-21T16:00:00+09:00",
+"fcgroups": [
+"nakajimasaki"
+],
+"guid": "mline-h97cf5bc6ad1f",
+"html": "<p>FCイベント ・ 2026.12.21</p><p><a href=\"https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp9000\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp9000",
+"name": "スペシャル会員ポイントプレゼント【チケット9000】情報更新！",
+"sort": "2026-12-2199",
+"title": "2026.12.21 [FCイベント] スペシャル会員ポイントプレゼント【チケット9000】情報更新！"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-21T16:00:00+09:00",
+"fcgroups": [
+"nakajimasaki"
+],
+"guid": "mline-jgT37JVNM2jFthKm",
+"html": "<p>FCイベント ・ 2026.12.21</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=jgT37JVNM2jFthKm\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=jgT37JVNM2jFthKm",
+"name": "★ファンクラブ会員限定イベント★『中島早貴バースデーイベント2027～トークとライブとチョコ少々～』開催決定！",
+"sort": "2026-12-2198",
+"title": "2026.12.21 [FCイベント] ★ファンクラブ会員限定イベント★『中島早貴バースデーイベント2027～トークとライブとチョコ少々～』開催決定！"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
 "date": "2026-12-18T17:00:00+09:00",
 "fcgroups": [
 "yaguchimari"
@@ -4725,36 +4757,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Fg706UGwaSwhJ6UD",
 "sort": "2026-06-0937",
 "title": "2026.06.09 [グッズ] 【CM公開！】　【DVD】「鈴木愛理バースデーイベント2026 第9回あいりまにあ会」"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-06-06T12:00:00+09:00",
-"fcgroups": [
-"iikuboharuna"
-],
-"guid": "mline-5pKWzI9vaMdnQZ6Y",
-"html": "<p>チケット ・ 2026.06.06</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=5pKWzI9vaMdnQZ6Y\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=5pKWzI9vaMdnQZ6Y",
-"sort": "2026-06-0642",
-"title": "2026.06.06 [チケット] 飯窪春菜出演舞台、紀伊國屋書店創業100周年記念公演「第三舞台2026」『パレイドリア』FC先行受付のお知らせ"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-06-03T12:00:00+09:00",
-"fcgroups": [
-"iikuboharuna"
-],
-"guid": "mline-Ug5zgA3ifFw72ALz",
-"html": "<p>チケット ・ 2026.06.03</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=Ug5zgA3ifFw72ALz\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Ug5zgA3ifFw72ALz",
-"sort": "2026-06-0341",
-"title": "2026.06.03 [チケット] 飯窪春菜出演 123seasons AND ENDLESS『Anti Clockwise sprinter』FC先行受付のお知らせ"
 }
 ],
 "people": [
