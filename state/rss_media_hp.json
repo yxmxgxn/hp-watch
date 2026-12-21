@@ -3,6 +3,30 @@
 {
 "categories": [
 "TV",
+"Juice=Juice：井上玲音"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-21T13:00:00+09:00",
+"general": false,
+"groups": [
+"36"
+],
+"guid": "hp-media-hf3824db166c7f378",
+"html": "<p>出演: Juice=Juice：井上玲音</p><ul><li><a href=\"https://bs.tbs.co.jp/sis/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=BS-TBS%E3%80%8CSound+Inn+S%E3%80%8D&amp;dates=20270117T180000%2F20270117T190000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://bs.tbs.co.jp/sis/",
+"name": "BS-TBS「Sound Inn S」",
+"sort": "2027-01-17 18:00",
+"title": "[TV] 1/17(日) 18:00 BS-TBS「Sound Inn S」",
+"who": [
+"juicejuice",
+"rei_inoue"
+]
+},
+{
+"categories": [
+"TV",
 "ロージークロニクル：小野田華凜・島川波菜・上村麗菜"
 ],
 "cats": [
@@ -3399,6 +3423,7 @@
 "hf2911bbd3ed76888": "2026-12-08",
 "hf326bbbeaf3498ab": "2026-11-06",
 "hf350c84e09a551d9": "2026-12-09",
+"hf3824db166c7f378": "2027-01-17",
 "hf3f23faac78a2437": "2026-11-13",
 "hf434cb696c1aa646": "2026-11-27",
 "hf4a4a69751412f6a": "2026-12-11",
@@ -3574,7 +3599,8 @@
 "s2600": "2026-12-18",
 "s2601": "2026-12-18",
 "s2604": "2026-12-23",
-"s2605": "2026-12-21"
+"s2605": "2026-12-21",
+"s2654": "2027-01-17"
 },
 "series": {
 "MAGAZINE|ワニブックスアップトゥボーイ連載さくらをつける": "2026-12-04",
