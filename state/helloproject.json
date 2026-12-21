@@ -20639,6 +20639,24 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
 },
+"h5879086d671dc423": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-20",
+"end": "19:00",
+"isFc": false,
+"label": null,
+"link": "https://bs.tbs.co.jp/sis/",
+"members": [
+67
+],
+"note": "",
+"start": "18:00",
+"status": null,
+"title": "BS-TBS「Sound Inn S」"
+},
 "h589297ffe5ab9211": {
 "artists": [
 36
@@ -38639,6 +38657,24 @@
 "status": null,
 "title": "6thシングル発売記念 WithLIVE オンラインお話し会"
 },
+"hacd8750517dbbf65": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-20",
+"end": "25:30",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/nanami/",
+"members": [
+496
+],
+"note": "",
+"start": "25:00",
+"status": null,
+"title": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」"
+},
 "had1aadf9d14d5a71": {
 "artists": [
 477
@@ -52539,6 +52575,32 @@
 "status": null,
 "title": "テレビ朝日「深夜のダイアン」"
 },
+"hf39c88c3afa76dbd": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2026-12-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "大阪・ITM棟4Fイベントスペース（大阪）",
+"start": null,
+"status": null,
+"title": "4thシングル発売記念 forTUNE musicイベント"
+},
 "hf3ae1c4d067f0c56": {
 "artists": [
 29
@@ -55505,32 +55567,6 @@
 "status": null,
 "title": "今日はアンジュルムの結成日です！"
 },
-"s1441": {
-"artists": [
-676
-],
-"category": "EVENT",
-"date": "2026-12-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/282f99b7376c9a85cef549dc3f60967f27c161d41cac9c7078923659b75556fa/",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "大阪・ITM棟4Fイベントスペース（大阪）",
-"start": null,
-"status": null,
-"title": "4thシングル発売記念 forTUNE musicイベント"
-},
 "s1694": {
 "artists": [
 585
@@ -56634,24 +56670,6 @@
 "status": null,
 "title": "アンジュルム 伊勢鈴蘭・川名凜バースデーイベント in 大阪"
 },
-"s2211": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-20",
-"end": "25:30",
-"isFc": false,
-"label": null,
-"link": "https://www.1242.com/nanami/",
-"members": [
-496
-],
-"note": "",
-"start": "25:00",
-"status": null,
-"title": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」"
-},
 "s2217": {
 "artists": [
 477
@@ -56775,24 +56793,6 @@
 "start": null,
 "status": null,
 "title": "BEYOOOOONDS/SeasoningS FCイベント2027 ～Triple Flavor 2～"
-},
-"s2253": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-20",
-"end": "19:00",
-"isFc": false,
-"label": null,
-"link": "https://bs.tbs.co.jp/sis/",
-"members": [
-67
-],
-"note": "",
-"start": "18:00",
-"status": null,
-"title": "BS-TBS「Sound Inn S」"
 },
 "s2258": {
 "artists": [
@@ -58019,6 +58019,26 @@
 "status": null,
 "title": "JAPAN JAM 2027"
 },
+"s2579": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2027-02-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/9146d3f1b9cc06d95433d49caa99074a338318fa/",
+"members": [
+588,
+611,
+664
+],
+"note": "ミッドランドスクエア シネマ2 （愛知）",
+"start": null,
+"status": null,
+"title": "ロージークロニクル 小野田華凜・村越彩菜・相馬優芽バースデーイベント2027 in 名古屋"
+},
 "s2590": {
 "artists": [
 477
@@ -58217,7 +58237,100 @@
 "start": "26:50",
 "status": null,
 "title": "テレビ東京「プレミアMelodiX!」"
+},
+"s2651": {
+"artists": [
+3
+],
+"category": "EVENT",
+"date": "2027-01-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+"members": [
+601,
+655
+],
+"note": "ハロー！プロジェクト オフィシャルショップ大阪店（大阪）",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十一席＞～モーニング娘。'27岡村ほまれ＆井上春華～トークイベント"
+},
+"s2652": {
+"artists": [
+3
+],
+"category": "STREAM",
+"date": "2027-02-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [
+601,
+655
+],
+"note": "※配信開始",
+"start": "18:00",
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十一席＞～モーニング娘。'27岡村ほまれ＆井上春華～トークイベント"
+},
+"s2653": {
+"artists": [
+3
+],
+"category": "STREAM",
+"date": "2027-02-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [
+601,
+655
+],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十一席＞～モーニング娘。'27岡村ほまれ＆井上春華～トークイベント"
+},
+"s2654": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2027-01-17",
+"end": "19:00",
+"isFc": false,
+"label": null,
+"link": "https://bs.tbs.co.jp/sis/",
+"members": [
+450
+],
+"note": "",
+"start": "18:00",
+"status": null,
+"title": "BS-TBS「Sound Inn S」"
+},
+"s2657": {
+"artists": [
+477
+],
+"category": "RADIO",
+"date": "2027-01-02",
+"end": "23:30",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs1179.com/yando/",
+"members": [
+610
+],
+"note": "",
+"start": "22:00",
+"status": null,
+"title": "MBSラジオ「ヤングタウン土曜日」"
 }
 },
-"versionDir": "2612201800-sRIoXAzyK83BbpnE"
+"versionDir": "2612211800-4PBgj6v3wYHz9kAJ"
 }

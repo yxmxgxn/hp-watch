@@ -27,15 +27,6 @@
 "start": "2026-12-24",
 "title": "「HARUKA KUDO LIVE 2026 REW:NEW」出演！"
 },
-"/ayumi_ishida/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/": {
-"artists": [
-10
-],
-"end": "2026-12-20",
-"link": "/ayumi_ishida/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
-"start": "2026-11-20",
-"title": "タクフェス第14弾「北の島から」出演決定！"
-},
 "/karin_miyamoto/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/": {
 "artists": [
 40
@@ -7979,6 +7970,22 @@
 "status": null,
 "title": "LoveLive! Series 15th Anniversary ラブライブ！フェス"
 },
+"hb92d2d4fb61c04b0": {
+"artists": [
+11
+],
+"category": "RELEASE",
+"date": "2026-12-16",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7724/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "配信｜「Dominant Life!/紅い花(Special Edition)」"
+},
 "hb93059d97c9fc594": {
 "artists": [
 5
@@ -9732,6 +9739,22 @@
 "status": null,
 "title": "仙台放送「杜の都musicSPACE」"
 },
+"hed3b34b9efcecc23": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-20",
+"end": "11:50",
+"isFc": false,
+"label": null,
+"link": "https://www.akita-abs.co.jp/tvprogram/zip-sunday/",
+"members": [],
+"note": "※コメント",
+"start": "11:40",
+"status": null,
+"title": "ABS秋田放送「ZIP！SUNDAY」"
+},
 "hed8f7be576141011": {
 "artists": [
 11
@@ -9912,6 +9935,22 @@
 "start": "17:15",
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
+},
+"hf2f2f7eeb69b610c": {
+"artists": [
+10
+],
+"category": "STAGE",
+"date": "2026-12-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"members": [],
+"note": "サンシャイン劇場（東京）",
+"start": null,
+"status": null,
+"title": "タクフェス第14弾「北の島から」"
 },
 "hf3089b8819d4f4c0": {
 "artists": [
@@ -10153,7 +10192,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10173,7 +10212,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10209,7 +10248,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10229,7 +10268,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10249,7 +10288,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10810,6 +10849,22 @@
 "start": null,
 "status": null,
 "title": "発売日｜宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」「Parfait Party」"
+},
+"s2416": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-28",
+"end": "11:50",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/asakara/",
+"members": [],
+"note": "※コメント",
+"start": "08:15",
+"status": null,
+"title": "NBCラジオ「あさかラ」"
 },
 "s2432": {
 "artists": [
@@ -11963,22 +12018,6 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
-"s2610": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-20",
-"end": "11:50",
-"isFc": false,
-"label": null,
-"link": "https://www.akita-abs.co.jp/tvprogram/zip-sunday/",
-"members": [],
-"note": "※コメント",
-"start": "11:40",
-"status": null,
-"title": "ABS秋田放送「ZIP！SUNDAY」"
-},
 "s2611": {
 "artists": [
 11
@@ -12011,22 +12050,86 @@
 "status": null,
 "title": "FM山形「レコメンド！」"
 },
-"s796": {
+"s2656": {
 "artists": [
 10
 ],
-"category": "STAGE",
-"date": "2026-12-20",
-"end": null,
+"category": "RADIO",
+"date": "2026-12-26",
+"end": "23:30",
 "isFc": false,
 "label": null,
-"link": "/event/c004218e9cbeb0e89f9c1524dbb7a2e1eb194d7eb82ff3a768e1d2942b531d20/",
+"link": "https://www.mbs1179.com/yando/",
 "members": [],
-"note": "サンシャイン劇場（東京）",
-"start": null,
+"note": "",
+"start": "22:00",
 "status": null,
-"title": "タクフェス第14弾「北の島から」"
+"title": "MBSラジオ「ヤングタウン土曜日」"
+},
+"s2658": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-23",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.tnc.co.jp/index",
+"members": [],
+"note": "※コメント",
+"start": "24:45",
+"status": null,
+"title": "テレビ西日本「音音音 Music Chips」"
+},
+"s2659": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-22",
+"end": "11:15",
+"isFc": false,
+"label": null,
+"link": "http://www.tnc.co.jp/store/",
+"members": [],
+"note": "※コメント",
+"start": "09:50",
+"status": null,
+"title": "テレビ西日本「ももち浜ストア」"
+},
+"s2661": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-24",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"members": [],
+"note": "※コメント",
+"start": "25:30",
+"status": null,
+"title": "長崎放送「MUSIC WOLF TV」"
+},
+"s2665": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-26",
+"end": "18:00",
+"isFc": false,
+"label": null,
+"link": "https://www.nack5.co.jp/program/hitsthetown/",
+"members": [],
+"note": "※14時台～生出演。",
+"start": "12:55",
+"status": null,
+"title": "NACK5「HITS! THE TOWN」"
 }
 },
-"versionDir": "2612201800-sRIoXAzyK83BbpnE"
+"versionDir": "2612211800-4PBgj6v3wYHz9kAJ"
 }
