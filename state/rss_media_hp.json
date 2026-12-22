@@ -2,6 +2,34 @@
 "items": [
 {
 "categories": [
+"MAGAZINE",
+"ロージークロニクル：橋田歩果・吉田姫杷・植村葉純・上村麗菜・相馬優芽"
+],
+"cats": [
+"MAGAZINE"
+],
+"date": "2026-12-22T17:00:00+09:00",
+"general": false,
+"groups": [
+"676"
+],
+"guid": "hp-media-hc675a0b7ded1be7b",
+"html": "<p>出演: ロージークロニクル：橋田歩果・吉田姫杷・植村葉純・上村麗菜・相馬優芽</p><ul><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Top+Yell+NEO+2026%E3%80%9C2027&amp;dates=20261228%2F20261229&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://helloproject.com/schedule/",
+"name": "Top Yell NEO 2026〜2027",
+"sort": "2026-12-28 ",
+"title": "[MAGAZINE] 12/28(月) Top Yell NEO 2026〜2027",
+"who": [
+"rosychronicle",
+"honoka_hashida",
+"hasumi_uemura",
+"hinoha_yoshida",
+"rena_kamimura",
+"yume_soma"
+]
+},
+{
+"categories": [
 "TV",
 "モーニング娘。'26"
 ],
@@ -3600,6 +3628,7 @@
 "hc38e38d93129f6bb": "2026-12-04",
 "hc4994c1d88e2012b": "2026-10-30",
 "hc5d92e5f5ac15383": "2026-12-18",
+"hc675a0b7ded1be7b": "2026-12-28",
 "hc7f06cefc7f5efd0": "2026-11-29",
 "hc8f8ff7193cfdf05": "2026-12-05",
 "hca1dae3d8f9a78ef": "2026-12-01",
@@ -3838,7 +3867,8 @@
 "s2669": "2027-01-01",
 "s2670": "2026-12-22",
 "s2671": "2026-12-22",
-"s2672": "2026-12-31"
+"s2672": "2026-12-31",
+"s2680": "2026-12-28"
 },
 "series": {
 "MAGAZINE|ワニブックスアップトゥボーイ連載さくらをつける": "2026-12-04",
