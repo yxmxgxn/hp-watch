@@ -3,6 +3,67 @@
 {
 "categories": [
 "TV",
+"モーニング娘。'26"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-22T16:00:00+09:00",
+"general": false,
+"groups": [
+"3"
+],
+"guid": "hp-media-h38f61666bf8637da",
+"html": "<p>出演: モーニング娘。'26</p><ul><li><a href=\"https://www.mbs.jp/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MBS%E3%80%8C%E3%83%A9%E3%82%A4%E3%83%90%E3%83%AB%E3%81%9F%E3%81%A1%E3%81%8C%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83%E8%A4%92%E3%82%81%E3%81%A6%E3%81%8F%E3%82%8B%EF%BC%81%E3%80%8D&amp;dates=20270106T002600%2F20270106T005600&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.mbs.jp/",
+"name": "MBS「ライバルたちがめっちゃ褒めてくる！」",
+"sort": "2027-01-05 24:26",
+"title": "[TV] 1/5(火) 24:26 MBS「ライバルたちがめっちゃ褒めてくる！」",
+"who": [
+"morningmusume",
+"miki_nonaka",
+"mei_yamazaki",
+"homare_okamura",
+"rio_sakurai",
+"haruka_inoue",
+"ako_yumigeta",
+"meisa_sugihara",
+"moa_suzuki",
+"hanano_ishikawa",
+"miyu_yasuda"
+]
+},
+{
+"categories": [
+"RADIO",
+"BEYOOOOONDS：清野桃々姫",
+"OCHA NORMA：米村姫良々"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-22T16:00:00+09:00",
+"general": false,
+"groups": [
+"585",
+"634"
+],
+"guid": "hp-media-h0003cd9215d47261",
+"html": "<p>出演: BEYOOOOONDS：清野桃々姫、OCHA NORMA：米村姫良々</p><p>※関東エリアのみでの放送。</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.1242.com/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=LFR&amp;t=20261229200000\">radiko タイムフリー（ニッポン放送・無料で聴けるのは関東）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E6%94%BE%E9%80%81%E3%80%8C%E7%89%A9%E8%B2%A9presents+OCHA+NORMA%E7%B1%B3%E6%9D%91%E5%A7%AB%E8%89%AF%E3%80%85%E3%81%AE%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E2%98%86%E3%82%A2%E3%83%AF%E3%83%BC%E3%80%8D&amp;dates=20261229T200000%2F20261229T210000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.1242.com/",
+"name": "ニッポン放送「物販presents OCHA NORMA米村姫良々のキラキラ☆アワー」",
+"sort": "2026-12-29 20:00",
+"title": "[RADIO] 12/29(火) 20:00 ニッポン放送「物販presents OCHA NORMA米村姫良々のキラキラ☆アワー」",
+"who": [
+"beyooooonds",
+"ochanorma",
+"momohime_kiyono",
+"kirara_yonemura"
+]
+},
+{
+"categories": [
+"TV",
 "モーニング娘。'26",
 "Juice=Juice"
 ],
@@ -3314,6 +3375,7 @@
 }
 ],
 "seen": {
+"h0003cd9215d47261": "2026-12-29",
 "h0083ac5f3c02d7f4": "2027-01-14",
 "h0095778f8424a900": "2026-12-03",
 "h013eb64d2e22125d": "2026-11-10",
@@ -3376,6 +3438,7 @@
 "h35eb00645b51ba9f": "2026-12-16",
 "h36a6023628436099": "2027-04-08",
 "h36d3441a291084af": "2026-10-24",
+"h38f61666bf8637da": "2027-01-05",
 "h392a038d6f09ead9": "2026-11-25",
 "h3d3940935bb6b2c0": "2026-11-29",
 "h3d8410caca90476c": "2026-11-10",
@@ -3769,7 +3832,9 @@
 "s2604": "2026-12-23",
 "s2605": "2026-12-21",
 "s2654": "2027-01-17",
+"s2655": "2027-01-05",
 "s2657": "2027-01-02",
+"s2668": "2026-12-29",
 "s2669": "2027-01-01",
 "s2670": "2026-12-22",
 "s2671": "2026-12-22",
