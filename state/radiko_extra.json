@@ -60,6 +60,21 @@
 ],
 "scanned": "2026-12-09"
 },
+"FRIDAY MAGIC": {
+"cands": [
+{
+"count": 2,
+"sid": "FMAICHI",
+"time": "11:30",
+"title": "FRIDAY MAGIC",
+"wd": "金"
+}
+],
+"found": [
+"FMAICHI"
+],
+"scanned": "2026-12-22"
+},
 "Flyin'Pop": {
 "cands": [],
 "found": [],
