@@ -8,6 +8,29 @@
 "cats": [
 "TV"
 ],
+"date": "2026-12-23T05:00:00+09:00",
+"general": false,
+"groups": [
+"55"
+],
+"guid": "upfront-media-hc0ef0b03b4e67d8c",
+"html": "<p>出演: 牧野真莉愛</p><ul><li><a href=\"https://otn.fujitv.co.jp/b_hp/926200167.html\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93ONE%E3%80%8C%E9%87%8E%EF%BC%B1%E7%8E%8B%EF%BD%9E%E7%90%83%E7%95%8C%E6%9C%80%E5%BC%B7%E9%A0%AD%E8%84%B3%E6%B1%BA%E5%AE%9A%E6%88%A6%EF%BD%9E+%EF%BC%834%E3%80%8E%E6%96%B0%E6%98%A5%E5%88%B0%E6%9D%A5%EF%BC%81%E3%82%BB%E3%83%BB%E3%83%AA%E3%83%BC%E3%82%B0vs%E3%83%91%E3%83%BB%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%8F%E3%80%8D&amp;dates=20270119T000000%2F20270119T010000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://otn.fujitv.co.jp/b_hp/926200167.html",
+"name": "フジテレビONE「野Ｑ王～球界最強頭脳決定戦～ ＃4『新春到来！セ・リーグvsパ・リーグ』」",
+"sort": "2027-01-18 24:00",
+"title": "[TV] 1/18(月) 24:00 フジテレビONE「野Ｑ王～球界最強頭脳決定戦～ ＃4『新春到来！セ・リーグvsパ・リーグ』」",
+"who": [
+"maria_makino"
+]
+},
+{
+"categories": [
+"TV",
+"牧野真莉愛"
+],
+"cats": [
+"TV"
+],
 "date": "2026-12-19T21:00:00+09:00",
 "general": false,
 "groups": [
@@ -1104,6 +1127,7 @@
 "hb8888a1a0a7700ee": "2026-12-02",
 "hbfbd491a67e83649": "2027-01-24",
 "hc08b7e4be95407b6": "2027-05-13",
+"hc0ef0b03b4e67d8c": "2027-01-18",
 "hc589a3db41a5c6a8": "2026-11-05",
 "hc769127472bcd603": "2026-11-28",
 "hc8ce57c823d8c6cd": "2026-11-27",
@@ -1182,7 +1206,8 @@
 "s2606": "2027-01-18",
 "s2607": "2027-01-17",
 "s2608": "2027-01-25",
-"s2609": "2027-01-24"
+"s2609": "2027-01-24",
+"s2650": "2027-01-18"
 },
 "series": {
 "MAGAZINE|光文社jj": "2026-12-04",
