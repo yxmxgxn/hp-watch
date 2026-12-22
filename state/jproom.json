@@ -4001,6 +4001,22 @@
 "status": null,
 "title": "宮本佳林 5周年記念LIVE TOUR 2026"
 },
+"h5417add8d349948e": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "25:15",
+"isFc": false,
+"label": null,
+"link": "https://www.menkoi-tv.co.jp/mms/top.html",
+"members": [],
+"note": "※コメント",
+"start": "24:45",
+"status": null,
+"title": "岩手めんこいテレビ「BEATNIKS」"
+},
 "h5429031eb00a1944": {
 "artists": [
 40
@@ -10192,7 +10208,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
+"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10212,7 +10228,7 @@
 "label": null,
 "link": "https://eplus.jp/m-line/",
 "members": [],
-"note": "9/19(土) 梅田クラブクアトロ（大阪）公演",
+"note": "9/20(日) 広島LIVE VANQUISH（広島）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10248,7 +10264,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/3(火) 仙台darwin（宮城）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10268,7 +10284,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/3(火) 仙台darwin（宮城）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10288,7 +10304,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -12018,22 +12034,6 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
-"s2611": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-21",
-"end": "25:15",
-"isFc": false,
-"label": null,
-"link": "https://www.menkoi-tv.co.jp/mms/top.html",
-"members": [],
-"note": "※コメント",
-"start": "24:45",
-"status": null,
-"title": "岩手めんこいテレビ「BEATNIKS」"
-},
 "s2612": {
 "artists": [
 11
@@ -12129,7 +12129,87 @@
 "start": "12:55",
 "status": null,
 "title": "NACK5「HITS! THE TOWN」"
+},
+"s2670": {
+"artists": [
+33
+],
+"category": "WEB",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://ch.nicovideo.jp/famitsu",
+"members": [],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "ニコニコ生放送「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
+},
+"s2671": {
+"artists": [
+33
+],
+"category": "WEB",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@famitsugamelive/",
+"members": [],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "YouTube「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
+},
+"s2673": {
+"artists": [
+33
+],
+"category": "EVENT",
+"date": "2027-01-10",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/d60e4bd08d08a410427d56dcb619e75dce7b01e280f5b23032b243cf0cae9e0a/",
+"members": [],
+"note": "大阪城ホール（大阪）",
+"start": null,
+"status": null,
+"title": "LIVE SDD 2027"
+},
+"s2674": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-25",
+"end": "14:55",
+"isFc": false,
+"label": null,
+"link": "https://fma.co.jp/f/prg/fridaymagic/",
+"members": [],
+"note": "※コメント",
+"start": "11:30",
+"status": null,
+"title": "FM愛知「FRIDAY MAGIC」"
+},
+"s2675": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-27",
+"end": "24:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmosaka.net/",
+"members": [],
+"note": "※コメント",
+"start": "23:55",
+"status": null,
+"title": "FM大阪「Girls Street」"
 }
 },
-"versionDir": "2612211800-4PBgj6v3wYHz9kAJ"
+"versionDir": "2612221800-XaXnHRq0GEszVHWg"
 }

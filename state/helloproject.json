@@ -19894,6 +19894,34 @@
 "status": null,
 "title": "テレビ朝日「musicるTV」"
 },
+"h5437b317f477f47a": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.tbs.co.jp/cdtv_livelive/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "18:00",
+"status": null,
+"title": "TBS「CDTVライブ！ライブ！」"
+},
 "h5437fa7c2cc0eb9e": {
 "artists": [
 634
@@ -30414,6 +30442,24 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
+"h87bcf56409787bc8": {
+"artists": [
+29
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "25:29",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/nishinokazebrand/",
+"members": [
+647
+],
+"note": "",
+"start": "24:59",
+"status": null,
+"title": "MBS「西乃風ブラン堂」"
+},
 "h87cca86d34f03a5e": {
 "artists": [
 634
@@ -31316,6 +31362,24 @@
 "start": "14:30",
 "status": null,
 "title": "Hello! Project 2027 Winter「Crossroads」"
+},
+"h8a2de23ff72aedad": {
+"artists": [
+585
+],
+"category": "BIRTHDAY",
+"date": "2028-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/beyooooonds/momohime_kiyono/",
+"members": [
+496
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は清野桃々姫（BEYOOOOONDS）の24歳の誕生日です！"
 },
 "h8a73b8c0d3a154d7": {
 "artists": [
@@ -40467,6 +40531,34 @@
 "start": null,
 "status": null,
 "title": "つばきファクトリー秋山眞緒写真集「MAO」発売記念イベント"
+},
+"hb78e451874c7e83a": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-21",
+"end": "27:20",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-tokyo.co.jp/melodix_premium/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "26:50",
+"status": null,
+"title": "テレビ東京「プレミアMelodiX!」"
 },
 "hb7bb9c1741bab657": {
 "artists": [
@@ -52997,6 +53089,26 @@
 "status": null,
 "title": "関西テレビ「オトノアソビバ」"
 },
+"hf6680a73c08b59ae": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-21",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.stv.jp/radio/clap/index.html",
+"members": [
+524,
+591,
+709
+],
+"note": "",
+"start": "21:30",
+"status": null,
+"title": "STVラジオ「クラップリスト」"
+},
 "hf669bac8ce5706f5": {
 "artists": [
 3
@@ -56199,6 +56311,24 @@
 "status": null,
 "title": "Juice=Juice 江端妃咲バースデーイベント2027"
 },
+"s2057": {
+"artists": [
+36
+],
+"category": "MAGAZINE",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+631
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "MAQUIA 2月号"
+},
 "s2060": {
 "artists": [
 3,
@@ -57506,44 +57636,6 @@
 "status": null,
 "title": "BEYOOOOONDS/雨ノ森 川海 小島はなバースデーイベント2027"
 },
-"s2384": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-21",
-"end": "22:00",
-"isFc": false,
-"label": null,
-"link": "https://www.stv.jp/radio/clap/index.html",
-"members": [
-524,
-591,
-709
-],
-"note": "",
-"start": "21:30",
-"status": null,
-"title": "STVラジオ「クラップリスト」"
-},
-"s2390": {
-"artists": [
-29
-],
-"category": "TV",
-"date": "2026-12-21",
-"end": "25:29",
-"isFc": false,
-"label": null,
-"link": "https://www.mbs.jp/nishinokazebrand/",
-"members": [
-647
-],
-"note": "",
-"start": "24:59",
-"status": null,
-"title": "MBS「西乃風ブラン堂」"
-},
 "s2423": {
 "artists": [
 477
@@ -57773,34 +57865,6 @@
 "start": null,
 "status": null,
 "title": "グラビアプレス Vol.24"
-},
-"s2493": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-21",
-"end": "22:00",
-"isFc": false,
-"label": null,
-"link": "https://www.tbs.co.jp/cdtv_livelive/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "",
-"start": "18:00",
-"status": null,
-"title": "TBS「CDTVライブ！ライブ！」"
 },
 "s2494": {
 "artists": [
@@ -58210,34 +58274,6 @@
 "status": null,
 "title": "フジテレビ「ノンストップ！」"
 },
-"s2605": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-21",
-"end": "27:20",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-tokyo.co.jp/melodix_premium/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "",
-"start": "26:50",
-"status": null,
-"title": "テレビ東京「プレミアMelodiX!」"
-},
 "s2651": {
 "artists": [
 3
@@ -58313,6 +58349,33 @@
 "status": null,
 "title": "BS-TBS「Sound Inn S」"
 },
+"s2655": {
+"artists": [
+3
+],
+"category": "TV",
+"date": "2027-01-05",
+"end": "24:56",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs.jp/",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": "24:26",
+"status": null,
+"title": "MBS「ライバルたちがめっちゃ褒めてくる！」"
+},
 "s2657": {
 "artists": [
 477
@@ -58330,7 +58393,143 @@
 "start": "22:00",
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
+},
+"s2668": {
+"artists": [
+585,
+634
+],
+"category": "RADIO",
+"date": "2026-12-29",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/",
+"members": [
+496,
+497
+],
+"note": "※関東エリアのみでの放送。",
+"start": "20:00",
+"status": null,
+"title": "ニッポン放送「物販presents OCHA NORMA米村姫良々のキラキラ☆アワー」"
+},
+"s2669": {
+"artists": [
+477
+],
+"category": "RADIO",
+"date": "2027-01-01",
+"end": "02:00",
+"isFc": false,
+"label": null,
+"link": "https://abcradio.asahi.co.jp/program/sht/",
+"members": [
+626,
+670
+],
+"note": "",
+"start": "01:30",
+"status": null,
+"title": "ABCラジオ「ハシヤスメ・アツコのSUPER HASHiYASUME TALK!!」"
+},
+"s2670": {
+"artists": [
+29
+],
+"category": "WEB",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://ch.nicovideo.jp/famitsu",
+"members": [
+525
+],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "ニコニコ生放送「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
+},
+"s2671": {
+"artists": [
+29
+],
+"category": "WEB",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@famitsugamelive/",
+"members": [
+525
+],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "YouTube「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
+},
+"s2672": {
+"artists": [
+3,
+36
+],
+"category": "TV",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.tbs.co.jp/cdtv_livelive/",
+"members": [
+67,
+300,
+450,
+515,
+516,
+543,
+601,
+609,
+620,
+621,
+625,
+631,
+643,
+644,
+654,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": "23:45",
+"status": null,
+"title": "TBS「CDTVライブ！ライブ！ 年越しカウントダウン Fes. 2026→2027」"
+},
+"s2680": {
+"artists": [
+676
+],
+"category": "MAGAZINE",
+"date": "2026-12-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+605,
+612,
+630,
+646,
+664
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "Top Yell NEO 2026〜2027"
 }
 },
-"versionDir": "2612211800-4PBgj6v3wYHz9kAJ"
+"versionDir": "2612221800-XaXnHRq0GEszVHWg"
 }
