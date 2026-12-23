@@ -11,6 +11,38 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-24T00:00:00+09:00",
+"fcgroups": [
+"angerme"
+],
+"guid": "fc-5wx0n55QQ9yPXNmU",
+"html": "<p>ニュース ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=5wx0n55QQ9yPXNmU\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=5wx0n55QQ9yPXNmU",
+"name": "「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！",
+"sort": "2026-12-2499",
+"title": "2026.12.24 [ニュース] 「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！"
+},
+{
+"cat": "その他",
+"categories": [
+"その他"
+],
+"date": "2026-12-24T00:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-h661155c79158",
+"html": "<p>その他 ・ 2026.12.23</p><p><a href=\"https://helloproject.com/news/21450/\">ファンクラブサイトで読む</a></p>",
+"link": "https://helloproject.com/news/21450/",
+"name": "つばきファクトリー 小野瑞歩の卒業に関するお知らせ",
+"sort": "2026-12-2397",
+"title": "2026.12.23 [その他] つばきファクトリー 小野瑞歩の卒業に関するお知らせ"
+},
+{
 "cat": "その他",
 "categories": [
 "その他"
