@@ -26,6 +26,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 |---|---|---|---|
 | `rss.py` | フィードと `data/` を作る（お知らせ・MEDIA・今日の予定の組み立てと `main`）。ページは `pages.py`、ほかの源は `fc_shop.py` | 公式の JSON、`state/`、`manual/*.json`、`hp_people.txt`、radiko | `public/`、`state/rss_*.json`、`state/radiko_seasons.json` |
 | `fc_shop.py` | ファンクラブ・ハロショ・アメブロ・YouTube の取得と整形（`rss.py` から呼ぶ） | upfc.jp・helloshop.info・アメブロ・YouTube | `state/rss_fc*.json`、`state/rss_helloshop.json`、`state/youtube_channels.json` |
+| `eline.py` | e-LineUP! のお知らせ（公式の Shopify の Atom を読む）。フィードと、選んで作る RSS の元データ（`rss.py` から呼ぶ） | `e-lineup.com/blogs/news.atom` | `state/rss_e-lineup.json` |
 | `webstore.py` | ハロショ WebStore のお知らせ（公式にRSSが無い。お知らせの一覧のページを読む）。フィードと、選んで作る RSS の元データ（`rss.py` から呼ぶ） | `webstore.helloshop.info/news/list` | `public/webstore/`、`state/rss_webstore.json` |
 | `roster.py` | 公式（ハロプロ・JPROOM・アップフロント）の、新しい人・グループ・カテゴリ、出なくなったカテゴリの見張り（Discord に知らせる）。`rss.py` の `build_site` から呼ぶ | 公式の名簿（プロフィール）・スケジュール・お知らせ、`state/roster_seen.json` | `state/roster_seen.json`、Discord |
 | `common.py` | `rss.py` と `fc_shop.py` が共に使う小さな部品（`write`・`save_state`・`rss_xml`・取得失敗の見張り `HEALTH`） | なし | なし |
@@ -67,6 +68,7 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 | `state/rss_news_*.json`・`rss_fc*.json`・`rss_helloshop.json` ほか | `rss.py` | お知らせ・ファンクラブ・ハロショなど、各フィードの記録 |
 | `state/shop_labels_notified.json` | `fc_shop.py` | ハロショのカテゴリ名で、見たことが無くて知らせたもの（同じ呼び名は1回だけ知らせる） |
 | `state/roster_seen.json` | `roster.py` | サイトごとに、見たことのある人・グループ（キー→名前・種別）と、お知らせ・スケジュールのカテゴリ（最後に見た日）、出なくなったと知らせたもの。**初めてのサイトは、覚えるだけで知らせない** |
+| `state/rss_e-lineup.json` | `eline.py` | e-LineUP! のお知らせ（題名・URL・公開日時。最初に見つけたときのまま） |
 | `state/rss_webstore.json` | `webstore.py` | ハロショ WebStore のお知らせ（見出し・日付・リンク。最初に見つけたときのまま） |
 | `state/radiko_withdraw_notified.json` | `rss.py` | 訂正の取り下げを知らせた日（訂正ごと） |
 | `state/radiko_extra.json` | `rss.py` | 遅れ局の探し直しの記録（番組ごとの、探した日・見つかった局・候補の中身〔`cands`〕） |
@@ -137,6 +139,15 @@ TVer の検索（ブラウザ） ──►   Worker の時計（cron）が、上
 - **選んで作る RSS の項目**: ①カテゴリ（`SHOP_CATS`: お知らせ・イベント・その他グッズ・生写真・ショップ情報・臨時店。名前は公式のメニューの呼び方。キーは変えない＝保存済みの URL が使える）。②**店舗・販売**（`SHOP_STORES`: 東京・名古屋・大阪・WebStore。リニューアルで、「店舗」の代わりに付くようになった。`store=` で指定。カテゴリとは別の項目で、カテゴリと「かつ」。同じ項目の中は「どれか」）。③「店舗」（`shops`）は、リニューアルで付かなくなったので、画面から外した（`SHOP_RETIRED`。`cat=shops` の昔の URL は、受け付ける＝`cat_hidden`）。出なくなったカテゴリの見張りも、これは見ない。
 - **付け替え**: 公式は、載せたあとにカテゴリ・タグを付け替える（リニューアルのとき、掲載期間が終わったとき〔`掲載期間終了`〕）。取り直した分（1ページ目）は、溜めた記事のカテゴリ・タグを最新にする（題名・日付は変えない）。
 - **見張り**（`shop_notice`）: Discord に1回ずつ知らせる。(1) 対応表に無い呼び名（`SHOP_STORES` の店舗・販売、`SHOP_STATUS_LABELS` の状態の印も含めて、知らないもの）が出たとき。(2) カテゴリが1つも付かない記事が出たとき。(3) **前は付いていたのに、出なくなったカテゴリ・印**（`shop_silent`）: カテゴリは新旧の呼び名をまとめたキー、印は東京・名古屋・大阪・WebStore。その最後の記事より新しい記事が40件より多く、**かつ**最新の記事より `max(14日, 過去の最大の間隔×2)` 日より前のとき。一度に何十件も載る日があるので、件数だけでは見ない。溜めた記事が40件に届かない間と、過去3回に満たない分類は見ない。また出たら備え直す。知らせが来たら、`SHOP_CATS`・`SHOP_CAT_LABELS`・`SHOP_STORES`・`SHOP_WHO`・`SHOP_STATUS_LABELS` を直す（`/feed` と `/category/info/feed`・`/category/event/feed` で確かめる）。
+
+### 5-4d. e-LineUP!（`eline.py`）
+- 公式（Shopify）の Atom（`https://e-lineup.com/blogs/news.atom`）を読んで、フィード `/e-lineup/news/all.xml` と、選んで作る RSS（`site=e-lineup`。**言葉だけ**）を作る。
+- 持つのは、題名・URL・公開日時（`published`。時刻つきなので、そのまま使う）だけ。本文・担当者名（個人名）は持たない。
+- **タグ（カテゴリ）は、公式の記事に付いていない**（2026-12 時点）。人・グループ・カテゴリの絞り込みは付けていない。付いたら考える（題名の言葉から決める案もあるが、題名に名前が無い記事が漏れる）。
+- guid・リンクは、公式の記事の URL。公式が URL を変えたら、新しい記事として出る（2026-12-23 時点で、1件が `/blogs/news/テスト` のまま）。公式が後から直した記事（`updated`）は、編集しない。
+- ETag が毎回変わる（中身が同じでも）ので、検知には使わない。`rss.yml` が動くたびに取る（Atom は最新の数件で、軽い）。e-LineUP! だけが更新されたときの反映は、次の実行まで。
+- 取得に失敗したとき・記事が1件も読めないとき（書式の変更）は、前回の状態で書き、`HEALTH` が Discord に知らせる。状態がまだ無いときは、失敗にする。
+- 旧 e-LineUP!Mall の後のオンラインストア。ハロショ・ハロショ WebStore との棲み分けは、記事からは読み取れない（しばらく見て決める）。
 
 ### 5-4c. ハロショ WebStore（`webstore.py`）
 - 公式にRSSが無い。お知らせの一覧（`/news/list`）は、**全件が1ページに並ぶ**（`?page=2` も同じ中身。2026-12 で6件）。ここを読んで、フィード `/webstore/news/all.xml` と、選んで作る RSS（`site=webstore`。言葉だけ）を作る。

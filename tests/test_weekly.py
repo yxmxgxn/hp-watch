@@ -712,6 +712,50 @@ check("ハロショ WebStore ― お知らせ" in rss.opml(_wf) and "/webstore/*
 check("ハロショ WebStore" in rss.about_page(_dt.datetime(2026, 12, 18, 12, 0)) and [s for s in _sel.SOURCE_ORDER][_sel.SOURCE_ORDER.index("helloshop") + 1] == "webstore", "WebStore: このサイトについて・選ぶ画面の並び順にも入る")
 
 
+# e-LineUP!: 公式の Atom（Shopify）から作る（eline.py）
+import eline
+def _ent(eid, title, pub, link=None):
+    return (f"<entry><id>{eid}</id><published>{pub}</published><updated>{pub}</updated><link rel='alternate' type='text/html' href='{link or eid}'/>"
+            f"<title>{title}</title><author><name>担当者</name></author><content type='html'>&lt;p&gt;本文&lt;/p&gt;</content></entry>")
+_atom = lambda *es: '<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><title>e-LineUP! - お知らせ</title>' + "".join(es) + "</feed>"
+_el_es = [_ent("https://e-lineup.com/blogs/news/c", "ENPLEX × Hello! Project グッズ公開！", "2026-12-23T14:30:02+09:00"),
+          _ent("https://e-lineup.com/blogs/news/b", "年末年始休業のお知らせ", "2026-12-23T02:15:00+09:00"),
+          _ent("https://e-lineup.com/blogs/news/a", "★プレオープン★ &amp; お知らせ", "2026-12-23T02:00:00+09:00")]
+_er = eline.parse(_atom(*_el_es))
+check([r["title"] for r in _er] == ["ENPLEX × Hello! Project グッズ公開！", "年末年始休業のお知らせ", "★プレオープン★ & お知らせ"] and _er[0]["date"].isoformat() == "2026-12-23T14:30:02+09:00", "e-LineUP!: 題名・公開日時（時刻つき）を読む。&amp; は戻す")
+check(len({r["guid"] for r in _er}) == 3 and all(r["link"].startswith("https://e-lineup.com/blogs/news/") for r in _er), "e-LineUP!: guid・リンクは、記事ごとに違う（公式の URL）")
+_eit, _est, _en = eline.update(None, _atom(*_el_es))
+check(_en == 0 and len(_eit) == 3 and _eit[0]["date"] == "2026-12-23T14:30:02+09:00" and _eit[0]["html"] == "" and _eit[0]["who"] == [] and "担当者" not in json.dumps(_eit, ensure_ascii=False), "e-LineUP!: 初回は公開日時のまま。本文・担当者名は持たない")
+_eit2, _est2, _en2 = eline.update(_est, _atom(_ent("https://e-lineup.com/blogs/news/d", "新しいお知らせ", "2026-12-24T10:00:00+09:00"), *_el_es))
+check(_en2 == 1 and _eit2[0]["title"] == "新しいお知らせ" and [i["guid"] for i in _eit2[1:]] == [i["guid"] for i in _eit], "e-LineUP!: 新しく載ったお知らせだけ足す。出したものは、編集しない")
+_eit3, _, _en3 = eline.update(_est, _atom(*[e.replace("年末年始休業のお知らせ", "年末年始休業のお知らせ（修正）") for e in _el_es]))
+check(_en3 == 0 and any(i["title"] == "年末年始休業のお知らせ" for i in _eit3) and not any("修正" in i["title"] for i in _eit3), "e-LineUP!: 公式が後から題名を直しても（同じ URL）、出したものは編集しない")
+_ebad = 0
+for _x in ("<html>書式が変わった</html>", _atom()):
+    try:
+        eline.update(_est, _x)
+    except ValueError:
+        _ebad += 1
+check(_ebad == 2, "e-LineUP!: 読めない・1件も無いときは、エラー（書式が変わった）")
+_eout, _est_dir = tempfile.mkdtemp(), tempfile.mkdtemp()
+_orig_el = fc_shop.shop_get
+fc_shop.shop_get = lambda url, etag=None: (_atom(*_el_es), None)
+_ef, _esrc = eline.build(_eout, _est_dir, "https://hello-rss.example")
+_exml = open(os.path.join(_eout, "e-lineup/news/all.xml"), encoding="utf-8").read()
+check(_ef == [{"site": "e-lineup", "kind": "news", "name": "お知らせ", "url": "https://hello-rss.example/e-lineup/news/all.xml"}] and _exml.count("<item>") == 3 and "担当者" not in _exml, "e-LineUP!: フィード（e-lineup/news/all.xml）に3件。担当者名は出さない")
+check(_esrc[0]["site"] == "e-lineup" and _esrc[0]["who"] == [] and _esrc[0]["cat"] == [] and _esrc[0]["general"] is False
+      and json.load(open(os.path.join(_eout, "data/e-lineup-news.json"), encoding="utf-8"))["items"][0]["title"].startswith("ENPLEX"), "e-LineUP!: 選んで作る RSS の元データ（言葉だけ。人・カテゴリ・全体は無い）")
+fc_shop.shop_get = _down
+_eout2 = tempfile.mkdtemp()
+eline.build(_eout2, _est_dir, "https://hello-rss.example")
+check(open(os.path.join(_eout2, "e-lineup/news/all.xml"), encoding="utf-8").read().count("<item>") == 3, "e-LineUP!: 取得に失敗したら、前回の状態で書く")
+fc_shop.shop_get = _orig_el
+_top_el = rss.index_html(_ef, _dt.datetime(2026, 12, 23, 12, 0), [])
+check("公式のAtomから、このサイトが作ります" in _top_el and "https://hello-rss.example/e-lineup/news/all.xml" in _top_el, "トップ: e-LineUP! の欄")
+check("e-LineUP! ― お知らせ" in rss.opml(_ef) and "/e-lineup/*" in rss.headers_file(), "e-LineUP!: OPML と配信のヘッダーに入る")
+check("e-LineUP!" in rss.about_page(_dt.datetime(2026, 12, 23, 12, 0)) and _sel.SOURCE_ORDER.index("e-lineup") == _sel.SOURCE_ORDER.index("webstore") + 1, "e-LineUP!: このサイトについて・選ぶ画面の並び順にも入る")
+
+
 # ---- 人・グループ・カテゴリの見張り（roster.py）
 import datetime as _dt
 import roster as _roster

@@ -21,6 +21,11 @@ WEBSTORE = {"label": "ハロー！プロジェクト オフィシャルショッ
             "base": "https://webstore.helloshop.info", "list": "https://webstore.helloshop.info/news/list"}
 
 
+# e-LineUP!（e-lineup.com。Shopify。公式の Atom から作る: eline.py）
+ELINE = {"label": "e-LineUP!", "title": "e-LineUP!", "base": "https://e-lineup.com", "list": "https://e-lineup.com/blogs/news",
+         "atom": "https://e-lineup.com/blogs/news.atom"}
+
+
 # ハロショ（helloshop.info）の公式の導線（2026-12 のリニューアル後のメニュー）。トップの一覧は、これと同じ並びで、公式のRSSを載せる。
 # 公式のメニューが変わったら、ここを直す。(名前, 公式のパス)。RSS は、パスの末尾に /feed。
 # 「Web Store 限定」は、公式では固定ページ（/mall-only。RSS は無い）。同じ WebStore の印の付いた記事の RSS（/category/mall/feed）を使う

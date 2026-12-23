@@ -29,6 +29,9 @@ MEDIA（media）
   公式の WordPress の RSS（/feed）から、記事の題名・リンク・公開時刻・カテゴリを state/rss_helloshop.json に溜める（本文・画像は持たない）。
   静的なフィードは作らず、選んで作る RSS（/custom/）の元データだけを書く。更新は時計（Cloudflare）が /feed の Last-Modified を見て知らせる。
 
+e-LineUP!（e-lineup）
+  公式の Shopify の Atom（/blogs/news.atom）から、記事の題名・URL・公開日時を state/rss_e-lineup.json に溜める（eline.py）。本文・担当者名は持たない。タグは、公式の記事に付いていない（付いたら考える）。
+
 ハロショ WebStore（webstore）
   公式にRSSが無いので、お知らせの一覧（/news/list。全件が1ページ）を読んで、記事の題名・日付を state/rss_webstore.json に溜める（webstore.py）。
   リンクは一覧のページに、記事ごとの「#hr-…」を付ける（一覧の並び順の番号「#newsId-N」は、新しいお知らせでずれるので使わない）。
@@ -41,6 +44,7 @@ MEDIA（media）
   jproom/news/all.xml, jproom/media/all.xml, jproom/today.xml … JPROOM（所属が個人なので全員まとめて1本）
   upfront/news/all.xml, upfront/media/all.xml, upfront/today.xml … アップフロント（同じ作り）
   webstore/news/all.xml                           … ハロショ WebStore のお知らせ
+  e-lineup/news/all.xml                           … e-LineUP! のお知らせ
   mline/…                                         … M-line club のファンクラブ
   index.html, about/index.html, all.opml          … 一覧ページ・このサイトについて・まとめて登録するファイル
   favicon.ico, icon-*.png, apple-touch-icon.png, og.png … ファビコンと、共有したときの画像（static/ からコピー。sitemeta.py が <head> に入れる）
@@ -73,6 +77,7 @@ import common
 from common import JST, NEWS_LATE_DAYS, newest, rss_xml, save_state, write
 from fc_shop import FC_SITES, build_fc, build_shop, ameblo_source, youtube_source
 from webstore import build as build_webstore
+from eline import build as build_eline
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
 from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, RADIO_CHECK, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
 from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, withdraw_candidates, radio_withdraw_notice, fix_key, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
@@ -887,6 +892,13 @@ def main():
     except Exception as e:
         print(f"error: webstore: {e}", file=sys.stderr)
         failed.append("webstore")
+    try:   # e-LineUP!（公式の Atom から作る）
+        f, src = build_eline(args.out, args.state_dir, feed_base)
+        feeds += f
+        sources += src
+    except Exception as e:
+        print(f"error: e-lineup: {e}", file=sys.stderr)
+        failed.append("e-lineup")
     for name, build in (("helloshop", lambda: build_shop(args.out, args.state_dir, now)),
                         ("youtube", lambda: [x for x in [youtube_source(args.state_dir)] if x])):
         try:

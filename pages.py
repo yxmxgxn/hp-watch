@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape, quoteattr
 import radiko
 import sitemeta
 from fc_shop import FC_SITES
-from siteconf import SITES, KINDS, SHOP_NAV, WEBSTORE, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
+from siteconf import SITES, KINDS, SHOP_NAV, WEBSTORE, ELINE, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, now_group_url, now_page_url, today_page_url
 from links import load_programs
 
 from common import JST
@@ -15,6 +15,8 @@ from common import JST
 def feed_title(f):
     if f["site"] == "webstore":
         return f"{WEBSTORE['title']} ― {f['name']}"
+    if f["site"] == "e-lineup":
+        return f"{ELINE['title']} ― {f['name']}"
     if f["site"] in FC_SITES:
         return f"{FC_SITES[f['site']]['title']} ― {f['name']}"
     return f"{SITES[f['site']]['label']} {KINDS[f['kind']]} ― {f['name']}"
@@ -68,6 +70,7 @@ ABOUT_BODY = (
     "<li><b>ファンクラブ</b>（Hello! Project オフィシャルファンクラブ・M-line club）: ニュース。</li>"
     "<li><b>ハロショ</b>: 新着情報。</li>"
     "<li><b>ハロショ WebStore</b>: お知らせ。公式にRSSが無いので、お知らせの一覧のページから作っています。</li>"
+    "<li><b>e-LineUP!</b>（e-lineup.com。旧 e-LineUP!Mall の後のオンラインストア）: お知らせ。</li>"
     "<li><b>アメブロ・YouTube</b>: 公式が出している RSS（ハロプロのブログ、公式チャンネルと、今の事務所に所属している人の個人チャンネル）。</li>"
     "<li>放送のあとに付くリンクのために、radiko・TVer も見ています（ポッドキャスト・YouTube は、番組のリンクだけです）。</li>"
     "</ul>"
@@ -87,6 +90,7 @@ ABOUT_BODY = (
     "<li><b>ハロショ</b>: 公式の RSS から、題名・リンク・日時・カテゴリだけにして溜めます。選んで作る RSS で読みます。</li>"
     "<li><b>ハロショ WebStore</b>: 公式にRSSが無いので、お知らせの一覧のページ（全件が1ページに並んでいます）を、フィードを作り直すたびに読んで、新しく載ったお知らせを足します。"
     "お知らせごとのページが無いので、リンクは一覧のページです（お知らせごとの位置には飛びません）。見出しが変わったお知らせ（【更新】など）は、新しいお知らせとして出ます。選んで作る RSS では、言葉だけで絞れます。</li>"
+    "<li><b>e-LineUP!</b>: 公式の Atom から、題名・リンク・公開日時だけにして溜めます（担当者名・本文は持ちません）。公式の記事にタグが付いていないので、選んで作る RSS では、言葉だけで絞れます。</li>"
     "<li><b>アメブロ・YouTube</b>: 溜めずに、読むたびに、公式の RSS を取りに行って、題名・リンク・日時だけにして返します。</li>"
     "<li><b>JPROOM・アップフロント</b>は、所属が個人なので、全員まとめて1本です。人ごとに見たいときは、選んで作る RSS で選びます。</li>"
     "</ul>"
@@ -121,6 +125,7 @@ main.about ul.log{list-style:none;padding-left:0}
 
 # 更新履歴（新しい順。更新したら、先頭に1行足す）。利用者に関係のあることだけを、短く（内部のページ・仕組みのことは書かない。古いものは、まとめる）
 CHANGELOG = [
+    ("2026/12/23", "e-LineUP!（e-lineup.com）のお知らせを、フィードにしました（選んで作る RSS では、言葉だけで絞れます）"),
     ("2026/12/18", "ハロショ WebStore のお知らせを、フィードにしました（公式にRSSが無いので、お知らせの一覧から作っています）"),
     ("2026/12/18", "トップページのハロショの欄を、公式のメニューと同じ並びにしました。どのフィードにも「確かめる」ボタンを付けました"),
     ("2026/12/18", "選んで作る RSS（ハロショ）に、店舗・販売（東京・名古屋・大阪・WebStore）の項目を足しました。カテゴリの名前も、公式に合わせました"),
@@ -582,6 +587,15 @@ def index_html(feeds, now, sources=()):
         for f in ws:
             out.append(feed_li(f))
         out.append("</ul></details>")
+    el = [f for f in feeds if f["site"] == "e-lineup"]
+    if el:
+        out.append(f'<details class="sec"><summary>{escape(ELINE["label"])}（公式のAtomから、このサイトが作ります）</summary>'
+                   f'<p>e-LineUP!（<a href={quoteattr(ELINE["base"] + "/")}>{escape(ELINE["base"])}/</a>）の<a href={quoteattr(ELINE["list"])}>お知らせ</a>です。'
+                   '公式のAtomから、題名とリンクと日時だけにしています（本文は入れません）。'
+                   '言葉で絞りたいときは、<a href="custom/">選んで作る RSS</a> の「e-LineUP!」が使えます。</p><ul>')
+        for f in el:
+            out.append(feed_li(f))
+        out.append("</ul></details>")
     out.append(sitemeta.footer_html())
     out.append(f'<p class="mute">更新: {now:%Y-%m-%d %H:%M} JST</p></main><script>{FEED_JS}</script></body></html>\n')
     return "\n".join(out)
@@ -590,6 +604,6 @@ def index_html(feeds, now, sources=()):
 # Cloudflare（Workers の静的配信）に渡すヘッダー。フィードの種類を正しく伝える
 def headers_file():
     rss = "  Content-Type: application/rss+xml; charset=utf-8"
-    rules = [f"/{k}/*\n{rss}" for k in (*SITES, *FC_SITES, "webstore")]
+    rules = [f"/{k}/*\n{rss}" for k in (*SITES, *FC_SITES, "webstore", "e-lineup")]
     rules += ["/all.opml\n  Content-Type: text/x-opml; charset=utf-8", "/data/*\n  Cache-Control: public, max-age=300"]
     return "\n".join(rules) + "\n"
