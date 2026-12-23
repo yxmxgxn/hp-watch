@@ -3,6 +3,88 @@
 {
 "categories": [
 "MAGAZINE",
+"OCHA NORMA：北原もも"
+],
+"cats": [
+"MAGAZINE"
+],
+"date": "2026-12-23T17:00:00+09:00",
+"general": false,
+"groups": [
+"634"
+],
+"guid": "hp-media-ha43c6c7656f3b669",
+"html": "<p>出演: OCHA NORMA：北原もも</p><ul><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=BEEEEM+vol.4&amp;dates=20270126%2F20270127&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://helloproject.com/schedule/",
+"name": "BEEEEM vol.4",
+"sort": "2027-01-26 ",
+"title": "[MAGAZINE] 1/26(火) BEEEEM vol.4",
+"who": [
+"ochanorma",
+"momo_kitahara"
+]
+},
+{
+"categories": [
+"TV",
+"モーニング娘。'26",
+"Juice=Juice",
+"OCHA NORMA"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-23T17:00:00+09:00",
+"general": false,
+"groups": [
+"3",
+"36",
+"634"
+],
+"guid": "hp-media-h9d0a159764fac4fd",
+"html": "<p>出演: モーニング娘。'26、Juice=Juice、OCHA NORMA</p><ul><li><a href=\"https://www.tv-asahi.co.jp/pr/sphone/20261225_06446.html\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%86%E3%83%AC%E3%83%93%E6%9C%9D%E6%97%A5%E3%80%8C%E3%81%A8%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8D%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%EF%BC%81GIFT+%E3%80%9CGirls+Idol+Festival+Tokyo%E3%80%9C+%E3%83%80%E3%82%A4%E3%82%B8%E3%82%A7%E3%82%B9%E3%83%88%E3%80%8D&amp;dates=20261226T004000%2F20261226T020000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.tv-asahi.co.jp/pr/sphone/20261225_06446.html",
+"name": "テレビ朝日「とっておきのクリスマスプレゼント！GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト」",
+"sort": "2026-12-25 24:40",
+"title": "[TV] 12/25(金) 24:40 テレビ朝日「とっておきのクリスマスプレゼント！GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト」",
+"who": [
+"morningmusume",
+"juicejuice",
+"ochanorma",
+"ruru_dambara",
+"miki_nonaka",
+"rei_inoue",
+"kirara_yonemura",
+"yume_kudou",
+"mei_yamazaki",
+"riai_matsunaga",
+"natsume_nakayama",
+"nanami_kubota",
+"madoka_saito",
+"homare_okamura",
+"ruli_hiromoto",
+"miku_nishizaki",
+"momo_kitahara",
+"kisaki_ebata",
+"ichika_arisawa",
+"sakura_ishiyama",
+"risa_irie",
+"mifu_kawashima",
+"roko_tsutsui",
+"rio_sakurai",
+"akari_endo",
+"niina_hayashi",
+"haruka_inoue",
+"ako_yumigeta",
+"meisa_sugihara",
+"moa_suzuki",
+"hanano_ishikawa",
+"miyu_yasuda"
+]
+},
+{
+"categories": [
+"MAGAZINE",
 "ロージークロニクル：橋田歩果・吉田姫杷・植村葉純・上村麗菜・相馬優芽"
 ],
 "cats": [
@@ -3582,11 +3664,13 @@
 "h9c87262554dd130b": "2027-05-14",
 "h9ca012384cb94d6c": "2026-12-03",
 "h9cee1fcf6a0c5480": "2026-10-26",
+"h9d0a159764fac4fd": "2026-12-25",
 "h9d9f3114ec696738": "2026-11-23",
 "h9e547db2a1719e5f": "2026-10-27",
 "h9f68ad09daaec9ee": "2026-12-20",
 "h9faa6bc1418474a1": "2026-10-27",
 "h9fb328bc4f9203f3": "2026-11-26",
+"ha43c6c7656f3b669": "2027-01-26",
 "ha4ce6c6154968071": "2026-11-20",
 "ha64400d10933c3ca": "2026-12-01",
 "ha90114f0484622a3": "2026-12-15",
@@ -3864,7 +3948,9 @@
 "s2670": "2026-12-22",
 "s2671": "2026-12-22",
 "s2672": "2026-12-31",
-"s2680": "2026-12-28"
+"s2680": "2026-12-28",
+"s2684": "2027-01-26",
+"s2685": "2026-12-25"
 },
 "series": {
 "MAGAZINE|ワニブックスアップトゥボーイ連載さくらをつける": "2026-12-04",

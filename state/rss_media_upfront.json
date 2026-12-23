@@ -2,6 +2,53 @@
 "items": [
 {
 "categories": [
+"TV",
+"毎週の番組",
+"相田翔子"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-23T17:00:00+09:00",
+"general": false,
+"groups": [
+"83"
+],
+"guid": "upfront-media-h045fa4d56965d34f",
+"html": "<p>毎週の番組が、新しく載りました。これからの放送は、フィードには入れません（今日の予定のページで見られます）。</p><p>出演: 相田翔子</p><ul><li><a href=\"https://www.kayopops.jp/program/index.php?prg_cd=KC00000298\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E6%AD%8C%E8%AC%A1%E3%83%9D%E3%83%83%E3%83%97%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%80%8C%E5%AE%AE%E6%9C%AC%E9%9A%86%E6%B2%BB%E3%81%AE%E6%AD%8C%E8%AC%A1%E3%83%9D%E3%83%83%E3%83%97%E3%82%B9%E2%98%86%E4%B8%80%E7%95%AA%E6%98%9F%EF%BD%9E%E6%BC%94%E6%AD%8C%E3%83%BB%E6%AD%8C%E8%AC%A1%E6%9B%B2%E6%83%85%E5%A0%B1%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3%EF%BD%9E%E3%80%8D&amp;dates=20270108T180000%2F20270108T190000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo&amp;recur=RRULE%3AFREQ%3DMONTHLY%3BBYDAY%3D2FR\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.kayopops.jp/program/index.php?prg_cd=KC00000298",
+"name": "歌謡ポップスチャンネル「宮本隆治の歌謡ポップス☆一番星～演歌・歌謡曲情報バラエティ～」",
+"sort": "2027-01-08 18:00",
+"title": "[TV] 1/8(金) 18:00 歌謡ポップスチャンネル「宮本隆治の歌謡ポップス☆一番星～演歌・歌謡曲情報バラエティ～」 [毎週の番組]",
+"who": [
+"shoko_aida"
+]
+},
+{
+"categories": [
+"RADIO",
+"相田翔子"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-23T17:00:00+09:00",
+"general": false,
+"groups": [
+"83"
+],
+"guid": "upfront-media-h2aa2bbdbc005e41e",
+"html": "<p>出演: 相田翔子</p><ul><li><a href=\"https://fmkurashiki.com/inhouseprogram/be-yan/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E3%81%8F%E3%82%89%E3%81%97%E3%81%8D%E3%80%8C%E3%83%99%E3%83%BC%E3%83%A4%E3%83%B3%E3%81%A8%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E3%83%86%E3%83%83%E3%82%BB%E3%82%A4%E3%80%8D&amp;dates=20261227T210000%2F20261227T223000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://fmkurashiki.com/inhouseprogram/be-yan/",
+"name": "エフエムくらしき「ベーヤンとあなたとテッセイ」",
+"sort": "2026-12-27 21:00",
+"title": "[RADIO] 12/27(日) 21:00 エフエムくらしき「ベーヤンとあなたとテッセイ」",
+"who": [
+"shoko_aida"
+]
+},
+{
+"categories": [
 "RADIO",
 "相田翔子"
 ],
@@ -1073,6 +1120,7 @@
 "seen": {
 "h00254cf407ab012f": "2026-12-04",
 "h0083ac5f3c02d7f4": "2027-01-14",
+"h045fa4d56965d34f": "2027-01-08",
 "h0a528a124c88607a": "2027-01-08",
 "h0cd42765e5ff3ffc": "2026-11-12",
 "h151f52dd6e78fe78": "2026-12-24",
@@ -1086,6 +1134,7 @@
 "h234d03e31ea4daa9": "2027-10-08",
 "h2492be9f9a898275": "2027-01-17",
 "h26d8bc00973f08f9": "2027-01-10",
+"h2aa2bbdbc005e41e": "2026-12-27",
 "h310620f81ef2faf8": "2026-11-26",
 "h31a68cddeb9df879": "2027-01-09",
 "h36a6023628436099": "2027-04-08",
@@ -1232,7 +1281,8 @@
 "s2608": "2027-01-25",
 "s2609": "2027-01-24",
 "s2650": "2027-01-18",
-"s2666": "2026-12-24"
+"s2666": "2026-12-24",
+"s2667": "2026-12-27"
 },
 "series": {
 "MAGAZINE|光文社jj": "2026-12-04",
@@ -1257,6 +1307,7 @@
 "TV|ジョシとドラゴン": "2026-12-14",
 "TV|ラヴィット": "2026-12-04",
 "TV|夜明けのラヴィット": "2026-12-04",
+"TV|宮本隆治の歌謡ポップス一番星演歌歌謡曲情報バラエティ": "2026-12-23",
 "WEB|3talkroom": "2026-12-04",
 "WEB|mlinemusic": "2026-12-04",
 "WEB|フナモニ舟券予想モニタリングバラエティ": "2026-12-04"
