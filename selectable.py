@@ -47,7 +47,7 @@ SITE_IDS = {
     "upfront": "up-front-create",    # up-front-create.com
     "fc": "upfc-helloproject",       # www.upfc.jp/helloproject
     "mline": "upfc-m-line",          # www.upfc.jp/m-line
-}                                    # helloshop（helloshop.info）・webstore（webstore.helloshop.info）・ameblo（ameblo.jp）・youtube（youtube.com）は、そのまま
+}                                    # helloshop（helloshop.info）・webstore（webstore.helloshop.info）・e-lineup（e-lineup.com）・ameblo（ameblo.jp）・youtube（youtube.com）は、そのまま
 
 
 def site_id(site):
@@ -149,7 +149,7 @@ def make_source(out, site, site_label, kind, kind_label, items, who_info, cat_in
 
 
 # 選ぶ画面の、サイトと種類の並び順（サイトの順。同じサイトの中は、お知らせ → スケジュール）
-SOURCE_ORDER = ["helloproject", "jp-r", "up-front-create", "upfc-helloproject", "upfc-m-line", "helloshop", "webstore", "ameblo", "youtube"]
+SOURCE_ORDER = ["helloproject", "jp-r", "up-front-create", "upfc-helloproject", "upfc-m-line", "helloshop", "webstore", "e-lineup", "ameblo", "youtube"]
 
 
 def ordered_sources(sources):
