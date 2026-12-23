@@ -1,14 +1,5 @@
 {
 "events": {
-"/akari_uemura/event/64cd7698df8b7de3d18049bea5b4d61c5f2d5f79919d51b5c53b7e4b77a19813/": {
-"artists": [
-41
-],
-"end": "2026-12-22",
-"link": "/akari_uemura/event/64cd7698df8b7de3d18049bea5b4d61c5f2d5f79919d51b5c53b7e4b77a19813/",
-"start": "2026-12-22",
-"title": "​「西乃風ブラン堂」公開収録のお知らせ"
-},
 "/ayumi_ishida/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/": {
 "artists": [
 10
@@ -2242,6 +2233,22 @@
 "start": null,
 "status": null,
 "title": "2ndシングル発売記念 ミニライブ＆一言お話し会"
+},
+"h26e849c1ed4d3a45": {
+"artists": [
+33
+],
+"category": "WEB",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@famitsugamelive/",
+"members": [],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "YouTube「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
 },
 "h27054949e288631a": {
 "artists": [
@@ -4739,6 +4746,22 @@
 "status": null,
 "title": "BRUTUS"
 },
+"h6554ccbeb4300f7c": {
+"artists": [
+41
+],
+"category": "EVENT",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/64cd7698df8b7de3d18049bea5b4d61c5f2d5f79919d51b5c53b7e4b77a19813/",
+"members": [],
+"note": "COOL JAPAN PARK OSAKA TTホール （大阪）",
+"start": null,
+"status": null,
+"title": "西乃風ブラン堂 ～西日本の魅力、お茶の間にもっと届けるDOOOOO！～"
+},
 "h66487325cfd51d5d": {
 "artists": [
 5
@@ -6261,6 +6284,22 @@
 "status": null,
 "title": "タクフェス第14弾「北の島から」"
 },
+"h8de1f488a4bedc39": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-22",
+"end": "12:00",
+"isFc": false,
+"label": null,
+"link": "https://www.hbc.co.jp/radio/naru/",
+"members": [],
+"note": "",
+"start": "08:15",
+"status": null,
+"title": "HBCラジオ「気分上昇ワイド ナルミッツ！！！」"
+},
 "h8df6c7a81bd7dd84": {
 "artists": [
 483
@@ -6677,6 +6716,22 @@
 "start": null,
 "status": null,
 "title": "2ndシングル発売記念 リミスタ インターネットサイン会"
+},
+"h97ee518941ae8d27": {
+"artists": [
+33
+],
+"category": "WEB",
+"date": "2026-12-22",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://ch.nicovideo.jp/famitsu",
+"members": [],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "ニコニコ生放送「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
 },
 "h9878473f568a5f65": {
 "artists": [
@@ -10096,6 +10151,22 @@
 "status": null,
 "title": "KBCラジオ「ムサシハジメました。」"
 },
+"hf7693cf08bd9e345": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-22",
+"end": "11:15",
+"isFc": false,
+"label": null,
+"link": "http://www.tnc.co.jp/store/",
+"members": [],
+"note": "※コメント",
+"start": "09:50",
+"status": null,
+"title": "テレビ西日本「ももち浜ストア」"
+},
 "hf7868e592b0291f5": {
 "artists": [
 10
@@ -10498,22 +10569,6 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
-"s1866": {
-"artists": [
-41
-],
-"category": "EVENT",
-"date": "2026-12-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/64cd7698df8b7de3d18049bea5b4d61c5f2d5f79919d51b5c53b7e4b77a19813/",
-"members": [],
-"note": "COOL JAPAN PARK OSAKA TTホール （大阪）",
-"start": null,
-"status": null,
-"title": "西乃風ブラン堂 ～西日本の魅力、お茶の間にもっと届けるDOOOOO！～"
-},
 "s2039": {
 "artists": [
 10
@@ -10817,22 +10872,6 @@
 "start": null,
 "status": null,
 "title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
-},
-"s2361": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-22",
-"end": "12:00",
-"isFc": false,
-"label": null,
-"link": "https://www.hbc.co.jp/radio/naru/",
-"members": [],
-"note": "",
-"start": "08:15",
-"status": null,
-"title": "HBCラジオ「気分上昇ワイド ナルミッツ！！！」"
 },
 "s2362": {
 "artists": [
@@ -12082,22 +12121,6 @@
 "status": null,
 "title": "テレビ西日本「音音音 Music Chips」"
 },
-"s2659": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-22",
-"end": "11:15",
-"isFc": false,
-"label": null,
-"link": "http://www.tnc.co.jp/store/",
-"members": [],
-"note": "※コメント",
-"start": "09:50",
-"status": null,
-"title": "テレビ西日本「ももち浜ストア」"
-},
 "s2661": {
 "artists": [
 11
@@ -12129,38 +12152,6 @@
 "start": "12:55",
 "status": null,
 "title": "NACK5「HITS! THE TOWN」"
-},
-"s2670": {
-"artists": [
-33
-],
-"category": "WEB",
-"date": "2026-12-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://ch.nicovideo.jp/famitsu",
-"members": [],
-"note": "※プレミア公開",
-"start": "22:00",
-"status": null,
-"title": "ニコニコ生放送「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
-},
-"s2671": {
-"artists": [
-33
-],
-"category": "WEB",
-"date": "2026-12-22",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@famitsugamelive/",
-"members": [],
-"note": "※プレミア公開",
-"start": "22:00",
-"status": null,
-"title": "YouTube「【ハロプロ】橋迫鈴と竹内朱莉の「ハロ通GAMES」。高性能PCで「たけりん対決」＆協力プレイ【ハロ通GAMES】」"
 },
 "s2673": {
 "artists": [
@@ -12209,7 +12200,58 @@
 "start": "23:55",
 "status": null,
 "title": "FM大阪「Girls Street」"
+},
+"s2681": {
+"artists": [
+5,
+33
+],
+"category": "EVENT",
+"date": "2027-01-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/9b1b210dc92c44207e4fdcbe21ff1a2d1ce78fc6a004d4aa12121c51ae6aacf8/",
+"members": [],
+"note": "ハロー！プロジェクト オフィシャルショップ大阪店（大阪）",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～トークイベント"
+},
+"s2682": {
+"artists": [
+5,
+33
+],
+"category": "STREAM",
+"date": "2027-01-29",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [],
+"note": "※配信開始",
+"start": "18:00",
+"status": null,
+"title": "＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～トークイベント"
+},
+"s2683": {
+"artists": [
+5,
+33
+],
+"category": "STREAM",
+"date": "2027-02-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [],
+"note": "※配信終了",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～トークイベント"
 }
 },
-"versionDir": "2612221800-XaXnHRq0GEszVHWg"
+"versionDir": "2612231800-fTzI8bLgBnrIrbT5"
 }
