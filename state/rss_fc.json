@@ -11,6 +11,54 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-24T18:00:00+09:00",
+"fcgroups": [
+"morningmusume"
+],
+"guid": "fc-h565f74468cf3",
+"html": "<p>ニュース ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=hAydpxTt9LgENvSE&amp;ccid=15&amp;gid=3&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/artist/contents_detail.php?@uid=hAydpxTt9LgENvSE&ccid=15&gid=3&@rst=all",
+"name": "モーニング娘。’26　18期メンバーWebトーク「四つ葉ラジオ」を更新しました。",
+"sort": "2026-12-2499",
+"title": "2026.12.24 [ニュース] モーニング娘。’26　18期メンバーWebトーク「四つ葉ラジオ」を更新しました。"
+},
+{
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-24T18:00:00+09:00",
+"fcgroups": [
+"beyooooonds"
+],
+"guid": "fc-GVz7RVaDVetynxPq",
+"html": "<p>イベント ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=GVz7RVaDVetynxPq\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=GVz7RVaDVetynxPq",
+"name": "「BEYOOOOONDS/雨ノ森 川海 清野桃々姫バースデーイベント2027」当日券予約販売のお知らせ",
+"sort": "2026-12-2498",
+"title": "2026.12.24 [イベント] 「BEYOOOOONDS/雨ノ森 川海 清野桃々姫バースデーイベント2027」当日券予約販売のお知らせ"
+},
+{
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-24T18:00:00+09:00",
+"fcgroups": [
+"angerme"
+],
+"guid": "fc-MkiTEijge4fHWgB7",
+"html": "<p>イベント ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=MkiTEijge4fHWgB7\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=MkiTEijge4fHWgB7",
+"name": "「アンジュルム 伊勢鈴蘭バースデーイベント2027」当日券予約販売のお知らせ",
+"sort": "2026-12-2497",
+"title": "2026.12.24 [イベント] 「アンジュルム 伊勢鈴蘭バースデーイベント2027」当日券予約販売のお知らせ"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"
