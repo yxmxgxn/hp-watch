@@ -7945,6 +7945,22 @@
 "status": null,
 "title": "3rdシングル発売記念 ミニライブ＆一言お話し会"
 },
+"hb6ccddb26af1ade6": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-23",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmnorth.co.jp/radiogroove/",
+"members": [],
+"note": "",
+"start": "19:00",
+"status": null,
+"title": "FM NORTH WAVE「RADIO GROOVE」"
+},
 "hb702d1fa5e3d987f": {
 "artists": [
 59
@@ -8136,6 +8152,22 @@
 "start": "09:00",
 "status": null,
 "title": "OBC「～ときめきラジオ～ 若宮テイ子のハッピー・パラダイス」"
+},
+"hb992f2adddeddf46": {
+"artists": [
+5
+],
+"category": "TV",
+"date": "2026-12-23",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.tnc.co.jp/index",
+"members": [],
+"note": "※コメント",
+"start": "24:45",
+"status": null,
+"title": "テレビ西日本「音音音 Music Chips」"
 },
 "hb9bd5e986c83dd96": {
 "artists": [
@@ -10642,7 +10674,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/af9e486af116f4b60f6d0bfdc30e76bf093ed7c6b30ac25296924e73b1528b72/",
 "members": [],
 "note": "タワーレコード梅田NU茶屋町店（大阪）",
 "start": null,
@@ -10690,7 +10722,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/39b7d086db5044288e280adae0cf237a4e6c548628bb6578b44b0dc0602bea8d/",
 "members": [],
 "note": "新星堂アスナル金山店（愛知）",
 "start": null,
@@ -10872,22 +10904,6 @@
 "start": null,
 "status": null,
 "title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
-},
-"s2362": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-23",
-"end": "21:00",
-"isFc": false,
-"label": null,
-"link": "https://www.fmnorth.co.jp/radiogroove/",
-"members": [],
-"note": "",
-"start": "19:00",
-"status": null,
-"title": "FM NORTH WAVE「RADIO GROOVE」"
 },
 "s2401": {
 "artists": [
@@ -12105,22 +12121,6 @@
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
 },
-"s2658": {
-"artists": [
-5
-],
-"category": "TV",
-"date": "2026-12-23",
-"end": "25:45",
-"isFc": false,
-"label": null,
-"link": "https://www.tnc.co.jp/index",
-"members": [],
-"note": "※コメント",
-"start": "24:45",
-"status": null,
-"title": "テレビ西日本「音音音 Music Chips」"
-},
 "s2661": {
 "artists": [
 11
@@ -12136,6 +12136,22 @@
 "start": "25:30",
 "status": null,
 "title": "長崎放送「MUSIC WOLF TV」"
+},
+"s2663": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-30",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://www.mbs1179.com/mm/",
+"members": [],
+"note": "",
+"start": "25:00",
+"status": null,
+"title": "MBSラジオ「メゾン・ド・ミュージック 青春BASEMENT」"
 },
 "s2665": {
 "artists": [
@@ -12253,5 +12269,5 @@
 "title": "＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～トークイベント"
 }
 },
-"versionDir": "2612231800-fTzI8bLgBnrIrbT5"
+"versionDir": "2612241800-cY32UhGSgIK0CgbE"
 }

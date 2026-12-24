@@ -134,15 +134,6 @@
 "start": "2027-04-04",
 "title": "Juice=Juice・BEYOOOOONDS「CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE」出演！"
 },
-"/beyooooonds/event/de87dd57fac7c8c4b22be57d13a09c365269b61bca329cb1934536ed7a15c1b2/": {
-"artists": [
-585
-],
-"end": "2026-12-23",
-"link": "/beyooooonds/event/de87dd57fac7c8c4b22be57d13a09c365269b61bca329cb1934536ed7a15c1b2/",
-"start": "2026-12-23",
-"title": "12/23(水)ハロショ大阪店にて『＜ハロショ大阪二人会 第五十席＞～BEYOOOOONDS西田汐里＆小島はな～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！"
-},
 "/helloprokenshusei/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/": {
 "artists": [
 3,
@@ -10569,6 +10560,26 @@
 "status": null,
 "title": "ハロ！コン 2026"
 },
+"h27d8c3d548462b92": {
+"artists": [
+676
+],
+"category": "TV",
+"date": "2026-12-23",
+"end": "26:19",
+"isFc": false,
+"label": null,
+"link": "https://www.ntv.co.jp/e-osi/",
+"members": [
+588,
+646,
+660
+],
+"note": "",
+"start": "25:29",
+"status": null,
+"title": "日本テレビ「e推し！いつかはナイスゥ！」"
+},
 "h281d6ca9351ac81b": {
 "artists": [
 36
@@ -19742,6 +19753,34 @@
 "start": "24:28",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
+},
+"h5348452f4936288f": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-23",
+"end": "11:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fujitv.co.jp/nonstop/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "※生出演",
+"start": "09:00",
+"status": null,
+"title": "フジテレビ「ノンストップ！」"
 },
 "h5363d329a4dceed9": {
 "artists": [
@@ -49337,6 +49376,25 @@
 "status": null,
 "title": "関西テレビ「ピーチケパーチケ」"
 },
+"he12e4b6db695219c": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-12-23",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/de87dd57fac7c8c4b22be57d13a09c365269b61bca329cb1934536ed7a15c1b2/",
+"members": [
+524,
+708
+],
+"note": "ハロー！プロジェクト オフィシャルショップ大阪店（大阪）",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十席＞～BEYOOOOONDS西田汐里＆小島はな～トークイベント"
+},
 "he153bfa4533e5dab": {
 "artists": [
 477
@@ -50365,6 +50423,34 @@
 "start": null,
 "status": null,
 "title": "Juice=Juiceスペシャルライブ2026 〜10月10日はJuice=Juiceの日〜"
+},
+"he6f389dc32c8d9c5": {
+"artists": [
+36
+],
+"category": "RELEASE",
+"date": "2026-12-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/release/7726/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "配信｜「Goal～明日はあっちだよ～ (26/27)」"
 },
 "he72f6d642415ad34": {
 "artists": [
@@ -56938,25 +57024,6 @@
 "status": null,
 "title": "＜ハロショ大阪二人会 第五十席＞～BEYOOOOONDS西田汐里＆小島はな～トークイベント"
 },
-"s2241": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-12-23",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/de87dd57fac7c8c4b22be57d13a09c365269b61bca329cb1934536ed7a15c1b2/",
-"members": [
-524,
-708
-],
-"note": "ハロー！プロジェクト オフィシャルショップ大阪店（大阪）",
-"start": null,
-"status": null,
-"title": "＜ハロショ大阪二人会 第五十席＞～BEYOOOOONDS西田汐里＆小島はな～トークイベント"
-},
 "s2251": {
 "artists": [
 585
@@ -57957,26 +58024,6 @@
 "status": null,
 "title": "ロージークロニクル 松原ユリヤバースデーイベント2027"
 },
-"s2504": {
-"artists": [
-676
-],
-"category": "TV",
-"date": "2026-12-23",
-"end": "26:19",
-"isFc": false,
-"label": null,
-"link": "https://www.ntv.co.jp/e-osi/",
-"members": [
-588,
-646,
-660
-],
-"note": "",
-"start": "25:29",
-"status": null,
-"title": "日本テレビ「e推し！いつかはナイスゥ！」"
-},
 "s2516": {
 "artists": [
 36
@@ -58280,34 +58327,6 @@
 "status": null,
 "title": "つばきファクトリー 村田結生バースデーイベント2027"
 },
-"s2604": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-23",
-"end": "11:30",
-"isFc": false,
-"label": null,
-"link": "https://www.fujitv.co.jp/nonstop/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "※生出演",
-"start": "09:00",
-"status": null,
-"title": "フジテレビ「ノンストップ！」"
-},
 "s2651": {
 "artists": [
 3
@@ -58595,5 +58614,5 @@
 "title": "テレビ朝日「とっておきのクリスマスプレゼント！GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト」"
 }
 },
-"versionDir": "2612231800-fTzI8bLgBnrIrbT5"
+"versionDir": "2612241800-cY32UhGSgIK0CgbE"
 }
