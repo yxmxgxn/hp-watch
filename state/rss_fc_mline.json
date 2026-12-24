@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-24T12:00:00+09:00",
+"fcgroups": [
+"yamagishiriko"
+],
+"guid": "mline-heaeffdce9fc7",
+"html": "<p>コンテンツ ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=pRUwa5htaqwgm4sR&amp;ccid=27&amp;gid=44&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=pRUwa5htaqwgm4sR&ccid=27&gid=44&@rst=all",
+"name": "りこのふにゃふにゃトークを更新しました。",
+"sort": "2026-12-2499",
+"title": "2026.12.24 [コンテンツ] りこのふにゃふにゃトークを更新しました。"
+},
+{
 "cat": "FCイベント",
 "categories": [
 "FCイベント"
@@ -4751,21 +4767,6 @@
 "link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
 "sort": "2026-07-0136",
 "title": "2026.07.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
-},
-{
-"cat": "グッズ",
-"categories": [
-"グッズ"
-],
-"date": "2026-06-30T12:00:00+09:00",
-"fcgroups": [
-"katsutarina"
-],
-"guid": "mline-92AfMXgZ6V1iE8wY",
-"html": "<p>グッズ ・ 2026.06.30</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=92AfMXgZ6V1iE8wY\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=92AfMXgZ6V1iE8wY",
-"sort": "2026-06-3044",
-"title": "2026.06.30 [グッズ] 『譜久村聖・石田亜佑美・佐藤優樹×竹内朱莉・勝田里奈FCイベント　～ガチ☆キラ2026～』オリジナルグッズ公開！"
 }
 ],
 "people": [

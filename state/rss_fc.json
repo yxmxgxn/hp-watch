@@ -11,6 +11,28 @@
 },
 "items": [
 {
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-24T12:00:00+09:00",
+"fcgroups": [
+"angerme",
+"beyooooonds",
+"juicejuice",
+"morningmusume",
+"ochanorma",
+"rosychronicle",
+"tsubakifactory"
+],
+"guid": "fc-zi64VXIugviRik8n",
+"html": "<p>配信 ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=zi64VXIugviRik8n\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=zi64VXIugviRik8n",
+"name": "【HELLO! PROJECT STREAM】オリジナル番組「3-Talk Room Vol.3 」配信スタート！",
+"sort": "2026-12-2499",
+"title": "2026.12.24 [配信] 【HELLO! PROJECT STREAM】オリジナル番組「3-Talk Room Vol.3 」配信スタート！"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
