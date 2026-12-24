@@ -1,6 +1,112 @@
 {
-"etag": "\"8a99807a6a9d7ab87876a6f7a284982a\"",
+"etag": "\"b63e37e373627579dd7070d386e827c0\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-24T18:33:38+09:00",
+"general": false,
+"guid": "shop-212745",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261224_212745.html",
+"name": "『2027カレンダー』",
+"sort": "2026-12-24T18:33:38+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka"
+],
+"title": "『2027カレンダー』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-24T18:33:35+09:00",
+"general": false,
+"guid": "shop-212752",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261224_212752.html",
+"name": "『ロージークロニクル ＜ だって大凶じゃん☆／なじられたって泣けない 愛されたって泣けない ＞ フィギュアスタンドキーホルダー』",
+"sort": "2026-12-24T18:33:35+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
+"title": "『ロージークロニクル ＜ だって大凶じゃん☆／なじられたって泣けない 愛されたって泣けない ＞ フィギュアスタンドキーホルダー』",
+"who": [
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-24T18:33:34+09:00",
+"general": false,
+"guid": "shop-212737",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261224_212737.html",
+"name": "12/26（土）～1/11（月/祝）WebStore二次受注予約商品『ブランケット』",
+"sort": "2026-12-24T18:33:34+09:00",
+"stores": [
+"webstore"
+],
+"title": "12/26（土）～1/11（月/祝）WebStore二次受注予約商品『ブランケット』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
 {
 "categories": [
 "生写真",

@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"TV",
+"佐藤優樹"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-24T21:00:00+09:00",
+"general": false,
+"groups": [
+"11"
+],
+"guid": "jproom-media-hacd800cc85e1f825",
+"html": "<p>出演: 佐藤優樹</p><p>※放送時間が変更になる可能性があります。</p><ul><li><a href=\"https://www.uhb.jp/program/tantomusik/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=UHB%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%87%E5%8C%96%E6%94%BE%E9%80%81%E3%80%8CTANTO+MUSIK%E3%80%8D&amp;dates=20270112T004500%2F20270112T005500&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.uhb.jp/program/tantomusik/",
+"name": "UHB北海道文化放送「TANTO MUSIK」",
+"sort": "2027-01-11 24:45",
+"title": "[TV] 1/11(月) 24:45 UHB北海道文化放送「TANTO MUSIK」",
+"who": [
+"masaki_satou"
+]
+},
+{
+"categories": [
 "RADIO",
 "佐藤優樹"
 ],
@@ -2444,6 +2467,7 @@
 "ha842ab06d58a6449": "2027-01-07",
 "haa81bf3f7153e84b": "2026-12-11",
 "hab731dbfda79b16b": "2026-11-19",
+"hacd800cc85e1f825": "2027-01-11",
 "had42e714f72faf89": "2026-11-13",
 "hadb4c02978791f88": "2026-12-15",
 "hb11308e19efe5c5e": "2027-01-04",
@@ -2561,6 +2585,7 @@
 "s2318": "2026-12-12",
 "s2319": "2026-12-09",
 "s2358": "2026-12-09",
+"s2359": "2027-01-11",
 "s2360": "2026-12-19",
 "s2361": "2026-12-22",
 "s2362": "2026-12-23",
