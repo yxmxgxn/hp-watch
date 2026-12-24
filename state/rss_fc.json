@@ -11,6 +11,20 @@
 },
 "items": [
 {
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-24T16:00:00+09:00",
+"fcgroups": [],
+"guid": "fc-txhpn5gP5Bf9bzSk",
+"html": "<p>イベント ・ 2026.12.24</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=txhpn5gP5Bf9bzSk\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=txhpn5gP5Bf9bzSk",
+"name": "Hello! Project会員の皆様へ、『植村あかりバースデーイベント2026＜東京公演＞』当日券予約受付のお知らせ",
+"sort": "2026-12-2499",
+"title": "2026.12.24 [イベント] Hello! Project会員の皆様へ、『植村あかりバースデーイベント2026＜東京公演＞』当日券予約受付のお知らせ"
+},
+{
 "cat": "配信",
 "categories": [
 "配信"

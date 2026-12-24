@@ -1,6 +1,44 @@
 {
-"etag": "\"c1eb6acd6f25aaf82bdbba1c9a963944\"",
+"etag": "\"e3e70dbd51f97ad0382ae5fc5158baf4\"",
 "items": [
+{
+"categories": [
+"お知らせ",
+"東京",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"news"
+],
+"date": "2026-12-24T16:00:37+09:00",
+"general": false,
+"guid": "shop-212766",
+"html": "",
+"link": "https://www.helloshop.info/news/info/20261224_212766.html",
+"name": "2027/1/2（土）～1/11（月/祝）『東京店』デジタル整理券での入店について",
+"sort": "2026-12-24T16:00:37+09:00",
+"stores": [
+"tokyo"
+],
+"title": "2027/1/2（土）～1/11（月/祝）『東京店』デジタル整理券での入店について",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle",
+"sotsugyo"
+]
+},
 {
 "categories": [
 "イベント",
