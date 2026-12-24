@@ -1,6 +1,134 @@
 {
-"etag": "\"e3e70dbd51f97ad0382ae5fc5158baf4\"",
+"etag": "\"8a99807a6a9d7ab87876a6f7a284982a\"",
 "items": [
+{
+"categories": [
+"生写真",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"モーニング娘。'26"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-24T18:32:03+09:00",
+"general": false,
+"guid": "shop-212729",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261224_212729.html",
+"name": "『モーニング娘。'26 ミニフォト』",
+"sort": "2026-12-24T18:32:03+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
+"title": "『モーニング娘。'26 ミニフォト』",
+"who": [
+"morningmusume"
+]
+},
+{
+"categories": [
+"生写真",
+"名古屋",
+"OCHA NORMA"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-24T18:31:46+09:00",
+"general": false,
+"guid": "shop-212719",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261224_212719.html",
+"name": "斉藤円香・北原もも 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
+"sort": "2026-12-24T18:31:46+09:00",
+"stores": [
+"nagoya"
+],
+"title": "斉藤円香・北原もも 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
+"who": [
+"ocha-norma"
+]
+},
+{
+"categories": [
+"生写真",
+"名古屋",
+"アンジュルム",
+"ハロプロ卒業メンバー"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-24T18:31:39+09:00",
+"general": false,
+"guid": "shop-212724",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261224_212724.html",
+"name": "橋迫鈴・竹内朱莉 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
+"sort": "2026-12-24T18:31:39+09:00",
+"stores": [
+"nagoya"
+],
+"title": "橋迫鈴・竹内朱莉 生写真『名古屋定期イベント記念写真』＜名古屋大須店限定＞",
+"who": [
+"angerme",
+"sotsugyo"
+]
+},
+{
+"categories": [
+"生写真",
+"大阪",
+"Juice=Juice"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-24T18:30:56+09:00",
+"general": false,
+"guid": "shop-212714",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261224_212714.html",
+"name": "大阪店限定 『Juice=Juice 井上玲音＆松永里愛 大阪店来店写真』",
+"sort": "2026-12-24T18:30:56+09:00",
+"stores": [
+"osaka"
+],
+"title": "大阪店限定 『Juice=Juice 井上玲音＆松永里愛 大阪店来店写真』",
+"who": [
+"juicejuice"
+]
+},
+{
+"categories": [
+"生写真",
+"大阪",
+"つばきファクトリー"
+],
+"cats": [
+"photo"
+],
+"date": "2026-12-24T18:30:42+09:00",
+"general": false,
+"guid": "shop-212709",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/photo/20261224_212709.html",
+"name": "大阪店限定 『つばきファクトリー 土居楓奏＆西村乙輝 大阪店来店写真』",
+"sort": "2026-12-24T18:30:42+09:00",
+"stores": [
+"osaka"
+],
+"title": "大阪店限定 『つばきファクトリー 土居楓奏＆西村乙輝 大阪店来店写真』",
+"who": [
+"tsubakifactory"
+]
+},
 {
 "categories": [
 "お知らせ",
