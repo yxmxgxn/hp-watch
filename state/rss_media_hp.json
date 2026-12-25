@@ -2,6 +2,30 @@
 "items": [
 {
 "categories": [
+"TV",
+"モーニング娘。'26：櫻井梨央"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-25T19:00:00+09:00",
+"general": false,
+"groups": [
+"3"
+],
+"guid": "hp-media-h96c3396f51290670",
+"html": "<p>出演: モーニング娘。'26：櫻井梨央</p><p>※再放送</p><ul><li><a href=\"https://www.web.nhk/tv/pl/series-tep-ZFLNFJEWEE/ep/2M1VPQJM1N\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NHK%E3%80%8C%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%81%B5%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%84%E3%83%93%E3%83%AB%E5%90%8D%E9%91%91%E3%80%8D&amp;dates=20261231T121500%2F20261231T124400&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.web.nhk/tv/pl/series-tep-ZFLNFJEWEE/ep/2M1VPQJM1N",
+"name": "NHK「ニッポンふきにくいビル名鑑」",
+"sort": "2026-12-31 12:15",
+"title": "[TV] 12/31(木) 12:15 NHK「ニッポンふきにくいビル名鑑」",
+"who": [
+"morningmusume",
+"rio_sakurai"
+]
+},
+{
+"categories": [
 "WEB",
 "掲載済",
 "BEYOOOOONDS：小島はな"
@@ -4036,6 +4060,7 @@
 "h908c4bfa0c13c308": "2026-12-03",
 "h927ef65ec176776c": "2026-11-26",
 "h9681f7b2f5c81fcf": "2026-11-01",
+"h96c3396f51290670": "2026-12-31",
 "h97e9077f3a962e3a": "2026-12-23",
 "h99bf92075e49fe0c": "2026-12-22",
 "h99ee08d5e8831347": "2027-06-10",
@@ -4343,7 +4368,8 @@
 "s2693": "2026-12-31",
 "s2694": "2026-12-31",
 "s2695": "2026-12-31",
-"s2696": "2026-12-31"
+"s2696": "2026-12-31",
+"s2712": "2026-12-31"
 },
 "series": {
 "MAGAZINE|ワニブックスアップトゥボーイ連載さくらをつける": "2026-12-04",
