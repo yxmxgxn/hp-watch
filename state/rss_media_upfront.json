@@ -3,6 +3,29 @@
 {
 "categories": [
 "TV",
+"高山厳"
+],
+"cats": [
+"TV"
+],
+"date": "2026-12-25T23:00:00+09:00",
+"general": false,
+"groups": [
+"128"
+],
+"guid": "upfront-media-h667eeaf3bca2bf3c",
+"html": "<p>出演: 高山厳</p><ul><li><a href=\"https://www.tv-tokyo.co.jp/toshiwasure26/\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC%E3%80%8C%E7%AC%AC59%E5%9B%9E%E5%B9%B4%E5%BF%98%E3%82%8C%E3%81%AB%E3%81%A3%E3%81%BD%E3%82%93%E3%81%AE%E6%AD%8C+%E3%80%9C%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AE%E8%A8%98%E6%86%B6%E3%81%8C%E8%98%87%E3%82%8B%E5%A4%A7%E6%99%A6%E6%97%A5%E3%80%9C%E3%80%8D&amp;dates=20261231T160000%2F20261231T220000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.tv-tokyo.co.jp/toshiwasure26/",
+"name": "テレビ東京「第59回年忘れにっぽんの歌 〜あの日の記憶が蘇る大晦日〜」",
+"sort": "2026-12-31 16:00",
+"title": "[TV] 12/31(木) 16:00 テレビ東京「第59回年忘れにっぽんの歌 〜あの日の記憶が蘇る大晦日〜」",
+"who": [
+"gen_takayama"
+]
+},
+{
+"categories": [
+"TV",
 "牧野真莉愛"
 ],
 "cats": [
@@ -1345,6 +1368,7 @@
 "h6377bc7c59e75f26": "2027-09-10",
 "h6493c84663392d98": "2026-11-13",
 "h661e83bd62d4c1ab": "2026-11-01",
+"h667eeaf3bca2bf3c": "2026-12-31",
 "h68996e68cf7b837e": "2027-02-11",
 "h6985adcb3be159b9": "2027-11-12",
 "h6bc99c5ef2336847": "2027-03-11",
@@ -1481,7 +1505,8 @@
 "s2704": "2026-12-29",
 "s2705": "2026-12-29",
 "s2706": "2026-12-25",
-"s2709": "2026-12-30"
+"s2709": "2026-12-30",
+"s2714": "2026-12-31"
 },
 "series": {
 "MAGAZINE|光文社jj": "2026-12-04",
