@@ -32,6 +32,54 @@
 },
 "items": [
 {
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-25T17:00:00+09:00",
+"fcgroups": [
+"makinomaria"
+],
+"guid": "mline-4BSQn2Pbkdd2A8aa",
+"html": "<p>FCイベント ・ 2026.12.25</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=4BSQn2Pbkdd2A8aa\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=4BSQn2Pbkdd2A8aa",
+"name": "★ファンクラブ会員限定イベント★『牧野真莉愛バースデーイベント』2次受付のお知らせ",
+"sort": "2026-12-2599",
+"title": "2026.12.25 [FCイベント] ★ファンクラブ会員限定イベント★『牧野真莉愛バースデーイベント』2次受付のお知らせ"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-25T17:00:00+09:00",
+"fcgroups": [
+"yajimamaimi"
+],
+"guid": "mline-1WFKJ7U6Xbr3TmML",
+"html": "<p>FCイベント ・ 2026.12.25</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=1WFKJ7U6Xbr3TmML\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=1WFKJ7U6Xbr3TmML",
+"name": "★ファンクラブ会員限定イベント★『矢島舞美バースデーイベント2027 MAIMI'S SQUALL VOL.11～やじまはやじまんずのために やじまんずはやじまのために～』2次受付のお知らせ",
+"sort": "2026-12-2598",
+"title": "2026.12.25 [FCイベント] ★ファンクラブ会員限定イベント★『矢島舞美バースデーイベント2027 MAIMI'S SQUALL VOL.11～やじまはやじまんずのために やじまんずはやじまのために～』2次受付のお知らせ"
+},
+{
+"cat": "FCイベント",
+"categories": [
+"FCイベント"
+],
+"date": "2026-12-25T17:00:00+09:00",
+"fcgroups": [
+"iikuboharuna"
+],
+"guid": "mline-nMkbEZdQktguG7QU",
+"html": "<p>FCイベント ・ 2026.12.25</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=nMkbEZdQktguG7QU\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=nMkbEZdQktguG7QU",
+"name": "『飯窪春菜ファンクラブイベント2027～運気爆上がり～』当日券予約受付のお知らせ",
+"sort": "2026-12-2597",
+"title": "2026.12.25 [FCイベント] 『飯窪春菜ファンクラブイベント2027～運気爆上がり～』当日券予約受付のお知らせ"
+},
+{
 "cat": "チケット",
 "categories": [
 "チケット"
@@ -4715,59 +4763,6 @@
 "link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=9XTD9rsJI5TBsVeR&ccid=15&gid=7&@rst=all",
 "sort": "2026-07-1336",
 "title": "2026.07.13 [コンテンツ] 梨華Movieを更新しました。"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-07-13T12:00:00+09:00",
-"fcgroups": [
-"yajimamaimi"
-],
-"guid": "mline-rWRFrLykS0VYFvMZ",
-"html": "<p>チケット ・ 2026.07.13</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=rWRFrLykS0VYFvMZ\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=rWRFrLykS0VYFvMZ",
-"sort": "2026-07-1336",
-"title": "2026.07.13 [チケット] 矢島舞美・石田亜佑美出演 タクフェス第14弾『北の島から』FC先行受付のお知らせ"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2026-07-10T12:00:00+09:00",
-"fcgroups": [
-"iidakaori",
-"ishikawarika",
-"kumaiyurina",
-"nakazawayuko",
-"suzukiairi",
-"tsujinozomi",
-"yaguchimari",
-"yajimamaimi",
-"yasudakei"
-],
-"guid": "mline-AWr17sIFADGMDgzh",
-"html": "<p>ニュース ・ 2026.07.10</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=AWr17sIFADGMDgzh\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=AWr17sIFADGMDgzh",
-"sort": "2026-07-1045",
-"title": "2026.07.10 [ニュース] 【チケット転売禁止についてのご案内】"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-07-09T12:00:00+09:00",
-"fcgroups": [
-"katsutarina"
-],
-"guid": "mline-Srjgqt2wzx0FFrXd",
-"html": "<p>FCイベント ・ 2026.07.09</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=Srjgqt2wzx0FFrXd\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=Srjgqt2wzx0FFrXd",
-"sort": "2026-07-0945",
-"title": "2026.07.09 [FCイベント] 『譜久村聖・石田亜佑美・佐藤優樹×竹内朱莉・勝田里奈FCイベント　～ガチ☆キラ2026～＜大阪公演＞』当日券販売のお知らせ"
 }
 ],
 "people": [
