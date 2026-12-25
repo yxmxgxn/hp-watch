@@ -11,6 +11,22 @@
 },
 "items": [
 {
+"cat": "イベント",
+"categories": [
+"イベント"
+],
+"date": "2026-12-25T18:00:00+09:00",
+"fcgroups": [
+"angerme"
+],
+"guid": "fc-78RwzrwwWEXwtPyE",
+"html": "<p>イベント ・ 2026.12.25</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=78RwzrwwWEXwtPyE\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=78RwzrwwWEXwtPyE",
+"name": "★ファンクラブ会員限定イベント★「アンジュルム 新メンバーおひろめFCイベント2027～吉田光里・坂本葵花～」開催決定！",
+"sort": "2026-12-2599",
+"title": "2026.12.25 [イベント] ★ファンクラブ会員限定イベント★「アンジュルム 新メンバーおひろめFCイベント2027～吉田光里・坂本葵花～」開催決定！"
+},
+{
 "cat": "配信",
 "categories": [
 "配信"
