@@ -1,5 +1,24 @@
 {
 "events": {
+"/akari_takeuchi/event/9b1b210dc92c44207e4fdcbe21ff1a2d1ce78fc6a004d4aa12121c51ae6aacf8/": {
+"artists": [
+5,
+33
+],
+"end": "2027-01-11",
+"link": "/akari_takeuchi/event/9b1b210dc92c44207e4fdcbe21ff1a2d1ce78fc6a004d4aa12121c51ae6aacf8/",
+"start": "2027-01-11",
+"title": "1/11(月・祝)ハロショ大阪店にて 『＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～』 トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！"
+},
+"/akari_takeuchi/event/d60e4bd08d08a410427d56dcb619e75dce7b01e280f5b23032b243cf0cae9e0a/": {
+"artists": [
+33
+],
+"end": "2027-01-10",
+"link": "/akari_takeuchi/event/d60e4bd08d08a410427d56dcb619e75dce7b01e280f5b23032b243cf0cae9e0a/",
+"start": "2027-01-10",
+"title": "「LIVE SDD 2027」出演決定！"
+},
 "/ayumi_ishida/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/": {
 "artists": [
 10
@@ -8,15 +27,6 @@
 "link": "/ayumi_ishida/event/271a212a4a7407aa572cec4358dfc7cfd5f949eb84183819d818442fa03187b2/",
 "start": "2027-03-19",
 "title": "舞台『ワンダンス on STAGE』出演！"
-},
-"/ayumi_ishida/event/45924b5042f2d355d37bec9fd8d357bb05c4b98f7553359df53ed9641dfb6f73/": {
-"artists": [
-10
-],
-"end": "2026-12-24",
-"link": "/ayumi_ishida/event/45924b5042f2d355d37bec9fd8d357bb05c4b98f7553359df53ed9641dfb6f73/",
-"start": "2026-12-24",
-"title": "「HARUKA KUDO LIVE 2026 REW:NEW」出演！"
 },
 "/karin_miyamoto/event/52591559348b98a75f35e12c945e14a073d08d2a7ab83ca13b055ee89d054d91/": {
 "artists": [
@@ -100,6 +110,16 @@
 "link": "/mizuki_fukumura/event/5d634a1cd27f3f2d9334959dc9a93784a6019b49edb502722a47efccd1b1901d/",
 "start": "2027-01-09",
 "title": "譜久村聖 コンサート2027 ～Mizuki's Café～"
+},
+"/mizuki_fukumura/event/9b1b210dc92c44207e4fdcbe21ff1a2d1ce78fc6a004d4aa12121c51ae6aacf8/": {
+"artists": [
+5,
+33
+],
+"end": "2027-01-11",
+"link": "/mizuki_fukumura/event/9b1b210dc92c44207e4fdcbe21ff1a2d1ce78fc6a004d4aa12121c51ae6aacf8/",
+"start": "2027-01-11",
+"title": "1/11(月・祝)ハロショ大阪店にて 『＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～』 トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！"
 }
 },
 "names": {
@@ -3221,6 +3241,22 @@
 "status": null,
 "title": "FM AICHI「EVENING STREET」"
 },
+"h41703dcae83e37f1": {
+"artists": [
+10
+],
+"category": "EVENT",
+"date": "2026-12-24",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/45924b5042f2d355d37bec9fd8d357bb05c4b98f7553359df53ed9641dfb6f73/",
+"members": [],
+"note": "代官山UNIT（東京）",
+"start": null,
+"status": null,
+"title": "HARUKA KUDO LIVE 2026 REW:NEW"
+},
 "h42820ecb2c41829a": {
 "artists": [
 5,
@@ -4457,6 +4493,22 @@
 "status": null,
 "title": "佐藤優樹 Live Tour 2027 (仮タイトル)"
 },
+"h6001f6c2941ee92b": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-24",
+"end": "18:30",
+"isFc": false,
+"label": null,
+"link": "https://www.fm-sanin.co.jp/program/go",
+"members": [],
+"note": "",
+"start": "17:20",
+"status": null,
+"title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
+},
 "h60297e1cf3e93f0a": {
 "artists": [
 40
@@ -4633,6 +4685,22 @@
 "start": "13:00",
 "status": null,
 "title": "舞台「ネズミ狩り」石田亜佑美 主演決定！"
+},
+"h630ccdc7360e8b88": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-24",
+"end": "20:00",
+"isFc": false,
+"label": null,
+"link": "https://www.e-radio.co.jp/",
+"members": [],
+"note": "",
+"start": "19:55",
+"status": null,
+"title": "FM滋賀「MUSIC BREAK」"
 },
 "h63a75682029c12d7": {
 "artists": [
@@ -8749,6 +8817,22 @@
 "status": null,
 "title": "今日は石田亜佑美の誕生日です！"
 },
+"hca276fdc2f31bdb1": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2026-12-24",
+"end": "25:45",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"members": [],
+"note": "※コメント",
+"start": "25:30",
+"status": null,
+"title": "長崎放送「MUSIC WOLF TV」"
+},
 "hcb7a828d54b94d78": {
 "artists": [
 5
@@ -10367,7 +10451,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "11/1(日) 柏PALOOZA（千葉）公演",
+"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10407,7 +10491,7 @@
 "label": null,
 "link": "/event/b2113bf9b75dae14e07ca78681654538ff0899f2ab0b9ea3014aaa603b46342b/",
 "members": [],
-"note": "10/31(土) 札幌ペニーレーン24（北海道）公演",
+"note": "11/1(日) 柏PALOOZA（千葉）公演",
 "start": null,
 "status": null,
 "title": "発売日｜M-line Special 2026 Autumn 〜NOCTURNE〜"
@@ -10600,22 +10684,6 @@
 "start": "15:45",
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
-},
-"s2039": {
-"artists": [
-10
-],
-"category": "EVENT",
-"date": "2026-12-24",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/45924b5042f2d355d37bec9fd8d357bb05c4b98f7553359df53ed9641dfb6f73/",
-"members": [],
-"note": "代官山UNIT（東京）",
-"start": null,
-"status": null,
-"title": "HARUKA KUDO LIVE 2026 REW:NEW"
 },
 "s2140": {
 "artists": [
@@ -10905,6 +10973,22 @@
 "status": null,
 "title": "ソロデビューシングル発売記念 リミスタ インターネットサイン会"
 },
+"s2359": {
+"artists": [
+11
+],
+"category": "TV",
+"date": "2027-01-11",
+"end": "24:55",
+"isFc": false,
+"label": null,
+"link": "https://www.uhb.jp/program/tantomusik/",
+"members": [],
+"note": "※放送時間が変更になる可能性があります。",
+"start": "24:45",
+"status": null,
+"title": "UHB北海道文化放送「TANTO MUSIK」"
+},
 "s2401": {
 "artists": [
 40
@@ -10943,13 +11027,13 @@
 ],
 "category": "TV",
 "date": "2027-01-04",
-"end": "14:00",
+"end": "12:00",
 "isFc": false,
 "label": null,
 "link": "https://www.utanavi-max.com/",
 "members": [],
 "note": "※放送スケジュールが変更になる可能性がございます。あらかじめご了承ください。",
-"start": "13:30",
+"start": "11:30",
 "status": null,
 "title": "奈良テレビ「うたなびMAX!!」"
 },
@@ -11753,38 +11837,6 @@
 "status": null,
 "title": "JFN系列「ハラミちゃんのハラミファソRadio♪」"
 },
-"s2513": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-24",
-"end": "18:30",
-"isFc": false,
-"label": null,
-"link": "https://www.fm-sanin.co.jp/program/go",
-"members": [],
-"note": "",
-"start": "17:20",
-"status": null,
-"title": "エフエム山陰「髙田りおんのGO-!EVENING!」"
-},
-"s2514": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-24",
-"end": "20:00",
-"isFc": false,
-"label": null,
-"link": "https://www.e-radio.co.jp/",
-"members": [],
-"note": "",
-"start": "19:55",
-"status": null,
-"title": "FM滋賀「MUSIC BREAK」"
-},
 "s2515": {
 "artists": [
 11
@@ -12121,22 +12173,6 @@
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
 },
-"s2661": {
-"artists": [
-11
-],
-"category": "TV",
-"date": "2026-12-24",
-"end": "25:45",
-"isFc": false,
-"label": null,
-"link": "https://www.nbc-radio.jp/radio/music-wolf/",
-"members": [],
-"note": "※コメント",
-"start": "25:30",
-"status": null,
-"title": "長崎放送「MUSIC WOLF TV」"
-},
 "s2663": {
 "artists": [
 11
@@ -12267,7 +12303,23 @@
 "start": null,
 "status": null,
 "title": "＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～トークイベント"
+},
+"s2698": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-30",
+"end": "15:35",
+"isFc": false,
+"label": null,
+"link": "https://obs-oita.co.jp/radio/program/niji",
+"members": [],
+"note": "※コメント",
+"start": "09:00",
+"status": null,
+"title": "OBSラジオ「風は虹色～2026年色〈いろ〉スペシャル」"
 }
 },
-"versionDir": "2612241800-cY32UhGSgIK0CgbE"
+"versionDir": "2612251800-9wskvyaJa3iJoIdG"
 }

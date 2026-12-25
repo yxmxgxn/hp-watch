@@ -307,6 +307,15 @@
 "start": "2027-03-27",
 "title": "イベント「カーボンニュートラルを考える 2027 by SATOYAMA & SATOUMI movement」開催決定！！"
 },
+"/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/": {
+"artists": [
+3
+],
+"end": "2027-01-22",
+"link": "/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
+"start": "2027-01-22",
+"title": "1/22(金)ハロショ大阪店にて 『＜ハロショ大阪二人会 第五十一席＞～モーニング娘。'27岡村ほまれ＆井上春華～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！"
+},
 "/ochanorma/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/": {
 "artists": [
 3,
@@ -421,6 +430,15 @@
 "link": "/rosychronicle/event/603fccb379bf2c215982dbd34c52a9b9364a1347514f761b46992b2b05eda5ae/",
 "start": "2027-01-07",
 "title": "Hello! Project「NEW YEAR CELEBRATION 2027 -ロージークロニクル-」"
+},
+"/rosychronicle/event/b4f4ce24fd9e8586df0ea2e880e2521a2688667f20b852891635ec4685e4762b/": {
+"artists": [
+676
+],
+"end": "2027-01-25",
+"link": "/rosychronicle/event/b4f4ce24fd9e8586df0ea2e880e2521a2688667f20b852891635ec4685e4762b/",
+"start": "2027-01-25",
+"title": "1/25(月)ハロショ大阪店にて『＜ハロショ大阪二人会 第五十二席＞～ロージークロニクル村越彩菜＆島川波菜～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！"
 },
 "/tsubakifactory/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/": {
 "artists": [
@@ -22486,6 +22504,26 @@
 "start": null,
 "status": null,
 "title": "今日は田村梛々（ハロプロ研修生）の12歳の誕生日です！"
+},
+"h611ae35a43903d22": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2026-12-24",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.rsk.co.jp/radio/kyun/",
+"members": [
+524,
+591,
+709
+],
+"note": "※19時台～出演予定。",
+"start": "19:00",
+"status": null,
+"title": "RSK山陽放送「キューン！MUSIC」"
 },
 "h6133f0a94b86711a": {
 "artists": [
@@ -45656,6 +45694,24 @@
 "status": null,
 "title": "FM岩手「夕刊ラジオ」"
 },
+"hd00d11dcc99e39c0": {
+"artists": [
+585
+],
+"category": "WEB",
+"date": "2026-12-24",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://natalie.mu/music/column/704122",
+"members": [
+708
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "音楽ナタリー"
+},
 "hd010207d8731989c": {
 "artists": [
 36
@@ -57720,26 +57776,6 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
-"s2297": {
-"artists": [
-585
-],
-"category": "RADIO",
-"date": "2026-12-24",
-"end": "21:00",
-"isFc": false,
-"label": null,
-"link": "https://www.rsk.co.jp/radio/kyun/",
-"members": [
-524,
-591,
-709
-],
-"note": "※19時台～出演予定。",
-"start": "19:00",
-"status": null,
-"title": "RSK山陽放送「キューン！MUSIC」"
-},
 "s2312": {
 "artists": [
 676
@@ -57812,7 +57848,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/61c785996b6396d88e84f0248337b0dcae8f86d9abb8aba635b8c41f1307cce0/",
 "members": [
 481,
 518,
@@ -57839,7 +57875,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/4e8b1103c29ebd08789fa284d40b3a9cc64a74fd56a1f32b7961616400421f31/",
 "members": [
 481,
 518,
@@ -57866,7 +57902,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/b2580e93c50f24ca5f94aa03c0ee443685522c134a3daa49eb830ef17199bf01/",
 "members": [
 481,
 518,
@@ -57893,7 +57929,7 @@
 "end": null,
 "isFc": false,
 "label": null,
-"link": "",
+"link": "/event/b2580e93c50f24ca5f94aa03c0ee443685522c134a3daa49eb830ef17199bf01/",
 "members": [
 481,
 518,
@@ -58525,6 +58561,63 @@
 "status": null,
 "title": "TBS「CDTVライブ！ライブ！ 年越しカウントダウン Fes. 2026→2027」"
 },
+"s2677": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2027-01-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/b4f4ce24fd9e8586df0ea2e880e2521a2688667f20b852891635ec4685e4762b/",
+"members": [
+611,
+660
+],
+"note": "ハロー！プロジェクト オフィシャルショップ大阪店（大阪）",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十二席＞～ロージークロニクル村越彩菜＆島川波菜～トークイベント"
+},
+"s2678": {
+"artists": [
+676
+],
+"category": "STREAM",
+"date": "2027-02-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [
+611,
+660
+],
+"note": "※配信開始",
+"start": "18:00",
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十二席＞～ロージークロニクル村越彩菜＆島川波菜～トークイベント"
+},
+"s2679": {
+"artists": [
+676
+],
+"category": "STREAM",
+"date": "2027-02-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://helloproject-stream.com/",
+"members": [
+611,
+660
+],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "＜ハロショ大阪二人会 第五十二席＞～ロージークロニクル村越彩菜＆島川波菜～トークイベント"
+},
 "s2680": {
 "artists": [
 676
@@ -58612,7 +58705,334 @@
 "start": "24:40",
 "status": null,
 "title": "テレビ朝日「とっておきのクリスマスプレゼント！GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト」"
+},
+"s2689": {
+"artists": [
+676
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@rosychronicle",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2690": {
+"artists": [
+634
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@ochanorma",
+"members": [
+497,
+544,
+568,
+586,
+604,
+606,
+608,
+635
+],
+"note": "※プレミア公開",
+"start": "22:15",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2691": {
+"artists": [
+585
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@beyooooonds",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※プレミア公開",
+"start": "22:30",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2692": {
+"artists": [
+477
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@tsubakifactory",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "※プレミア公開",
+"start": "22:45",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2693": {
+"artists": [
+36
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@juicejuice",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "※プレミア公開",
+"start": "23:00",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2694": {
+"artists": [
+29
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@angerme",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※プレミア公開",
+"start": "23:15",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2695": {
+"artists": [
+3
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@morningmusume",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "※プレミア公開",
+"start": "23:30",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2696": {
+"artists": [
+3,
+29,
+36,
+42,
+477,
+509,
+585,
+634,
+676
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@helloprojectstation",
+"members": [
+67,
+300,
+450,
+462,
+481,
+496,
+497,
+515,
+516,
+518,
+519,
+524,
+525,
+540,
+541,
+543,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+591,
+592,
+593,
+601,
+604,
+605,
+606,
+607,
+608,
+609,
+610,
+611,
+612,
+618,
+619,
+620,
+621,
+625,
+626,
+628,
+630,
+631,
+635,
+639,
+643,
+644,
+646,
+647,
+654,
+655,
+656,
+660,
+663,
+664,
+665,
+666,
+667,
+668,
+669,
+670,
+671,
+677,
+678,
+679,
+681,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+708,
+709,
+710,
+711
+],
+"note": "※プレミア公開",
+"start": "23:59",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
+"s2707": {
+"artists": [
+676
+],
+"category": "EVENT",
+"date": "2027-02-05",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/8cbc22b783bb9b01a370f63a4cbde70e060cdbe6bc48e22c82b472ddf7749d05/",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "東京ジョイポリス （東京）",
+"start": null,
+"status": null,
+"title": "JOYPOLIS IDOL FESTIVAL"
 }
 },
-"versionDir": "2612241800-cY32UhGSgIK0CgbE"
+"versionDir": "2612251800-9wskvyaJa3iJoIdG"
 }
