@@ -2,6 +2,29 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"松原健之"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-25T12:00:00+09:00",
+"general": false,
+"groups": [
+"119"
+],
+"guid": "upfront-media-h8c82a7f3a52b8b25",
+"html": "<p>出演: 松原健之</p><p>※電話出演</p><ul><li><a href=\"http://www.771fm.co.jp/index.html\">番組ページ</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FM%E3%81%84%E3%81%95%E3%81%AF%E3%82%84%28%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BCFM%29%E3%80%8C%E5%A4%A7%E5%9C%B0%E3%81%82%E3%81%8D%E3%81%8A%E3%81%AE%E3%81%BB%E3%81%A3%E3%81%A8%E3%81%91%E3%81%AA%E3%81%84%E6%AD%8C%E8%AC%A1%E6%9B%B2%E3%80%8D&amp;dates=20261225T120000%2F20261225T130000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "http://www.771fm.co.jp/index.html",
+"name": "FMいさはや(レインボーFM)「大地あきおのほっとけない歌謡曲」",
+"sort": "2026-12-25 12:00",
+"title": "[RADIO] 12/25(金) 12:00 FMいさはや(レインボーFM)「大地あきおのほっとけない歌謡曲」",
+"who": [
+"takeshi_matsubara"
+]
+},
+{
+"categories": [
 "TV",
 "加藤紀子"
 ],
@@ -1318,6 +1341,7 @@
 "h87abe8bb054f8414": "2026-11-27",
 "h87f72cbbcdecad17": "2026-11-18",
 "h8992a9bb4cac0e03": "2027-01-13",
+"h8c82a7f3a52b8b25": "2026-12-25",
 "h8cfecf3fd7ca8dda": "2026-11-14",
 "h8e4ffb256db6add2": "2027-07-09",
 "h900ceb7cbfab0b14": "2026-12-04",
@@ -1431,7 +1455,8 @@
 "s2701": "2026-12-31",
 "s2702": "2027-01-03",
 "s2704": "2026-12-29",
-"s2705": "2026-12-29"
+"s2705": "2026-12-29",
+"s2706": "2026-12-25"
 },
 "series": {
 "MAGAZINE|光文社jj": "2026-12-04",
