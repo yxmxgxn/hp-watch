@@ -13504,6 +13504,34 @@
 "status": null,
 "title": "NACK5「ALL The Feels」"
 },
+"h35f56655cab79819": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2026-12-25",
+"end": "23:10",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-asahi.co.jp/music/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "16:30",
+"status": null,
+"title": "テレビ朝日「ミュージックステーション SUPERLIVE 2026」"
+},
 "h361280052a6fb80a": {
 "artists": [
 585
@@ -32542,6 +32570,54 @@
 "status": null,
 "title": "＠ JAM EXPO 2026 supported by UP-T"
 },
+"h8f982aee21d715b8": {
+"artists": [
+3,
+36,
+634
+],
+"category": "TV",
+"date": "2026-12-25",
+"end": "26:00",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-asahi.co.jp/pr/sphone/20261225_06446.html",
+"members": [
+67,
+300,
+450,
+497,
+515,
+516,
+543,
+544,
+568,
+586,
+601,
+604,
+606,
+608,
+609,
+620,
+621,
+625,
+631,
+635,
+643,
+644,
+654,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": "24:40",
+"status": null,
+"title": "テレビ朝日「とっておきのクリスマスプレゼント！GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト」"
+},
 "h8fe25ec874f0e2f5": {
 "artists": [
 676
@@ -40732,6 +40808,27 @@
 "start": "26:50",
 "status": null,
 "title": "テレビ東京「プレミアMelodiX!」"
+},
+"hb7a67b4ca427ccb3": {
+"artists": [
+676
+],
+"category": "MAGAZINE",
+"date": "2026-12-25",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "",
+"members": [
+588,
+605,
+646,
+660
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "グラビアプレス Vol.24"
 },
 "hb7bb9c1741bab657": {
 "artists": [
@@ -57730,34 +57827,6 @@
 "status": null,
 "title": "SPARK 2026 年末SPECIAL"
 },
-"s2283": {
-"artists": [
-36
-],
-"category": "TV",
-"date": "2026-12-25",
-"end": "23:10",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-asahi.co.jp/music/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "",
-"start": "16:30",
-"status": null,
-"title": "テレビ朝日「ミュージックステーション SUPERLIVE 2026」"
-},
 "s2284": {
 "artists": [
 585
@@ -58020,27 +58089,6 @@
 "start": null,
 "status": null,
 "title": "Juice=Juice 江端妃咲バースデーイベント2027 in 名古屋"
-},
-"s2492": {
-"artists": [
-676
-],
-"category": "MAGAZINE",
-"date": "2026-12-25",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "",
-"members": [
-588,
-605,
-646,
-660
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "グラビアプレス Vol.24"
 },
 "s2494": {
 "artists": [
@@ -58658,54 +58706,6 @@
 "status": null,
 "title": "BEEEEM vol.4"
 },
-"s2685": {
-"artists": [
-3,
-36,
-634
-],
-"category": "TV",
-"date": "2026-12-25",
-"end": "26:00",
-"isFc": false,
-"label": null,
-"link": "https://www.tv-asahi.co.jp/pr/sphone/20261225_06446.html",
-"members": [
-67,
-300,
-450,
-497,
-515,
-516,
-543,
-544,
-568,
-586,
-601,
-604,
-606,
-608,
-609,
-620,
-621,
-625,
-631,
-635,
-643,
-644,
-654,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "",
-"start": "24:40",
-"status": null,
-"title": "テレビ朝日「とっておきのクリスマスプレゼント！GIFT 〜Girls Idol Festival Tokyo〜 ダイジェスト」"
-},
 "s2689": {
 "artists": [
 676
@@ -59007,6 +59007,24 @@
 "status": null,
 "title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
 },
+"s2697": {
+"artists": [
+634
+],
+"category": "TV",
+"date": "2026-12-30",
+"end": "17:45",
+"isFc": false,
+"label": null,
+"link": "https://www.tokai-tv.com/bangumihyo/?p=1022441&s=0x0C10&e=48640&ed=20261223",
+"members": [
+497
+],
+"note": "",
+"start": "16:50",
+"status": null,
+"title": "東海テレビ「絶対音感！音階集め旅 街の音ドレミに変えて名曲に」"
+},
 "s2707": {
 "artists": [
 676
@@ -59032,7 +59050,53 @@
 "start": null,
 "status": null,
 "title": "JOYPOLIS IDOL FESTIVAL"
+},
+"s2712": {
+"artists": [
+3
+],
+"category": "TV",
+"date": "2026-12-31",
+"end": "12:44",
+"isFc": false,
+"label": null,
+"link": "https://www.web.nhk/tv/pl/series-tep-ZFLNFJEWEE/ep/2M1VPQJM1N",
+"members": [
+643
+],
+"note": "※再放送",
+"start": "12:15",
+"status": null,
+"title": "NHK「ニッポンふきにくいビル名鑑」"
+},
+"s2713": {
+"artists": [
+36
+],
+"category": "TV",
+"date": "2027-01-03",
+"end": "25:15",
+"isFc": false,
+"label": null,
+"link": "https://www.tv-tokyo.co.jp/melodix_premium/sp2027/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "",
+"start": "23:45",
+"status": null,
+"title": "テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」"
 }
 },
-"versionDir": "2612251800-9wskvyaJa3iJoIdG"
+"versionDir": "2612261800-40ilog52j6X3A8o9"
 }

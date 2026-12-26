@@ -1095,6 +1095,22 @@
 "status": null,
 "title": "発売日｜​佐藤優樹 Live Tour 2026 〜Vesper〜"
 },
+"h090a3e787b276026": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-25",
+"end": "14:55",
+"isFc": false,
+"label": null,
+"link": "https://fma.co.jp/f/prg/fridaymagic/",
+"members": [],
+"note": "※コメント",
+"start": "11:30",
+"status": null,
+"title": "FM愛知「FRIDAY MAGIC」"
+},
 "h09647a824608525a": {
 "artists": [
 5,
@@ -6183,6 +6199,22 @@
 "start": "16:05",
 "status": null,
 "title": "和歌山放送「新・流行音楽堂」"
+},
+"h88e31de83c2cbd50": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-25",
+"end": "21:00",
+"isFc": false,
+"label": null,
+"link": "https://www.e-radio.co.jp/",
+"members": [],
+"note": "",
+"start": "20:55",
+"status": null,
+"title": "FM滋賀「MUSIC BREAK」"
 },
 "h89da21ecc45ad09a": {
 "artists": [
@@ -11837,22 +11869,6 @@
 "status": null,
 "title": "JFN系列「ハラミちゃんのハラミファソRadio♪」"
 },
-"s2515": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-25",
-"end": "21:00",
-"isFc": false,
-"label": null,
-"link": "https://www.e-radio.co.jp/",
-"members": [],
-"note": "",
-"start": "20:55",
-"status": null,
-"title": "FM滋賀「MUSIC BREAK」"
-},
 "s2519": {
 "artists": [
 10
@@ -12221,22 +12237,6 @@
 "status": null,
 "title": "LIVE SDD 2027"
 },
-"s2674": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-25",
-"end": "14:55",
-"isFc": false,
-"label": null,
-"link": "https://fma.co.jp/f/prg/fridaymagic/",
-"members": [],
-"note": "※コメント",
-"start": "11:30",
-"status": null,
-"title": "FM愛知「FRIDAY MAGIC」"
-},
 "s2675": {
 "artists": [
 11
@@ -12319,7 +12319,23 @@
 "start": "09:00",
 "status": null,
 "title": "OBSラジオ「風は虹色～2026年色〈いろ〉スペシャル」"
+},
+"s2699": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-31",
+"end": "13:50",
+"isFc": false,
+"label": null,
+"link": "https://obs-oita.co.jp/radio/program/doichi_de_much_on",
+"members": [],
+"note": "※コメント",
+"start": "09:00",
+"status": null,
+"title": "OBSラジオ「土イチde much-on！～2026年アオハル納め！冬休みSPECIAL 」"
 }
 },
-"versionDir": "2612251800-9wskvyaJa3iJoIdG"
+"versionDir": "2612261800-40ilog52j6X3A8o9"
 }
