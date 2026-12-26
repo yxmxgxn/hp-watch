@@ -32,6 +32,22 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2026-12-26T12:00:00+09:00",
+"fcgroups": [
+"miyamotokarin"
+],
+"guid": "mline-h9ed14dba8c10",
+"html": "<p>コンテンツ ・ 2026.12.26</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=93XkQf5G63ALuM75&amp;ccid=25&amp;gid=37&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=93XkQf5G63ALuM75&ccid=25&gid=37&@rst=all",
+"name": "Karingを更新しました。",
+"sort": "2026-12-2699",
+"title": "2026.12.26 [コンテンツ] Karingを更新しました。"
+},
+{
 "cat": "FCイベント",
 "categories": [
 "FCイベント"
@@ -4752,21 +4768,6 @@
 "link": "https://www.upfc.jp/m-line/event/event_sp_list.php?@wc=sp10000",
 "sort": "2026-07-1735",
 "title": "2026.07.17 [FCイベント] スペシャル会員ポイントプレゼント【チケット10000】情報更新！"
-},
-{
-"cat": "FCイベント",
-"categories": [
-"FCイベント"
-],
-"date": "2026-07-15T12:00:00+09:00",
-"fcgroups": [
-"kumaiyurina"
-],
-"guid": "mline-aPjpjBsFeKr2aaUm",
-"html": "<p>FCイベント ・ 2026.07.15</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=aPjpjBsFeKr2aaUm\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=aPjpjBsFeKr2aaUm",
-"sort": "2026-07-1540",
-"title": "2026.07.15 [FCイベント] 【質問募集】KUMA MEETING 2026"
 }
 ],
 "people": [
