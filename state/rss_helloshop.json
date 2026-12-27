@@ -1,6 +1,34 @@
 {
-"etag": "\"da4607c30960eb32f029b6604a2b82ee\"",
+"etag": "\"f96721698c43653333b6a490da99a6f7\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-26T00:00:24+09:00",
+"general": false,
+"guid": "shop-204753",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261226_204753.html",
+"name": "『Top Yell NEO 2026~2027』",
+"sort": "2026-12-26T00:00:24+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka"
+],
+"title": "『Top Yell NEO 2026~2027』",
+"who": [
+"rosychronicle"
+]
+},
 {
 "categories": [
 "イベント",
