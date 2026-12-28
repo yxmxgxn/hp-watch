@@ -11,6 +11,45 @@
 },
 "items": [
 {
+"cat": "コンサート",
+"categories": [
+"コンサート"
+],
+"date": "2026-12-28T19:00:00+09:00",
+"fcgroups": [
+"tsubakifactory"
+],
+"guid": "fc-YNRGDVS3gyRpQB85",
+"html": "<p>コンサート ・ 2026.12.28</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=YNRGDVS3gyRpQB85\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=YNRGDVS3gyRpQB85",
+"name": "「行くぜ！つばきファクトリー公開収録　メジャーデビュー10周年記念SP」FC先行受付のお知らせ",
+"sort": "2026-12-2899",
+"title": "2026.12.28 [コンサート] 「行くぜ！つばきファクトリー公開収録　メジャーデビュー10周年記念SP」FC先行受付のお知らせ"
+},
+{
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-28T19:00:00+09:00",
+"fcgroups": [
+"angerme",
+"beyooooonds",
+"helloprokenshusei",
+"juicejuice",
+"morningmusume",
+"ochanorma",
+"rosychronicle",
+"tsubakifactory"
+],
+"guid": "fc-D8mBTbd6jq47LiqK",
+"html": "<p>配信 ・ 2026.12.28</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=D8mBTbd6jq47LiqK\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=D8mBTbd6jq47LiqK",
+"name": "【HELLO! PROJECT STREAM】「Hello! Project 2026 Winter -White Tales-／-Silver Trails-」再配信決定！",
+"sort": "2026-12-2898",
+"title": "2026.12.28 [配信] 【HELLO! PROJECT STREAM】「Hello! Project 2026 Winter -White Tales-／-Silver Trails-」再配信決定！"
+},
+{
 "cat": "イベント",
 "categories": [
 "イベント"

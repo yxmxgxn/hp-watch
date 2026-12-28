@@ -2,6 +2,35 @@
 "items": [
 {
 "categories": [
+"RADIO",
+"アンジュルム：伊勢鈴蘭・為永幸音",
+"OCHA NORMA：米村姫良々"
+],
+"cats": [
+"RADIO"
+],
+"date": "2026-12-28T19:00:00+09:00",
+"general": false,
+"groups": [
+"29",
+"634"
+],
+"guid": "hp-media-h097d4f284634a0df",
+"html": "<p>出演: アンジュルム：伊勢鈴蘭・為永幸音、OCHA NORMA：米村姫良々</p><p>radiko で聴けるのは放送後1週間です（地域の外はエリアフリー（有料）が必要）</p><ul><li><a href=\"https://www.1242.com/\">番組ページ</a></li><li><a href=\"https://radiko.jp/share/?sid=LFR&amp;t=20270111130000\">radiko タイムフリー（ニッポン放送・無料で聴けるのは関東）</a></li><li><a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E6%94%BE%E9%80%81%E3%80%8C%E3%81%9F%E3%81%8F%E3%82%8D%E3%81%86%E3%81%AE%E9%87%91%E3%81%AE%E9%9F%B3%E8%89%B2+2027%E5%B9%B4%E6%88%90%E4%BA%BA%E3%81%AE%E6%97%A5SP%E3%80%8D&amp;dates=20270111T130000%2F20270111T150000&amp;details=%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E4%B8%8A%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%A8%E7%95%B0%E3%81%AA%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99%E3%80%82%E8%A9%B3%E7%B4%B0%E3%81%AF%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%81%BE%E3%81%9F%E3%81%AF%E5%85%AC%E5%BC%8F%E6%83%85%E5%A0%B1%E3%82%92%E3%81%94%E7%A2%BA%E8%AA%8D%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&amp;ctz=Asia%2FTokyo\">Googleカレンダーに追加</a></li></ul>",
+"link": "https://www.1242.com/",
+"name": "ニッポン放送「たくろうの金の音色 2027年成人の日SP」",
+"sort": "2027-01-11 13:00",
+"title": "[RADIO] 1/11(月) 13:00 ニッポン放送「たくろうの金の音色 2027年成人の日SP」",
+"who": [
+"angerme",
+"ochanorma",
+"kirara_yonemura",
+"shion_tamenaga",
+"layla_ise"
+]
+},
+{
+"categories": [
 "TV",
 "OCHA NORMA：米村姫良々"
 ],
@@ -3963,6 +3992,7 @@
 "h078ed5bd1e2de9fd": "2026-11-27",
 "h089b457babeddc6f": "2026-11-21",
 "h08ee888fa9452f48": "2026-11-08",
+"h097d4f284634a0df": "2027-01-11",
 "h0a528a124c88607a": "2027-01-08",
 "h0a8123a01f6e72af": "2026-12-05",
 "h0cfb23778acc6c3e": "2026-11-02",
@@ -4422,7 +4452,8 @@
 "s2696": "2026-12-31",
 "s2697": "2026-12-30",
 "s2712": "2026-12-31",
-"s2713": "2027-01-03"
+"s2713": "2027-01-03",
+"s2719": "2027-01-11"
 },
 "series": {
 "MAGAZINE|ワニブックスアップトゥボーイ連載さくらをつける": "2026-12-04",
