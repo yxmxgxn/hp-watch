@@ -385,6 +385,197 @@
 "found": [],
 "scanned": "2026-12-22"
 },
+"ハラミちゃんのハラミファソRadio♪": {
+"cands": [
+{
+"count": 2,
+"sid": "AFB",
+"time": "20:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "火"
+},
+{
+"count": 2,
+"sid": "DATEFM",
+"time": "12:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "火"
+},
+{
+"count": 2,
+"sid": "E-RADIO",
+"time": "20:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "土"
+},
+{
+"count": 1,
+"sid": "FM-OKAYAMA",
+"time": "18:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "月"
+},
+{
+"count": 2,
+"sid": "FM-SANIN",
+"time": "19:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "土"
+},
+{
+"count": 2,
+"sid": "FM807",
+"time": "11:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "金"
+},
+{
+"count": 2,
+"sid": "FMFUKUI",
+"time": "18:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "土"
+},
+{
+"count": 2,
+"sid": "FMGUNMA",
+"time": "20:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "月"
+},
+{
+"count": 2,
+"sid": "FMK",
+"time": "15:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "水"
+},
+{
+"count": 2,
+"sid": "FMKAGAWA",
+"time": "12:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "土"
+},
+{
+"count": 2,
+"sid": "FMMIE",
+"time": "20:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "火"
+},
+{
+"count": 2,
+"sid": "FMN",
+"time": "00:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "日"
+},
+{
+"count": 2,
+"sid": "FMNAGASAKI",
+"time": "20:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "月"
+},
+{
+"count": 2,
+"sid": "FMNIIGATA",
+"time": "21:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "金"
+},
+{
+"count": 2,
+"sid": "FMTOYAMA",
+"time": "18:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "金"
+},
+{
+"count": 2,
+"sid": "HELLOFIVE",
+"time": "04:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "月"
+},
+{
+"count": 2,
+"sid": "HFM",
+"time": "21:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "土"
+},
+{
+"count": 2,
+"sid": "HI-SIX",
+"time": "00:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "月"
+},
+{
+"count": 2,
+"sid": "JOYFM",
+"time": "00:30",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "日"
+},
+{
+"count": 2,
+"sid": "KISSFMKOBE",
+"time": "21:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "金"
+},
+{
+"count": 2,
+"sid": "MYUFM",
+"time": "20:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "金"
+},
+{
+"count": 1,
+"sid": "RADIOBERRY",
+"time": "14:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "金"
+},
+{
+"count": 2,
+"sid": "RFM",
+"time": "19:00",
+"title": "ハラミちゃんのハラミファソRadio♪",
+"wd": "土"
+}
+],
+"found": [
+"AFB",
+"DATEFM",
+"E-RADIO",
+"FM-OKAYAMA",
+"FM-SANIN",
+"FM807",
+"FMFUKUI",
+"FMGUNMA",
+"FMK",
+"FMKAGAWA",
+"FMMIE",
+"FMN",
+"FMNAGASAKI",
+"FMNIIGATA",
+"FMTOYAMA",
+"HELLOFIVE",
+"HFM",
+"HI-SIX",
+"JOYFM",
+"KISSFMKOBE",
+"MYUFM",
+"RADIOBERRY",
+"RFM"
+],
+"scanned": "2026-12-29"
+},
 "フライトPark ～ 出発時刻は夕方4時30分！": {
 "cands": [],
 "found": [],
