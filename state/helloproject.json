@@ -254,15 +254,6 @@
 "start": "2027-02-02",
 "title": "段原瑠々「BS-TBS Presents All That Music2027」出演！"
 },
-"/juicejuice/event/ce123fb7f804fd6d77fbd0ae03385c6967acfeb8187ea2e11dc119b94387122b/": {
-"artists": [
-36
-],
-"end": "2026-12-26",
-"link": "/juicejuice/event/ce123fb7f804fd6d77fbd0ae03385c6967acfeb8187ea2e11dc119b94387122b/",
-"start": "2026-12-26",
-"title": "「COUNTDOWN JAPAN 26/27」Juice=Juice出演決定！！"
-},
 "/juicejuice/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/": {
 "artists": [
 36,
@@ -19800,6 +19791,118 @@
 "status": null,
 "title": "HBCテレビ「キタコイ」"
 },
+"h52fee36b06408757": {
+"artists": [
+3,
+29,
+36,
+42,
+477,
+509,
+585,
+634,
+676
+],
+"category": "TICKET",
+"date": "2026-12-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/",
+"members": [
+67,
+300,
+450,
+462,
+481,
+496,
+497,
+515,
+516,
+518,
+519,
+524,
+525,
+540,
+541,
+543,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+591,
+592,
+593,
+601,
+604,
+605,
+606,
+607,
+608,
+609,
+610,
+611,
+612,
+618,
+619,
+620,
+621,
+625,
+626,
+628,
+630,
+631,
+635,
+639,
+643,
+644,
+646,
+647,
+654,
+655,
+656,
+660,
+663,
+664,
+665,
+666,
+667,
+668,
+669,
+670,
+671,
+677,
+678,
+679,
+681,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+708,
+709,
+710,
+711
+],
+"note": "1/23(土)・24(日) オリックス劇場（大阪）公演",
+"start": null,
+"status": null,
+"title": "発売日｜Hello! Project 2027 Winter「Crossroads」"
+},
 "h5348452f4936288f": {
 "artists": [
 36
@@ -38690,6 +38793,24 @@
 "status": null,
 "title": "FM AICHI「AFTERNOON COLORS」"
 },
+"hab895f16d48730b9": {
+"artists": [
+36
+],
+"category": "RADIO",
+"date": "2026-12-26",
+"end": "22:00",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/bokuao/",
+"members": [
+644
+],
+"note": "",
+"start": "21:40",
+"status": null,
+"title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
+},
 "haba69f2558944e32": {
 "artists": [
 676
@@ -45742,6 +45863,34 @@
 "start": null,
 "status": null,
 "title": "今日は江端妃咲（Juice=Juice）の21歳の誕生日です！"
+},
+"hcf82f9593fccbad4": {
+"artists": [
+36
+],
+"category": "EVENT",
+"date": "2026-12-26",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/ce123fb7f804fd6d77fbd0ae03385c6967acfeb8187ea2e11dc119b94387122b/",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "幕張メッセ国際展示場1～11ホール・イベントホール （千葉）",
+"start": null,
+"status": null,
+"title": "COUNTDOWN JAPAN 26/27"
 },
 "hcfa6aaef51226177": {
 "artists": [
@@ -56078,34 +56227,6 @@
 "status": null,
 "title": "7thシングル発売記念 forTUNE musicイベント"
 },
-"s1872": {
-"artists": [
-36
-],
-"category": "EVENT",
-"date": "2026-12-26",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/ce123fb7f804fd6d77fbd0ae03385c6967acfeb8187ea2e11dc119b94387122b/",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "幕張メッセ国際展示場1～11ホール・イベントホール （千葉）",
-"start": null,
-"status": null,
-"title": "COUNTDOWN JAPAN 26/27"
-},
 "s1909": {
 "artists": [
 36
@@ -57217,118 +57338,6 @@
 "status": null,
 "title": "BEYOOOOONDS/SeasoningS FCイベント2027 ～Triple Flavor 2～"
 },
-"s2258": {
-"artists": [
-3,
-29,
-36,
-42,
-477,
-509,
-585,
-634,
-676
-],
-"category": "TICKET",
-"date": "2026-12-26",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/",
-"members": [
-67,
-300,
-450,
-462,
-481,
-496,
-497,
-515,
-516,
-518,
-519,
-524,
-525,
-540,
-541,
-543,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-591,
-592,
-593,
-601,
-604,
-605,
-606,
-607,
-608,
-609,
-610,
-611,
-612,
-618,
-619,
-620,
-621,
-625,
-626,
-628,
-630,
-631,
-635,
-639,
-643,
-644,
-646,
-647,
-654,
-655,
-656,
-660,
-663,
-664,
-665,
-666,
-667,
-668,
-669,
-670,
-671,
-677,
-678,
-679,
-681,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-708,
-709,
-710,
-711
-],
-"note": "1/23(土)・24(日) オリックス劇場（大阪）公演",
-"start": null,
-"status": null,
-"title": "発売日｜Hello! Project 2027 Winter「Crossroads」"
-},
 "s2259": {
 "artists": [
 3,
@@ -58322,24 +58331,6 @@
 "status": null,
 "title": "4thアルバム発売記念 リミスタ インターネットサイン会"
 },
-"s2593": {
-"artists": [
-36
-],
-"category": "RADIO",
-"date": "2026-12-26",
-"end": "22:00",
-"isFc": false,
-"label": null,
-"link": "https://www.1242.com/bokuao/",
-"members": [
-644
-],
-"note": "",
-"start": "21:40",
-"status": null,
-"title": "ニッポン放送「僕が見たかった青空 君と奏でるラジオ」"
-},
 "s2598": {
 "artists": [
 477
@@ -59096,7 +59087,28 @@
 "start": "23:45",
 "status": null,
 "title": "テレビ東京「大正製薬presents プレミアMelodiX! スペシャル2027」"
+},
+"s2719": {
+"artists": [
+29,
+634
+],
+"category": "RADIO",
+"date": "2027-01-11",
+"end": "15:00",
+"isFc": false,
+"label": null,
+"link": "https://www.1242.com/",
+"members": [
+497,
+567,
+590
+],
+"note": "",
+"start": "13:00",
+"status": null,
+"title": "ニッポン放送「たくろうの金の音色 2027年成人の日SP」"
 }
 },
-"versionDir": "2612261800-40ilog52j6X3A8o9"
+"versionDir": "2612281800-16Q0jws2biGxlKxk"
 }
