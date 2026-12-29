@@ -32,6 +32,23 @@
 },
 "items": [
 {
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
+"date": "2026-12-29T16:00:00+09:00",
+"fcgroups": [
+"fukumuramizuki",
+"takeuchiakari"
+],
+"guid": "mline-YwGetiHPZvDJPyqp",
+"html": "<p>ニュース ・ 2026.12.28</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=YwGetiHPZvDJPyqp\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=YwGetiHPZvDJPyqp",
+"name": "【HELLO! PROJECT STREAM】「＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～」配信決定！",
+"sort": "2026-12-2897",
+"title": "2026.12.28 [ニュース] 【HELLO! PROJECT STREAM】「＜ハロショ大阪二人会 番外編＞～譜久村聖＆竹内朱莉～」配信決定！"
+},
+{
 "cat": "コンテンツ",
 "categories": [
 "コンテンツ"
@@ -4757,21 +4774,6 @@
 "link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=mLq4UTNizLWqsSJt&ccid=29&gid=10&@rst=all",
 "sort": "2026-07-2136",
 "title": "2026.07.21 [コンテンツ] I am 愛 Takahashi♡今の私をつづっていくよ♡を更新しました。"
-},
-{
-"cat": "ニュース",
-"categories": [
-"ニュース"
-],
-"date": "2026-07-17T12:00:00+09:00",
-"fcgroups": [
-"ishikawarika"
-],
-"guid": "mline-e69VfMTzszbnxrL1",
-"html": "<p>ニュース ・ 2026.07.17</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=e69VfMTzszbnxrL1\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=e69VfMTzszbnxrL1",
-"sort": "2026-07-1741",
-"title": "2026.07.17 [ニュース] 【EX会員の皆様へ】エグゼクティブパス2026特典『2ショット写真撮影＆握手』『ミート＆グリート』のお知らせ（石川）"
 }
 ],
 "people": [

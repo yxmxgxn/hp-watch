@@ -11,6 +11,22 @@
 },
 "items": [
 {
+"cat": "配信",
+"categories": [
+"配信"
+],
+"date": "2026-12-29T16:00:00+09:00",
+"fcgroups": [
+"morningmusume"
+],
+"guid": "fc-zWI7BWD2TLL125ws",
+"html": "<p>配信 ・ 2026.12.28</p><p><a href=\"https://www.upfc.jp/helloproject/news_detail.php?@uid=zWI7BWD2TLL125ws\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/helloproject/news_detail.php?@uid=zWI7BWD2TLL125ws",
+"name": "【HELLO! PROJECT STREAM】「＜ハロショ大阪二人会 第五十一席＞～モーニング娘。’27岡村ほまれ＆井上春華～」配信決定！",
+"sort": "2026-12-2896",
+"title": "2026.12.28 [配信] 【HELLO! PROJECT STREAM】「＜ハロショ大阪二人会 第五十一席＞～モーニング娘。’27岡村ほまれ＆井上春華～」配信決定！"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"

@@ -1,6 +1,172 @@
 {
-"etag": "\"aefe2fb07498dede85f7caf046b0717c\"",
+"etag": "\"f38a9d7559108add61d7167c86cf7ab0\"",
 "items": [
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-29T15:05:50+09:00",
+"general": false,
+"guid": "shop-212864",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261229_212864.html",
+"name": "『コレクション商品 ミニ色紙』",
+"sort": "2026-12-29T15:05:50+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
+"title": "『コレクション商品 ミニ色紙』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-29T15:03:12+09:00",
+"general": false,
+"guid": "shop-212860",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261229_212860.html",
+"name": "『開運！アクリルお守り』",
+"sort": "2026-12-29T15:03:12+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
+"title": "『開運！アクリルお守り』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"モーニング娘。'26",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-29T15:02:51+09:00",
+"general": false,
+"guid": "shop-212858",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261229_212858.html",
+"name": "『ペンライトシート』",
+"sort": "2026-12-29T15:02:51+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
+"title": "『ペンライトシート』",
+"who": [
+"morningmusume",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
+{
+"categories": [
+"グッズ",
+"東京",
+"名古屋",
+"大阪",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"goods"
+],
+"date": "2026-12-29T15:00:26+09:00",
+"general": false,
+"guid": "shop-212856",
+"html": "",
+"link": "https://www.helloshop.info/goods-all/goods/20261229_212856.html",
+"name": "『2027新春缶バッジセット』",
+"sort": "2026-12-29T15:00:26+09:00",
+"stores": [
+"tokyo",
+"nagoya",
+"osaka",
+"webstore"
+],
+"title": "『2027新春缶バッジセット』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
 {
 "categories": [
 "グッズ",
