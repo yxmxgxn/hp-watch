@@ -1,6 +1,42 @@
 {
-"etag": "\"bbc725642c431303a2b4e15245411732\"",
+"etag": "\"7175d00c6f131a68021d124e5db5537f\"",
 "items": [
+{
+"categories": [
+"お知らせ",
+"WebStore",
+"モーニング娘。'26",
+"アンジュルム",
+"Juice=Juice",
+"つばきファクトリー",
+"BEYOOOOONDS",
+"OCHA NORMA",
+"ロージークロニクル"
+],
+"cats": [
+"news"
+],
+"date": "2026-12-30T10:00:01+09:00",
+"general": false,
+"guid": "shop-212988",
+"html": "",
+"link": "https://www.helloshop.info/news/info/20261230_212988.html",
+"name": "2027/1/2（土）10時～『ハロー！プロジェクト オフィシャルショップ WebStoreリニューアルオープン記念キャンペーン第二弾』",
+"sort": "2026-12-30T10:00:01+09:00",
+"stores": [
+"webstore"
+],
+"title": "2027/1/2（土）10時～『ハロー！プロジェクト オフィシャルショップ WebStoreリニューアルオープン記念キャンペーン第二弾』",
+"who": [
+"morningmusume",
+"angerme",
+"juicejuice",
+"tsubakifactory",
+"beyooooonds",
+"ocha-norma",
+"rosychronicle"
+]
+},
 {
 "categories": [
 "生写真",
