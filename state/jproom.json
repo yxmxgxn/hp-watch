@@ -1854,6 +1854,22 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
+"h1aba9dc1211ecb31": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-27",
+"end": "24:00",
+"isFc": false,
+"label": null,
+"link": "https://www.fmosaka.net/",
+"members": [],
+"note": "※コメント",
+"start": "23:55",
+"status": null,
+"title": "FM大阪「Girls Street」"
+},
 "h1ad81365fcc6e653": {
 "artists": [
 40
@@ -4251,6 +4267,22 @@
 "start": "12:00",
 "status": null,
 "title": "MBSラジオ「こんちわコンちゃんお昼ですょ！」"
+},
+"h5ad4952be7f12c21": {
+"artists": [
+41
+],
+"category": "BIRTHDAY",
+"date": "2028-12-30",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/akari_uemura/",
+"members": [],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は植村あかりの誕生日です！"
 },
 "h5ae28b06643551dc": {
 "artists": [
@@ -6832,6 +6864,22 @@
 "start": "17:00",
 "status": null,
 "title": "FM岡山「PASSAGE」"
+},
+"h9658a491824ad408": {
+"artists": [
+483
+],
+"category": "EVENT",
+"date": "2026-12-27",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/3aa5a39a06da15a8735376aff909e483b8e615bbeb06d1e477314a90038dafc7/",
+"members": [],
+"note": "タワーレコード川崎店（神奈川）",
+"start": null,
+"status": null,
+"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
 },
 "h971f838529f5f942": {
 "artists": [
@@ -9730,6 +9778,22 @@
 "status": null,
 "title": "今日は浅倉樹々の誕生日です！"
 },
+"he558bedc2e3e617e": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2026-12-28",
+"end": "11:50",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/asakara/",
+"members": [],
+"note": "※コメント",
+"start": "08:15",
+"status": null,
+"title": "NBCラジオ「あさかラ」"
+},
 "he5998448d69cd620": {
 "artists": [
 40
@@ -10797,22 +10861,6 @@
 "status": null,
 "title": "M-line Special 2026 Autumn 〜NOCTURNE〜"
 },
-"s2146": {
-"artists": [
-483
-],
-"category": "EVENT",
-"date": "2026-12-27",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/3aa5a39a06da15a8735376aff909e483b8e615bbeb06d1e477314a90038dafc7/",
-"members": [],
-"note": "タワーレコード川崎店（神奈川）",
-"start": null,
-"status": null,
-"title": "ソロデビューシングル発売記念 ミニライブ＆一言お話し会"
-},
 "s2147": {
 "artists": [
 483
@@ -11084,22 +11132,6 @@
 "start": null,
 "status": null,
 "title": "発売日｜宮本佳林 Sweet Box 2027 〜Happy Valentine's Day!〜「Chocolate fondue」「Parfait Party」"
-},
-"s2416": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-28",
-"end": "11:50",
-"isFc": false,
-"label": null,
-"link": "https://www.nbc-radio.jp/radio/asakara/",
-"members": [],
-"note": "※コメント",
-"start": "08:15",
-"status": null,
-"title": "NBCラジオ「あさかラ」"
 },
 "s2432": {
 "artists": [
@@ -12237,6 +12269,22 @@
 "status": null,
 "title": "MBSラジオ「メゾン・ド・ミュージック 青春BASEMENT」"
 },
+"s2664": {
+"artists": [
+11
+],
+"category": "RADIO",
+"date": "2027-01-05",
+"end": "21:30",
+"isFc": false,
+"label": null,
+"link": "https://www.nbc-radio.jp/radio/music-wolf/",
+"members": [],
+"note": "※コメント",
+"start": "21:00",
+"status": null,
+"title": "NBCラジオ「MUSIC WOLF」"
+},
 "s2673": {
 "artists": [
 33
@@ -12252,22 +12300,6 @@
 "start": null,
 "status": null,
 "title": "LIVE SDD 2027"
-},
-"s2675": {
-"artists": [
-11
-],
-"category": "RADIO",
-"date": "2026-12-27",
-"end": "24:00",
-"isFc": false,
-"label": null,
-"link": "https://www.fmosaka.net/",
-"members": [],
-"note": "※コメント",
-"start": "23:55",
-"status": null,
-"title": "FM大阪「Girls Street」"
 },
 "s2681": {
 "artists": [
@@ -12353,5 +12385,5 @@
 "title": "OBSラジオ「土イチde much-on！～2026年アオハル納め！冬休みSPECIAL 」"
 }
 },
-"versionDir": "2612271800-ZDpanOhKk382mg4g"
+"versionDir": "2612301800-OPbUkdt8asx2GnFE"
 }
