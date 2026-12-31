@@ -82,9 +82,17 @@ def split_station(cat, title):
 PROGRAMS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual", "programs.json")
 
 
+GENERATION = re.compile(r"(モーニング娘)\d{2}(?!\d|周年|年)")   # 公式は、毎年の初めに、番組名の「モーニング娘。'26」を「'27」に変える。同じ番組なので、年は外してそろえる
+
+
+def strip_generation(norm):
+    """そろえたあとの名前から、モーニング娘。の年（'26・'27）を外す。例: モーニング娘26井上春華のはるさんち → モーニング娘井上春華のはるさんち"""
+    return GENERATION.sub(r"\1", norm)
+
+
 def norm_name(s):
-    """番組名をそろえる（全角・半角・大文字・小文字・空白・記号）"""
-    return re.sub(r"[\s\W_]+", "", unicodedata.normalize("NFKC", s or "").casefold())
+    """番組名をそろえる（全角・半角・大文字・小文字・空白・記号。モーニング娘。の年も外す）"""
+    return strip_generation(re.sub(r"[\s\W_]+", "", unicodedata.normalize("NFKC", s or "").casefold()))
 
 
 def program_key(cat, prog):
