@@ -36,6 +36,20 @@
 "categories": [
 "ニュース"
 ],
+"date": "2027-01-01T00:00:00+09:00",
+"fcgroups": [],
+"guid": "mline-MnuXFuSSrLm1HaNH",
+"html": "<p>ニュース ・ 2027.01.01</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=MnuXFuSSrLm1HaNH\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=MnuXFuSSrLm1HaNH",
+"name": "「Hello! Projectデジタルコレクション」にて新春還元FESを開催します！",
+"sort": "2027-01-0199",
+"title": "2027.01.01 [ニュース] 「Hello! Projectデジタルコレクション」にて新春還元FESを開催します！"
+},
+{
+"cat": "ニュース",
+"categories": [
+"ニュース"
+],
 "date": "2026-12-29T16:00:00+09:00",
 "fcgroups": [
 "fukumuramizuki",
@@ -4759,21 +4773,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=vbGdAhTfvPpHQw6w",
 "sort": "2026-07-2242",
 "title": "2026.07.22 [チケット] 『石川梨華カジュアルディナーショー2026　～チュッ！梨華パ～ティ♡～』FC先行受付のお知らせ"
-},
-{
-"cat": "コンテンツ",
-"categories": [
-"コンテンツ"
-],
-"date": "2026-07-21T12:00:00+09:00",
-"fcgroups": [
-"takahashiai"
-],
-"guid": "mline-hc367d3d62c95",
-"html": "<p>コンテンツ ・ 2026.07.21</p><p><a href=\"https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=mLq4UTNizLWqsSJt&amp;ccid=29&amp;gid=10&amp;@rst=all\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/artist/contents_detail.php?@uid=mLq4UTNizLWqsSJt&ccid=29&gid=10&@rst=all",
-"sort": "2026-07-2136",
-"title": "2026.07.21 [コンテンツ] I am 愛 Takahashi♡今の私をつづっていくよ♡を更新しました。"
 }
 ],
 "people": [
