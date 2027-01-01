@@ -95,15 +95,6 @@
 "start": "2026-10-27",
 "title": "BEYOOOOONDS 2026年11月25日発売7thシングル『笑止千万/勝利のセンタク』発売記念イベント【一覧】"
 },
-"/beyooooonds/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/": {
-"artists": [
-585
-],
-"end": "2026-12-31",
-"link": "/beyooooonds/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/",
-"start": "2026-12-31",
-"title": "​「第10回 ももいろ歌合戦」出演！"
-},
 "/beyooooonds/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/": {
 "artists": [
 477,
@@ -488,7 +479,7 @@
 },
 "names": {
 "29": "アンジュルム",
-"3": "モーニング娘。'26",
+"3": "モーニング娘。'27",
 "300": "野中美希",
 "36": "Juice=Juice",
 "42": "ハロプロ研修生",
@@ -847,6 +838,22 @@
 "status": null,
 "title": "CBCラジオ「モーニング娘。'26井上春華のはるさんち」"
 },
+"CBCラジオ「モーニング娘。'27井上春華のはるさんち」|https://hicbc.com/radio/harusanchi/|毎週月曜日|21:00": {
+"artists": [
+3
+],
+"category": "RADIO",
+"date": null,
+"end": "21:30",
+"isFc": false,
+"label": "毎週月曜日",
+"link": "https://hicbc.com/radio/harusanchi/",
+"members": [],
+"note": "",
+"start": "21:00",
+"status": null,
+"title": "CBCラジオ「モーニング娘。'27井上春華のはるさんち」"
+},
 "FM FUJI「GIRLS♡GIRLS♡GIRLS =FULL BOOST= 『井上玲音のMusic Letters』」|http://www.fmfuji.jp/|毎週木曜日|20:00": {
 "artists": [
 36
@@ -993,6 +1000,22 @@
 "start": "22:30",
 "status": null,
 "title": "KBS京都「モーニング娘。'26のモーニング女学院～放課後ミーティング～」"
+},
+"KBS京都「モーニング娘。'27のモーニング女学院～放課後ミーティング～」|https://www.kbs-kyoto.co.jp/|毎週金曜日|22:30": {
+"artists": [
+3
+],
+"category": "RADIO",
+"date": null,
+"end": "23:00",
+"isFc": false,
+"label": "毎週金曜日",
+"link": "https://www.kbs-kyoto.co.jp/",
+"members": [],
+"note": "",
+"start": "22:30",
+"status": null,
+"title": "KBS京都「モーニング娘。'27のモーニング女学院～放課後ミーティング～」"
 },
 "MBS「西乃風ブラン堂」|https://www.mbs.jp/nishinokazebrand/|毎週月曜日|24:59": {
 "artists": [
@@ -1785,6 +1808,22 @@
 "status": null,
 "title": "ラジオ日本「モーニング娘。'26のモーニング女学院～放課後ミーティング～」"
 },
+"ラジオ日本「モーニング娘。'27のモーニング女学院～放課後ミーティング～」|http://www.jorf.co.jp/?program=morning|毎週土曜日|24:00": {
+"artists": [
+3
+],
+"category": "RADIO",
+"date": null,
+"end": "24:30",
+"isFc": false,
+"label": "毎週土曜日",
+"link": "http://www.jorf.co.jp/?program=morning",
+"members": [],
+"note": "",
+"start": "24:00",
+"status": null,
+"title": "ラジオ日本「モーニング娘。'27のモーニング女学院～放課後ミーティング～」"
+},
 "ラジオ日本「爆夜～BAKUNAI」|http://www.jorf.co.jp/?program=bakunai|毎週日曜日|23:30": {
 "artists": [
 36
@@ -2567,24 +2606,6 @@
 "status": null,
 "title": "今日は橋田歩果（ロージークロニクル）の21歳の誕生日です！"
 },
-"h024a0b8bf1f9635b": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-06-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/mei_yamazaki/",
-"members": [
-516
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は山﨑愛生（モーニング娘。'26）の22歳の誕生日です！"
-},
 "h027e707706d8ca5f": {
 "artists": [
 36
@@ -3035,24 +3056,6 @@
 "start": null,
 "status": null,
 "title": "今日は清野桃々姫（BEYOOOOONDS）の22歳の誕生日です！"
-},
-"h04753d157d4518ae": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-12-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/meisa_sugihara/",
-"members": [
-667
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は杉原明紗（モーニング娘。'26）の15歳の誕生日です！"
 },
 "h047e9d809299b3a5": {
 "artists": [
@@ -4211,6 +4214,24 @@
 "status": null,
 "title": "4thシングル発売記念 forTUNE musicイベント"
 },
+"h0a1640b01da51870": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-10-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/miki_nonaka/",
+"members": [
+300
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は野中美希（モーニング娘。'27）の27歳の誕生日です！"
+},
 "h0a4b4250dbe72b37": {
 "artists": [
 477
@@ -5120,6 +5141,24 @@
 "start": null,
 "status": null,
 "title": "今日は小野田紗栞（つばきファクトリー）の27歳の誕生日です！"
+},
+"h0d32c2f569052c7f": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-10-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/miki_nonaka/",
+"members": [
+300
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は野中美希（モーニング娘。'27）の29歳の誕生日です！"
 },
 "h0d58cf20de59ca6e": {
 "artists": [
@@ -6997,6 +7036,24 @@
 "status": null,
 "title": "FM石川「HELLO FIVE BOX」"
 },
+"h14e89c5dfacf39cb": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-12-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/meisa_sugihara/",
+"members": [
+667
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は杉原明紗（モーニング娘。'27）の17歳の誕生日です！"
+},
 "h14efb9ee8915a1e4": {
 "artists": [
 36
@@ -7600,6 +7657,24 @@
 "start": "08:15",
 "status": null,
 "title": "HBCラジオ「気分上昇ワイド ナルミッツ！！！」"
+},
+"h17492eed13b23c7c": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-04-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/moa_suzuki/",
+"members": [
+679
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は鈴木もあ（モーニング娘。'27）の15歳の誕生日です！"
 },
 "h177eb4b5da2ffe63": {
 "artists": [
@@ -8618,24 +8693,6 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
 },
-"h1cf0101d613a37d5": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-05-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/haruka_inoue/",
-"members": [
-655
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は井上春華（モーニング娘。'26）の20歳の誕生日です！"
-},
 "h1cf60b35a57644a3": {
 "artists": [
 36
@@ -8653,6 +8710,24 @@
 "start": "20:54",
 "status": null,
 "title": "読売テレビ「秘密のケンミンSHOW極」"
+},
+"h1d30d4793f191e74": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-06-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/mei_yamazaki/",
+"members": [
+516
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は山﨑愛生（モーニング娘。'27）の22歳の誕生日です！"
 },
 "h1d3fc4293f055c70": {
 "artists": [
@@ -9003,24 +9078,6 @@
 "start": null,
 "status": null,
 "title": "4thシングル発売記念 forTUNE musicイベント"
-},
-"h1f226eb235eb16b2": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-04-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/miyu_yasuda/",
-"members": [
-711
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は安田美結（モーニング娘。'26）の15歳の誕生日です！"
 },
 "h1f30f6b0a732c7b3": {
 "artists": [
@@ -9659,6 +9716,118 @@
 "start": null,
 "status": null,
 "title": "発売日｜アンジュルム 2026秋 風林火山・弐"
+},
+"h232b9e13935a6173": {
+"artists": [
+3,
+29,
+36,
+42,
+477,
+509,
+585,
+634,
+676
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@helloprojectstation",
+"members": [
+67,
+300,
+450,
+462,
+481,
+496,
+497,
+515,
+516,
+518,
+519,
+524,
+525,
+540,
+541,
+543,
+544,
+567,
+568,
+571,
+586,
+588,
+590,
+591,
+592,
+593,
+601,
+604,
+605,
+606,
+607,
+608,
+609,
+610,
+611,
+612,
+618,
+619,
+620,
+621,
+625,
+626,
+628,
+630,
+631,
+635,
+639,
+643,
+644,
+646,
+647,
+654,
+655,
+656,
+660,
+663,
+664,
+665,
+666,
+667,
+668,
+669,
+670,
+671,
+677,
+678,
+679,
+681,
+682,
+683,
+684,
+685,
+686,
+687,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+708,
+709,
+710,
+711
+],
+"note": "※プレミア公開",
+"start": "23:59",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
 },
 "h233a59b2c8d2cceb": {
 "artists": [
@@ -11474,6 +11643,24 @@
 "status": null,
 "title": "POP GALAXY 2026"
 },
+"h2c21deb384dcf7b6": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-10-07",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/miki_nonaka/",
+"members": [
+300
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は野中美希（モーニング娘。'27）の28歳の誕生日です！"
+},
 "h2c3b7b3c45deac2c": {
 "artists": [
 3
@@ -12066,6 +12253,33 @@
 "status": null,
 "title": "Kiss FM KOBE「LiVEMAX presents YUSUKE YAMAMOTO moving on」"
 },
+"h2ed4326f6b12aafe": {
+"artists": [
+477
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@tsubakifactory",
+"members": [
+481,
+518,
+519,
+610,
+626,
+628,
+663,
+669,
+670,
+671
+],
+"note": "※プレミア公開",
+"start": "22:45",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
 "h2f09496455b26439": {
 "artists": [
 477
@@ -12510,6 +12724,45 @@
 "start": null,
 "status": null,
 "title": "ハロー！プロジェクトモバイル ハロー！ラジオ「ろこの部屋」"
+},
+"h30ef470c0b7a29ef": {
+"artists": [
+3,
+36
+],
+"category": "TV",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.tbs.co.jp/cdtv_livelive/",
+"members": [
+67,
+300,
+450,
+515,
+516,
+543,
+601,
+609,
+620,
+621,
+625,
+631,
+643,
+644,
+654,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "",
+"start": "23:45",
+"status": null,
+"title": "TBS「CDTVライブ！ライブ！ 年越しカウントダウン Fes. 2026→2027」"
 },
 "h3110be4267b913b3": {
 "artists": [
@@ -13220,24 +13473,6 @@
 "status": null,
 "title": "RBC琉球放送「ナガハマヒロキの週刊リッスン」"
 },
-"h33e49e5ec7a19868": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-06-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/mei_yamazaki/",
-"members": [
-516
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は山﨑愛生（モーニング娘。'26）の23歳の誕生日です！"
-},
 "h33ec6046ad03d2bc": {
 "artists": [
 3
@@ -13363,6 +13598,24 @@
 "start": "05:45",
 "status": null,
 "title": "HBCテレビ「キタコイ」"
+},
+"h349f17587a4435e7": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-04-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/miyu_yasuda/",
+"members": [
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は安田美結（モーニング娘。'27）の15歳の誕生日です！"
 },
 "h34b9e4506c4c3962": {
 "artists": [
@@ -13804,24 +14057,6 @@
 "start": "20:54",
 "status": null,
 "title": "福島テレビ「MUSIC TIME」"
-},
-"h3729b0cac460b52f": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-07-08",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/ako_yumigeta/",
-"members": [
-656
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は弓桁朱琴（モーニング娘。'26）の20歳の誕生日です！"
 },
 "h3764691face91f7e": {
 "artists": [
@@ -15170,6 +15405,24 @@
 "status": null,
 "title": "岡山放送「なんしょん？」"
 },
+"h3cb1e86e29900558": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-07-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/ako_yumigeta/",
+"members": [
+656
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は弓桁朱琴（モーニング娘。'27）の19歳の誕生日です！"
+},
 "h3cd189a56b957a1e": {
 "artists": [
 477
@@ -15940,24 +16193,6 @@
 "start": "15:48",
 "status": null,
 "title": "STV「どさんこワイド179」"
-},
-"h40ee50d3a57f5031": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-11-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/rio_sakurai/",
-"members": [
-643
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は櫻井梨央（モーニング娘。'26）の22歳の誕生日です！"
 },
 "h410a4e44c998692e": {
 "artists": [
@@ -16873,24 +17108,6 @@
 "status": null,
 "title": "ロージークロニクル ライブツアー2026 BOOKMARK－FROST & FLAME"
 },
-"h461392c14b07620c": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-10-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/miki_nonaka/",
-"members": [
-300
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は野中美希（モーニング娘。'26）の28歳の誕生日です！"
-},
 "h465ce4509e003317": {
 "artists": [
 477
@@ -17206,24 +17423,6 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
 },
-"h484ccd5348e13f06": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-04-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/moa_suzuki/",
-"members": [
-679
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は鈴木もあ（モーニング娘。'26）の14歳の誕生日です！"
-},
 "h485e4794a6a3702b": {
 "artists": [
 477
@@ -17259,6 +17458,24 @@
 "start": null,
 "status": null,
 "title": "今日は土居楓奏（つばきファクトリー）の17歳の誕生日です！"
+},
+"h485ffd642f286227": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-07-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/ako_yumigeta/",
+"members": [
+656
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は弓桁朱琴（モーニング娘。'27）の20歳の誕生日です！"
 },
 "h4860db81aa75627a": {
 "artists": [
@@ -19130,24 +19347,6 @@
 "status": null,
 "title": "bayfm「78musi-curate」"
 },
-"h50106efdd534f2fa": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-05-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/homare_okamura/",
-"members": [
-601
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は岡村ほまれ（モーニング娘。'26）の23歳の誕生日です！"
-},
 "h501f15e6fbcafdef": {
 "artists": [
 477
@@ -20145,6 +20344,24 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
 },
+"h5381f624f4a3a069": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-11-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/rio_sakurai/",
+"members": [
+643
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は櫻井梨央（モーニング娘。'27）の22歳の誕生日です！"
+},
 "h5384fe1bd7989d0a": {
 "artists": [
 42
@@ -20457,6 +20674,24 @@
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー春 - Rays Of Light -"
 },
+"h54a0b7b86d4a0a58": {
+"artists": [
+3
+],
+"category": "TV",
+"date": "2026-12-31",
+"end": "12:44",
+"isFc": false,
+"label": null,
+"link": "https://www.web.nhk/tv/pl/series-tep-ZFLNFJEWEE/ep/2M1VPQJM1N",
+"members": [
+643
+],
+"note": "※再放送",
+"start": "12:15",
+"status": null,
+"title": "NHK「ニッポンふきにくいビル名鑑」"
+},
 "h54e44fadf910b20b": {
 "artists": [
 676
@@ -20607,6 +20842,24 @@
 "start": "25:30",
 "status": null,
 "title": "長崎放送「MUSIC WOLF TV」"
+},
+"h5568c7c4d903b410": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-11-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/rio_sakurai/",
+"members": [
+643
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は櫻井梨央（モーニング娘。'27）の21歳の誕生日です！"
 },
 "h5593f54a93281db6": {
 "artists": [
@@ -21890,24 +22143,6 @@
 "status": null,
 "title": "長崎国際テレビ「AIR」"
 },
-"h5d3c287d2938347b": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-05-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/homare_okamura/",
-"members": [
-601
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は岡村ほまれ（モーニング娘。'26）の22歳の誕生日です！"
-},
 "h5d51b158d7a28bb8": {
 "artists": [
 42
@@ -22506,24 +22741,6 @@
 "status": null,
 "title": "発売日｜ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
-"h5fa57f292e0ac4d1": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-12-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/meisa_sugihara/",
-"members": [
-667
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は杉原明紗（モーニング娘。'26）の17歳の誕生日です！"
-},
 "h5fc5876aa619484a": {
 "artists": [
 36
@@ -23077,6 +23294,33 @@
 "status": null,
 "title": "FM90.9 Presents 河西結心・福田真琳・豫風瑠乃 つばきファクトリー加入5周年記念ライブ リトキャメ・ファイッ！vol.3"
 },
+"h62b542c16a9f36fc": {
+"artists": [
+3
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@morningmusume",
+"members": [
+300,
+516,
+601,
+643,
+655,
+656,
+667,
+679,
+681,
+711
+],
+"note": "※プレミア公開",
+"start": "23:30",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
 "h62d45887d63fd60d": {
 "artists": [
 3
@@ -23094,6 +23338,24 @@
 "start": "17:45",
 "status": null,
 "title": "YBSラジオ「909Weekly Tune」"
+},
+"h62d66e1c004578b7": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-06-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/mei_yamazaki/",
+"members": [
+516
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は山﨑愛生（モーニング娘。'27）の21歳の誕生日です！"
 },
 "h63587296455f0d7a": {
 "artists": [
@@ -24742,6 +25004,34 @@
 "start": "25:25",
 "status": null,
 "title": "長崎文化放送「みゅーじっくら部」"
+},
+"h6a26ac908270824b": {
+"artists": [
+585
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "",
+"start": "13:00",
+"status": null,
+"title": "ABEMA「第10回 ももいろ歌合戦」"
 },
 "h6a3c870647dcfdc2": {
 "artists": [
@@ -27077,6 +27367,34 @@
 "status": null,
 "title": "6thシングル発売記念 ミニライブ＆お見送り会"
 },
+"h7420aefbd383b4ec": {
+"artists": [
+585
+],
+"category": "EVENT",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "有明アリーナ （東京）",
+"start": null,
+"status": null,
+"title": "第10回 ももいろ歌合戦"
+},
 "h74217acd03935d03": {
 "artists": [
 585
@@ -27191,6 +27509,31 @@
 "status": null,
 "title": "アンジュルム 2026秋 風林火山・弐"
 },
+"h74865c75f35b8d4e": {
+"artists": [
+634
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@ochanorma",
+"members": [
+497,
+544,
+568,
+586,
+604,
+606,
+608,
+635
+],
+"note": "※プレミア公開",
+"start": "22:15",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
 "h748e6f2a70341b6f": {
 "artists": [
 36
@@ -27218,6 +27561,34 @@
 "start": null,
 "status": null,
 "title": "発売日｜Juice=Juice Room Tour 2026 「5ROOMS」"
+},
+"h74a3583dc1cb29ae": {
+"artists": [
+585
+],
+"category": "STREAM",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.up-fc.jp/helloproject-stream/",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※配信終了日",
+"start": null,
+"status": null,
+"title": "演劇女子部「TIME REPEAT」"
 },
 "h74aeae5a026553e5": {
 "artists": [
@@ -27826,24 +28197,6 @@
 "start": "17:30",
 "status": null,
 "title": "ハロ！コン 2026"
-},
-"h778576a0c5432a8d": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-09-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/hanano_ishikawa/",
-"members": [
-681
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は石川華望（モーニング娘。'26）の13歳の誕生日です！"
 },
 "h778e933f90160f78": {
 "artists": [
@@ -28506,24 +28859,6 @@
 "start": null,
 "status": null,
 "title": "BEYOOOOONDS/SeasoningS 小林萌花バースデーイベント2026"
-},
-"h7b06de4423534cc1": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-12-20",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/meisa_sugihara/",
-"members": [
-667
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は杉原明紗（モーニング娘。'26）の16歳の誕生日です！"
 },
 "h7b1f3ac07520a6be": {
 "artists": [
@@ -30052,6 +30387,42 @@
 "status": null,
 "title": "CSテレ朝チャンネル1「＜独占生中継＞モーニング娘。'26 コンサートツアー春 - Rays Of Light - Final ～牧野真莉愛 卒業スペシャル～」"
 },
+"h830c1e7c49b10a48": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-05-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/homare_okamura/",
+"members": [
+601
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は岡村ほまれ（モーニング娘。'27）の22歳の誕生日です！"
+},
+"h8394e7508fc3b497": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-05-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/haruka_inoue/",
+"members": [
+655
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は井上春華（モーニング娘。'27）の22歳の誕生日です！"
+},
 "h83b311f3351e0821": {
 "artists": [
 29
@@ -30669,6 +31040,24 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 SPRING ～Overdrive CHAllenge～"
 },
+"h87278c19921b2b27": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-05-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/homare_okamura/",
+"members": [
+601
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は岡村ほまれ（モーニング娘。'27）の23歳の誕生日です！"
+},
 "h8729478dd0b68c48": {
 "artists": [
 477
@@ -31099,6 +31488,24 @@
 "status": null,
 "title": "関西テレビ「ピーチケパーチケ」"
 },
+"h8869c9b5244d88d5": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-04-12",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/moa_suzuki/",
+"members": [
+679
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は鈴木もあ（モーニング娘。'27）の14歳の誕生日です！"
+},
 "h887235264e71a6c7": {
 "artists": [
 634
@@ -31398,6 +31805,24 @@
 "start": null,
 "status": null,
 "title": "6thシングル発売記念 全国同時トーク&一言お話し会(ZDO)イベント"
+},
+"h896679ef29574fba": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-05-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/haruka_inoue/",
+"members": [
+655
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は井上春華（モーニング娘。'27）の21歳の誕生日です！"
 },
 "h896b1a93de7536b5": {
 "artists": [
@@ -33547,24 +33972,6 @@
 "start": null,
 "status": null,
 "title": "14thシングル発売記念forTUNE musicイベント"
-},
-"h92134076143234ce": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-11-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/rio_sakurai/",
-"members": [
-643
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は櫻井梨央（モーニング娘。'26）の21歳の誕生日です！"
 },
 "h921bcb626a45156c": {
 "artists": [
@@ -37556,24 +37963,6 @@
 "status": null,
 "title": "RADIO BERRY「B・E・A・T」"
 },
-"ha360f1be14f4fbff": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-04-12",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/moa_suzuki/",
-"members": [
-679
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は鈴木もあ（モーニング娘。'26）の15歳の誕生日です！"
-},
 "ha362c5772dee0b70": {
 "artists": [
 36
@@ -37810,6 +38199,32 @@
 "start": null,
 "status": null,
 "title": "今日は小林萌花（BEYOOOOONDS）の28歳の誕生日です！"
+},
+"ha46b013ef601b7e4": {
+"artists": [
+676
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@rosychronicle",
+"members": [
+571,
+588,
+605,
+611,
+612,
+630,
+646,
+660,
+664
+],
+"note": "※プレミア公開",
+"start": "22:00",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
 },
 "ha475ebf5372e5b4f": {
 "artists": [
@@ -38298,6 +38713,34 @@
 "status": null,
 "title": "発売日｜ロージークロニクル ライブツアー2026秋 ～Blueprint～"
 },
+"ha6d3eb36a45a8940": {
+"artists": [
+585
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@beyooooonds",
+"members": [
+462,
+496,
+524,
+540,
+541,
+591,
+592,
+593,
+665,
+708,
+709
+],
+"note": "※プレミア公開",
+"start": "22:30",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
 "ha6d7ec397e394d21": {
 "artists": [
 634
@@ -38759,24 +39202,6 @@
 "status": null,
 "title": "発売日｜Juice=Juice Room Tour 2026 「5ROOMS」"
 },
-"ha9d588086f9db701": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-10-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/miki_nonaka/",
-"members": [
-300
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は野中美希（モーニング娘。'26）の29歳の誕生日です！"
-},
 "ha9fc42c88a06bdae": {
 "artists": [
 634
@@ -39058,6 +39483,24 @@
 "start": "09:00",
 "status": null,
 "title": "YBSラジオ「ミュートレック～MuTrek～」"
+},
+"haaf3ec8c084e0c38": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-09-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/hanano_ishikawa/",
+"members": [
+681
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は石川華望（モーニング娘。'27）の13歳の誕生日です！"
 },
 "hab0a7714d2d4222a": {
 "artists": [
@@ -39574,24 +40017,6 @@
 "status": null,
 "title": "今日は井上玲音（Juice=Juice）の27歳の誕生日です！"
 },
-"haded72e63615f7b3": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-11-11",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/rio_sakurai/",
-"members": [
-643
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は櫻井梨央（モーニング娘。'26）の23歳の誕生日です！"
-},
 "hadfdba388c03cfca": {
 "artists": [
 634
@@ -39975,24 +40400,6 @@
 "start": null,
 "status": null,
 "title": "こくみん共済 coop ホール/スペース・ゼロ 提携公演 演劇女子部「TIME REPEAT」"
-},
-"hafd47d744fa70630": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-07-08",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/ako_yumigeta/",
-"members": [
-656
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は弓桁朱琴（モーニング娘。'26）の18歳の誕生日です！"
 },
 "haff3c83dc0cd7721": {
 "artists": [
@@ -41823,6 +42230,24 @@
 "status": null,
 "title": "発売日｜アンジュルム 2026秋 風林火山・弐"
 },
+"hb9fd7078eda069a3": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-12-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/meisa_sugihara/",
+"members": [
+667
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は杉原明紗（モーニング娘。'27）の16歳の誕生日です！"
+},
 "hba0496f68f67c3da": {
 "artists": [
 36
@@ -42257,6 +42682,24 @@
 "status": null,
 "title": "FM大阪「Juice=JuiceのMORE！MORE！RADIO！」"
 },
+"hbbfcaf3dd88e901c": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2027-09-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/hanano_ishikawa/",
+"members": [
+681
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は石川華望（モーニング娘。'27）の14歳の誕生日です！"
+},
 "hbc14b505347ab6d0": {
 "artists": [
 477
@@ -42480,24 +42923,6 @@
 "start": "15:00",
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 SPRING ～Overdrive CHAllenge～"
-},
-"hbd9b503f36b2e9ae": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-09-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/hanano_ishikawa/",
-"members": [
-681
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は石川華望（モーニング娘。'26）の14歳の誕生日です！"
 },
 "hbddec18afe3b1893": {
 "artists": [
@@ -43131,6 +43556,24 @@
 "start": null,
 "status": null,
 "title": "今日は石井泉羽（つばきファクトリー）の18歳の誕生日です！"
+},
+"hc094d88a5122f701": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-07-08",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/ako_yumigeta/",
+"members": [
+656
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は弓桁朱琴（モーニング娘。'27）の18歳の誕生日です！"
 },
 "hc095b926391343c7": {
 "artists": [
@@ -44009,24 +44452,6 @@
 "status": null,
 "title": "つばきファクトリー CONCERT 2026 AUTUMN Bloomy Groovy Story 秋山眞緒 Final「花音 -はなおと-」"
 },
-"hc4c7fc64ee2e33f5": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-04-19",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/miyu_yasuda/",
-"members": [
-711
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は安田美結（モーニング娘。'26）の16歳の誕生日です！"
-},
 "hc4dea86f47356179": {
 "artists": [
 36
@@ -44904,24 +45329,6 @@
 "status": null,
 "title": "KBCテレビ「地元応援live Wish＋」"
 },
-"hca235853ddb7906e": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-05-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/homare_okamura/",
-"members": [
-601
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は岡村ほまれ（モーニング娘。'26）の21歳の誕生日です！"
-},
 "hca34c4d8902aebf2": {
 "artists": [
 477
@@ -45486,24 +45893,6 @@
 "start": "22:00",
 "status": null,
 "title": "BSS山陰放送「エイスケとEscape！」"
-},
-"hcc1be1aa4a4442a4": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-05-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/haruka_inoue/",
-"members": [
-655
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は井上春華（モーニング娘。'26）の22歳の誕生日です！"
 },
 "hcc1c3407e6e49db5": {
 "artists": [
@@ -46992,6 +47381,24 @@
 "status": null,
 "title": "『MORE! MORE! EP』発売記念 WithLIVE オンライン個別お話し会"
 },
+"hd314fb14a916c32e": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-05-06",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/haruka_inoue/",
+"members": [
+655
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は井上春華（モーニング娘。'27）の20歳の誕生日です！"
+},
 "hd324d7e731040970": {
 "artists": [
 477
@@ -47029,6 +47436,34 @@
 "start": null,
 "status": null,
 "title": "今日は橋田歩果（ロージークロニクル）の22歳の誕生日です！"
+},
+"hd363acf098eafd5a": {
+"artists": [
+36
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@juicejuice",
+"members": [
+67,
+450,
+515,
+543,
+609,
+620,
+621,
+625,
+631,
+644,
+654
+],
+"note": "※プレミア公開",
+"start": "23:00",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
 },
 "hd36bd299c06b088d": {
 "artists": [
@@ -47360,6 +47795,24 @@
 "start": "16:00",
 "status": null,
 "title": "FM佐賀「CHANGE」"
+},
+"hd4fee8e23864a20a": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-06-28",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/mei_yamazaki/",
+"members": [
+516
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は山﨑愛生（モーニング娘。'27）の23歳の誕生日です！"
 },
 "hd50cd22adcddd357": {
 "artists": [
@@ -49615,24 +50068,6 @@
 "status": null,
 "title": "OCHA NORMA LIVE TOUR 2026 AUTUMN ～Original CHAracter～"
 },
-"hdf67ddfd5cd21795": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-07-08",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/ako_yumigeta/",
-"members": [
-656
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は弓桁朱琴（モーニング娘。'26）の19歳の誕生日です！"
-},
 "hdf70301bea93c7ce": {
 "artists": [
 585
@@ -49980,6 +50415,24 @@
 "start": "21:25",
 "status": null,
 "title": "FM沖縄「アイドルガタリ」"
+},
+"he096945e5bb45958": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-09-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/hanano_ishikawa/",
+"members": [
+681
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は石川華望（モーニング娘。'27）の15歳の誕生日です！"
 },
 "he0a7eb58cebc0822": {
 "artists": [
@@ -51704,6 +52157,24 @@
 "status": null,
 "title": "エムハロイベント vol.13 ～保田圭×アンジュルム 川名凜～"
 },
+"hea1da1bc78f0744a": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-04-19",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/miyu_yasuda/",
+"members": [
+711
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は安田美結（モーニング娘。'27）の16歳の誕生日です！"
+},
 "hea28bf2f7996c15c": {
 "artists": [
 585
@@ -52932,24 +53403,6 @@
 "status": null,
 "title": "Juice=Juice Concert 2026 UP TO 11 MORE！ / MORE！ MORE！"
 },
-"hefe39897c639d42b": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-06-28",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/mei_yamazaki/",
-"members": [
-516
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は山﨑愛生（モーニング娘。'26）の21歳の誕生日です！"
-},
 "hefedd3a50cf45b85": {
 "artists": [
 585
@@ -53069,6 +53522,34 @@
 "status": null,
 "title": "AFTER GAME"
 },
+"hf07e11342f82d356": {
+"artists": [
+29
+],
+"category": "WEB",
+"date": "2026-12-31",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "https://www.youtube.com/@angerme",
+"members": [
+525,
+567,
+590,
+607,
+618,
+619,
+639,
+647,
+666,
+677,
+678
+],
+"note": "※プレミア公開",
+"start": "23:15",
+"status": null,
+"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
+},
 "hf08331a466bc5de5": {
 "artists": [
 477
@@ -53147,24 +53628,6 @@
 "start": "18:15",
 "status": null,
 "title": "モーニング娘。'26 コンサートツアー秋「超 Heartful 11」"
-},
-"hf12e79d7a7296882": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2027-05-06",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/haruka_inoue/",
-"members": [
-655
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は井上春華（モーニング娘。'26）の21歳の誕生日です！"
 },
 "hf1edf732f14cff73": {
 "artists": [
@@ -53645,6 +54108,24 @@
 "start": null,
 "status": "中止",
 "title": "アンジュルム 平山遊季バースデーイベント2026 in 名古屋"
+},
+"hf3ebae9971742d86": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2028-11-11",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/rio_sakurai/",
+"members": [
+643
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は櫻井梨央（モーニング娘。'27）の23歳の誕生日です！"
 },
 "hf409a474565374a2": {
 "artists": [
@@ -54440,24 +54921,6 @@
 "status": null,
 "title": "ニッポン放送「オールナイトニッポン0」"
 },
-"hf7e3cd611b549d0e": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2026-10-07",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/miki_nonaka/",
-"members": [
-300
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は野中美希（モーニング娘。'26）の27歳の誕生日です！"
-},
 "hf7e83cbb771051d8": {
 "artists": [
 585
@@ -54750,24 +55213,6 @@
 "start": "16:00",
 "status": null,
 "title": "μFMエフエム鹿児島「Something μ」"
-},
-"hf887738fbbb6f6da": {
-"artists": [
-3
-],
-"category": "BIRTHDAY",
-"date": "2028-09-09",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/morningmusume/hanano_ishikawa/",
-"members": [
-681
-],
-"note": "",
-"start": null,
-"status": null,
-"title": "今日は石川華望（モーニング娘。'26）の15歳の誕生日です！"
 },
 "hf8cbec8ee9ddc7c3": {
 "artists": [
@@ -55374,6 +55819,24 @@
 "status": null,
 "title": "今日は平井美葉（BEYOOOOONDS）の28歳の誕生日です！"
 },
+"hfb6b713ba4a9e81a": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-05-09",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/homare_okamura/",
+"members": [
+601
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は岡村ほまれ（モーニング娘。'27）の21歳の誕生日です！"
+},
 "hfb6eba9417f25237": {
 "artists": [
 36
@@ -55694,6 +56157,24 @@
 "start": null,
 "status": null,
 "title": "IDOL FILE Vol.44"
+},
+"hfc774be1c42cf43c": {
+"artists": [
+3
+],
+"category": "BIRTHDAY",
+"date": "2026-12-20",
+"end": null,
+"isFc": false,
+"label": null,
+"link": "/morningmusume/meisa_sugihara/",
+"members": [
+667
+],
+"note": "",
+"start": null,
+"status": null,
+"title": "今日は杉原明紗（モーニング娘。'27）の15歳の誕生日です！"
 },
 "hfc7d8502e6f879be": {
 "artists": [
@@ -57528,34 +58009,6 @@
 "status": null,
 "title": "BS-TBS Presents All That Music2027"
 },
-"s2128": {
-"artists": [
-585
-],
-"category": "STREAM",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.up-fc.jp/helloproject-stream/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※配信終了日",
-"start": null,
-"status": null,
-"title": "演劇女子部「TIME REPEAT」"
-},
 "s2157": {
 "artists": [
 36
@@ -58397,62 +58850,6 @@
 "status": null,
 "title": "4thアルバム発売記念 forTUNEイベント"
 },
-"s2428": {
-"artists": [
-585
-],
-"category": "EVENT",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "/event/747475e80934eea27043411dbc7716c55e2a5c11d16553acf22a0b5e7c5fa3ef/",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "有明アリーナ （東京）",
-"start": null,
-"status": null,
-"title": "第10回 ももいろ歌合戦"
-},
-"s2429": {
-"artists": [
-585
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://abema.tv/channels/abema-special/slots/91MzCRtoMFbnXq",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "",
-"start": "13:00",
-"status": null,
-"title": "ABEMA「第10回 ももいろ歌合戦」"
-},
 "s2489": {
 "artists": [
 36
@@ -58895,45 +59292,6 @@
 "status": null,
 "title": "ABCラジオ「ハシヤスメ・アツコのSUPER HASHiYASUME TALK!!」"
 },
-"s2672": {
-"artists": [
-3,
-36
-],
-"category": "TV",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.tbs.co.jp/cdtv_livelive/",
-"members": [
-67,
-300,
-450,
-515,
-516,
-543,
-601,
-609,
-620,
-621,
-625,
-631,
-643,
-644,
-654,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "",
-"start": "23:45",
-"status": null,
-"title": "TBS「CDTVライブ！ライブ！ 年越しカウントダウン Fes. 2026→2027」"
-},
 "s2677": {
 "artists": [
 676
@@ -59009,307 +59367,6 @@
 "status": null,
 "title": "BEEEEM vol.4"
 },
-"s2689": {
-"artists": [
-676
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@rosychronicle",
-"members": [
-571,
-588,
-605,
-611,
-612,
-630,
-646,
-660,
-664
-],
-"note": "※プレミア公開",
-"start": "22:00",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2690": {
-"artists": [
-634
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@ochanorma",
-"members": [
-497,
-544,
-568,
-586,
-604,
-606,
-608,
-635
-],
-"note": "※プレミア公開",
-"start": "22:15",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2691": {
-"artists": [
-585
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@beyooooonds",
-"members": [
-462,
-496,
-524,
-540,
-541,
-591,
-592,
-593,
-665,
-708,
-709
-],
-"note": "※プレミア公開",
-"start": "22:30",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2692": {
-"artists": [
-477
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@tsubakifactory",
-"members": [
-481,
-518,
-519,
-610,
-626,
-628,
-663,
-669,
-670,
-671
-],
-"note": "※プレミア公開",
-"start": "22:45",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2693": {
-"artists": [
-36
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@juicejuice",
-"members": [
-67,
-450,
-515,
-543,
-609,
-620,
-621,
-625,
-631,
-644,
-654
-],
-"note": "※プレミア公開",
-"start": "23:00",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2694": {
-"artists": [
-29
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@angerme",
-"members": [
-525,
-567,
-590,
-607,
-618,
-619,
-639,
-647,
-666,
-677,
-678
-],
-"note": "※プレミア公開",
-"start": "23:15",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2695": {
-"artists": [
-3
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@morningmusume",
-"members": [
-300,
-516,
-601,
-643,
-655,
-656,
-667,
-679,
-681,
-711
-],
-"note": "※プレミア公開",
-"start": "23:30",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
-"s2696": {
-"artists": [
-3,
-29,
-36,
-42,
-477,
-509,
-585,
-634,
-676
-],
-"category": "WEB",
-"date": "2026-12-31",
-"end": null,
-"isFc": false,
-"label": null,
-"link": "https://www.youtube.com/@helloprojectstation",
-"members": [
-67,
-300,
-450,
-462,
-481,
-496,
-497,
-515,
-516,
-518,
-519,
-524,
-525,
-540,
-541,
-543,
-544,
-567,
-568,
-571,
-586,
-588,
-590,
-591,
-592,
-593,
-601,
-604,
-605,
-606,
-607,
-608,
-609,
-610,
-611,
-612,
-618,
-619,
-620,
-621,
-625,
-626,
-628,
-630,
-631,
-635,
-639,
-643,
-644,
-646,
-647,
-654,
-655,
-656,
-660,
-663,
-664,
-665,
-666,
-667,
-668,
-669,
-670,
-671,
-677,
-678,
-679,
-681,
-682,
-683,
-684,
-685,
-686,
-687,
-696,
-697,
-698,
-699,
-700,
-701,
-702,
-703,
-704,
-708,
-709,
-710,
-711
-],
-"note": "※プレミア公開",
-"start": "23:59",
-"status": null,
-"title": "YouTube「Hello! Project Live Video Relay 2026-2027」"
-},
 "s2707": {
 "artists": [
 676
@@ -59335,24 +59392,6 @@
 "start": null,
 "status": null,
 "title": "JOYPOLIS IDOL FESTIVAL"
-},
-"s2712": {
-"artists": [
-3
-],
-"category": "TV",
-"date": "2026-12-31",
-"end": "12:44",
-"isFc": false,
-"label": null,
-"link": "https://www.web.nhk/tv/pl/series-tep-ZFLNFJEWEE/ep/2M1VPQJM1N",
-"members": [
-643
-],
-"note": "※再放送",
-"start": "12:15",
-"status": null,
-"title": "NHK「ニッポンふきにくいビル名鑑」"
 },
 "s2713": {
 "artists": [
@@ -59404,5 +59443,5 @@
 "title": "ニッポン放送「たくろうの金の音色 2027年成人の日SP」"
 }
 },
-"versionDir": "2612311800-K9l8bZUrltxLpr8S"
+"versionDir": "2701011800-QWnPpzSQwHtUosGw"
 }
