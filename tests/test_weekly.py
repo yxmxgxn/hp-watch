@@ -596,6 +596,18 @@ rss.save_state(_st2, {"seen": {}, "items": _pre, "series": {}})
 _items7, _, _ = rss.update_media("hp", "https://helloproject.com", weekly_a, {}, _st2, _now, SeasonRk())
 check(len(_items7) == 1 and _items7[0]["sort"].startswith("2026-12-04"), "整理: すでに出した、連続する週の番組の記事は、いちばん早い1件（開始）だけ残す")
 
+# 年またぎで、公式が番組名の「モーニング娘。'26」を「'27」に変える。同じ番組なので、「毎週の番組が始まった」とは出さない
+import links as _lk
+check(_lk.norm_name("CBCラジオ「モーニング娘。'26井上春華のはるさんち」") == _lk.norm_name("CBCラジオ「モーニング娘。\u201927井上春華のはるさんち」"), "番組名: モーニング娘。の年（'26 と '27）が違っても、同じ番組のキー")
+check(_lk.norm_name("モーニング娘。20周年記念") != _lk.norm_name("モーニング娘。記念") and _lk.norm_name("Juice=Juice'26ライブ") != _lk.norm_name("Juice=Juice'27ライブ"), "番組名: 「20周年」や、ほかのグループの年は、外さない")
+_gs = [_ep("CBCラジオ「モーニング娘。'27井上春華のはるさんち」", d, "RADIO") for d in ("2027-01-04", "2027-01-11", "2027-01-18")]
+_gst = os.path.join(tempfile.mkdtemp(), "rss_media_hp.json")
+rss.save_state(_gst, {"seen": {}, "items": [], "series": {"RADIO|モーニング娘26井上春華のはるさんち": "2026-12-04", "TV|キタコイ": "2026-11-01"}})   # 昔の記録（年つきのキー）
+_gnow = _dt.datetime(2027, 1, 1, 12, 0, tzinfo=_JST)
+_gi, _gs2, _gn = rss.update_media("hp", "https://helloproject.com", _gs, {}, _gst, _gnow, SeasonRk())
+check(_gn == 0 and not any("はるさんち" in i["name"] for i in _gi), "開始: 番組名の年が変わっても（'26 → '27）、毎週の番組の開始を、また出さない")
+check("RADIO|モーニング娘井上春華のはるさんち" in _gs2["series"] and not any("26" in k or "27" in k for k in _gs2["series"] if "はるさんち" in k) and _gs2["series"]["RADIO|モーニング娘井上春華のはるさんち"] == "2026-12-04", "状態: 昔の記録のキーも、年を外したキーに直す（早い日付を残す）")
+
 # ハロショ: 公式のRSSのカテゴリの呼び名が変わっても（2026-12 のリニューアル）分けられる。見たことの無い呼び名は、1回だけ知らせる
 import fc_shop
 _who, _cats, _gen = fc_shop.shop_classify(["グッズ", "名古屋", "大阪", "モーニング娘。'26"])

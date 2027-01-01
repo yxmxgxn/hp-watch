@@ -80,7 +80,7 @@ from webstore import build as build_webstore
 from eline import build as build_eline
 from pages import opml, today_page, now_page, about_page, index_html, headers_file
 from siteconf import SITES, KINDS, md, TODAY_PAGES, NOW_TV, NOW_RADIO, NOW_DAYS, RADIO_SCAN, RADIO_CHECK, NOW_GROUPS, PAGE_BACK, PAGE_AHEAD, today_page_url
-from links import _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, withdraw_candidates, radio_withdraw_notice, fix_key, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
+from links import strip_generation, _fixed, radiko_links, split_station, norm_name, program_key, has_radiko_page, load_radio_fixes, radio_mismatch_notice, radio_extra_scan, withdraw_candidates, radio_withdraw_notice, fix_key, load_programs, load_sources, standing_links, radiko_link_list, skip_marks, _skipped, _extras
 
 CAT_LABELS = {"NEWS": "お知らせ", "EVENT": "イベント", "TV": "テレビ", "RADIO": "ラジオ", "MAGAZINE": "雑誌", "WEB": "WEB"}
 
@@ -351,7 +351,11 @@ def update_media(site, base, schedules, profiles, state_path, now, rk, programs=
     weekly_xs = [c for c in cands if id(c) in series] + weekly_candidates(schedules, profiles)
     for x in weekly_xs:
         groups.setdefault(series_key(x["category"], hpwatch.text_of(x.get("title")).strip()), []).append(x)
-    known_series = dict((state or {}).get("series") or {})
+    known_series = {}
+    for k, v in ((state or {}).get("series") or {}).items():   # 昔の記録の、モーニング娘。の年（'26 など）が入ったキーも、年を外したキーにそろえる（早い日付を残す）
+        cat, _, name = k.partition("|")
+        nk = f"{cat}|{strip_generation(name)}"
+        known_series[nk] = min(v, known_series.get(nk, v))
     if "series" not in (state or {}):
         known_series = {k: today for k in groups}   # このしくみの最初の回: いま見えている番組は、すべて「始まっている」ことにする（開始の記事は出さない）
 
