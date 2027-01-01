@@ -32,6 +32,37 @@
 },
 "items": [
 {
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2027-01-01T23:00:00+09:00",
+"fcgroups": [],
+"guid": "mline-InUmmpQZwvXqzEn5",
+"html": "<p>コンテンツ ・ 2027.01.01</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=InUmmpQZwvXqzEn5\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=InUmmpQZwvXqzEn5",
+"name": "『ニューイヤーカード2027』Web掲載のお知らせ",
+"sort": "2027-01-0199",
+"title": "2027.01.01 [コンテンツ] 『ニューイヤーカード2027』Web掲載のお知らせ"
+},
+{
+"cat": "コンテンツ",
+"categories": [
+"コンテンツ"
+],
+"date": "2027-01-01T23:00:00+09:00",
+"fcgroups": [
+"fukumuramizuki",
+"iidakaori"
+],
+"guid": "mline-hc60ca7906f77",
+"html": "<p>コンテンツ ・ 2027.01.01</p><p><a href=\"https://www.upfc.jp/m-line/fan/spgold_wallpaper.php\">ファンクラブサイトで読む</a></p>",
+"link": "https://www.upfc.jp/m-line/fan/spgold_wallpaper.php",
+"name": "スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！",
+"sort": "2027-01-0198",
+"title": "2027.01.01 [コンテンツ] スペシャル会員（ゴールド）限定・オリジナル壁紙　更新！"
+},
+{
 "cat": "ニュース",
 "categories": [
 "ニュース"
@@ -4743,36 +4774,6 @@
 "link": "https://www.upfc.jp/m-line/news_detail.php?@uid=42RErdwGZNgXNAZ3",
 "sort": "2026-07-2445",
 "title": "2026.07.24 [ニュース] 「Hello! Projectデジタルコレクション」に新トレカが追加されました！"
-},
-{
-"cat": "その他",
-"categories": [
-"その他"
-],
-"date": "2026-07-22T12:00:00+09:00",
-"fcgroups": [
-"suzukiairi"
-],
-"guid": "mline-50BVZtkIg8JJgpni",
-"html": "<p>その他 ・ 2026.07.22</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=50BVZtkIg8JJgpni\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=50BVZtkIg8JJgpni",
-"sort": "2026-07-2244",
-"title": "2026.07.22 [その他] 【スペシャル会員限定】追加スペシャル申込キャンペーンのお知らせ（鈴木愛理ゲスト出演「ブルーマン」チケットプレゼント）※7/24（金）12時締切"
-},
-{
-"cat": "チケット",
-"categories": [
-"チケット"
-],
-"date": "2026-07-22T12:00:00+09:00",
-"fcgroups": [
-"ishikawarika"
-],
-"guid": "mline-vbGdAhTfvPpHQw6w",
-"html": "<p>チケット ・ 2026.07.22</p><p><a href=\"https://www.upfc.jp/m-line/news_detail.php?@uid=vbGdAhTfvPpHQw6w\">ファンクラブサイトで読む</a></p>",
-"link": "https://www.upfc.jp/m-line/news_detail.php?@uid=vbGdAhTfvPpHQw6w",
-"sort": "2026-07-2242",
-"title": "2026.07.22 [チケット] 『石川梨華カジュアルディナーショー2026　～チュッ！梨華パ～ティ♡～』FC先行受付のお知らせ"
 }
 ],
 "people": [
