@@ -39851,6 +39851,25 @@
 "status": null,
 "title": "ニッポン放送「ミリアド・ジェネティクス presents七海うららのパラレルーム」"
 },
+"hace8393818f9bd2a": {
+"artists": [
+477
+],
+"category": "RADIO",
+"date": "2027-01-01",
+"end": "02:00",
+"isFc": false,
+"label": null,
+"link": "https://abcradio.asahi.co.jp/program/sht/",
+"members": [
+626,
+670
+],
+"note": "",
+"start": "01:30",
+"status": null,
+"title": "ABCラジオ「ハシヤスメ・アツコのSUPER HASHiYASUME TALK!!」"
+},
 "had1aadf9d14d5a71": {
 "artists": [
 477
@@ -58679,6 +58698,26 @@
 "status": null,
 "title": "BEYOOOOONDS / 雨ノ森 川海 清野桃々姫バースデーイベント2027 in 名古屋"
 },
+"s2307": {
+"artists": [
+585
+],
+"category": "RADIO",
+"date": "2027-01-08",
+"end": "23:00",
+"isFc": false,
+"label": null,
+"link": "http://www.fmtoyama.co.jp/",
+"members": [
+524,
+591,
+709
+],
+"note": "※コメント",
+"start": "22:55",
+"status": null,
+"title": "FMとやま「J・POPファクトリー」"
+},
 "s2312": {
 "artists": [
 676
@@ -59273,25 +59312,6 @@
 "status": null,
 "title": "MBSラジオ「ヤングタウン土曜日」"
 },
-"s2669": {
-"artists": [
-477
-],
-"category": "RADIO",
-"date": "2027-01-01",
-"end": "02:00",
-"isFc": false,
-"label": null,
-"link": "https://abcradio.asahi.co.jp/program/sht/",
-"members": [
-626,
-670
-],
-"note": "",
-"start": "01:30",
-"status": null,
-"title": "ABCラジオ「ハシヤスメ・アツコのSUPER HASHiYASUME TALK!!」"
-},
 "s2677": {
 "artists": [
 676
@@ -59443,5 +59463,5 @@
 "title": "ニッポン放送「たくろうの金の音色 2027年成人の日SP」"
 }
 },
-"versionDir": "2701011800-QWnPpzSQwHtUosGw"
+"versionDir": "2701021800-uhHBop0VkQOTvBdO"
 }
